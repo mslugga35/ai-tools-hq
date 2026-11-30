@@ -19,6 +19,7 @@ const path = require('path');
 // Supabase connection (same as ai-tools-hq)
 const SUPABASE_URL = 'https://ebhtzgimevacvcgiyesc.supabase.co';
 const SUPABASE_KEY = process.env.SUPABASE_ANON_KEY;
+if (!SUPABASE_KEY) { console.error('Set SUPABASE_ANON_KEY in the environment first.'); process.exit(1); }
 
 async function supabaseFetch(endpoint, options = {}) {
   const url = `${SUPABASE_URL}/rest/v1/${endpoint}`;

@@ -22,6 +22,7 @@ const path = require('path');
 // Supabase config (anon key - read/write for generated tools)
 const SUPABASE_URL = 'https://ebhtzgimevacvcgiyesc.supabase.co';
 const SUPABASE_KEY = process.env.SUPABASE_ANON_KEY;
+if (!SUPABASE_KEY) { console.error('Set SUPABASE_ANON_KEY in the environment first.'); process.exit(1); }
 
 // ─── Supabase helpers ────────────────────────────────────────
 

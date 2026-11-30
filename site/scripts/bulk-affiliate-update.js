@@ -18,6 +18,7 @@
 
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://ebhtzgimevacvcgiyesc.supabase.co';
 const SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
+if (!SERVICE_KEY) { console.error('Set SUPABASE_SERVICE_KEY in the environment first.'); process.exit(1); }
 
 const isDryRun = process.argv.includes('--dry-run');
 
