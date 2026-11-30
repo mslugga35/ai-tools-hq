@@ -21,7 +21,7 @@ const path = require('path');
 
 // Supabase config (anon key - read/write for generated tools)
 const SUPABASE_URL = 'https://ebhtzgimevacvcgiyesc.supabase.co';
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImViaHR6Z2ltZXZhY3ZjZ2l5ZXNjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTI4MDIyMTksImV4cCI6MjA2ODM3ODIxOX0.msMqXGX33MIygHQWG4n2BdP8JVLOR9Yi5WkiDRwZEbY';
+const SUPABASE_KEY = process.env.SUPABASE_ANON_KEY;
 
 // ─── Supabase helpers ────────────────────────────────────────
 

@@ -17,7 +17,7 @@
  */
 
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://ebhtzgimevacvcgiyesc.supabase.co';
-const SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImViaHR6Z2ltZXZhY3ZjZ2l5ZXNjIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1MjgwMjIxOSwiZXhwIjoyMDY4Mzc4MjE5fQ.3EMyo7vA9ee2nGgg5WPu9cR4y39ka3Ww_L7nLnBgQ1M';
+const SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
 
 const isDryRun = process.argv.includes('--dry-run');
 
