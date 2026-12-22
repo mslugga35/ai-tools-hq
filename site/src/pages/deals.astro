@@ -27,10 +27,6 @@ const breadcrumbSchema = {
   ]
 };
 
-function getDomain(url: string): string {
-  try { return new URL(url).hostname.replace('www.', ''); } catch { return ''; }
-}
-
 function addDealTracking(url: string, slug: string, placement: string = 'row'): string {
   if (!url) return '#';
   const sep = url.includes('?') ? '&' : '?';
@@ -83,15 +79,12 @@ const categoryIcons: Record<string, string> = {
       <h2 class="section-label">Our Top Picks</h2>
       <div class="picks-grid">
         {affiliateTools.slice(0, 3).map(tool => {
-          const domain = getDomain(tool.website);
-          const logoUrl = domain ? `https://img.logo.dev/${domain}?token=pk_VAZ6EX0OSROxLyDRLvERhg` : '';
           return (
             <div class="pick-card">
               <div class="pick-header">
-                {logoUrl && (
-                  <img src={logoUrl} alt={`${tool.name} logo`} width="40" height="40" loading="lazy"
-                    onerror="this.style.display='none'" />
-                )}
+                <div class="pick-logo-fallback" role="img" aria-label={`${tool.name} logo`}>
+                  {tool.name.charAt(0).toUpperCase()}
+                </div>
                 <div>
                   <div class="pick-name">{tool.name}</div>
                   <div class="pick-category">{categoryIcons[tool.category] || '🤖'} {tool.category}</div>
@@ -121,17 +114,11 @@ const categoryIcons: Record<string, string> = {
 
         <div class="deals-list">
           {tools.map(tool => {
-            const domain = getDomain(tool.website);
-            const logoUrl = domain ? `https://img.logo.dev/${domain}?token=pk_VAZ6EX0OSROxLyDRLvERhg` : '';
             const meta = commissionMeta[tool.slug] || null;
             return (
               <div class="deal-row">
                 <div class="deal-logo">
-                  {logoUrl ? (
-                    <img src={logoUrl} alt={`${tool.name} logo`} width="44" height="44" loading="lazy"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                  ) : null}
-                  <div class="deal-logo-fallback" style={logoUrl ? 'display:none' : ''}>
+                  <div class="deal-logo-fallback" role="img" aria-label={`${tool.name} logo`}>
                     {tool.name.charAt(0).toUpperCase()}
                   </div>
                 </div>
@@ -289,10 +276,18 @@ const categoryIcons: Record<string, string> = {
     margin-bottom: 0.75rem;
   }
 
-  .pick-header img {
+  .pick-logo-fallback {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
     border-radius: 10px;
-    object-fit: contain;
-    background: var(--white-10);
+    background: var(--accent-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.125rem;
+    color: var(--bg-primary);
   }
 
   .pick-name {

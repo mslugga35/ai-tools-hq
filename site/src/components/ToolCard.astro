@@ -8,17 +8,7 @@ export interface Props {
 
 const { tool } = Astro.props;
 
-// Extract domain from website URL
-function getDomain(url: string): string {
-  try {
-    return new URL(url).hostname.replace('www.', '');
-  } catch {
-    return '';
-  }
-}
-
-const domain = getDomain(tool.website);
-const logoUrl = domain ? `https://img.logo.dev/${domain}?token=pk_VAZ6EX0OSROxLyDRLvERhg` : '';
+// Logos: letter icon only (owner decision 2026-12-22: no Logo.dev, no new spending).
 
 const isFeatured = tool.featured === true;
 const isEditorsPick = !isFeatured && ['Writing', 'Coding'].includes(tool.category);
@@ -89,25 +79,9 @@ const shortDesc = tool.description && tool.description.length > 100
   <!-- Header with Logo -->
   <div class="card-header">
     <div class="logo-row">
-      {logoUrl ? (
-        <div class="logo-wrapper">
-          <img
-            src={logoUrl}
-            alt={`${tool.name} logo`}
-            width="48"
-            height="48"
-            loading="lazy"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div class="logo-fallback" style={`background: ${accentValue}; display: none;`} role="img" aria-label={`${tool.name} logo`}>
-            {tool.name.charAt(0).toUpperCase()}
-          </div>
-        </div>
-      ) : (
-        <div class="logo-fallback" style={`background: ${accentValue}`} role="img" aria-label={`${tool.name} logo`}>
-          {(tool.name?.charAt(0) || '?').toUpperCase()}
-        </div>
-      )}
+      <div class="logo-fallback" style={`background: ${accentValue}`} role="img" aria-label={`${tool.name} logo`}>
+        {(tool.name?.charAt(0) || '?').toUpperCase()}
+      </div>
       <div class="title-section">
         <h3><a href={`/tools/${tool.slug}`}>{tool.name}</a></h3>
       </div>
@@ -260,19 +234,6 @@ const shortDesc = tool.description && tool.description.length > 100
     margin-bottom: 0.75rem;
   }
 
-  .logo-wrapper {
-    position: relative;
-    flex-shrink: 0;
-  }
-
-  .logo-wrapper img {
-    width: 48px;
-    height: 48px;
-    border-radius: 12px;
-    object-fit: contain;
-    background: var(--white-10);
-  }
-
   .logo-fallback {
     width: 48px;
     height: 48px;
@@ -417,7 +378,6 @@ const shortDesc = tool.description && tool.description.length > 100
       gap: 0.75rem;
     }
 
-    .logo-wrapper img,
     .logo-fallback {
       width: 40px;
       height: 40px;
