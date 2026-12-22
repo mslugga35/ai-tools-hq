@@ -573,7 +573,7 @@ const faqSchema = {
   .tool-page {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 2rem;
+    padding: 8rem 2rem 2rem;
     display: grid;
     grid-template-columns: 1fr 300px;
     gap: 2rem;
@@ -1231,11 +1231,21 @@ const faqSchema = {
 
   @media (max-width: 768px) {
     .tool-page {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .tool-header {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cta-buttons {
+      flex-wrap: wrap;
+    }
+
+    .tool-header h1,
+    .tool-header .btn-cta,
+    .fact dd a {
+      overflow-wrap: anywhere;
     }
 
     .pros-cons {
