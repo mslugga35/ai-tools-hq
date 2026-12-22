@@ -1232,11 +1232,20 @@ const faqSchema = {
   @media (max-width: 768px) {
     .tool-page {
       grid-template-columns: minmax(0, 1fr);
-      overflow-wrap: anywhere;
     }
 
     .tool-header {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cta-buttons {
+      flex-wrap: wrap;
+    }
+
+    .tool-header h1,
+    .tool-header .btn-cta,
+    .fact dd a {
+      overflow-wrap: anywhere;
     }
 
     .pros-cons {
