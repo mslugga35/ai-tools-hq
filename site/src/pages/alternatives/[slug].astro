@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import ToolCard from '../../components/ToolCard.astro';
 import { getAllTools } from '../../lib/supabase';
-import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd, groupByCategory } from '../../lib/seo-utils';
+import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd, groupByCategory, firstSentence } from '../../lib/seo-utils';
 
 export async function getStaticPaths() {
   const tools = await getAllTools();
@@ -122,7 +122,7 @@ const breadcrumbSchema = {
                 <h3>{alt.name}</h3>
                 <span class="pick-price">{alt.pricing}</span>
               </div>
-              <p class="pick-desc">{alt.description?.split(/[.!?]/)[0]}.</p>
+              <p class="pick-desc">{firstSentence(alt.description)}.</p>
               <div class="pick-footer">
                 <a href={`/tools/${alt.slug}`} class="btn-ghost">Read Review</a>
                 <a href={alt.affiliateLink} class="btn-primary" target="_blank" rel="noopener sponsored">
@@ -216,14 +216,14 @@ const breadcrumbSchema = {
             <tr class="highlight-row">
               <td><strong>{tool.name}</strong> <span class="current-tag">Current</span></td>
               <td>{tool.pricing}</td>
-              <td>{tool.description?.split(/[.!?]/)[0]?.trim()}</td>
+              <td>{firstSentence(tool.description)}</td>
               <td><a href={tool.affiliateLink} target="_blank" rel="noopener sponsored">Visit →</a></td>
             </tr>
             {alternatives.map(alt => (
               <tr>
                 <td><a href={`/tools/${alt.slug}`}>{alt.name}</a></td>
                 <td>{alt.pricing}</td>
-                <td>{alt.description?.split(/[.!?]/)[0]?.trim()}</td>
+                <td>{firstSentence(alt.description)}</td>
                 <td><a href={alt.affiliateLink} target="_blank" rel="noopener sponsored">Visit →</a></td>
               </tr>
             ))}
