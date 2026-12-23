@@ -1,0 +1,982 @@
+{
+  "adobe-firefly": {
+    "description": {
+      "was": "Adobe Firefly is an innovative AI-powered image generation tool designed for creatives, marketers, and designers looking to streamline their visual content creation process. With its intuitive interface and robust features, Firefly allows users to generate stunning images and graphics quickly and easily, catering to both beginners and seasoned professionals.",
+      "now": "Adobe Firefly is an AI creative studio from Adobe for generating and editing images, video and audio in one place. You can get started for free.",
+      "checked": "2026-12-22"
+    }
+  },
+  "agentcard": {
+    "pricing": {
+      "was": "Free (5 cards/month) / Usage-based beyond free tier",
+      "now": "Vault Free (up to 5,000 users); Issuing $5,000/month + 1% rev share; opencommerce 1% of each order",
+      "source": "https://www.agentcard.sh/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "akkio": {
+    "description": {
+      "was": "Akkio is a user-friendly AI platform designed for data analysis and predictive modeling, ideal for businesses looking to harness their data without the need for extensive technical expertise. With its intuitive interface, Akkio empowers users to create machine learning models quickly, making data-driven insights accessible to a broader audience.",
+      "now": "Akkio provides AI agents for media teams. Its site says the agents handle media jobs from brief to report, running on the team's own data and in the team's own way. It is aimed at campaign experts, not general predictive modeling.",
+      "checked": "2026-12-22"
+    }
+  },
+  "amazon-q-developer": {
+    "pricing": {
+      "was": "",
+      "now": "Free Tier $0; Pro Tier $19 per user per month (billed monthly)",
+      "source": "https://aws.amazon.com/q/developer/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "amazon-sagemaker": {
+    "description": {
+      "was": "Amazon SageMaker is a comprehensive machine learning service that enables developers and data scientists to build, train, and deploy machine learning models quickly and efficiently. It's designed for those who want to leverage the power of machine learning without the complexity of managing the underlying infrastructure.",
+      "now": "Amazon SageMaker is AWS's platform for data, analytics and AI. AWS describes the next generation of SageMaker as the center for all of a team's data, analytics and AI work, going beyond its earlier role in building machine learning models.",
+      "checked": "2026-12-22"
+    }
+  },
+  "aragon-ai": {
+    "pricing": {
+      "was": "$18–$40 (with 20% promotional discount applied; standard $35–$75) — one-time",
+      "now": "$35–$75 one-time (Basic $35, Standard $45, Executive $75; 20% limited-time discount applied)",
+      "source": "https://www.aragon.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "artbreeder": {
+    "pricing": {
+      "was": "Free tier - Pro $8.99/mo",
+      "now": "Free $0; Starter $8.99/mo billed monthly or $7.49/mo billed yearly (USD)",
+      "source": "https://www.artbreeder.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "babbel": {
+    "pricing": {
+      "was": "12 months: $8/mo ($96/year) / 6 months: $13/mo / 3 months: $15/mo / Babbel Live: $99/mo / Group Plan: $30.95/mo for 6 / Lifetime: $299.99",
+      "now": "12 months: $8.95/mo ($107.40 billed yearly); Lifetime: $299.99 one-time",
+      "source": "https://www.babbel.com/prices",
+      "checked": "2026-12-22"
+    }
+  },
+  "bardeen": {
+    "description": {
+      "was": "Non-technical users who want to automate browser tasks connecting web apps — scraping, enrichment, CRM workflows",
+      "now": "Bardeen is a lead sourcing tool. Its site says you can source leads with an agentic web scraper, qualify them with AI, and reach them using contact enrichment.",
+      "checked": "2026-12-22"
+    }
+  },
+  "baremetrics": {
+    "pricing": {
+      "was": "$108+/mo",
+      "now": "From $49/month (Launch, up to $360K ARR)",
+      "source": "https://baremetrics.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "betterpic": {
+    "pricing": {
+      "was": "$35 (Basic, 25 headshots) / $55 (Standard, 50 headshots) / $79 (Premium, 100 headshots) — one-time",
+      "now": "One-time: Basic $35 (20 headshots), Pro $39 (60), Expert $79 (120)",
+      "source": "https://www.betterpic.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "bolt-new": {
+    "pricing": {
+      "was": "Free tier, Pro from $20/mo, Teams $30/member/mo",
+      "now": "Free $0/month; Pro $25/month billed monthly; Teams $30 per seat/month billed monthly",
+      "source": "https://bolt.new/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "claude-code": {
+    "pricing": {
+      "was": "",
+      "now": "Included in Claude Pro: $20/mo billed monthly or $17/mo billed yearly; Max from $100/mo (USD)",
+      "source": "https://claude.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "cleanvoice": {
+    "pricing": {
+      "was": "From $0.10/min",
+      "now": "Free: 30 min. Subscription $11/month (10 h), $28/month (30 h), $90/month (100 h); USD, excl. VAT",
+      "source": "https://cleanvoice.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "clearscope": {
+    "pricing": {
+      "was": "From $170/mo",
+      "now": "Essentials $129/month; Business $399/month; 14-day trial",
+      "source": "https://www.clearscope.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "coda-ai": {
+    "pricing": {
+      "was": "Free tier - Pro $10/mo",
+      "now": "Free $0; Pro $12/mo per Doc Maker billed yearly ($15 billed monthly); Business $33 yearly ($40 monthly)",
+      "source": "https://coda.io/pricing (redirects to superhuman.com/plans/docs)",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Coda AI is a versatile productivity tool that combines documents, spreadsheets, and apps into a single platform, catering to teams and individuals looking to streamline their workflows. It empowers users to create customized solutions that enhance collaboration and productivity in various projects.",
+      "now": "Superhuman Docs is the new name for Coda. It is a collaborative workspace that combines documents, team hubs, trackers and small custom apps, with AI features and more than 600 integrations.",
+      "checked": "2026-12-22"
+    },
+    "name": {
+      "was": "Coda AI",
+      "now": "Superhuman Docs (formerly Coda)",
+      "checked": "2026-12-22"
+    }
+  },
+  "codeium": {
+    "description": {
+      "was": "Codeium is an AI-powered coding assistant designed to enhance developer productivity by providing real-time code suggestions and completions. It is ideal for individual developers looking to streamline their coding workflow and reduce time spent on repetitive tasks.",
+      "now": "Codeium's website now leads to Devin Desktop, the new name for Windsurf. It is a command center for managing AI coding agents, local or cloud. It includes an IDE, supports other agents and models through the Agent Client Protocol, lets sessions move between local and cloud, and has built-in code review.",
+      "checked": "2026-12-22"
+    },
+    "name": {
+      "was": "Codeium",
+      "now": "Codeium (now Devin Desktop)",
+      "checked": "2026-12-22"
+    }
+  },
+  "coderabbit": {
+    "pricing": {
+      "was": "Free (unlimited repos) / Pro $24/user/mo (annual) or $30/mo (monthly) / Pro Plus $48/user/mo (annual) / Enterprise custom",
+      "now": "Usage-based: 1 Carrot = $1; Essentials 1 Carrot/review, Advanced 3 Carrots/review; 14-day trial",
+      "source": "https://www.coderabbit.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "codium-ai": {
+    "pricing": {
+      "was": "Free for individuals",
+      "now": "14-day trial; Pro Team from $30/month (Qodo, formerly Codium)",
+      "source": "https://www.qodo.ai/pricing/",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Codium AI is an innovative coding assistant designed to enhance developer productivity by providing intelligent code suggestions and automated documentation. It is particularly useful for individual developers and small teams looking to streamline their coding process and improve code quality.",
+      "now": "Qodo is an AI code review and governance platform for teams. It reviews pull requests using codebase context, enforces coding standards, and helps teams oversee AI tools that write code.",
+      "checked": "2026-12-22"
+    },
+    "name": {
+      "was": "Codium AI",
+      "now": "Qodo (formerly Codium AI)",
+      "checked": "2026-12-22"
+    }
+  },
+  "colossyan": {
+    "pricing": {
+      "was": "From $27/mo",
+      "now": "Starter: Free, no credit card; Professional: $59/month billed yearly",
+      "source": "https://www.colossyan.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "comet-perplexity": {
+    "description": {
+      "was": "Comet is the first AI-native agentic mobile browser from Perplexity. It combines voice-activated AI assistance with task automation, native ad blocking, and hands-free browsing across iOS, iPadOS, and Android.",
+      "now": "Comet is an AI browser from Perplexity. It is free and available on Mac, Windows, iOS and Android.",
+      "checked": "2026-12-22"
+    }
+  },
+  "copy-ai": {
+    "pricing": {
+      "was": "Free tier - Pro $49/mo",
+      "now": "Chat $29/mo monthly ($24/mo billed $288/yr); Growth $1,000/mo, Expansion $2,000/mo (billed yearly)",
+      "source": "https://www.copy.ai/prices",
+      "checked": "2026-12-22"
+    }
+  },
+  "copyai": {
+    "pricing": {
+      "was": "Free (2,000 words in chat) / Pro $49/mo (5 seats) / Agents $249/mo / Enterprise custom",
+      "now": "Chat $29/mo monthly ($24/mo billed $288/yr); Growth $1,000/mo, Expansion $2,000/mo (billed yearly)",
+      "source": "https://www.copy.ai/prices",
+      "checked": "2026-12-22"
+    }
+  },
+  "crewai": {
+    "pricing": {
+      "was": "",
+      "now": "Basic: free, 50 workflow executions/month; Enterprise: custom pricing (contact sales)",
+      "source": "https://crewai.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "d-id": {
+    "pricing": {
+      "was": "Free tier - Pro $5.99/mo",
+      "now": "14-day trial $0; Lite $4.7/mo, Pro $16/mo, Advanced $108/mo, all billed yearly (USD)",
+      "source": "https://www.d-id.com/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "dall-e-3": {
+    "description": {
+      "was": "DALL-E 3 is an advanced image generation tool developed by OpenAI that allows users to create stunning visual content from textual descriptions. It's designed for artists, marketers, and anyone in need of high-quality images for various applications, making it a versatile asset in the creative industry.",
+      "now": "DALL-E 3 is OpenAI's 2023 image model. For OpenAI's current image generation, see ChatGPT Images.",
+      "checked": "2026-12-22"
+    }
+  },
+  "datarobot": {
+    "description": {
+      "was": "DataRobot is an enterprise-level automated machine learning platform designed to streamline the predictive modeling process for data scientists and business analysts alike. It enables organizations to build, deploy, and manage machine learning models efficiently, making it suitable for both technical and non-technical users seeking to leverage data-driven insights.",
+      "now": "DataRobot is an enterprise AI platform. Its vendor describes it as a unified agent workforce platform.",
+      "checked": "2026-12-22"
+    }
+  },
+  "deepseek": {
+    "pricing": {
+      "was": "Free (web chat), API from $0.28/M tokens",
+      "now": "Free web chat; API per 1M input tokens (USD): cache hit from $0.003, cache miss from $0.15 off-peak (Flash); pay-as-you-go",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "deepsource": {
+    "pricing": {
+      "was": "Free (public repos) / Pro $12/user/mo / Team $24/user/mo (annual, includes AI credits) / 14-day free trial",
+      "now": "Team $24/user/month billed yearly (USD); 14-day trial; free Open Source plan for public repos; Enterprise custom",
+      "source": "https://deepsource.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "descript": {
+    "pricing": {
+      "was": "Free tier - Pro $15/mo",
+      "now": "Free $0; Hobbyist $16/mo billed yearly ($24 monthly); Creator $24 ($35); Business $50 ($65), per person (USD)",
+      "source": "https://www.descript.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "devin": {
+    "pricing": {
+      "was": "Free tier, Core from $20/mo, Team $500/mo",
+      "now": "Free $0; Pro $20/month; Max $200/month; Teams $80/month flat (USD); Enterprise custom",
+      "source": "https://devin.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "elevenlabs": {
+    "pricing": {
+      "was": "Free tier - Pro $5/mo",
+      "now": "Free $0/mo; Starter $6/mo (yearly: $5/mo); Pro $99/mo monthly billing ($82.50/mo yearly) (USD)",
+      "source": "https://elevenlabs.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "ellipsis": {
+    "pricing": {
+      "was": "Free (public repos) / Developer $20/user/mo",
+      "now": "Free tier; usage-based, no per-seat fees: CPU $0.0504/core-hour, memory $0.0162/GiB-hour; 10% fee on Managed",
+      "source": "https://www.ellipsis.dev/pricing",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Small teams that want AI code review running in 10 minutes without enterprise complexity",
+      "now": "Ellipsis is a model agnostic managed agent platform. Its site offers $100 in starting credit. After that, users pay for tokens, CPU and memory, plus a 10% platform fee.",
+      "checked": "2026-12-22"
+    }
+  },
+  "eraser": {
+    "pricing": {
+      "was": "Free (5 AI diagrams) / Starter $15/user/mo (annual) or $20/mo (monthly) / Business $45/user/mo (annual) / Enterprise custom",
+      "now": "Free $0 (3 files, 3 AI credits); Business $45/member/mo yearly, $60 monthly; Business Plus $42 yearly; Enterprise custom",
+      "source": "https://www.eraser.io/pricing",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Engineering teams creating architecture diagrams, system design docs, and sequence diagrams",
+      "now": "Eraser is a tool for architecture diagrams and technical documentation. Its vendor now describes it as AI-native IT architecture governance.",
+      "checked": "2026-12-22"
+    }
+  },
+  "fliki": {
+    "pricing": {
+      "was": "Free tier - Pro $28/mo",
+      "now": "Free $0; Standard $28/user/mo monthly ($21 billed yearly); Premium $88 monthly ($66 yearly) (USD)",
+      "source": "https://fliki.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "flowchart-ai": {
+    "pricing": {
+      "was": "Free — unlimited flowchart creation",
+      "now": "Free $0 (20 trial credits, valid 30 days); Starter $9/month; Pro $19/month (USD, monthly billing)",
+      "source": "https://flowchartai.org/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "flux-ai": {
+    "description": {
+      "was": "Flux is an innovative AI-powered image processing tool designed to enhance and streamline the way users create and edit images. With a user-friendly interface and a variety of advanced features, it caters to both casual users and professionals looking for quick yet powerful image manipulations.",
+      "now": "FLUX is a family of AI models from Black Forest Labs. The vendor presents them for image generation and editing and for reference-to-video, with a separate use in robotics.",
+      "checked": "2026-12-22"
+    },
+    "website": {
+      "was": "https://www.fluxpro.ai",
+      "now": "https://bfl.ai/",
+      "checked": "2026-12-22"
+    }
+  },
+  "fotor-ai-headshots": {
+    "pricing": {
+      "was": "Free (limited) / Pro $8.99/mo or $39.99/yr / Pro+ $19.99/mo or $89.99/yr",
+      "now": "AI headshots one-time, no subscription: 20 images US$26.99, 40 US$37.99, 80 US$50.99",
+      "source": "https://www.fotor.com/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "framer-ai-agents": {
+    "pricing": {
+      "was": "Free / Basic ~$10/mo / Pro ~$30/mo / Scale ~$100/mo (AI credits pooled per workspace)",
+      "now": "Free $0; Basic $10/mo; Pro $30/mo (yearly billing, USD); Enterprise custom",
+      "source": "https://www.framer.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "frase": {
+    "pricing": {
+      "was": "From $14.99/mo",
+      "now": "Starter $55/mo billed yearly ($660/yr) or $69/mo monthly (USD); 7-day trial",
+      "source": "https://www.frase.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "gemini": {
+    "pricing": {
+      "was": "Free tier - Advanced $20/mo",
+      "now": "Free $0/mo; Google AI Plus $4.99/mo; AI Pro $19.99/mo; AI Ultra $99.99/mo or $199.99/mo (USD, monthly)",
+      "source": "https://gemini.google/subscriptions/",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Gemini is an innovative productivity tool designed to streamline workflows and enhance collaboration for individuals and teams. It is particularly useful for professionals seeking to automate repetitive tasks and improve their time management skills.",
+      "now": "Gemini is Google's AI assistant. You sign in with a Google account to chat with it. Google lists a free plan and several paid plans for individuals, teams and enterprises, from Google AI Plus to Google AI Ultra.",
+      "checked": "2026-12-22"
+    }
+  },
+  "getimg-ai": {
+    "pricing": {
+      "was": "Free tier - Pro $12/mo",
+      "now": "Entry $15, Core $35, Plus $79, Ultra $199 per month (billed monthly, excl. tax)",
+      "source": "https://getimg.ai/pricing",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Getimg.ai is an innovative AI-powered image generation tool designed for marketers, designers, and content creators looking to produce high-quality images quickly and efficiently. With both a free tier and a Pro subscription, users can leverage advanced AI capabilities to create stunning visuals tailored to their needs.",
+      "now": "getimg.ai is an AI creative platform that now covers images, video and audio, not only image generation. The vendor says it is meant for social posts, products and campaigns. It sells monthly subscription plans named Entry, Core, Plus and Ultra, and says yearly billing is cheaper.",
+      "checked": "2026-12-22"
+    }
+  },
+  "github-copilot": {
+    "description": {
+      "was": "GitHub Copilot is an AI-powered code completion tool designed to assist developers by suggesting code snippets and entire functions as they type. It's particularly useful for programmers looking to increase their productivity and streamline their coding process, regardless of their experience level.",
+      "now": "GitHub Copilot is described by GitHub as an AI coding agent, not only a code completion tool. It helps developers write, understand and ship software. GitHub lists a free plan and paid individual plans, Pro, Pro+ and Max, plus Business and Enterprise plans without a listed price.",
+      "checked": "2026-12-22"
+    }
+  },
+  "google-ai-overviews": {
+    "pricing": {
+      "was": "Free (integrated into Google Search) / Gemini Advanced $20/mo for enhanced features",
+      "now": "Free in Google Search; Google AI Plus $4.99/mo, AI Pro $19.99/mo, AI Ultra $99.99/mo (US, billed monthly)",
+      "source": "https://one.google.com/about/google-ai-plans/",
+      "checked": "2026-12-22"
+    }
+  },
+  "google-gemini": {
+    "pricing": {
+      "was": "Free (basic) / Gemini Advanced $20/mo (full model access, larger context, Google One AI Premium)",
+      "now": "Free $0; Google AI Plus $4.99/mo; AI Pro $19.99/mo; AI Ultra $99.99/mo (5x) or $199.99/mo (20x), monthly",
+      "source": "https://gemini.google/subscriptions/",
+      "checked": "2026-12-22"
+    }
+  },
+  "google-gemini-study-tools": {
+    "pricing": {
+      "was": "Free (Gemini) · AI Pro: free for eligible U.S. college students (1 year) · AI Plus: free for international students",
+      "now": "Gemini free $0/mo; AI Plus $4.99/mo; AI Pro $19.99/mo (USD)",
+      "source": "https://gemini.google/subscriptions/ and https://gemini.google/students/",
+      "checked": "2026-12-22"
+    }
+  },
+  "google-lyria-3": {
+    "description": {
+      "was": "Google Lyria 3 is DeepMind's latest music generation model, producing high-fidelity instrumental and vocal tracks with unprecedented quality. Integrated into YouTube's Dream Track and Music AI tools, it generates radio-ready audio from text prompts with genre, mood, and instrument control.",
+      "now": "Lyria is Google DeepMind's family of music generation models. The latest model is Lyria 4, with improved vocals, understanding and editing.",
+      "checked": "2026-12-22"
+    },
+    "name": {
+      "was": "Google Lyria 3",
+      "now": "Google Lyria",
+      "checked": "2026-12-22"
+    }
+  },
+  "granola": {
+    "pricing": {
+      "was": "Free (25 meetings), Individual $18/mo",
+      "now": "Free: Basic $0 (limited meeting history); Business $14 per user/mo; Enterprise from $35 per user/mo",
+      "source": "https://www.granola.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "greptile": {
+    "pricing": {
+      "was": "Free (50 reviews/mo, unlimited authors) / Pro $30/seat/mo (50 reviews, $1/additional) / Enterprise custom / Free for open-source",
+      "now": "100 starter credits; Pro pay as you go $1/credit; Core $100/month (solo dev); Enterprise custom",
+      "source": "https://www.greptile.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "grok": {
+    "description": {
+      "was": "Grok is an AI writing assistant developed by xAI, offering advanced language generation capabilities with a unique conversational style. It is designed to provide witty, direct responses and challenge traditional AI communication paradigms.",
+      "now": "Grok is xAI's AI assistant. It is a general assistant, not only a writing tool: the vendor says you can chat, search, reason and create in one place. It is free to try on the web, iOS and Android.",
+      "checked": "2026-12-22"
+    }
+  },
+  "h2o-ai": {
+    "description": {
+      "was": "H2O.ai is an open-source platform designed for building powerful machine learning models efficiently. It caters to data scientists and businesses looking to leverage AI for predictive analytics and decision-making.",
+      "now": "H2O.ai now describes itself as a sovereign AI platform. The H2O Sovereign AI Platform lets organizations run predictive, generative and agentic AI in their own environments, including fully disconnected ones. The vendor says it uses one annual license covering compute and memory instead of per-token pricing.",
+      "checked": "2026-12-22"
+    }
+  },
+  "harpa-ai": {
+    "pricing": {
+      "was": "Free (bring your own API key) / Pro $12/mo annually / Lifetime $240",
+      "now": "Free $0 (use your ChatGPT, Claude or Gemini login); S1 $14/mo billed monthly; X lifetime $240 once (USD)",
+      "source": "https://harpa.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "headshotpro": {
+    "pricing": {
+      "was": "$29 (Basic, 40 headshots) / $39 (Standard, 80 headshots) / $59 (Premium, 120 headshots) — all one-time",
+      "now": "One-time: Basic $29 (30 headshots), Professional $39 (50), Executive $59 (70). Team from $19.50 per person",
+      "source": "https://www.headshotpro.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "heygen": {
+    "pricing": {
+      "was": "Free tier - Pro $29/mo",
+      "now": "Free $0/mo (3 videos, watermarked); Creator $29/mo; Pro $49/mo; Business $149/mo (Monthly view)",
+      "source": "https://www.heygen.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "hixai": {
+    "pricing": {
+      "was": "Free (limited) / Standard $7.99/mo (10,000 words) / Pro $19.99/mo (50,000 credits) / Unlimited $29.99/mo",
+      "now": "Free $0 (20 credits); Pro $19.99/mo or $9.99/mo yearly; Max $29.99/mo or $14.99/mo yearly (USD)",
+      "source": "https://hix.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "humata-ai": {
+    "pricing": {
+      "was": "Free (60 pages/month) / Student $1.99/mo (with .edu email) / Expert $9.99/mo / Team $99/mo (per workspace)",
+      "now": "Free $0 (60 pages/mo); Expert $9.99/mo; Team $49/user/mo; Enterprise custom",
+      "source": "https://www.humata.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "ideogram": {
+    "pricing": {
+      "was": "Free tier - Pro $7/mo",
+      "now": "Plus $20/mo; Pro $60/mo (monthly billing); or pay as you go from $10 in credits",
+      "source": "https://ideogram.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "invideo": {
+    "pricing": {
+      "was": "Free tier - Pro $15/mo",
+      "now": "Starter $20/seat/mo ($10 promo, billed yearly); Plus $60 ($30 promo); Max $150 ($37 promo)",
+      "source": "https://invideo.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "jasper": {
+    "pricing": {
+      "was": "From $49/mo",
+      "now": "Pro $69/seat/month billed monthly, or $59/seat/month billed yearly; Business: contact sales",
+      "source": "https://www.jasper.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "kagi": {
+    "pricing": {
+      "was": "Starter $5/mo (300 searches) / Professional $10/mo (unlimited) / Premium tiers up to $20/mo",
+      "now": "Trial with 100 searches. Starter $5/mo (300 searches), Professional $10/mo, Ultimate $25/mo, billed monthly",
+      "source": "https://kagi.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "kahoot": {
+    "pricing": {
+      "was": "Free (basic) · Student Bronze: $3/mo ($36/yr) · Student Gold: $12/mo ($144/yr) · Educator Gold + AccessPass: $25/host/mo ($180/yr)",
+      "now": "Free (Kahoot! Go); Bronze $3/mo, Silver $9/mo, Gold $12/mo, One $19/mo; all billed yearly (USD)",
+      "source": "https://kahoot.com/schools/plans/",
+      "checked": "2026-12-22"
+    }
+  },
+  "knowt": {
+    "pricing": {
+      "was": "Free (unlimited flashcards + AI generation) · Premium: $5/mo / $35/yr · Ultra: $12.49/mo (annual at $149.99/yr) / $19.99/mo",
+      "now": "Basic free; Ultra $7.99/mo billed yearly ($95.99/yr) or $24.99 billed monthly",
+      "source": "https://knowt.com/plans",
+      "checked": "2026-12-22"
+    }
+  },
+  "krea-ai": {
+    "pricing": {
+      "was": "Free tier, Basic $8/mo, Pro $28/mo, Max $48/mo",
+      "now": "Free (100 units/day); Basic $5.25, Pro $21, Max $42 per month, yearly billing (70% off promo)",
+      "source": "https://www.krea.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "langgraph": {
+    "pricing": {
+      "was": "",
+      "now": "LangSmith/LangGraph: Developer $0/seat; Plus $39/seat/month then pay as you go; Enterprise custom",
+      "source": "https://www.langchain.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "lavender": {
+    "pricing": {
+      "was": "Free (5 emails/mo) · Starter: $29/mo · Individual Pro: $49/mo · Teams: $69/user/mo",
+      "now": "Free (5 emails/mo) · Starter $29/mo · Individual Pro $49/mo · Teams $99/seat/mo, billed monthly ($27/$45/$89 yearly)",
+      "source": "https://www.lavender.ai/coach#pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "listnr": {
+    "pricing": {
+      "was": "Free tier - Pro $9/mo",
+      "now": "Free $0 · Individual $19/mo · Solo $39/mo · Agency $99/mo, billed monthly (yearly: $190/$390/$990)",
+      "source": "https://www.listnr.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "luma-dream-machine": {
+    "pricing": {
+      "was": "Free tier, Lite $9.99/mo, Standard $29.99/mo, Pro $99.99/mo",
+      "now": "Plus $30/mo · Pro $90/mo · Ultra $300/mo, billed monthly (yearly: $300/$900/$3,000)",
+      "source": "https://lumalabs.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "lumen5": {
+    "pricing": {
+      "was": "Free tier - Pro $19/mo",
+      "now": "Free $0 · Basic $19/mo · Starter $59/mo · Pro $149/mo, all paid plans billed yearly",
+      "source": "https://lumen5.com/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "mermaid-chart": {
+    "description": {
+      "was": "Developers who want diagrams defined in code, version-controlled, and rendered in CI/CD",
+      "now": "Mermaid (Mermaid Chart) is a diagramming product built on the open-source Mermaid.js library. The vendor says you can describe a diagram, upload a document or paste a transcript to get a first draft, then adjust it in a visual editor.",
+      "checked": "2026-12-22"
+    }
+  },
+  "microsoft-autogen": {
+    "description": {
+      "was": "Python developers who need fine-grained control over agent conversation patterns.",
+      "now": "AutoGen is Microsoft's open-source multi-agent framework. Its GitHub repository was archived by the owner on Nov 20, 2026 and is read-only. The README says new users should start with Microsoft Agent Framework, which it describes as the successor, and points existing users to a migration guide.",
+      "checked": "2026-12-22"
+    }
+  },
+  "microsoft-copilot": {
+    "description": {
+      "was": "Microsoft Copilot is an AI-powered productivity tool designed to enhance workflows in Microsoft 365 applications. It assists users by providing intelligent suggestions, automating repetitive tasks, and enhancing collaborative efforts for professionals and teams seeking to improve efficiency.",
+      "now": "Microsoft Copilot at copilot.com is a general AI assistant. Microsoft says you can chat to find answers, create content and complete tasks. It has a free tier for people with a Microsoft account, and some features need an eligible Microsoft 365 subscription.",
+      "checked": "2026-12-22"
+    }
+  },
+  "notion-ai": {
+    "pricing": {
+      "was": "$10/mo add-on",
+      "now": "Included in Notion Business at $20/seat/mo; limited trial on lower plans",
+      "source": "https://www.notion.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "omneky": {
+    "pricing": {
+      "was": "Enterprise pricing",
+      "now": "Lite $29/mo, Standard $99/mo, Pro $249/mo billed monthly ($24/$79/$199 yearly); 7-day trial; Enterprise custom",
+      "source": "https://www.omneky.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "openai-codex": {
+    "pricing": {
+      "was": "",
+      "now": "In ChatGPT: Free $0 · Go $8/mo · Plus $20/mo · Pro from $100/mo; Business $20/user/mo billed annually",
+      "source": "https://developers.openai.com/codex/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "opus-clip": {
+    "pricing": {
+      "was": "Free tier - Pro $15/mo",
+      "now": "Free $0 · Starter $15/mo (monthly only) · Pro $29/mo billed monthly ($14.50/mo billed annually)",
+      "source": "https://www.opus.pro/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "originalityai": {
+    "pricing": {
+      "was": "Pay-as-you-go $30 credit pack ($0.01/100 words = 300,000 words) / Pro $14.95/mo (~200,000 words)",
+      "now": "Free $0 (10K words once) · Pro $14.95/mo billed monthly ($12.95/mo yearly), 200K words/mo",
+      "source": "https://originality.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "outseta": {
+    "pricing": {
+      "was": "$39+/mo",
+      "now": "From $37/mo billed yearly ($47/mo billed monthly) · 14-day trial",
+      "source": "https://www.outseta.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "pdfai": {
+    "pricing": {
+      "was": "Free (limited) / Pro $15-17/mo / Ultimate $27/mo / Enterprise $37/mo",
+      "now": "Free $0; Pro $10/mo, Ultimate $20/user/mo, Enterprise $30/user/mo (USD, all billed yearly)",
+      "source": "https://pdf.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "pencil": {
+    "pricing": {
+      "was": "Enterprise pricing",
+      "now": "Core $14/mo · Growth $55/mo billed monthly ($11/$44 yearly) · Pro custom pricing",
+      "source": "https://trypencil.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "perplexity-ai": {
+    "pricing": {
+      "was": "Free tier - Pro $20/mo",
+      "now": "Free; Pro $17/mo and Max $167/mo, both billed yearly (USD)",
+      "source": "https://www.perplexity.ai/pro",
+      "checked": "2026-12-22"
+    }
+  },
+  "persado": {
+    "pricing": {
+      "was": "Enterprise pricing",
+      "now": "Trial (15 tool calls, 14 days), then from $49.99/month; Enterprise: contact sales",
+      "source": "https://www.persado.com/",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Persado is a powerful AI-driven marketing tool that specializes in generating persuasive and emotionally resonant copy for various marketing channels. It is designed for enterprise-level businesses looking to enhance their customer engagement and optimize their messaging strategies.",
+      "now": "Persado is a marketing performance platform. It predicts how customers will respond to campaign content before launch, scores and ranks that content, and rewrites it to improve predicted conversions. Predictions come from models trained on real campaign results. It is offered as Persado Studio for enterprise teams, Persado MCP for AI assistants, and an API.",
+      "checked": "2026-12-22"
+    }
+  },
+  "phrasee": {
+    "description": {
+      "was": "Phrasee is an AI-powered marketing tool designed to generate human-like language for email subject lines, push notifications, and social media content. It is tailored for enterprises looking to enhance their customer engagement through optimized and personalized messaging.",
+      "now": "Jacquard is an AI creative platform for marketing copy across email, SMS, push, in-app, paid social and web. It uses a Performance agent, a Compliance agent, a Brand agent and an orchestration agent called Jacq that asks the team for sign-off. It integrates with platforms such as Salesforce, Adobe and Braze.",
+      "checked": "2026-12-22"
+    },
+    "name": {
+      "was": "Phrasee",
+      "now": "Jacquard (formerly Phrasee)",
+      "checked": "2026-12-22"
+    }
+  },
+  "pictory": {
+    "pricing": {
+      "was": "From $19/mo",
+      "now": "From $25/mo billed yearly ($29/mo billed monthly) · 14-day trial",
+      "source": "https://pictory.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "pieces": {
+    "pricing": {
+      "was": "Free",
+      "now": "Pro $18.99/user/mo billed monthly; 7-day trial (card required)",
+      "source": "https://pieces.app/pricing",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Pieces is a powerful coding tool designed to help developers manage, organize, and share their code snippets effectively. It's ideal for programmers, software engineers, and anyone who frequently works with reusable code components.",
+      "now": "Pieces is an AI memory app that runs in the background on your computer. It builds a searchable record of your work so you can find, summarize or continue it later. Pieces Desktop is the core product. A Pieces MCP Server connects that memory to tools such as Claude and Cursor, and an enterprise tier exists for teams.",
+      "checked": "2026-12-22"
+    }
+  },
+  "pika": {
+    "pricing": {
+      "was": "Free tier (80 credits/mo), Standard $8/mo, Pro $28/mo",
+      "now": "Free $0 · Starter $10/mo · Creator $35/mo · Fancy $95/mo, billed monthly",
+      "source": "https://pika.art/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "playground-ai": {
+    "description": {
+      "was": "Playground AI is an innovative image generation tool that harnesses the power of artificial intelligence to create stunning visuals from text prompts. It is ideal for artists, designers, and anyone looking to explore the creative potential of AI in their projects.",
+      "now": "Playground is an AI design platform for making logos, graphics, stickers, merch and posters. It is aimed at people without design skills and offers thousands of templates across 24 categories that you customize. The site says it is free to start with no credit card needed.",
+      "checked": "2026-12-22"
+    }
+  },
+  "podcastle": {
+    "pricing": {
+      "was": "Free tier - Pro $11.99/mo",
+      "now": "Free $0; Essentials $11.99/mo, Pro $23.99/mo, Teams $49.99/mo (USD, yearly toggle); Business custom",
+      "source": "https://podcastle.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "profilepictureai": {
+    "description": {
+      "was": "Budget-conscious users who need a decent headshot without spending $30+",
+      "now": "ProfilePicture.AI offers a free, browser-based profile picture maker, with no sign-up, watermark or credit card according to its site.",
+      "checked": "2026-12-22"
+    }
+  },
+  "qodo-merge": {
+    "pricing": {
+      "was": "Free (30 reviews + 250 IDE credits/mo) / Pro credit-based at $0.012/credit (packs of 2,500–20,000) / Enterprise custom",
+      "now": "14-day trial. Pro Team from $30/mo (2,000 credits, $0.015/credit), USD, monthly",
+      "source": "https://www.qodo.ai/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "rapidminer": {
+    "description": {
+      "was": "RapidMiner is a powerful data science platform designed for data preparation, machine learning, and predictive analytics. It caters to data scientists and business analysts who seek to extract insights from their data without extensive programming knowledge.",
+      "now": "RapidMiner is described by Siemens as an enterprise AI and analytics solution. It unifies data preparation, machine learning, knowledge graphs, and generative and agentic AI. It is now part of Siemens' software portfolio.",
+      "checked": "2026-12-22"
+    }
+  },
+  "reclaim-ai": {
+    "pricing": {
+      "was": "Free tier - Pro $10/mo",
+      "now": "Lite free forever; Starter $10/seat/mo billed yearly ($12 monthly); Business $15 ($18 monthly); USD",
+      "source": "https://reclaim.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "rehumanize": {
+    "pricing": {
+      "was": "Free — unlimited usage, no account required",
+      "now": "Free: 5 Base runs/month (500 words/run); Lite $9.99/mo, Basic $19.99/mo, Premium $29.99/mo; USD, monthly",
+      "source": "https://rehumanize.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "resemble-ai": {
+    "pricing": {
+      "was": "Free tier - $0.006/sec",
+      "now": "Free: Flex $0/mo + pay-as-you-go (audio detect $0.035/sec); Team $350/mo ($280/mo billed yearly); USD",
+      "source": "https://www.resemble.ai/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "runway-ml": {
+    "pricing": {
+      "was": "Free tier - Pro $15/mo",
+      "now": "Free $0 (125 one-time credits); Standard $15/mo monthly ($12 yearly); Pro $35/mo ($28 yearly); USD",
+      "source": "https://runway.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "sapling-ai": {
+    "pricing": {
+      "was": "Free (2,000 characters per check) / Pro $25/mo (100,000 characters)",
+      "now": "Free $0/mo (5,000 chars/check); Pro $25/mo billed monthly ($12/mo billed yearly), 100,000 chars; USD",
+      "source": "https://sapling.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "signwell": {
+    "pricing": {
+      "was": "Free / $8+/mo",
+      "now": "Free $0 (3 docs/mo); Light $10/mo billed yearly ($12 monthly); Business $30/mo yearly ($36 monthly); USD",
+      "source": "https://www.signwell.com/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "sonarqube-sonarcloud": {
+    "pricing": {
+      "was": "Free (50K LOC, 5 users) / Team SaaS $32/mo (100K LOC) / Enterprise SaaS and self-managed from $20,000+/yr",
+      "now": "Free: private projects up to 50k LOC, no expiry; Team from $34/month (up to 100k LOC); Enterprise: contact sales; USD",
+      "source": "https://www.sonarsource.com/plans-and-pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "sonix": {
+    "pricing": {
+      "was": "Pay-as-you-go: $10/hr · Premium: $22/mo + $5/hr · Enterprise: custom",
+      "now": "Pay As You Go $10/hr; Core $25/mo; Advanced $50/mo; Pro $80/mo (monthly billing; yearly cheaper); USD",
+      "source": "https://sonix.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "sourcegraph-cody": {
+    "pricing": {
+      "was": "Free tier - Pro $9/mo",
+      "now": "Enterprise only: from $16K minimum annual contract (USD, yearly); trial via sales",
+      "source": "https://sourcegraph.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "sourcery": {
+    "pricing": {
+      "was": "Free (public/open-source repos) / Pro $15/user/mo ($12 annual) / Team $30/user/mo",
+      "now": "Open Source free (10k lines/mo); Team $30/dev/mo monthly ($24 yearly); Scale $60 ($48); 14-day trial; USD",
+      "source": "https://www.sourcery.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "spark-mail": {
+    "pricing": {
+      "was": "Free / Premium: $5/mo / Plus: $8.25/mo (annual) / Pro: $16.58/mo (annual)",
+      "now": "Free $0; Plus $10/mo or $8.25/mo billed yearly ($99); Pro $20/mo or $16.58/mo billed yearly ($199)",
+      "source": "https://sparkmailapp.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "surfer-seo": {
+    "pricing": {
+      "was": "From $69/mo",
+      "now": "From $49/month billed yearly (Discovery); other plans $95-$359/month list price, billed yearly",
+      "source": "https://surferseo.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "synthesia": {
+    "pricing": {
+      "was": "From $30/mo",
+      "now": "Free Basic $0; Starter $19/month billed monthly, or $14/month billed yearly ($168)",
+      "source": "https://www.synthesia.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "systeme-io": {
+    "pricing": {
+      "was": "Free / $27+/mo",
+      "now": "Free $0; Startup $17/mo, Webinar $47/mo, Unlimited $97/mo (monthly billing)",
+      "source": "https://systeme.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "taskade": {
+    "pricing": {
+      "was": "Free tier - Pro $5/mo",
+      "now": "Free $0; Starter $6/mo, Pro $10/mo, Business $25/mo, all billed yearly (Pro $120/yr)",
+      "source": "https://www.taskade.com/pricing",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "Taskade is a versatile productivity tool designed for teams and individuals to manage tasks, collaborate in real-time, and organize projects efficiently. It caters to users looking for a streamlined and intuitive platform to enhance their workflow and improve team communication.",
+      "now": "Taskade is an AI-native workspace and app builder. Its Genesis feature turns a plain-language prompt into a hosted business app with data, AI agents and automations. It has a free plan with one AI agent.",
+      "checked": "2026-12-22"
+    }
+  },
+  "try-it-on-ai": {
+    "pricing": {
+      "was": "$17–$21 (Express plan includes 30-minute turnaround) — one-time",
+      "now": "Personal headshots from $35; team headshots from $26 per person",
+      "source": "https://studio.tryitonai.com/?view=headshots",
+      "checked": "2026-12-22"
+    }
+  },
+  "tubebuddy": {
+    "pricing": {
+      "was": "",
+      "now": "Pro $12.00/mo billed yearly ($144); Legend $26.39/mo billed yearly ($316.68); Enterprise: contact sales",
+      "source": "https://www.tubebuddy.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "v0-by-vercel": {
+    "pricing": {
+      "was": "Free tier ($5 credits), Premium $20/mo, Team $30/user/mo",
+      "now": "Free $0 ($5 one-time credits, 7 messages/day); Plus $30/user/mo; Business $100/user/mo",
+      "source": "https://v0.app/pricing",
+      "checked": "2026-12-22"
+    },
+    "description": {
+      "was": "v0 is an AI-powered generative design and code generation tool by Vercel that enables developers to rapidly prototype and generate React-based user interfaces using advanced machine learning techniques. It allows users to transform text prompts and reference images into functional, customizable web components.",
+      "now": "v0 is an AI agent that helps people create real code and full-stack apps and agents. You can build user interfaces, connect backends and deploy apps from a prompt.",
+      "checked": "2026-12-22"
+    }
+  },
+  "wellsaid-labs": {
+    "description": {
+      "was": "WellSaid Labs offers an advanced AI-driven text-to-speech platform designed for content creators, marketers, and educators. With high-quality voice synthesis, it allows users to convert written content into lifelike audio, making it ideal for creating engaging audio content quickly and efficiently.",
+      "now": "WellSaid is a voiceover production platform for teams. Users choose from licensed AI voices, set delivery and pronunciation line by line, route versions through review and sign-off, and export finished audio. Its editing app, WellSaid Studio, keeps projects editable so single lines can change without re-recording. WellSaid Producer connects the tools to AI assistants and other software.",
+      "checked": "2026-12-22"
+    },
+    "name": {
+      "was": "WellSaid Labs",
+      "now": "WellSaid",
+      "checked": "2026-12-22"
+    }
+  },
+  "whimsical": {
+    "pricing": {
+      "was": "Free (100 AI actions lifetime) / Pro $10/editor/mo (annual) or $12/mo (monthly) / Organization $16/editor/mo (annual) / Enterprise custom",
+      "now": "Free $0; Pro $10/editor/mo and Business $20/editor/mo, both with annual billing selected",
+      "source": "https://whimsical.com/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "windsurf": {
+    "description": {
+      "was": "Windsurf is an innovative AI-powered coding tool designed to streamline the software development process. It provides a comprehensive suite of features tailored to both novice and experienced developers, making it a versatile addition to any coding toolkit.",
+      "now": "Devin Desktop is the new name for Windsurf. It is a command center for managing AI agents, whether they run locally or in the cloud. It includes an IDE, connects multiple agents and models through the Agent Client Protocol, supports handing sessions between local and cloud agents, and offers built-in code review.",
+      "checked": "2026-12-22"
+    },
+    "name": {
+      "was": "Windsurf",
+      "now": "Devin Desktop (formerly Windsurf)",
+      "checked": "2026-12-22"
+    }
+  },
+  "winston-ai": {
+    "pricing": {
+      "was": "Advanced $16/mo (200,000 words, billed annually) / Elite $26/mo (500,000 words, billed annually)",
+      "now": "14-day trial (2,000 credits); Individual $10/mo billed yearly; Professional $26/mo billed yearly",
+      "source": "https://gowinston.ai/pricing/",
+      "checked": "2026-12-22"
+    }
+  },
+  "youtube-transcript-tool": {
+    "pricing": {
+      "was": "Free — no limitations",
+      "now": "Free $0 (25 transcripts/mo); Plus $9.99/mo; Pro $24.99/mo (monthly billing)",
+      "source": "https://www.youtube-transcript.io/pricing",
+      "checked": "2026-12-22"
+    }
+  },
+  "zaap": {
+    "pricing": {
+      "was": "Free / $29+/mo",
+      "now": "Free; Pro $9/mo, Ultra $19/mo, Agency $49/mo (monthly); 7-day trial on paid plans",
+      "source": "https://zaap.ai/pricing",
+      "checked": "2026-12-22"
+    }
+  }
+}

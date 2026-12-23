@@ -17,7 +17,7 @@
  * @lastUpdated 2026-02-06
  */
 
-import priceCorrections from '../data/price-corrections.json';
+import toolCorrections from '../data/tool-corrections.json';
 
 // Supabase configuration
 // Note: Anon key is intentionally exposed - it's designed for public/read access
@@ -105,13 +105,17 @@ async function supabaseFetch<T = any>(endpoint: string): Promise<T[]> {
   }
 }
 
+type Correction = { was: string; now: string };
+
 /**
- * Prices read on the vendor's own page (source and date in the file). A correction applies only while the database
- * still has the old text it was checked against, so a later price update in the database always wins.
+ * Name, description, website and price read on the vendor's own page (date, and for prices the source, in the file).
+ * A correction applies only while the database still has the old text it was checked against, so a later change in the
+ * database always wins.
  */
-function currentPrice(slug: string, pricing: string | null): string {
-  const c = (priceCorrections as Record<string, { was: string; now: string }>)[slug];
-  return c && c.was === (pricing || '') ? c.now : pricing || '';
+function corrected(record: any, field: 'name' | 'description' | 'website' | 'pricing'): string {
+  const value = record[field] || '';
+  const c = (toolCorrections as Record<string, Partial<Record<typeof field, Correction>>>)[record.slug]?.[field];
+  return c && c.was === value ? c.now : value;
 }
 
 /**
@@ -124,13 +128,13 @@ function currentPrice(slug: string, pricing: string | null): string {
 function mapTool(record: any): Tool {
   return {
     id: record.id?.toString() ?? record.slug,
-    name: record.name || '',
+    name: corrected(record, 'name'),
     slug: record.slug || '',
     category: record.category || 'Other',
-    description: record.description || '',
-    website: record.website || '',
-    affiliateLink: record.affiliate_link || record.website || '',
-    pricing: currentPrice(record.slug, record.pricing) || 'Contact for pricing',
+    description: corrected(record, 'description'),
+    website: corrected(record, 'website'),
+    affiliateLink: record.affiliate_link || corrected(record, 'website'),
+    pricing: corrected(record, 'pricing') || 'Contact for pricing',
     features: record.features || '',
     pros: record.pros || '',
     cons: record.cons || '',
