@@ -361,6 +361,8 @@ The simplicity is both strength and weakness. Mixo sites look simple because the
 | **Learning Curve** | High | Medium | Low | Medium | Low | High | Low | Low | Low | Very Low |
 | **Starting Price** | Free | Free | $25/mo | Free | Free | $10/mo | $27/mo | $15/mo | $2.99/mo | Free |
 
+*Stars are our editorial judgment from public information, not test results.*
+
 ---
 
 ## FAQ: Choosing Your AI Website Builder

@@ -24,7 +24,7 @@ export async function getStaticPaths() {
 const listConfigs: Record<string, { title: string; description: string; filter: (t: any) => boolean; limit: number }> = {
   'ai-writing-tools': {
     title: 'Best AI Writing Tools 2026',
-    description: 'The top AI writing assistants for content creation, copywriting, and more. Tested and reviewed.',
+    description: 'The top AI writing assistants for content creation, copywriting, and more, compared.',
     filter: (t) => t.category === 'Writing',
     limit: 15
   },

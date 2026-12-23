@@ -44,6 +44,8 @@ The short answer: there isn't one "best" generator. Midjourney produces the most
 | **Commercial Use** | Yes (paid plans) | Yes (paid plans) | Yes (Apache 2.0) |
 | **Runs Locally** | No | No | Yes |
 
+*Stars are our editorial judgment from public information, not test results.*
+
 ---
 
 ## Midjourney: The Art Director

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Best AI Tools for Music Production & Audio Engineering in 2026"
-description: "The top AI-powered tools for music producers, audio engineers, and musicians — from AI stem separation and mastering to melody generation and vocal processing. Real tools tested on real sessions."
+description: "The top AI-powered tools for music producers, audio engineers, and musicians — from AI stem separation and mastering to melody generation and vocal processing."
 pubDate: 2026-06-03
 author: "AI Tools HQ"
 tags: ["music production", "audio engineering", "ai-tools", "ai music", "mastering", "stem separation", "2026"]

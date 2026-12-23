@@ -20,6 +20,8 @@ AI image generation has exploded in 2024-2026. But which tools actually produce 
 | Leonardo AI | Game assets | Free tier | ⭐⭐⭐⭐ |
 | Ideogram | Text in images | Free tier | ⭐⭐⭐⭐ |
 
+*Stars are our editorial judgment from public information, not test results.*
+
 ---
 
 ## 1. Midjourney - Best Overall Quality
