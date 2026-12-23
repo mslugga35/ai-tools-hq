@@ -56,7 +56,7 @@ Vic.ai was founded by former Intuit engineers with a singular obsession: automat
 Here's what makes Vic.ai different. Most OCR tools extract data and dump it in a spreadsheet. Vic.ai extracts data, categorizes it, assigns it to the correct general ledger account, matches it to POs, and flags anomalies. A $50,000 invoice that deviates 15% from the agreed-upon pricing? Vic.ai flags it. An invoice with duplicate line items that got copy-pasted? Caught. This isn't document scanning—it's intelligent document understanding.
 
 **Pros:**
-- Computer vision accuracy above 96% on complex invoices
+- Reads complex invoices with computer vision
 - Native integrations with Xero, QuickBooks Online, NetSuite
 - Handles multi-currency and international invoices
 - Real-time duplicate detection and PO matching
