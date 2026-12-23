@@ -17,6 +17,8 @@
  * @lastUpdated 2026-02-06
  */
 
+import priceCorrections from '../data/price-corrections.json';
+
 // Supabase configuration
 // Note: Anon key is intentionally exposed - it's designed for public/read access
 // RLS policies on Supabase ensure data security
@@ -104,6 +106,15 @@ async function supabaseFetch<T = any>(endpoint: string): Promise<T[]> {
 }
 
 /**
+ * Prices read on the vendor's own page (source and date in the file). A correction applies only while the database
+ * still has the old text it was checked against, so a later price update in the database always wins.
+ */
+function currentPrice(slug: string, pricing: string | null): string {
+  const c = (priceCorrections as Record<string, { was: string; now: string }>)[slug];
+  return c && c.was === (pricing || '') ? c.now : pricing || '';
+}
+
+/**
  * Maps raw Supabase record to Tool interface
  * Handles field name differences (snake_case -> camelCase)
  *
@@ -119,7 +130,7 @@ function mapTool(record: any): Tool {
     description: record.description || '',
     website: record.website || '',
     affiliateLink: record.affiliate_link || record.website || '',
-    pricing: record.pricing || 'Contact for pricing',
+    pricing: currentPrice(record.slug, record.pricing) || 'Contact for pricing',
     features: record.features || '',
     pros: record.pros || '',
     cons: record.cons || '',
