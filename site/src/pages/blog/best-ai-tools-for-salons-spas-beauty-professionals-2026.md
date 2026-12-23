@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "8 Best AI Tools for Salons, Spas & Beauty Professionals in 2026 (Tested and Ranked)"
+title: "8 Best AI Tools for Salons, Spas & Beauty Professionals in 2026 (Compared)"
 description: "We reviewed 8 AI tools transforming salon booking, client management, and beauty consultation. Real pricing, honest assessments, and implementation guidance for modern beauty businesses."
 pubDate: 2026-05-07
 author: "AI Tools HQ"

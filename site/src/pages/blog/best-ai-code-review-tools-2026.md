@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "9 Best AI Code Review Tools in 2026 (Tested & Compared)"
+title: "9 Best AI Code Review Tools in 2026 (Compared)"
 description: "We compared the top AI code review tools — CodeRabbit, GitHub Copilot, Qodo Merge, Greptile, and more. Real pricing, bug catch rates, and which ones actually find issues human reviewers miss."
 pubDate: 2026-08-16
 author: "AI Tools HQ"

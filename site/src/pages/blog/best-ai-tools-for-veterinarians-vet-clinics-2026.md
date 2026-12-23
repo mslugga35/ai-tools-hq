@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "8 Best AI Tools for Veterinarians & Vet Clinics in 2026 (Tested and Ranked)"
+title: "8 Best AI Tools for Veterinarians & Vet Clinics in 2026 (Compared)"
 description: "We reviewed 8 AI tools transforming veterinary diagnostics, practice management, and patient care. Real pricing, honest assessments, and implementation guidance for modern veterinary practices."
 pubDate: 2026-05-05
 author: "AI Tools HQ"

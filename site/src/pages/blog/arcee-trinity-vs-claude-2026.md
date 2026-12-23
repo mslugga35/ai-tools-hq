@@ -25,6 +25,8 @@ Here's the honest breakdown: where Trinity wins, where Claude still has the edge
 | **Speed** | 2–3x faster (sparse MoE) | Standard |
 | **API access** | Arcee API, OpenRouter, Hugging Face | Anthropic API, claude.ai |
 
+*Stars are our editorial judgment from public information, not test results.*
+
 **Bottom line:** Trinity for agents, cost-sensitive workloads, and regulated industries needing self-hosted AI. Claude for coding, managed infrastructure, and consumer-facing products.
 
 ---

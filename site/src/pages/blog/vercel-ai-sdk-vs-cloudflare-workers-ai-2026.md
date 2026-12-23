@@ -255,6 +255,8 @@ Vercel AI SDK streaming on the client. Cloudflare Workers AI inference on the ed
 | Provider flexibility | ⭐⭐⭐⭐⭐ | ⭐⭐ |
 | Non-Workers stack compatibility | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
 
+*Stars are our editorial judgment from public information, not test results.*
+
 **For most developers building AI-powered web apps:** Start with Vercel AI SDK — the React DX is unmatched and provider flexibility future-proofs your stack.
 
 **For high-volume, globally-distributed, or privacy-first apps:** Cloudflare Workers AI is genuinely compelling — especially when $0.00003 vs $0.005 per 1K tokens is the difference between a profitable and unprofitable product.

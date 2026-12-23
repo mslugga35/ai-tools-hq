@@ -8,7 +8,7 @@ tags: ["ai images", "image generation", "midjourney", "dall-e", "best of"]
 ---
 
 
-AI image generation has exploded in 2024-2026. But which tools actually produce the best results? We tested them all.
+AI image generation has exploded in 2024-2026. But which tools actually produce the best results? We compared them all using publicly available information.
 
 ## Quick Comparison
 
@@ -19,6 +19,8 @@ AI image generation has exploded in 2024-2026. But which tools actually produce 
 | Stable Diffusion | Free/local | Free | ⭐⭐⭐⭐ |
 | Leonardo AI | Game assets | Free tier | ⭐⭐⭐⭐ |
 | Ideogram | Text in images | Free tier | ⭐⭐⭐⭐ |
+
+*Stars are our editorial judgment from public information, not test results.*
 
 ---
 
