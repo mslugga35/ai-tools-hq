@@ -22,9 +22,9 @@ Start from the job you need done, not from the tool.
 - **Know your subscription revenue:** [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=startups), if you already have recurring revenue.
 - **Billing, memberships and CRM in one platform:** [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=startups).
 - **Video from a script:** [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=startups), aimed at business teams.
-- **Product analytics, feature flags and session replay:** PostHog, which has a generous free allowance.
+- **Product analytics, feature flags and session replay:** PostHog, which has a monthly free allowance.
 - **Voice for products and content:** [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496).
-- **Research with cited sources:** Perplexity.
+- **Research with an AI answer engine:** Perplexity.
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">For engineering teams</p>
@@ -88,7 +88,7 @@ Start from the job you need done, not from the tool.
 
 **Best for:** Startups that already have recurring revenue and want MRR and churn figures.
 
-**Price:** [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=startups) Launch starts at $49 per month for up to $360K ARR. Its pricing grid and FAQ disagree on Growth ($255 or $189 per month) and Scale ($1152 or $749 per month). Payment Recovery and Cancellation Insights are +$129 per month each.
+**Price:** [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=startups) Launch starts at $49 per month for up to $360K ARR. Growth is listed at $255 or $189 per month and Scale at $1152 or $749, so confirm before buying. Payment Recovery and Cancellation Insights are +$129 per month each.
 
 **Limits:** The pricing page lists no free plan or trial. Launch includes a single integration.
 
@@ -98,7 +98,7 @@ Start from the job you need done, not from the tool.
 
 **Best for:** Subscription or membership products that don't want to build billing and a customer portal.
 
-**Price:** [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=startups) offers a 14-day free trial on every plan. It shows two sets of prices without saying which applies to which billing choice: Start $37 or $47 per month, Scale $97 or $127, Pro $197 or $247, Max $697 or $897.
+**Price:** [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=startups) offers a 14-day free trial on every plan. There are two sets of prices, depending on the billing choice (confirm which applies at checkout): Start $37 or $47 per month, Scale $97 or $127, Pro $197 or $247, Max $697 or $897.
 
 **Limits:** Start covers up to 1,000 contacts and a 2% transaction fee; Scale up to 10,000 contacts and 1%; Pro up to 25,000 and 1%; Max up to 100,000 with no transaction fee.
 
@@ -132,11 +132,11 @@ Start from the job you need done, not from the tool.
 
 **Limits:** Free includes 10k credits a month (about 10 minutes of text to speech). Commercial licensing is listed from Starter. Professional voice cloning starts on Creator.
 
-## 11. Perplexity: research with sources
+## 11. Perplexity: AI answer engine
 
 **What it does:** An AI answer engine. Its Help Center describes the Pro plan as "our premium subscription plan", with extended access to Perplexity Research and several advanced AI models.
 
-**Best for:** Market and competitor research where you want sources to check.
+**Best for:** Market and competitor research.
 
 **Price:** Check the vendor's page for current prices.
 
@@ -178,7 +178,7 @@ On November 30, 2026 the vendor announced that the Cursor desktop app "becomes t
 
 **Is Stripe an AI tool?** No. We include it because most startups need payments early.
 
-**Does this guide report hands-on testing?** No. It is based on each vendor's public pages, read on 23 December 2026,.
+**Does this guide report hands-on testing?** No. It is based on each vendor's public pages, read on 23 December 2026.
 
 **Why are there no scores or rankings?** Fit depends on your need: engineering, payments and analytics tools are not substitutes for each other.
 

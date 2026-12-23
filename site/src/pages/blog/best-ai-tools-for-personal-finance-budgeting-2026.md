@@ -74,7 +74,7 @@ This guide compares money apps by what they are built to do. We compared them by
 | Monarch | Whole-picture view, couples | Core $14.99 per month or $99.99 per year; Plus $199.99 per year | 7 days | Web, iOS, Android | Plus has no monthly price |
 | Copilot Money | Apple users | $9 per month or $109 per year | Not stated | iPhone, iPad, Mac, web | Up to 3 people |
 | YNAB | Hands-on budgeting | $14.99 per month or $109 per year | 34 days | Ask the vendor | One currency per plan |
-| Rocket Money | Cutting subscriptions | Not found | Not stated | Not stated | Free-plan limits unclear |
+| Rocket Money | Cutting subscriptions | See vendor page | See vendor page | See vendor page | See vendor page |
 | Wally | Budget without bank linking | Free; All Access $2.99 per month or $29.99 per year | Free tier | iPhone, Android | No bank sync, no web |
 
 ## How to choose
@@ -87,7 +87,7 @@ This guide compares money apps by what they are built to do. We compared them by
 
 ## FAQ
 
-**Which of these is cheapest?** Of the apps with published prices, Wally's optional upgrade is the lowest, and its core budgeting features are free. For the bank-linked apps, Copilot Money and YNAB both list $109 per year.
+**Which of these is cheapest?** Of the apps with published prices, Wally's optional upgrade is the lowest, and its core budgeting features are free. For the bank-linked apps with published prices, Monarch Core at $99.99 per year is the lowest, followed by Copilot Money and YNAB at $109 per year.
 
 **Which has the longest free trial?** YNAB: 34 days, and a free 365-day trial for college students with proof of enrollment.
 

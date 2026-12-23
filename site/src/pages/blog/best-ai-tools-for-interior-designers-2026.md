@@ -58,7 +58,7 @@ AI interior tools split into two groups. Some take a photo of a real room and re
 
 **Price (monthly, or billed yearly):** Standard $19 per month ($228 per year). Advanced $49 per month ($588 per year). Premium $79 per month ($948 per year). Enterprise $127 per month ($1,524 per year). The yearly option is labelled 25% off.
 
-**Free plan or trial:** The site has a "Try It Free" button. The pricing page lists trial allowances "with watermark" but does not clearly say how many apply to which feature.
+**Free plan or trial:** The site has a "Try It Free" button. Trial output is watermarked; check the trial allowances on the pricing page.
 
 **Limits:** Photo credits per month are 60 (Standard), 150 (Advanced), 263 (Premium) and 526 (Enterprise) and reset monthly. Standard is virtual staging only. Advanced adds multi-angle, 3D staging, chat edit and photo editing. Premium adds a listing agent, virtual tours and human-assisted multi-angle staging. Enterprise adds API access. Standard lists a commercial photo license and Premium lists a commercial license.
 
@@ -70,7 +70,7 @@ AI interior tools split into two groups. Some take a photo of a real room and re
 
 **Price (monthly, or billed yearly):** Standard $22 per month ($9 per month billed yearly). Pro $29 per month ($11 per month billed yearly). Expert $37 per month ($14 per month billed yearly). All say "Cancel anytime."
 
-**Free plan or trial:** The pricing section did not state a free plan or trial.
+**Free plan or trial:** Check the vendor's page for a free plan or trial.
 
 **Limits:** Standard includes 100 design credits per month, Pro 1,000 and Expert 2,000. All three list a commercial license with no watermark and up to 5 team seats. Standard lists 80+ styles, Pro 160+ and Expert 200+. The page also offers a one-time add-on for unlimited AI designs at a special price of $19.
 
@@ -80,7 +80,7 @@ AI interior tools split into two groups. Some take a photo of a real room and re
 
 **Best for:** Homeowners, real estate agents, interior designers and landscape designers, per the vendor.
 
-**Price:** The pricing page title gives a range of "$14–$99/mo," and billing is monthly with "Cancel anytime." The page does not show a price for each plan, so we don't list one.
+**Price:** The pricing page title gives a range of "$14–$99/mo," and billing is monthly with "Cancel anytime." Check the vendor's page for per-plan prices.
 
 **Free plan or trial:** "All new users get 5 free designs," with no card required.
 
@@ -92,7 +92,7 @@ AI interior tools split into two groups. Some take a photo of a real room and re
 
 **Best for:** Interior designers, architects, realtors and space owners, in residential and commercial spaces.
 
-**Price:** The pricing page shows Free at $0 with 40 trial credits, and an Education plan at $30 (billing period not stated) with 1,500 credits refreshed monthly. Personal, Studio and Agency are shown without prices, so we don't list one. Yearly billing shows "Save 20%." One-time credit top-ups, for subscribers only, are 200 credits for $9, 1,000 for $35 and 5,000 for $150.
+**Price:** The pricing page shows Free at $0 with 40 trial credits, and an Education plan at $30 (confirm the billing period) with 1,500 credits refreshed monthly. Check the vendor's page for Personal, Studio and Agency prices. Yearly billing shows "Save 20%." One-time credit top-ups, for subscribers only, are 200 credits for $9, 1,000 for $35 and 5,000 for $150.
 
 **Free plan or trial:** Yes, the Free plan, which the page calls free forever.
 
@@ -121,7 +121,7 @@ Prices as read on 2026-12-23. "n/a" means check the vendor's page.
 | Collov AI | Virtual staging | $19/mo | "Try It Free" | Standard and Premium list one |
 | HomeDesigns AI | Restyling room photos | $22/mo ($9/mo yearly) | Not stated | All paid plans |
 | REimagineHome | Photo restyling with real products | n/a (range $14-$99/mo) | 5 free designs | n/a |
-| Spacely AI | Renders from sketches and models | n/a for Personal | Free plan, 40 trial credits | Free, Personal, Studio, Agency |
+| Spacely AI | Renders from sketches and models | See vendor page | Free plan, 40 trial credits | Free, Personal, Studio, Agency |
 | RoomGPT | Photo-based room ideas | n/a | n/a | n/a |
 
 ## How to choose

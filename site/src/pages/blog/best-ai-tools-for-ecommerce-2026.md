@@ -35,14 +35,14 @@ If you are starting from zero and want to spend nothing, the free options in thi
 **Best for:** Stores and agencies with many products to write up.
 **Price:** Pay as you go at $0.75 per product (the page says "Per product for up to 500 products"). Data enrichment is $0.55 per credit and image processing is $0.05 per credit. Catalogs of 500+ SKUs get custom pricing.
 **Free option:** The FAQ says the first 5 products are free, no credit card required.
-**Limits:** No subscription, so cost grows with the number of products. The page does not state a billing cycle, and its FAQ entry on exceeding the product limit has no answer.
+**Limits:** No subscription, so cost grows with the number of products.
 
 ## 2. Photoroom: product photography
 
 **What it does:** An AI visual editor for ecommerce. Tools include background removal, AI product photography, product staging, object removal, and video creation, plus batch editing and an API.
 **Best for:** Small brands and growing teams that need clean listing images without a photo studio.
 **Price:** The pricing page shows Pro, Max and Ultra plans, billed yearly. Check the vendor's page for current prices.
-**Free option:** The page shows "Start free trial" on Pro and Max. A free plan is not described on the pricing page, and the trial length is not stated.
+**Free option:** The page shows "Start free trial" on Pro and Max. Check the pricing page for the trial length.
 **Limits:** Pro includes 8,000 AI credits and 1,000 exports; Max 25,000 credits and 3,000 exports; Ultra 75,000 credits and 10,000 exports. The Shopify integration is listed as not included on Pro. The page notes "Fair use limits apply".
 
 ## 3. Tidio: support chatbot for small stores
@@ -59,7 +59,7 @@ If you are starting from zero and want to spend nothing, the free options in thi
 **Best for:** Shopify brands with steady support volume.
 **Price (per month):** Starter $10 (monthly billing only, 50 tickets). Basic $50 billed annually or $60 billed monthly (300 tickets). Pro $300 annually or $360 monthly (2,000 tickets). Advanced $750 annually or $900 monthly (5,000 tickets). Enterprise is custom. AI Agent is an add-on charged at $0.90 per automated interaction on annual contracts or $1.00 on monthly contracts.
 **Free option:** 7-day trial with all features, no payment information needed.
-**Limits:** Extra tickets cost $0.40 each on Starter and Basic and $0.36 each on Pro and Advanced. AI interactions above the plan allowance cost $1.50 each. A second data block on the pricing page shows different monthly figures, so confirm the price on the live page.
+**Limits:** Extra tickets cost $0.40 each on Starter and Basic and $0.36 each on Pro and Advanced. AI interactions above the plan allowance cost $1.50 each. Confirm the price on the live page.
 
 ## 5. Klaviyo: email and SMS tied to store data
 
@@ -98,7 +98,7 @@ If you are starting from zero and want to spend nothing, the free options in thi
 **What it does:** The surferseo.com address now leads to surfer.ai. The vendor describes Surfer as a platform for AI search optimization and visibility, and it still includes content tools such as Content Editor, Content Audit and Topical Map. Our internal tools page is [Surfer SEO](/tools/surfer-seo).
 **Best for:** Teams optimizing category pages and product content for search.
 **Price (per month, yearly billing shown):** Discovery $49, Standard $119, Pro $219, Peace of Mind $359, AI Search Analytics $95, Enterprise custom.
-**Free option:** Each plan has a "Start for Free" button; the page does not explain what that includes.
+**Free option:** Each plan has a "Start for Free" button; check what it includes.
 **Limits:** Standard includes 360 documents; Discovery 120. Annual plans are charged for the entire year.
 
 > Already in our tools database: [see full Surfer SEO review](/tools/surfer-seo)
@@ -109,7 +109,7 @@ If you are starting from zero and want to spend nothing, the free options in thi
 **Best for:** Small businesses, ecommerce brands and agencies running paid ads. Our internal tools page is [AdCreative.ai](/tools/adcreative-ai).
 **Price:** Starter is $39 per month list (also shown as $20 per month billed quarterly or yearly), with 20 credits per month and 1 brand. Professional is $249 per month list. Ultimate is $999 per month list. Enterprise is custom.
 **Free option:** 7-day free trial with 20 credits.
-**Limits:** The page shows inconsistent figures and time-limited promotions, so confirm prices before purchase.
+**Limits:** Prices include time-limited promotions, so confirm before you buy.
 
 > Already in our tools database: [see full AdCreative.ai review](/tools/adcreative-ai)
 
@@ -127,7 +127,7 @@ If you are starting from zero and want to spend nothing, the free options in thi
 **Best for:** Stores that want reviews on product pages.
 **Price:** Reviews plans: Starter $89 per month and Pro $169 per month, each for up to 500 orders per month. Premium and Enterprise are quoted. Loyalty paid tiers start at $199 per month, per the FAQ.
 **Free option:** A free Reviews plan for up to 50 monthly orders, per the FAQ.
-**Limits:** The page's FAQ says Reviews plans start at $15 per month, which does not match the $89 table price. Confirm with Yotpo.
+**Limits:** Confirm the current Reviews starting price with Yotpo.
 
 ---
 

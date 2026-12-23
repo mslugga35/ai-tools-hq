@@ -115,6 +115,23 @@ Entry paid plan as listed by each vendor. "Yearly" means annual billing.
 4. **Read the trial terms.** Sprout needs no card; Predis.ai and Ocoya take one at sign-up.
 5. **Check the AI credit limits.** They range from 5 credits a month on Later Starter to 100 per seat on Sprout and 100 a month on Hootsuite, up to thousands on Ocoya and Predis.ai plans, and the credit units differ by vendor.
 
+## FAQ
+
+**What's the best AI tool for a small social media team?**
+Buffer is the lowest-cost option here: paid plans are $5 or $10 per month per channel, and the Team plan has unlimited team members. Later and Ocoya are other options with small-team plans. Check each vendor's page for current prices.
+
+**Can AI tools replace a social media manager?**
+The vendors describe their AI as help with drafting, ideas, replies and reporting. Buffer's page, for example, says its AI Assistant is optional. Strategy, community management and brand decisions remain with people.
+
+**Which tool has the strongest AI content generation?**
+It depends on the content. Predis.ai is built around ads and product videos, Ocoya around captions, visuals and articles in your brand voice, and Buffer, Later and Hootsuite around captions and post ideas. We do not rank them by output quality.
+
+**Is there a free plan?**
+Of the tools here, only Buffer lists a free plan (up to 3 channels). Hootsuite, Sprout Social, Later, Predis.ai and Ocoya list free trials instead.
+
+**Do these tools support TikTok and Instagram?**
+Buffer lists Instagram and TikTok among its publishing networks, and Ocoya lists Instagram and TikTok too. Predis.ai has sections for both. For Hootsuite and Later, check their integrations pages.
+
 ## Bottom line
 
 Pick on need: Buffer for a low-cost start, Sprout Social or Hootsuite for large teams, Later for influencer work, Predis.ai for ads, Ocoya for brand-voice content. Re-check prices on the vendor's page before you buy.

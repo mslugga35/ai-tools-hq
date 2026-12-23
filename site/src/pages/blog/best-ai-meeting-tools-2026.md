@@ -37,7 +37,7 @@ We compared these tools by reading each vendor's own product page and pricing pa
 
 **Best for:** Sales, recruiting, marketing and leadership teams that want call notes to flow into a CRM or Slack.
 
-**Price:** Free plan. Pro $10 per seat per month billed annually, or $18 billed monthly. Business $19 per seat per month billed annually, or $29 billed monthly. Enterprise $39 per seat per month, billed annually. These figures come from the structured data in the pricing page's code, because the visible table did not show amounts.
+**Price:** Free plan. Pro $10 per seat per month billed annually, or $18 billed monthly. Business $19 per seat per month billed annually, or $29 billed monthly. Enterprise $39 per seat per month, billed annually.
 
 **Limits:** The page does not state numbers for free-plan limits. Paid plans are charged per seat. Business adds "higher, team-pooled API limits, analytics, private channels, video recording," according to the FAQ.
 
@@ -47,7 +47,7 @@ We compared these tools by reading each vendor's own product page and pricing pa
 
 **Best for:** Individuals and small teams who want a free notetaker. Larger sales teams can look at the Business plan, which lists CRM field sync and Deal View.
 
-**Price:** Free ("Free forever"). Premium: the page shows $20 and $16 per user per month but does not label which is monthly and which is annual. Team shows $19 and $15 per user per month (2-user minimum). Business shows $34 and $25 per user per month (2-user minimum). Enterprise is by meeting request. Paid plans show a "90 day guarantee."
+**Price:** Free ("Free forever"). Premium is listed at $20 and $16 per user per month; confirm which is monthly and which annual. Team shows $19 and $15 per user per month (2-user minimum). Business shows $34 and $25 per user per month (2-user minimum). Enterprise is by meeting request. Paid plans show a "90 day guarantee."
 
 **Limits:** The free plan lists "Unlimited recordings + transcriptions" and "Instant AI call summaries." Advanced summaries and action items are listed under Premium and above. Fathom's own page says it saves "38-minutes per meeting on average"; that is the vendor's claim.
 
@@ -127,7 +127,7 @@ We compared these tools by reading each vendor's own product page and pricing pa
 |---|---|---|---|---|
 | Otter.ai | Free plan, 300 monthly minutes | $8.33 per user per month annual (Pro) | Yes, desktop | Searchable notes, sales/education/media |
 | Fireflies | Free plan | $10 per seat per month annual (Pro) | See vendor page | CRM and Slack sync |
-| Fathom | Free, unlimited recordings | $16 per user per month (Premium, billing not labelled) | Yes (beta) | Free start, sales on Business |
+| Fathom | Free, unlimited recordings | $16 per user per month (Premium; confirm billing period) | Yes (beta) | Free start, sales on Business |
 | tl;dv | Free plan | €18 per seat per month annual (Pro) | Yes | Sales and CS teams |
 | Granola | Free, 30 days of history | $14 per user per month (Business) | Yes | Bot-free notepad |
 | Krisp | 7-day trial only | $8 per user per month annual (Core) | Yes | Noise removal plus notes |

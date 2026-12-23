@@ -13,7 +13,7 @@ We compared these tools by reading each vendor's own product and pricing pages. 
 
 ## Short answer: which tool fits which need
 
-- **You want an AI agent that charges only for resolved conversations:** Intercom Fin, at $0.99 per outcome.
+- **You want an AI agent that charges per resolved conversation:** Intercom Fin, at $0.99 per outcome.
 - **You run a larger support team and want a full suite:** Zendesk AI.
 - **You are a small business and want a free start:** Tidio.
 - **You want a help desk with a low seat price:** Freshdesk.

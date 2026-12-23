@@ -59,7 +59,7 @@ Document tools in 2026 cover very different jobs. Some read invoices and forms a
 
 **Price.** Not published. The page offers "Schedule a demo" and "Contact Sales". 
 
-**Limits.** No public price or free tier was visible. Vendor claims: pre-trained skills for "150+ use cases" and "90% accuracy at the start". These are ABBYY's figures.
+**Limits.** No public price or free tier. Vendor claims: pre-trained skills for "150+ use cases" and "90% accuracy at the start". These are ABBYY's figures.
 
 ## 3. Nanonets: usage-priced, with a free start
 
@@ -81,7 +81,7 @@ Document tools in 2026 cover very different jobs. Some read invoices and forms a
 
 **Best for.** Enterprises and government. The page says "Federal, state, and local agencies across the globe trust Hyperscience" and lists energy, financial services, healthcare, insurance, legal, manufacturing, public sector, retail, and transportation and logistics. It states "FedRAMP High authorized".
 
-**Price.** Not published. The page offers "Speak to an Expert" and "Get started"; 
+**Price.** Not published. The page offers "Speak to an Expert" and "Get started".
 
 **Limits.** Sales-led only. Vendor claim: "Accuracy rates of 99.5%". The page does not give a handwriting-specific figure.
 
@@ -111,7 +111,7 @@ Document tools in 2026 cover very different jobs. Some read invoices and forms a
 
 **Best for.** Individuals, households and small offices that are comfortable running software on their own server.
 
-**Price.** The project page states no price. It is open source and you host it yourself, so your cost is your own server and time.
+**Price.** It is open source and you host it yourself, so your cost is your own server and time.
 
 **Limits.** It is not an invoice-extraction or workflow product. The project warns that "information is stored in clear text without encryption", that it should never be run on an untrusted host, and recommends running it on a local server with backups in place. Docker Compose is "the easiest way to deploy paperless."
 
@@ -127,7 +127,7 @@ Document tools in 2026 cover very different jobs. Some read invoices and forms a
 | **Hyperscience** | Enterprise IDP | Government and regulated industries | Not published | None listed |
 | **Conga** | Contracts, quoting, pricing | Sales, legal, finance | Custom | None listed |
 | **airSlate** | Forms, signatures, workflows | Teams building document processes | See vendor page | SignNow: 7-day trial |
-| **Paperless-ngx** | Self-hosted archive | Individuals, small offices | No price stated; open source | Free to run yourself |
+| **Paperless-ngx** | Self-hosted archive | Individuals, small offices | Open source | Free to run yourself |
 
 ## How to choose
 

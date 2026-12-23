@@ -52,7 +52,7 @@ This guide compares 9 AI tools for Shopify stores. We researched each vendor's o
 
 **What it does:** Shopify's Sidekick page calls it "Your commerce-obsessed AI assistant" that connects to your store's data and can take actions in your admin. Shopify's help page says a Generate text icon in editors writes text for blog posts, store pages, product descriptions and emails, and Sidekick can change an image from a prompt. The help page does not use the name "Shopify Magic"; it describes these features under Sidekick.
 **Best for:** Every store as a first step.
-**Price:** The page says "No. Sidekick is included with your Shopify plan."
+**Price:** The page says "Sidekick is included with your Shopify plan."
 **Limits:** "Features and usage limits vary by plan." The help page says "Many of these features are available at no additional cost", so not all are free, and warns that outputs "can contain errors".
 
 ## 2. Tidio: support chatbot for small stores
@@ -76,7 +76,7 @@ This guide compares 9 AI tools for Shopify stores. We researched each vendor's o
 **What it does:** An AI visual editor for ecommerce with background removal, AI product photography, product staging, object removal and video creation, plus batch editing.
 **Best for:** Small brands that need clean listing images.
 **Price:** The pricing page shows Pro, Max and Ultra plans, billed yearly. Check the vendor's page for current prices.
-**Free option:** "Start free trial" on Pro and Max. The trial length is not stated.
+**Free option:** "Start free trial" on Pro and Max. Check the pricing page for the trial length.
 **Limits:** Pro has 8,000 AI credits and 1,000 exports; Max 25,000 and 3,000; Ultra 75,000 and 10,000. The Shopify integration is listed as not included on Pro.
 
 ## 5. Rebuy: personalization, bundles and upsells
@@ -128,3 +128,20 @@ This guide compares 9 AI tools for Shopify stores. We researched each vendor's o
 3. **Check what scales your bill**: tickets and conversations (Tidio, Gorgias), orders (Rebuy), credits (Octane AI, Predis.ai, Photoroom).
 4. **Use trials on your own store** before you commit to a plan.
 5. **Verify prices on the live page.** Several vendors show conflicting figures or time-limited offers.
+
+## FAQ
+
+**Does Shopify have built-in AI tools?**
+Yes. Shopify's own pages describe Sidekick, an AI assistant inside the Shopify admin, and a Generate text option in editors for product descriptions, blog posts and emails. The vendor says Sidekick is included with your Shopify plan, and that features and usage limits vary by plan. Shopify's help page also warns that AI outputs can contain errors, so review them.
+
+**What is the cheapest way to start with AI on a Shopify store?**
+Start with what Shopify already includes, then use free plans and trials. Tidio has a free plan, Predis.ai offers a 3-day trial, Photoroom offers a free trial on some plans, and several others in this list have trials of 7 to 14 days. Check each vendor's page for current limits.
+
+**Which tool is best for customer support on Shopify?**
+It depends on volume. Tidio starts with a free plan that includes 50 human conversations and a one-time quota of 50 Lyro AI conversations, so it suits small stores. Gorgias is a helpdesk that the vendor positions for Shopify brands, with plans from $10 per month. Compare ticket or conversation limits before choosing.
+
+**Is Jasper still a product-description tool?**
+Jasper now describes itself as an AI platform for enterprise marketing teams, built around brand voice and knowledge. It still has a self-serve Pro plan at $69 per seat per month billed monthly, or $59 per seat per month billed yearly, with a 7-day trial. If you only need occasional descriptions, check whether Shopify's built-in tools are enough first.
+
+**Do I have to pay for every tool I try?**
+No. Most tools here offer a free plan or a trial, but the length and what you get differ.

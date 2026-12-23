@@ -37,11 +37,11 @@ Real estate investing tools fall into a few jobs: finding owners and leads, anal
 
 **Best for:** Investors who want to find off-market properties and reach owners directly. The vendor also lists agents, lenders, solar and home services companies, and developers as users.
 
-**Price:** The pricing page says "Plans start at $119/mo" and "Cancel anytime." The Scale plan is $599 per package per month (100K records, 10 workspace seats). Annual billing shows a "Save 17%" toggle. Mail is usage-based, for example $0.75 for a 4×6 postcard on Basic. The pricing page and the home page do not agree on the entry price: the home page also lists Basic at $99 per seat per month billed annually.
+**Price:** The pricing page says "Plans start at $119/mo" and "Cancel anytime." The Scale plan is $599 per package per month (100K records, 10 workspace seats). Annual billing shows a "Save 17%" toggle. Mail is usage-based, for example $0.75 for a 4×6 postcard on Basic. Basic is also listed at $99 per seat per month billed annually, so confirm your entry price.
 
 **Free plan or trial:** None mentioned; ask the vendor.
 
-**Limits:** Basic includes 10,000 data credits per month and Pro includes 20,000. The plan builder defaults to 1 workspace seat.
+**Limits:** Basic includes 10,000 data credits per month and Pro includes 20,000.
 
 ## PropStream
 
@@ -61,7 +61,7 @@ Real estate investing tools fall into a few jobs: finding owners and leads, anal
 
 **Best for:** Investors who want market and deal analysis for specific areas. Agents working with investors are also named as users.
 
-**Price:** Billed monthly: 1 Metro $97, 5 Metros $149, All Metros $249 (all 86 metros the vendor covers). The page says annual plans save 20% but does not list annual prices.
+**Price:** Billed monthly: 1 Metro $97, 5 Metros $149, All Metros $249 (all 86 metros the vendor covers). Annual plans are advertised as saving 20%; check the annual price.
 
 **Free plan or trial:** No free plan. The page offers a 30-day money-back guarantee on all investor plans.
 
@@ -73,7 +73,7 @@ Real estate investing tools fall into a few jobs: finding owners and leads, anal
 
 **Best for:** The vendor targets real estate agents and "Lenders, investors + institutions" (banks, mortgage lenders, private money lenders, capital markets firms and servicers).
 
-**Price:** The home page shows no prices. The pricing page lists Basic at $19 per month ($190 per year), Pro at $79 per month ($790 per year) and Teams at $199 per month ($1,990 per year), plus a custom Enterprise plan. The page also says "Plans for verified agents from $79/mo with unlimited CMAs." It does not say which plan suits an individual investor, so confirm with the vendor.
+**Price:** The pricing page lists Basic at $19 per month ($190 per year), Pro at $79 per month ($790 per year) and Teams at $199 per month ($1,990 per year), plus a custom Enterprise plan. The page also says "Plans for verified agents from $79/mo with unlimited CMAs." It does not say which plan suits an individual investor, so confirm with the vendor.
 
 **Free plan or trial:** None mentioned.
 
@@ -109,7 +109,7 @@ Real estate investing tools fall into a few jobs: finding owners and leads, anal
 
 **Best for:** Wholesalers, flippers and buy-and-hold landlords, per the vendor.
 
-**Price:** Growth $119 per month, Professional $349 per month, Scale $749 per month (monthly list price). Enterprise is custom. Committing annually is advertised as "SAVE 40%", but the page does not give the annual total.
+**Price:** Growth $119 per month, Professional $349 per month, Scale $749 per month (monthly list price). Enterprise is custom. Committing annually is advertised as "SAVE 40%", so check the annual total.
 
 **Free plan or trial:** "Try risk free for 7 days."
 
@@ -124,7 +124,7 @@ Prices as read on 2026-12-23. "n/a" means check the vendor's page.
 | DealMachine | Off-market owner outreach | From $119/mo | None mentioned | Data credits per plan |
 | PropStream | Data, comps and outreach | $99/mo (monthly) | 7-day trial, 50 free leads | Saves and exports do not roll over |
 | Privy | Market and deal analysis | $97/mo for 1 metro | 30-day money-back guarantee | Metro coverage |
-| HouseCanary | Valuation data for agents and lenders | $19/mo (pricing page) | None mentioned | Which plan suits investors is unclear |
+| HouseCanary | Valuation data for agents and lenders | $19/mo (pricing page) | None mentioned | Ask which plan fits investors |
 | Stessa | Rental income and expense tracking | Free; paid from $12/mo (annual) | Free plan | Portfolios, receipt scans, e-signatures |
 | Buildium | Managing tenants and leases | From $65/mo | 14-day trial | Per-screening and other fees |
 | BatchLeads | Skip tracing and lead lists | $119/mo (monthly) | 7-day risk-free trial | Leads and exports per plan |

@@ -22,7 +22,7 @@ We compared ten tools by reading each vendor's own product and pricing pages. Pr
 - **You already want a CRM with sales tools built in:** HubSpot Sales Hub. It has a free plan and paid plans per seat.
 - **You were considering Lavender:** its email coach is closing on 31 December 2026 (see below).
 
-Two products changed hands recently. **Clari is now part of Salesloft** (merger announced complete on 3 December 2025). **Lavender is now part of ZoomInfo**, and its email coach is being retired.
+Two products have changed hands. **Clari is now part of Salesloft** (merger announced complete on December 3, 2025). **Lavender is now part of ZoomInfo**, and its email coach is being retired.
 
 ---
 
@@ -209,7 +209,7 @@ Lavender's site says "ZoomInfo has acquired Lavender" and "The email coach retir
 2. **Match the price model to your team.** Seat-based tools (Apollo, HubSpot) cost more as you hire. Credit-based tools (Clay, ZoomInfo, Outreach) cost more as you use them. Ask quote-only vendors for the full price including platform fees and credits.
 3. **Check what you already own.** HubSpot Sales Hub can sit beside another CRM, and Apollo and Clay are built to connect to CRMs.
 4. **Start small where you can.** Apollo, Clay and HubSpot have free plans, so you can try them before talking to sales. For quote-only tools, ask for a trial or pilot in writing.
-5. **Watch for vendor changes.** Two tools in this guide (Clari and Lavender) changed ownership within the last year.
+5. **Watch for vendor changes.** Two tools in this guide (Clari and Lavender) changed ownership; the Clari and Salesloft merger was announced complete on December 3, 2025.
 
 ## FAQ
 

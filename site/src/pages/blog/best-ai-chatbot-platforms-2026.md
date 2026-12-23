@@ -127,7 +127,7 @@ We compared these platforms by reading each vendor's own product and pricing pag
 | Botpress | Building your own agent | Plus $150 per month billed annually | Free plan |
 | Voiceflow | Enterprise agent builders | Not published | Trial for agencies and partners |
 | Ada | Large enterprises | Not published | Demo only |
-| Zendesk AI | Zendesk users | $2.00 per resolution pay-as-you-go | 14-day trial |
+| Zendesk AI | Zendesk users | $55 per agent/month (yearly) plus $1.50-$2.00 per extra resolution | 14-day trial |
 | Freshdesk Freddy | Freshdesk users | Growth $19 per agent per month billed annually | 14-day trial |
 | Drift / 1mind | B2B sales chat | Not published | None listed |
 

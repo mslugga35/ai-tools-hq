@@ -9,7 +9,7 @@ faqs:
   - question: "Which platform is the simplest for a small, ticketed event?"
     answer: "Eventbrite. Its pricing page says you can publish unlimited free events at no cost, and for paid tickets it lists a service fee of 3.7% + $1.79 per ticket plus 2.9% payment processing per order. Fees are for the US, Canada, Australia, New Zealand, the UK and Ireland; check the page for your country."
   - question: "Which platforms publish a price?"
-    answer: "Bizzabo (from $17,999 per year, billed annually), Swoogo (Professional at $11,800 per year) and Eventbrite (per-ticket fees) show prices. Cvent, Whova and Grip do not publish prices."
+    answer: "Bizzabo (from $17,999 per year, billed annually), Swoogo (Professional at $11,800 per year) and Eventbrite (per-ticket fees) show prices. For Cvent pricing, check with Cvent. Whova and Grip do not publish prices."
   - question: "What happened to Hopin?"
     answer: "Hopin's site says \"Hopin is now RingCentral Events.\" If you are looking for the product, go to RingCentral Events."
   - question: "Do these tools connect to a CRM?"
@@ -35,7 +35,7 @@ The right platform depends on the kind of event you run. This comparison is buil
 
 **Best for:** Professional event teams, agencies, associations and corporate programs with many moving parts.
 
-**Price:** Not published. Ask the vendor for a quote.
+**Price:** Check with Cvent.
 
 **Limits:** The page states no attendee or event limits. It offers a free try of Event Management, without stating how long it lasts or what it includes.
 
@@ -103,7 +103,7 @@ The right platform depends on the kind of event you run. This comparison is buil
 
 | Tool | Best fit | Published price (USD) | Trial or free option |
 |---|---|---|---|
-| Cvent | Large, multi-part programs | Not published | "Try Cvent's Event Management for free" (terms not stated) |
+| Cvent | Large, multi-part programs | Check with Cvent | "Try Cvent's Event Management for free" (terms not stated) |
 | Bizzabo | B2B conferences with sponsors | From $17,999 per year, billed annually | None mentioned |
 | RingCentral Events (formerly Hopin) | Webinars, virtual, hybrid | Not listed | Promotion: 6 months free for new customers |
 | Swoogo | Complex registration | Professional $11,800 per year | None mentioned |
@@ -118,3 +118,20 @@ The right platform depends on the kind of event you run. This comparison is buil
 3. **Check the contract.** Bizzabo requires an annual subscription.
 4. **Ask about the integrations you need,** such as your CRM, and whether they are included in your plan.
 5. **Ask for a demo with your real agenda and registration form** before you commit.
+
+## FAQ
+
+**Which platform is the simplest for a small, ticketed event?**
+Eventbrite. Its pricing page says you can publish unlimited free events at no cost, and for paid tickets it lists a service fee of 3.7% + $1.79 per ticket plus 2.9% payment processing per order. Fees are for the US, Canada, Australia, New Zealand, the UK and Ireland; check the page for your country.
+
+**Which platforms publish a price?**
+Bizzabo (from $17,999 per year, billed annually), Swoogo (Professional at $11,800 per year) and Eventbrite (per-ticket fees) show prices. For Cvent pricing, check with Cvent. Whova and Grip do not publish prices.
+
+**What happened to Hopin?**
+Hopin's site says "Hopin is now RingCentral Events." If you are looking for the product, go to RingCentral Events.
+
+**Do these tools connect to a CRM?**
+Some vendors say so on their pages. RingCentral Events lists CRM export to Marketo, HubSpot and Salesforce. Swoogo lists native integrations to 30+ technologies and an open API. Ask any vendor which CRM connection is included in your plan, and whether it is two-way.
+
+**Can I try a platform before buying?**
+Cvent's page offers "Try Cvent's Event Management for free" but does not state the length or limits. Whova offers a 20-minute demo to get a trial. Bizzabo and Swoogo do not mention a free trial. Eventbrite lets you publish free events at no cost.

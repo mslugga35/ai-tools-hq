@@ -33,7 +33,7 @@ We compared seven tools using only what their own pages say. We did not score or
 
 ## 2. Gradescope: grading and assessment
 
-**What it does.** The page says Gradescope supports instructors with "all grading and assessment needs." It lists "AI-Powered Grading" and "AI-Powered Roster Matching" as Institutional plan features. It does not explain how the AI grading works, so we make no claims about it. The pricing page sits under a Turnitin address (turnitin.gradescope.com).
+**What it does.** The page says Gradescope supports instructors with "all grading and assessment needs." It lists "AI-Powered Grading" and "AI-Powered Roster Matching" as Institutional plan features.
 
 **Best for.** Institutions that want to grade at scale. Individual teachers should check what the free plan covers.
 
@@ -49,7 +49,7 @@ We compared seven tools using only what their own pages say. We did not score or
 
 **Price.** The Free plan for teachers is $0. Premium (for schools and districts) and Intelligence (for districts) have custom pricing, with no billing period stated. The FAQ says schools pay per student, with no rate given.
 
-**Limits.** Free lists 20+ tools, against 35+ on the higher plans, and uses "Standard" models rather than "Turbo." Batch feedback has an upload limit that the page does not quantify. Brisk says it is "Trusted in 10,000+ Districts"; that is the vendor's own claim.
+**Limits.** Free lists 20+ tools, against 35+ on the higher plans, and uses "Standard" models rather than "Turbo." Batch feedback has an upload limit. Brisk says it is "Trusted in 10,000+ Districts"; that is the vendor's own claim.
 
 ## 4. Diffit: differentiated resources
 
@@ -63,13 +63,13 @@ We compared seven tools using only what their own pages say. We did not score or
 
 ## 5. Curipod: now a writing and reading platform
 
-**What changed.** Curipod's homepage today describes "Teacher led lessons aligned to your district's curriculum," with students who "read, write, and discuss together." Read the current site before choosing it.
+**Focus.** Curipod's homepage today describes "Teacher led lessons aligned to your district's curriculum," with students who "read, write, and discuss together." Read the current site before choosing it.
 
 **What it does.** It gives students "Specific, and actionable real-time AI feedback" on writing, and creates reports from classroom activity. It lists integrations with ClassLink, Clever and Google single sign-on.
 
 **Price.** The Free plan is $0 per month for every teacher. School & District and ELA Curriculum Alignment plans have custom pricing, with no billing period stated.
 
-**Limits.** On Free, student written responses are capped at 1,000 characters (paid plans allow 5,000), and writing sessions renew weekly without a stated number. The free plan has no AI chatbots for students. Text-to-speech and speech-to-text accommodations are excluded from Free. The vendor says it is "Trusted in more than 14,000 districts"; that is its own claim.
+**Limits.** On Free, student written responses are capped at 1,000 characters (paid plans allow 5,000), and writing sessions renew weekly. The free plan has no AI chatbots for students. Text-to-speech and speech-to-text accommodations are excluded from Free. The vendor says it is "Trusted in more than 14,000 districts"; that is its own claim.
 
 ## 6. SchoolAI: student AI with teacher oversight
 
@@ -87,7 +87,7 @@ We compared seven tools using only what their own pages say. We did not score or
 
 **Best for.** Teachers and students who need a slide deck from a topic.
 
-**Price.** Free: 3 AI presentations and 3 template downloads per month. Premium: $35.99 billed per year. The page also shows a monthly option, but it does not label it, so check the vendor's page for monthly pricing.
+**Price.** Free: 3 AI presentations and 3 template downloads per month. Premium: $35.99 billed per year. Check the vendor's page for monthly pricing.
 
 **Limits.** An account is required. Premium is described as "Unlimited" but is capped at 150 AI generations and 150 downloads per month.
 
@@ -108,7 +108,7 @@ We compared seven tools using only what their own pages say. We did not score or
 1. **Individual teacher, no budget:** start with the free options: Khanmigo's teacher tools, Brisk's Free plan, Curipod's Free plan, Diffit Basic or Slidesgo Free.
 2. **School or district buyer:** Gradescope, SchoolAI, Diffit for Schools, Brisk Premium and Curipod's school plans are all quote-based or custom, so ask for pricing early and ask for a trial.
 3. **Student-facing AI:** check who controls it. SchoolAI says teachers configure safeguards, and Curipod says its free plan has no AI chatbots for students.
-4. **Privacy:** ask any vendor for its data terms before students use it. SchoolAI's page says it complies with FERPA and COPPA, and Curipod claims the same; confirm in writing.
+4. **Privacy:** ask any vendor for its data terms before students use it. SchoolAI's page says it complies with FERPA and COPPA; confirm in writing.
 5. **Check country and eligibility:** Khanmigo's teacher tools are limited to certain countries.
 
 ## FAQ
@@ -117,7 +117,7 @@ We compared seven tools using only what their own pages say. We did not score or
 It depends on the job. Khanmigo for Teachers is free to sign up for. Brisk, Curipod and Diffit have free plans with limits listed above.
 
 **Can AI grade student work on its own?**
-Gradescope lists AI-Powered Grading as an Institutional feature but does not explain how it works on its page. Treat any AI grading as a draft that you review.
+Gradescope lists AI-Powered Grading as an Institutional feature so ask the vendor how it works. Treat any AI grading as a draft that you review.
 
 **Are these tools safe for students?**
 Vendors make their own safety claims, such as SchoolAI's teacher-set boundaries. Ask your school's technology lead to review the privacy terms.

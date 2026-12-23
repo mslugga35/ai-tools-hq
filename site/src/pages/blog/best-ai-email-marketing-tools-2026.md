@@ -38,7 +38,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 **Best for:** Newsletter creators, publishers and brands.
 
-**Price:** Free plan. Lite is $49 per month billed annually or $59 billed monthly at up to 1,000 subscribers. Pro is $95 billed annually or $109 billed monthly at up to 1,000 subscribers. Prices rise with list size (for example, Lite is $79 monthly at up to 2,500 subscribers). Enterprise is custom. Earlier plan names such as Scale and Max no longer appear on the pricing page.
+**Price:** Free plan. Lite is $49 per month billed annually or $59 billed monthly at up to 1,000 subscribers. Pro is $95 billed annually or $109 billed monthly at up to 1,000 subscribers. Prices rise with list size (for example, Lite is $79 monthly at up to 2,500 subscribers). Enterprise is custom.
 
 **Limits:** Free is limited to 2,500 subscribers and 1 publication. It lists limited AI use and no in-editor AI; in-editor AI starts on Lite. The ad network is listed from Lite up, and not in trial or in every region.
 
@@ -58,7 +58,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 **Best for:** Marketing teams that already use HubSpot's CRM.
 
-**Price:** Free (for up to 2 users). Starter starts at $7 per seat per month; the page also shows $20 per seat without a label. Professional starts at $800 per month (the page also shows $890), and includes 3 core seats. Enterprise starts at $3,600 per month and includes 5 core seats.
+**Price:** Free (for up to 2 users). Starter is listed at $7 and at $20 per seat per month; confirm which applies to you. Professional is listed at $800 and $890 per month, and includes 3 core seats. Enterprise starts at $3,600 per month and includes 5 core seats.
 
 **Limits:** Free allows 2,000 email sends per month with HubSpot branding. Starter includes 1,000 marketing contacts, Professional 2,000 and Enterprise 10,000. Professional and Enterprise carry a required one-time onboarding fee of $3,000 and $7,000. No free trial is listed for Marketing Hub.
 
@@ -88,13 +88,13 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 **Best for:** Creators who sell products, subscriptions or sponsorships.
 
-**Price:** Free plan. Creator is $33 per month, or $390 billed annually, for 1,000 subscribers. Pro is $66 per month, or $790 billed annually, for 1,000 subscribers. Annual billing is listed as saving 17%. The page does not list prices above the 1,000-subscriber tier.
+**Price:** Free plan. For 1,000 subscribers, Creator is listed at $33 per month and $390 billed annually, and Pro at $66 per month and $790 billed annually; confirm the month-to-month price at checkout. Annual billing is listed as saving 17%. The page does not list prices above the 1,000-subscriber tier.
 
 **Limits:** Free allows up to 10,000 subscribers and one user. It does not include automated email sequences or visual automations. Those start on Creator. Both paid plans have a 14-day free trial, and refunds are available within 30 days of signup.
 
 ## Brevo (formerly Sendinblue)
 
-**What it does:** Brevo is an "Email & SMS Marketing, CRM & Automation Platform." The site's not-found message tells visitors looking for a Sendinblue page to go to Brevo.com. Its plans include an AI content generator, and the Standard plan adds AI send time optimization. WhatsApp and push messaging come with Professional.
+**What it does:** Brevo is an "Email & SMS Marketing, CRM & Automation Platform." Its plans include an AI content generator, and the Standard plan adds AI send time optimization. WhatsApp and push messaging come with Professional.
 
 **Best for:** Small teams that want email and SMS (credits sold separately) in one account.
 
@@ -104,7 +104,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 ## MailerLite
 
-**What it does:** MailerLite offers email campaigns, automations, landing pages, signup forms, websites and paid newsletters. The home page does not describe built-in AI; the pricing page lists an AI writing assistant, a landing page builder and A/B test generator on paid plans, and MCP access for ChatGPT and Claude.
+**What it does:** MailerLite offers email campaigns, automations, landing pages, signup forms, websites and paid newsletters. Paid plans list an AI writing assistant, a landing page builder and A/B test generator, plus MCP access for ChatGPT and Claude.
 
 **Best for:** Creators and small businesses that want a simple tool.
 
@@ -120,7 +120,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 **Price:** Flex is "free to start then pay as you go." Premium "starts at $1,000 per month / billed yearly." Enterprise is custom.
 
-**Limits:** Flex includes 250 active profiles, and extra active profiles cost $0.02 each. Premium has a 14-day free trial. Older prices such as $100 per month no longer appear on the pricing page.
+**Limits:** Flex includes 250 active profiles, and extra active profiles cost $0.02 each. Premium has a 14-day free trial.
 
 ## Comparison table
 
@@ -157,7 +157,7 @@ Klaviyo describes itself as a B2C CRM and lists Shopify and WooCommerce integrat
 beehiiv and Kit both target creators. beehiiv lists an ad network and AI writing assistant; Kit lists Recommendations, a Creator Network and digital product sales.
 
 **Do these tools include SMS?**
-Klaviyo, ActiveCampaign, Mailchimp, Brevo, Kit (Creator and Pro) and Customer.io mention SMS. Several bill it separately.
+Klaviyo, ActiveCampaign, Mailchimp, Brevo and Customer.io mention SMS. Several bill it separately.
 
 **Is this based on hands-on use?**
 No. We compared vendor pages only, so this guide makes no claims about deliverability, results or time saved.

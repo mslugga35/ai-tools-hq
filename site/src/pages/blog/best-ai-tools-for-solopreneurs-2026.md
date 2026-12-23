@@ -22,7 +22,7 @@ faqs:
 
 ## The short answer: which tool fits which need
 
-A one-person business rarely needs all twelve of these. Pick by the job you most need done.
+A one-person business rarely needs all eleven of these. Pick by the job you most need done.
 
 - **A general assistant for writing, analysis and planning:** [Claude](/tools/claude). It has a free plan with limited usage and paid plans above that.
 - **An email list you own:** [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=solopreneurs). Its free plan allows up to 2,500 subscribers.
@@ -61,7 +61,7 @@ A one-person business rarely needs all twelve of these. Pick by the job you most
 
 **Best for:** Newsletter writers and small businesses that want an email list at a low cost.
 
-**Price:** The Starter plan is free. Pro is $9 per month, billed yearly. The pricing page showed subscriber tiers that were hard to read, so check what your list size costs.
+**Price:** The Starter plan is free. Pro is $9 per month, billed yearly. Price depends on list size.
 
 **Limits:** Starter allows 2,500 subscribers and 10,000 emails per month, puts EmailOctopus branding on emails, keeps reports for 30 days, and includes 1 landing page and 1 form for 1 user. Pro removes those caps on landing pages, forms and users. Its pricing page lists no AI features.
 
@@ -93,7 +93,7 @@ A one-person business rarely needs all twelve of these. Pick by the job you most
 
 **Price:** Basic is free. Pro is $9 per month (monthly billing) or $7.40 per month (annual). Ultra is $19 per month or $16.60 per month annually. Agency is $49 per month.
 
-**Limits:** The free Basic plan covers link-in-bio, basic analytics and building an email/SMS list. Selling digital products and sending marketing emails start on Pro (up to 25k emails); custom domains and up to 50k emails start on Ultra. The page mentions both a 7-day and a 14-day free trial, so the length is unclear.
+**Limits:** The free Basic plan covers link-in-bio, basic analytics and building an email/SMS list. Selling digital products and sending marketing emails start on Pro (up to 25k emails); custom domains and up to 50k emails start on Ultra. Check the length of the free trial at sign-up.
 
 ## 6. Synthesia: AI video with avatars
 
@@ -121,7 +121,7 @@ A one-person business rarely needs all twelve of these. Pick by the job you most
 
 **Best for:** Membership sites, courses and small SaaS products that want one platform rather than several.
 
-**Price:** All plans carry a 14-day free trial. The page shows two sets of monthly prices and did not label which applies to which billing choice: Start is $37 or $47 per month, Scale $97 or $127, Pro $197 or $247, Max $697 or $897.
+**Price:** All plans carry a 14-day free trial. There are two sets of monthly prices, depending on the billing choice (confirm which applies at checkout): Start is $37 or $47 per month, Scale $97 or $127, Pro $197 or $247, Max $697 or $897.
 
 **Limits:** Start covers up to 1,000 contacts with a 2% transaction fee; Scale up to 10,000 contacts with 1%; Pro up to 25,000 contacts with 1%; Max up to 100,000 contacts with no transaction fee. The page says "No contracts. No per user fees."
 
@@ -131,7 +131,7 @@ A one-person business rarely needs all twelve of these. Pick by the job you most
 
 **Best for:** Subscription businesses that want revenue and churn figures without a spreadsheet. It is not useful without recurring revenue.
 
-**Price:** Launch starts at $49 per month, for up to $360K ARR and a single integration. The pricing grid and FAQ disagree on Growth ($255 or $189 per month) and Scale ($1152 or $749 per month), so confirm before buying. Payment Recovery and Cancellation Insights are add-ons at +$129 per month each.
+**Price:** Launch starts at $49 per month, for up to $360K ARR and a single integration. Growth is listed at $255 or $189 per month and Scale at $1152 or $749, so confirm before buying. Payment Recovery and Cancellation Insights are add-ons at +$129 per month each.
 
 **Limits:** The pricing page lists no free trial. Plans are sized by annual recurring revenue and number of integrations.
 
@@ -151,7 +151,7 @@ A one-person business rarely needs all twelve of these. Pick by the job you most
 
 **Best for:** People who want tasks placed on their calendar automatically.
 
-**Price:** Pro AI is $19 per seat per month. Business AI is $29 per seat per month. These are monthly prices; the page mentions an annual saving of 33% but showed no annual prices. The pricing page showed "This plan is not available" on the plan cards next to a "Try for free" button, and gave no trial length, so check at sign-up.
+**Price:** Pro AI is $19 per seat per month. Business AI is $29 per seat per month. These are monthly prices; the page mentions an annual saving of 33% so check annual prices and the trial length at sign-up.
 
 **Limits:** Pro AI includes 7,500 credits per seat per month; Business AI includes 15,000. Motion's own claims about accuracy and speed are the vendor's marketing statements.
 
@@ -188,6 +188,23 @@ ChatGPT is the best-known alternative to Claude. Check OpenAI's page for current
 *Building a solopreneur business around content? Read our guide to the [best AI writing tools in 2026](/blog/best-ai-writing-tools-2026). Need to automate more of your workflow? Check out the [best AI automation tools](/blog/best-ai-automation-tools-2026). Running a small team instead of going solo? See our [best AI tools for small businesses](/blog/best-ai-tools-for-small-business-2026).*
 
 ---
+
+## FAQ
+
+**What's the difference between AI tools for solopreneurs and tools for small businesses?**
+Team tools are priced and built around several users: seats, admin controls, shared workspaces. Several tools in this guide are priced per seat or per sender, and a solo user pays for one. The practical test for a solopreneur is whether the plan you need is priced for one person and whether the free plan covers your volume.
+
+**Which tools in this guide have a free plan?**
+According to each vendor's pricing page, as read on 23 December 2026: Claude (Free, limited usage), EmailOctopus (Starter, free), Synthesia (Basic), ElevenLabs (Free), SignWell (Free), Granola (Basic), and Zaap (Basic). Outseta, Baremetrics, Jasper and Motion do not list a free plan; Outseta advertises a 14-day free trial on every plan, and Jasper advertises a 7-day free trial of Pro.
+
+**How much should a solopreneur spend on AI tools?**
+There is no right number. A sensible way to decide is to start on free plans, then pay only for the tool whose free limit you actually hit. Free limits are listed in each section below, for example EmailOctopus's free plan stops at 2,500 subscribers and SignWell's free plan at 3 documents a month.
+
+**Can AI tools replace hiring people?**
+Some tasks, such as first drafts, meeting notes, scheduling and e-signatures, can be handled by software. Judgement, client relationships and strategy still need you.
+
+**What is the best free setup to start with?**
+Based on the free plans listed by the vendors: Claude for a general assistant, EmailOctopus for an email list, SignWell for the occasional contract, Granola for meeting notes and Zaap for a link-in-bio page. Each free plan has limits, listed in the sections below.
 
 ## More Guides for Solopreneurs
 

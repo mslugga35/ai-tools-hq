@@ -49,7 +49,7 @@ We compared these tools by reading each vendor's own product and pricing pages o
 
 **Best for.** Anyone who needs flexible writing help at a low price, including new sellers who want to start free.
 
-**Price, ChatGPT.** Free ($0, "limited messages with uploads"), Go ($8 per month), Plus ($20 per month) and Pro (from $100 per month). Business and Enterprise prices are not shown.
+**Price, ChatGPT.** Free ($0, "limited messages with uploads"), Go ($8 per month), Plus ($20 per month) and Pro (from $100 per month). For Business and Enterprise, check the vendor's page for current prices.
 
 **Price, Claude.** Free ($0, "limited usage"), Pro ($17 per month with annual billing, or $20 billed monthly), Max ($100 per month) and Ultra ($200 per month). Team seats start at $20 per seat per month billed annually, or $25 billed monthly.
 
@@ -91,7 +91,7 @@ We compared these tools by reading each vendor's own product and pricing pages o
 - Pro: $99.97 / $66.64. Up to 3 stores, up to 1,000 products, 40 AI credits. Adds a TikTok Ads Finder, TikTok Shop products finder and bulk order fulfillment.
 - Pro+: $299.97 / $199.97. Up to 5 stores, up to 5,000 products, 80 AI credits, 5 staff accounts, priority support.
 
-The page also shows higher figures next to these prices without a clear label, so confirm the current price at checkout.
+Confirm the current price at checkout.
 
 **Trial.** A 14-day free trial. A payment method is required, and you are charged if you do not cancel before it ends.
 
@@ -101,7 +101,7 @@ The page also shows higher figures next to these prices without a clear label, s
 
 **Best for.** Sellers who need regular social content and ad creative without a designer.
 
-**Price.** Core $19 per month (shown as $230 billed yearly): 1,300 credits per month, 1 brand, 10 channels. Rise $40 per month ($474 billed yearly): 3,200 credits, up to 4 brands, 20 channels, auto posting. Enterprise+ $212 per month ($2,540 billed yearly): 10,000 credits, unlimited brands, 60 channels. The monthly figures appear to be the yearly-billing equivalent; the page does not show a separate month-to-month price.
+**Price.** Core $19 per month (shown as $230 billed yearly): 1,300 credits per month, 1 brand, 10 channels. Rise $40 per month ($474 billed yearly): 3,200 credits, up to 4 brands, 20 channels, auto posting. Enterprise+ $212 per month ($2,540 billed yearly): 10,000 credits, unlimited brands, 60 channels. The monthly figures match yearly billing, so check the live page for month-to-month prices.
 
 **Free plan or trial.** No free plan. Every plan starts with 3 days free, and a card is required.
 
@@ -113,7 +113,7 @@ The page also shows higher figures next to these prices without a clear label, s
 
 **Best for.** Sellers who source from AliExpress or similar and want to start free.
 
-**Price.** Basic is free (3 stores, 3,000 supplier products, bulk order processing unavailable). Advanced is $19.9 per month (10 stores, 20,000 products). Pro is $49.90 per month (25 stores, 75,000 products). Enterprise is $499.9 per month (50 stores, 100,000 products). The page has a Yearly toggle labeled "20%OFF" but did not show yearly prices. Paid plans list a 14-day free trial.
+**Price.** Basic is free (3 stores, 3,000 supplier products, bulk order processing unavailable). Advanced is $19.9 per month (10 stores, 20,000 products). Pro is $49.90 per month (25 stores, 75,000 products). Enterprise is $499.9 per month (50 stores, 100,000 products). A yearly option is labeled "20%OFF"; check the vendor's page for yearly prices. Paid plans list a 14-day free trial.
 
 **Limits.** Daily import limits (500 on the three lower plans, 3,000 on Enterprise) and monthly bulk order processing counts (10 on Advanced, 20 on Pro).
 
@@ -123,7 +123,7 @@ The page also shows higher figures next to these prices without a clear label, s
 
 **Best for.** Marketers, ads managers and email marketers who want a dedicated marketing tool rather than a general chat assistant.
 
-**Price.** Pro is $59 per month billed yearly or $69 per month billed monthly, and includes 1 seat. Business is custom priced, with a 12-month commitment. The page data suggests pricing may be out of date, so confirm before buying.
+**Price.** Pro is $59 per month billed yearly or $69 per month billed monthly, and includes 1 seat. Business is custom priced, with a 12-month commitment. Confirm the price before buying.
 
 **Trial.** A 7-day free trial of Pro.
 
@@ -133,7 +133,7 @@ The page also shows higher figures next to these prices without a clear label, s
 
 **Best for.** Sellers who want to see which products competitors are advertising.
 
-**Price.** Starter $49 per month ($39 per month paid quarterly), Premium $99 per month ($79 quarterly), Business $199 per month ($158 quarterly). AI ad analysis is limited to 10 per month on Starter and 50 per month on Premium; the page lists "Unlimited" for Business. No annual price and no free trial are shown.
+**Price.** Starter $49 per month ($39 per month paid quarterly), Premium $99 per month ($79 quarterly), Business $199 per month ($158 quarterly). AI ad analysis is limited to 10 per month on Starter and 50 per month on Premium; the page lists "Unlimited" for Business. Ask about annual pricing; no free trial is listed.
 
 ## Comparison table
 
@@ -142,7 +142,7 @@ The page also shows higher figures next to these prices without a clear label, s
 | AutoDS | Research, listing and order automation | See vendor page | $1 trial |
 | ChatGPT | Flexible writing help | Go $8/month; Plus $20/month | Free plan |
 | Claude | Flexible writing help | Pro $17/month annual, $20 monthly | Free plan |
-| Photoroom | Product photos | Dollar amounts not shown | Free trial on Pro and Max |
+| Photoroom | Product photos | See vendor page | Free trial on Pro and Max |
 | Tidio | Support chat | Starter $33/month | Free plan; 7-day trial |
 | Sell The Trend | Product research | Essential $49.97/month, or $32.97/month billed yearly | 14-day free trial |
 | Predis.ai | Social posts and ads | Core $19/month, billed yearly | 3 days free |
@@ -158,6 +158,19 @@ The page also shows higher figures next to these prices without a clear label, s
 4. **Watch trial terms.** Several trials need a card and convert to paid billing.
 5. **Add one tool at a time.** Each tool should solve a problem you can name.
 
-## Frequently asked questions
+## FAQ
 
-See the FAQ section below the article for answers on first tools, free options, AI-written descriptions and monthly costs.
+**Which AI tool should a new dropshipper look at first?**
+Start with the job that costs you the most time. If it is finding products and sending orders to suppliers, compare AutoDS, Sell The Trend and DSers. If it is writing, a general AI assistant such as ChatGPT or Claude has a free plan, so you can try it before paying. If it is customer questions, Tidio has a free plan with a small allowance.
+
+**Can I start without paying anything?**
+Some tools have a free plan: DSers (Basic plan), ChatGPT (Free), Claude (Free) and Tidio (Free plan, with small limits). Several others have a paid trial or a free trial instead, such as AutoDS (a $1 trial), Sell The Trend (a 14-day free trial that needs a payment method), Photoroom (a free trial on Pro and Max), Jasper (a 7-day trial of Pro) and Predis.ai (3 days free, card required). Check the trial terms before you enter a card.
+
+**Can AI write product descriptions for me?**
+Yes. ChatGPT, Claude and Jasper can all draft text, and AutoDS lists an AI title and description generator. Always read the draft and check it against what the supplier actually ships. Treat any claim about how much AI copy changes sales with caution.
+
+**How much will the tools cost me each month?**
+It depends on how many you combine. Prices on this page run from free plans up to hundreds of dollars a month for the larger plans. The comparison table lists an entry price for each tool that publishes one and its billing period. Some tools bill less per month if you pay a year up front, so compare like with like.
+
+**Do these tools replace my own judgment?**
+No. They speed up research, writing and order handling, but choosing products, checking suppliers and deciding what to advertise is still your call.

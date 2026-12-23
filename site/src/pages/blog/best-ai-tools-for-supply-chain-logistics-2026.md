@@ -104,7 +104,14 @@ If you are choosing supply chain software, the first thing to know is that these
 
 ## FAQ
 
-No vendor listed here publishes prices, so treat any figure you see elsewhere as unverified until you have a quote.
+**Which tool fits shipment visibility?**
+FourKites and project44 are both built around supply chain visibility. FourKites describes an Intelligent Control Tower with digital twins and AI agents. project44 describes its Movement platform as a decision intelligence platform covering transportation management, visibility and yard management. Ask both for a demo with your own carriers and lanes.
+
+**How much does supply chain software cost?**
+None of the vendors here publish prices for these products. FourKites, project44, Blue Yonder, Locus, Flexport and Kinaxis direct buyers to a demo, a quote or a sales contact. Ask each vendor for a written quote that states the billing period, the contract term and any implementation fees.
+
+**What should I check before buying?**
+Check how the tool connects to your ERP, warehouse and transport systems, which parts of your network it covers (carriers, modes, regions), who has to maintain it, and what the written quote includes. Run a demo on your own data before you sign.
 
 <div style="text-align:center;margin:24px 0;">
   <a href="/tools" style="display: inline-block; background-color: #667eea; color: white; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 14px;">Browse All AI Tools</a>

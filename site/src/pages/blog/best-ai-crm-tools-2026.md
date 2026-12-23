@@ -23,7 +23,7 @@ We compared 10 products by reading each vendor's own product and pricing pages. 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Free place to start</p>
   <p style="color:#e2e8f0;font-weight:700;font-size:1.1rem;margin:0 0 1rem;">HubSpot CRM: free for up to 2 users</p>
-  <a href="/tools/chatgpt" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Browse AI tools →</a>
+  <a href="/tools/" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Browse AI tools →</a>
   <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">No credit card required &nbsp;·&nbsp; Prices checked 23 December 2026</p>
 </div>
 
@@ -235,7 +235,7 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 | Pipedrive | Simple pipeline | See vendor page | 14-day trial |
 | Zoho CRM | Low cost, free edition | Free; US$14 / $23 / $40 per user per month | Free for 3 users; trial |
 | Clay | Prospect lists (not a CRM) | Free; $50; from $167; from $446; custom | Free plan; free trial |
-| Attio | AI-first CRM | Free; Plus $50, Pro $125 per workspace per month | Free plan |
+| Attio | AI-first CRM | Free; Plus $50, Pro $125 per workspace per month billed monthly ($40 and $100 annual) | Free plan |
 | Monday CRM | Visual boards | $12 / $17 / $28 per seat per month yearly | Start free |
 | Close | Phone-heavy teams | $35 / $99 / $139 per user per month annual; Solo $9 | 14-day trial |
 | Apollo.io | Prospecting (not a CRM) | Free; $49 / $79 per seat per month billed annually | Free plan; 14-day trial |
@@ -247,6 +247,20 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 3. **Check which plan has the AI you want.** For example, Freshsales puts contact scoring on Pro, Attio puts call intelligence on Pro, and Close puts AI playbooks on Growth.
 4. **Look for hidden usage costs.** Close bills calling on usage, Apollo uses credits that expire, and Freshsales sells extra AI agent sessions.
 5. **Try before you commit.** Most vendors above offer a free plan or a trial.
+
+## FAQ
+
+**Can AI CRM tools replace sales reps?**
+The vendors do not claim that. Their pages describe AI that takes on tasks around the rep: Close lists AI playbooks and automatic record updates, Salesforce describes agents that research prospects and prepare deals, and Monday lists a lead sourcer and a meeting prep agent. Treat these as helpers for admin and research, and check on a trial how well they work for your own process.
+
+**What is the difference between a CRM with AI features and an AI-first CRM?**
+Long-established CRMs such as Salesforce and HubSpot have added AI assistants and agents to existing products. Newer products describe themselves as AI-first from the start: Attio calls itself 'The CRM for agentic revenue' and Monday calls its product 'The AI-First CRM'. If you already run on Salesforce or HubSpot, their AI features avoid a migration. If you are starting fresh, compare the plans side by side, because AI features sit on different plan levels in different products.
+
+**How much might a small sales team pay?**
+Using list prices on each vendor's page for 5 users, and adding up the numbers: Monday Standard on yearly billing is $17 per seat per month, about $85 per month. Close Essentials on annual billing is $35 per user per month, about $175. Freshsales Pro billed annually is $39, about $195. HubSpot Sales Hub Professional starts at $100 per seat, about $500. Salesforce Pro Suite is $100 per user billed annually, about $500. Several tools also have free plans (HubSpot, Zoho, Attio, Clay, Apollo). Prices change and some are promotional, so confirm on the vendor page before you buy.
+
+**Which CRM suits a phone-heavy sales team?**
+Close describes itself as having built-in calling, sales dialers, email, SMS and AI agents in one CRM, and its Growth and Scale plans add a power dialer and a predictive dialer. Freshsales lists chat, email and phone on its Growth plan. Zoho CRM lists built-in calling from its Standard edition. Calling can carry extra usage charges, for example Close says calling and phone numbers are billed on usage.
 
 ## Final thought
 

@@ -29,7 +29,7 @@ AI tools can help at each stage of making a YouTube video, but no single tool co
 | Videos with an AI presenter, no camera | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=youtube) | Avatar video, with a free Basic plan |
 | Editing by editing text | [Descript](/tools/descript) | Transcript-based video and audio editor |
 | A general video editor with templates | [CapCut](/tools/capcut) | Free plan with basic editing tools |
-| Thumbnails and graphics | [Canva AI](/tools/canva-ai) or [Midjourney](/tools/midjourney) | Design tool and image generator |
+| Thumbnails and graphics | vidIQ | Boost plan includes thumbnail creation |
 | Keyword and channel research | [vidIQ](/tools/vidiq) or [TubeBuddy](/tools/tubebuddy) | Both are YouTube growth toolkits |
 | Cutting long videos into Shorts | [Opus Clip](/tools/opus-clip) | Turns long videos into short clips |
 | Music for your videos | [Suno](/tools/suno) | Generates songs from text prompts |
@@ -79,7 +79,7 @@ AI tools can help at each stage of making a YouTube video, but no single tool co
 
 **What it does:** Descript describes itself as "an AI video and audio editor that lets you edit by editing text." It transcribes recordings, removes filler words, cleans audio and adds captions.
 **Best for:** Talking-head, podcast and tutorial creators.
-**Price:** Free $0. Hobbyist $16 or $24 per person, Creator $24 or $35, Business $50 or $65. The page shows two prices per paid plan without labeling which is annual; a note about "saving up to 35% over monthly plan" suggests the lower figure is annual.
+**Price:** Free $0. Hobbyist $16 or $24 per person, Creator $24 or $35, Business $50 or $65. Each paid plan has two listed prices. A note about "saving up to 35% over monthly plan" suggests the lower one is annual; confirm at checkout.
 **Limits:** Free includes 60 minutes of media time a month and 100 one-time AI credits. Hobbyist has 10 hours of media time and 400 AI credits a month. More detail: [Descript on AI Tools HQ](/tools/descript).
 
 ### CapCut
@@ -98,7 +98,7 @@ AI tools can help at each stage of making a YouTube video, but no single tool co
 
 ## Thumbnails and images
 
-For thumbnails and images, see [Canva AI on AI Tools HQ](/tools/canva-ai) and [Midjourney on AI Tools HQ](/tools/midjourney), and check each vendor's page for current prices.
+vidIQ's Boost plan includes thumbnail creation (see below). AI Tools HQ also has pages on [Canva AI](/tools/canva-ai) and [Midjourney](/tools/midjourney).
 
 ## Channel research and growth
 
@@ -151,4 +151,17 @@ For thumbnails and images, see [Canva AI on AI Tools HQ](/tools/canva-ai) and [M
 
 ## FAQ
 
-See the questions above. They are also in this page's frontmatter.
+**What is the cheapest way to start with AI tools on YouTube?**
+Several of these tools have a free plan: Claude, ChatGPT, ElevenLabs, Synthesia, CapCut, Descript, vidIQ and OpusClip all list a $0 plan on their own pricing pages. Free plans have caps (for example ElevenLabs Free is 10k credits a month and Synthesia's free plan caps videos at 3 minutes and adds a watermark), and some free plans do not include commercial use. Start free, find the step that slows you down most, and only then pay.
+
+**Which tool should I pick for voiceover?**
+ElevenLabs is the voice-focused option in this list. Its pricing page shows a free plan with 10k credits a month, and a Starter plan at $6 a month on monthly billing (after a $1 first month). The free plan's feature list does not include a commercial license, so check the license terms before you publish a monetized video.
+
+**Which tool helps with thumbnails?**
+vidIQ's pricing page says its Boost plan includes thumbnail creation and that one thumbnail costs 22 AI credits.
+
+**Do I need a paid plan for a research and scripting assistant?**
+Not necessarily. Claude and ChatGPT both have a free plan with usage limits. Paid plans raise the limits: Claude Pro is $17 a month billed annually or $20 billed monthly, and ChatGPT Plus is $20 a month.
+
+**How do I choose between vidIQ and TubeBuddy?**
+Both are channel-growth tools. vidIQ lists a free plan and paid plans billed yearly, with AI credits that fund its tools. TubeBuddy lists paid Pro and Legend plans and covers things like keyword research, A/B testing for thumbnails and titles, and a Chapter Editor. Compare the feature lists on both pricing pages against the one job you need done.

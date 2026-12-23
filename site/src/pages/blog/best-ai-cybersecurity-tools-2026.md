@@ -88,7 +88,7 @@ AI is now part of most security products, but the products solve different probl
 - Enterprise: credit-based, "Contact Sales for pricing." Credits cost $1 each and are prepaid for the contract term.
 - Open source maintainers can apply to use Snyk at no cost.
 
-**Limits.** Plan limits above. The page's FAQ lists slightly different test limits for the free plan (Open Source 200, Code 100, IaC 300, Container 100), so check the current page. Vendor claim: "65–70% of production code is now AI-generated", and "nearly half contains vulnerabilities".
+**Limits.** Snyk also lists other test limits for the free plan (Open Source 200, Code 100, IaC 300, Container 100), so confirm the current ones. Vendor claim: "65–70% of production code is now AI-generated", and "nearly half contains vulnerabilities".
 
 ## 7. Orca Security: cloud risk without agents
 
@@ -122,7 +122,7 @@ Tessian's website leads to Proofpoint, whose page says Proofpoint and Tessian ha
 
 | Tool | Main area | Best for | Price shown on vendor page | Trial |
 |------|-----------|----------|----------------------------|-------|
-| **Darktrace** | Multi-area behavioural detection | One vendor across cloud, email, network, endpoint | Not published | "Start free trial" button, terms not seen |
+| **Darktrace** | Multi-area behavioural detection | One vendor across cloud, email, network, endpoint | Not published | "Start free trial" button; ask for terms |
 | **Wiz** | Cloud and AI security | Cloud-heavy security teams | Not published (Wiz One, Wiz Go, À la Carte) | Not stated |
 | **Vectra AI** | Network, identity, cloud detection | SecOps hunting attacker behaviour | Not published | Demo |
 | **CrowdStrike** | Endpoint and AI analyst | Endpoint-centred teams | $7.99 to $19.99 per device (monthly); $59.99 to $184.99 per device (annual) | 15 days, no card |

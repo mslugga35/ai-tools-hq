@@ -14,7 +14,7 @@ We compared the two using the vendors' own product, pricing and documentation pa
 ## Short answer
 
 - **Choose Claude Code** if you want to give an agent a whole task, such as a bug fix, a test or a multi-day migration, and review what comes back.
-- **Choose Cursor / Grok Build** if you want an editor with agents inside it, cloud agents you can run from a browser or phone, and a choice of models from several makers.
+- **Choose Cursor / Grok Build** if you want an editor with agents inside it, cloud agents you can run from a browser or phone (Premium and above), and a choice of models from several makers.
 - **Budget:** both have paid tiers at around $100 and $200 per month. Below that, Grok's Plus plan is $8 per month (its own models only), and Claude Pro is $20 per month.
 
 ## Claude Code
@@ -57,7 +57,7 @@ We compared the two using the vendors' own product, pricing and documentation pa
 ## How to choose
 
 - **Delegating whole tasks:** Claude Code.
-- **Editor-first work with background cloud agents:** Cursor / Grok Build.
+- **Editor-first work with background cloud agents:** Cursor / Grok Build, Premium and above.
 - **Want Claude and other makers' models in one tool:** Cursor / Grok Build, Premium or above.
 - **Already on a Claude plan:** Claude Code is included from Pro upward.
 - **Tight budget and own models are enough:** Grok Plus at $8 per month.

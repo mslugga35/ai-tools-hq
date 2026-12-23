@@ -18,7 +18,7 @@ faqs:
 
 ## Short answer: which tool fits which need
 
-We compared these tools by reading each vendor's own product and pricing pages on 2026-12-23. We did not run them in a plant, so this guide reports what vendors say,.
+We compared these tools by reading each vendor's own product and pricing pages on 2026-12-23. We did not run them in a plant, so this guide reports what vendors say.
 
 - **Machine health and downtime:** Augury. Sensors capture signals such as vibration, temperature and magnetic field, and the software ranks alerts for your team. Price not published.
 - **Plant-wide production data:** Sight Machine connects controls, historians, MES and ERP systems into one model. Price not published.
@@ -46,7 +46,7 @@ We compared these tools by reading each vendor's own product and pricing pages o
 
 **Price.** Not published. Ask the vendor for a quote.
 
-**Limits.** The page is light on technical detail. Ask for specifics on the data you hold.
+**Limits.** Ask for technical specifics on the data you hold.
 
 ## 3. Instrumental: electronics assembly data
 
@@ -111,13 +111,13 @@ We compared these tools by reading each vendor's own product and pricing pages o
 | Tool | Best for | Published price | Free option | Notes |
 |------|----------|-----------------|-------------|-------|
 | Augury | Machine health | Not published | Demo | Sensor-based |
-| Sight Machine | Plant-wide data | Not published | Not stated | Pricing page not found |
+| Sight Machine | Plant-wide data | Not published | Not stated | Ask for a quote |
 | Instrumental | Electronics assembly | Per-station subscription, no amounts | Not stated | Electronics focus |
-| Tulip | Operator apps | Quote by active interface | None seen | Essentials plan retired |
+| Tulip | Operator apps | Quote by active interface | None listed | Essentials plan retired |
 | Dozuki | Work instructions | Quote | Demo | |
 | Fictiv | Custom parts | Per-part quote | Instant quote | Service, not software |
 | Uptake | Vehicle fleets | Not published | Free fleet health report | Now Uptake Fleet |
-| LandingAI | Document extraction | From $250 per month (Team) | 1000 free credits | LandingLens status unconfirmed |
+| LandingAI | Document extraction | From $250 per month (Team) | 1000 free credits | Ask about LandingLens |
 
 ## How to choose
 

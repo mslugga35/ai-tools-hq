@@ -18,7 +18,7 @@ faqs:
 
 ## Short answer: which tool fits which need
 
-We compared six tools by reading each vendor's own product and pricing pages. We did not run them on projects, so this guide tells you what the vendors say not how the tools perform in your office.
+We compared six tools by reading each vendor's own product and pricing pages. We did not run them on projects, so this guide tells you what the vendors say, not how the tools perform in your office.
 
 - **Early site feasibility and massing, billed monthly:** TestFit. Its page lists individual plans from $75 per user per month and says there is no free trial.
 - **Feasibility for early residential projects with a free way to explore:** Spacio. It has a free demo tier and a paid plan at €79 per month billed yearly, but the vendor labels it "Currently in Beta".
@@ -48,11 +48,11 @@ We compared six tools by reading each vendor's own product and pricing pages. We
 
 ## 3. SWAPP (Frank): documentation and modelling inside Revit and ArchiCAD
 
-**What it does.** SWAPP says it "automates documentation and modeling for architecture, MEP and structural engineering firms" and executes work "inside Revit and ArchiCAD". Its assistant is called Frank. Earlier coverage of SWAPP as a site-photo and RFI tool does not match its current site.
+**What it does.** SWAPP says it "automates documentation and modeling for architecture, MEP and structural engineering firms" and executes work "inside Revit and ArchiCAD". Its assistant is called Frank.
 
 **Best for.** Firms that spend a lot of staff time on construction-document production and want standards enforced.
 
-**Price.** Pricing is credit-based with no fixed tiers. The page lists no per-credit price. Your firm starts with 1,000 free credits. Enterprise plans are shaped by conversation with the vendor.
+**Price.** Pricing is credit-based with no fixed tiers. Ask the vendor for the per-credit price. Your firm starts with 1,000 free credits. Enterprise plans are shaped by conversation with the vendor.
 
 **Limits.** No public price list, so you cannot budget before you try it. The vendor names Revit and ArchiCAD only.
 

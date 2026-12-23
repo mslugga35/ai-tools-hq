@@ -34,7 +34,7 @@ AI music tools differ most in two things: what you are allowed to do with the re
 
 ## Soundraw
 
-**What it does:** Sells subscriptions for downloading AI-generated, royalty-free tracks. The page does not describe the generation process further.
+**What it does:** Sells subscriptions for downloading AI-generated, royalty-free tracks.
 **Best for:** Creators (Creator plan) and music artists or producers (Artist plans).
 **Price:** Each plan shows two prices (the page says "up to 67% off with Annual"), so confirm which billing period applies. Creator $16.99 or $11.04 a month, unlimited downloads, mp3. Artist Starter $29.99 or $19.49, 10 downloads. Artist Pro $35.99 or $23.39, 20 downloads, mp3, wav and stems. Artist Unlimited $50 or $32.50, unlimited downloads. Enterprise (10+ employees) is by contact.
 **Limits:** No free plan is listed. Creator, Artist Starter and Enterprise list commercial use, background music use, and distribution and monetization on services such as Spotify and Apple Music. Read the licence at soundraw.io/license.
@@ -58,7 +58,7 @@ AI music tools differ most in two things: what you are allowed to do with the re
 **What it does:** Generates instrumentals (model VEGA 2) or full songs with sung vocals (MANTA 1 and MANTA 2). You can also remix, split stems, master and distribute.
 **Best for:** YouTube, TikTok and Reels creators, podcasters, game and app developers, ad teams and musicians, per its page.
 **Price:** Check the vendor's page for current prices. The page says you can start for free and that a commercial licence is "included with every paid plan."
-**Limits:** Track length 0:30 to 30:00, up to 7 instrumental layers, song descriptions up to 1,000 characters and lyrics up to 3,000 characters. Free plan usage rights are not described.
+**Limits:** Track length 0:30 to 30:00, up to 7 instrumental layers, song descriptions up to 1,000 characters and lyrics up to 3,000 characters. Check the usage rights on the free plan.
 
 ## Comparison table
 
@@ -74,9 +74,9 @@ AI music tools differ most in two things: what you are allowed to do with the re
 ## How to choose
 
 1. Decide where the music will be used. A personal project, a monetized YouTube channel, client work and streaming-service releases need different licences.
-2. For monetized video or client work, start from the licence: Mubert Pro or Ultra, Soundraw, Suno paid plans, AIVA Pro, or Loudly paid plans.
+2. For monetized video or client work, start from the licence: Mubert Pro (your own monetized content) or Ultra (client work), Soundraw, Suno paid plans, AIVA Pro, or Loudly paid plans.
 3. If you want to release tracks on Spotify or Apple Music, note that Mubert and Beatoven.ai say their tracks may not be distributed there; check each licence first.
-4. If you want to own the copyright, AIVA's Pro plan is the only one here that says so on its pricing page.
+4. If you want to own the copyright, AIVA's Pro plan says you do.
 5. Check the billing period. Some vendors show an annual price as a monthly figure.
 6. Try the free plan first where one exists, and read the terms before you publish.
 
@@ -86,7 +86,7 @@ AI music tools differ most in two things: what you are allowed to do with the re
 It depends on the plan. Suno's free plan has no commercial rights; paid plans include commercial use rights. Mubert's Pro plan covers your own monetized content. AIVA's Standard plan lists limited monetization on YouTube, Twitch, TikTok and Instagram.
 
 **Is there a free option?**
-Yes: Suno, AIVA, Mubert and Loudly say they have a free plan. Each has limits, and none of the free plans above cover commercial use except where the vendor says so.
+Yes: Suno, AIVA, Mubert and Loudly say they have a free plan. Each has limits. Suno's, AIVA's and Mubert's free plans do not cover commercial use; check Loudly's terms.
 
 **Who owns the music?**
 It varies. AIVA says Pro users own the copyright. Beatoven.ai says it remains the owner and grants a licence. Read the licence for your plan.

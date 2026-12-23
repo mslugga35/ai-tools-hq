@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "8 AI Tools for Online Course Creators in 2026: What Each One Does and Costs"
-description: "8 AI tools for course creators: video, voiceover, editing, drafting, sales copy, planning and hosting, compared using vendors' own pages."
+title: "9 AI Tools for Online Course Creators in 2026: What Each One Does and Costs"
+description: "9 AI tools for course creators: video, voiceover, editing, drafting, sales copy, planning and hosting, compared using vendors' own pages."
 pubDate: 2026-06-18
 author: AI Tools HQ
 tags: ["Online Courses", "Course Creation", "AI Tools", "E-Learning", "Video Production", "Content Creation", "EdTech", "Digital Products"]
@@ -9,7 +9,7 @@ faqs:
   - question: "Which AI tool can make course videos without me filming?"
     answer: "Synthesia and Pictory both make video without a camera, in different ways. Synthesia is an AI video platform with avatar presenters, and its pages mention SCORM export for learning systems. Pictory turns a script, article or URL into a video with visuals, captions and an AI voice. If you would rather keep your own recordings, Descript edits them by editing the transcript."
   - question: "Can AI write my whole course?"
-    answer: "AI assistants such as ChatGPT and Claude can draft outlines, lesson sequences and quiz questions, and Teachable's page says its AI course starter generates a curriculum. These tools do not replace your expertise, so plan to review every lesson against your own expertise before you publish."
+    answer: "AI assistants such as ChatGPT and Claude can draft outlines, lesson sequences and quiz questions, and Teachable's page says its AI course starter generates a curriculum. These tools do not replace your expertise, so review every lesson before you publish."
   - question: "How much should I budget?"
     answer: "You can start at zero. Synthesia, ElevenLabs, Descript, ChatGPT, Claude and Notion all list a free plan, and Jasper, Pictory and Teachable offer a trial. Paid plans here start at $6 per month for ElevenLabs and rise from there; see the comparison table. Prices were read on 23 December 2026 and can change, so confirm on the vendor page."
   - question: "What is the difference between Synthesia and Descript?"
@@ -22,7 +22,7 @@ faqs:
 
 ## Short answer: which tool fits which need
 
-We compared eight tools using only what their own product and pricing pages say. We did not rank them with a score. The list below matches a need to a tool.
+We compared nine tools using only what their own product and pricing pages say. We did not rank them with a score. The list below matches a need to a tool.
 
 - **You do not want to be on camera:** Synthesia (AI avatar video) or Pictory (script, article or URL to video).
 - **You want narration in a natural voice:** ElevenLabs.
@@ -58,7 +58,7 @@ We compared eight tools using only what their own product and pricing pages say.
 
 **Best for.** Creators who record their own lessons and want an easier editing route than a traditional timeline editor.
 
-**Price.** Free is $0. Hobbyist is $16 per person per month, Creator is $24 and Business is $50. The page also shows $24, $35 and $65 for those same plans. The page does not label which set is monthly billing, but the sign-up links point to yearly billing for the lower set, so the lower prices appear to be annual billing and the higher ones monthly. Confirm this on the page.
+**Price.** Free is $0. Hobbyist is $16 per person per month, Creator is $24 and Business is $50. The page also shows $24, $35 and $65 for those same plans. The lower prices appear to be annual billing; confirm on the page.
 
 **Limits.** The free plan includes 60 minutes of media per month and exports at 720p, and the page says watermark-free export is not included. Hobbyist includes 10 media hours a month and 1080p export.
 
@@ -80,7 +80,7 @@ We compared eight tools using only what their own product and pricing pages say.
 
 **Price.** Pro is $69 per seat per month billed monthly, or $59 per seat per month billed yearly. Business is custom pricing. There is a 7-day free trial of Pro.
 
-**Limits.** Pro includes 1 seat, 2 Brand Voices, 5 Knowledge assets and 3 Audiences. Yearly billing needs a 12-month commitment. The page is inconsistent about adding more Pro users, so ask Jasper if you need a team.
+**Limits.** Pro includes 1 seat, 2 Brand Voices, 5 Knowledge assets and 3 Audiences. Yearly billing needs a 12-month commitment. Ask Jasper about adding Pro users if you need a team.
 
 ## [Notion](https://www.notion.so): planning and organising the course
 
@@ -135,6 +135,23 @@ For slides and images you can also look at [Canva](https://www.canva.com) and [M
 3. **Check licence terms for paid courses.** ElevenLabs lists a commercial license from its Starter plan.
 4. **Count the real limits.** Video minutes, credits and product counts decide the real cost more than the headline monthly price.
 5. **Read the billing period.** Several prices above are lower only when billed yearly.
+
+## FAQ
+
+**Which AI tool can make course videos without me filming?**
+Synthesia and Pictory both make video without a camera, in different ways. Synthesia is an AI video platform with avatar presenters, and its pages mention SCORM export for learning systems. Pictory turns a script, article or URL into a video with visuals, captions and an AI voice. If you would rather keep your own recordings, Descript edits them by editing the transcript.
+
+**Can AI write my whole course?**
+AI assistants such as ChatGPT and Claude can draft outlines, lesson sequences and quiz questions, and Teachable's page says its AI course starter generates a curriculum. These tools do not replace your expertise, so review every lesson before you publish.
+
+**How much should I budget?**
+You can start at zero. Synthesia, ElevenLabs, Descript, ChatGPT, Claude and Notion all list a free plan, and Jasper, Pictory and Teachable offer a trial. Paid plans here start at $6 per month for ElevenLabs and rise from there; see the comparison table. Prices were read on 23 December 2026 and can change, so confirm on the vendor page.
+
+**What is the difference between Synthesia and Descript?**
+Synthesia creates video from a script using AI avatars. Descript is an editor: you bring recorded audio or video, it transcribes it, and you edit the video by editing the text.
+
+**Do I need all of these, or does my course platform cover it?**
+You do not need all of them. Teachable lists its AI creation tools on every plan, and its page mentions a course starter, a quiz generator and automatic subtitles. Add a separate tool only for a job the platform does not cover, such as narration, video or visuals.
 
 ## Final recommendation
 
