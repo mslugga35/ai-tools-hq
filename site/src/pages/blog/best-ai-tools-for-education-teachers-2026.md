@@ -117,7 +117,7 @@ We compared seven tools using only what their own pages say. We did not score or
 It depends on the job. Khanmigo for Teachers is free to sign up for. Brisk, Curipod and Diffit have free plans with limits listed above.
 
 **Can AI grade student work on its own?**
-Gradescope lists AI-Powered Grading as an Institutional feature so ask the vendor how it works. Treat any AI grading as a draft that you review.
+Gradescope lists AI-Powered Grading as an Institutional feature, so ask the vendor how it works. Treat any AI grading as a draft that you review.
 
 **Are these tools safe for students?**
 Vendors make their own safety claims, such as SchoolAI's teacher-set boundaries. Ask your school's technology lead to review the privacy terms.

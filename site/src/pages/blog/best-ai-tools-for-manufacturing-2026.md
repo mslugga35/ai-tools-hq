@@ -137,10 +137,14 @@ We compared these tools by reading each vendor's own product and pricing pages o
 
 ## FAQ
 
-**Which tool first?** Start from your costliest problem and the matching tool above.
+**Which manufacturing tool should we look at first?**
+Start from your costliest problem. For machine health and downtime, look at Augury. For plant-wide production data and agents, look at Sight Machine. For assembly data and defect investigation in electronics, look at Instrumental. For operator apps and work instructions, look at Tulip or Dozuki. For ordering custom parts, look at Fictiv. Several vendors changed focus recently, so read the notes below.
 
-**What does it cost?** Mostly quote-only. The public prices in this guide are LandingAI's credits and plans.
+**How much do these tools cost?**
+Most do not publish a price. LandingAI lists $1 for 100 credits pay-as-you-go and a Team plan from $250 per month, but that is for document extraction. Tulip says it now quotes every plan individually. Augury, Sight Machine, Instrumental, Uptake and Dozuki do not publish prices. Fictiv quotes each part from your CAD file. Ask each vendor for a written quote with the billing period.
 
-**Can AI replace inspectors?** Keep people in the loop.
+**Is Uptake still a plant-equipment tool?**
+The Uptake home page describes Uptake Fleet, which turns telematics data from vehicles into early warnings and prioritised repairs. It does not describe factory equipment. If you run a fleet, it may fit. If you need machine monitoring inside a plant, look at the other tools.
 
-*Details were read from vendor pages on 2026-12-23 and can change. Confirm with each vendor.*
+**Can AI replace quality inspectors?**
+The vendors here do not claim that. Augury's page says its AI agents act with your approval, and Instrumental describes capturing a visual record and data for each unit for your engineers to investigate. Plan on people reviewing what the software flags.

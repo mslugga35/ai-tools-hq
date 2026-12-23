@@ -116,10 +116,16 @@ We compared six tools by reading each vendor's own product and pricing pages. We
 
 ## FAQ
 
-**Which tool should I look at first?** Start from the task that costs you most time, using the short answer above, and pilot on one project.
+**Which AI tool should an architecture firm look at first?**
+Start from the job that costs you the most time. For early site feasibility and massing, look at TestFit or Spacio. For drawing production inside Revit or ArchiCAD, look at SWAPP. For construction schedules, look at ALICE Technologies or nPlan. For concept images, look at Stable Diffusion. We compared vendor pages only, so run a small trial on one real project before you commit.
 
-**Is any of this free?** Spacio has a free demo tier, SWAPP gives 1,000 free credits, and Stable Diffusion is free under the licence terms for organisations under $1M annual revenue. TestFit says it has no free trial.
+**How much do these tools cost?**
+It varies a lot, and some vendors publish nothing. TestFit lists Urban Planner at $75 per user per month, billed monthly, and Site Solver from $15,000 per year per organisation. Spacio lists Pro at €79 per month, billed yearly at €948. SWAPP uses credits and gives new firms 1,000 free credits. ALICE and nPlan do not publish prices. Ask each vendor for a quote.
 
-**Why no price for ALICE or nPlan?** Neither publishes prices.
+**Is Stable Diffusion free to use at work?**
+Stability AI's licence page says its Community License is free for researchers, developers, small businesses and creators with less than $1M in annual revenue. Organisations above $1M need an Enterprise licence with custom pricing. Read the licence itself before you use it on client work.
 
-*Prices and plan details were read from vendor pages on 2026-12-23 and can change. Confirm with the vendor before you buy.*
+**Can AI design a building for me?**
+The vendors here describe AI that speeds up specific tasks: massing and feasibility checks, documentation, scheduling and image generation. None of them describes replacing the architect's judgement or professional responsibility. Treat outputs as drafts that a qualified person reviews.
+
+*Prices and plan details come from vendor pages as of December 23, 2026 and can change. Confirm with the vendor before you buy.*

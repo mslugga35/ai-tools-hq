@@ -141,10 +141,14 @@ Prices as read on 2026-12-23. "n/a" means check the vendor's page.
 
 ## FAQ
 
-**Which tool should I start with?** Pick by job. Lead lists: DealMachine, PropStream or BatchLeads. Deal analysis: Privy. Rental tracking: Stessa. Tenant management: Buildium.
+**Which tool should I start with?**
+It depends on the job. For finding owners and building lead lists, compare DealMachine, PropStream and BatchLeads. For market and deal analysis, look at Privy. For tracking rental income and expenses, Stessa has a free plan. For managing tenants and leases, Buildium is built for that. HouseCanary targets valuation data for agents, lenders and institutions.
 
-**Can AI valuations replace local comps?** No. Use them as a first screen and verify.
+**Can AI valuations replace an appraisal or local comps?**
+No. HouseCanary describes its product as property data, valuations, CMAs and forecasts. Our advice, not a vendor claim: treat any automated estimate as a first screen, then check it against local comps and an inspection.
 
-**How much do they cost?** From free (Stessa) to $119 per month for DealMachine and BatchLeads at entry level, with higher tiers above that. See the table.
+**How much do these tools cost?**
+As read on 2026-12-23: Stessa has a free plan, and its paid plans start at $12 per month billed annually. Buildium starts at $65 per month. Privy starts at $97 per month, PropStream at $99 per month, DealMachine at $119 per month and BatchLeads at $119 per month. HouseCanary lists plans from $19 per month and a custom Enterprise plan. Check each vendor page before you buy, because prices change.
 
-**Is there a free trial?** PropStream, BatchLeads and Buildium list trials. Privy offers a money-back guarantee. Stessa has a free plan.
+**Is there a free trial?**
+PropStream lists a 7-day free trial with 50 free leads. BatchLeads says to try it risk free for 7 days. Buildium offers a 14-day trial with no credit card required. Privy offers a 30-day money-back guarantee on investor plans. DealMachine's pricing page did not mention a trial. Stessa has a free plan.

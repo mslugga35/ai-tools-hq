@@ -135,10 +135,14 @@ Prices as read on 2026-12-23. "n/a" means check the vendor's page.
 
 ## FAQ
 
-**Can I use these tools for client work?** Often, but it depends on the plan. See the table and read the license.
+**Can I use these AI tools for client work?**
+Often yes, but it depends on the plan. Interior AI lists a commercial use license on its Pro plan. Collov AI lists a commercial photo license on Standard and a commercial license on Premium. HomeDesigns AI lists a commercial license with no watermark on all three paid plans. Spacely AI lists commercial use on its Free, Personal, Studio and Agency plans. Check the terms for RoomGPT on its site. Always read the vendor's license terms before delivering client work.
 
-**Do they replace designers?** The vendor pages position them as image, layout and staging tools. Judgement, sourcing and client management stay with you.
+**Do these tools replace interior designers?**
+The vendor pages describe them as tools for generating or editing images, layouts and staging, not as a replacement for a designer. Choosing a layout, specifying real products and managing a client remain your job. That is our view, not a vendor claim.
 
-**Which is easiest to start with?** Tools that work from a room photo need the least setup. Planner 5D is a full planner and takes longer to learn.
+**Which tool is easiest to start with?**
+The tools that work from a single room photo, such as Interior AI, HomeDesigns AI, REimagineHome and RoomGPT, ask the least of you. Planner 5D is a full 2D and 3D planner, so expect to spend more time learning it. Check each vendor's free option or trial first.
 
-**Can I export designs?** Export quality depends on the plan, so check the file type and resolution you need first.
+**Can I export my designs?**
+Export options differ by plan. Planner 5D lists HD renders on Premium and 4K renders on Professional. HomeDesigns AI lists no-watermark output on paid plans. Check the file types and resolution you need for your deliverables before you subscribe.
