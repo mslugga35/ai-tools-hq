@@ -4,7 +4,7 @@ import ToolCard from '../../components/ToolCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import ExitIntentPopup from '../../components/ExitIntentPopup.astro';
 import { getAllTools } from '../../lib/supabase';
-import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd } from '../../lib/seo-utils';
+import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd, firstSentence } from '../../lib/seo-utils';
 
 export async function getStaticPaths() {
   const tools = await getAllTools();
@@ -48,7 +48,7 @@ const toolPros = splitBullets(tool.pros);
 const toolCons = splitBullets(tool.cons);
 
 // Derive a "Best For" line from description (first sentence) + category
-const bestForLine = tool.description?.split(/[.!?]/)[0]?.trim()
+const bestForLine = firstSentence(tool.description)
   || `${tool.category} workflows`;
 
 // Safe HTML formatters
