@@ -12,7 +12,13 @@
       "now": "Vault Free (up to 5,000 users); Issuing $5,000/month + 1% rev share; opencommerce 1% of each order",
       "source": "https://www.agentcard.sh/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Free tier is 5 cards/month — enough for testing, not production workloads",
+        "now": ""
+      }
+    ]
   },
   "akkio": {
     "description": {
@@ -42,7 +48,17 @@
       "now": "$35–$75 one-time (Basic $35, Standard $45, Executive $75; 20% limited-time discount applied)",
       "source": "https://www.aragon.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Frequent promotional pricing brings the effective cost to $18–$40, making it competitive with budget options",
+        "now": ""
+      },
+      {
+        "was": "the lowest of any tool tested",
+        "now": "the lowest of the tools we compared"
+      }
+    ]
   },
   "artbreeder": {
     "pricing": {
@@ -50,7 +66,21 @@
       "now": "Free $0; Starter $8.99/mo billed monthly or $7.49/mo billed yearly (USD)",
       "source": "https://www.artbreeder.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "the Pro subscription at $8.99 per month unlocks",
+        "now": "a paid plan unlocks"
+      },
+      {
+        "was": "Affordable Pro subscription for additional features",
+        "now": "Paid plans for additional features"
+      },
+      {
+        "was": "the Pro subscription offers enhanced",
+        "now": "a paid plan offers enhanced"
+      }
+    ]
   },
   "babbel": {
     "pricing": {
@@ -58,7 +88,17 @@
       "now": "12 months: $8.95/mo ($107.40 billed yearly); Lifetime: $299.99 one-time",
       "source": "https://www.babbel.com/prices",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Lifetime access at $299 ",
+        "now": "Lifetime access at $299.99 "
+      },
+      {
+        "was": "The lifetime deal at $299 ",
+        "now": "The lifetime deal at $299.99 "
+      }
+    ]
   },
   "bardeen": {
     "description": {
@@ -81,7 +121,25 @@
       "now": "One-time: Basic $35 (20 headshots), Pro $39 (60), Expert $79 (120)",
       "source": "https://www.betterpic.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "the highest standard resolution of any tool tested",
+        "now": "the highest standard resolution of the tools we compared"
+      },
+      {
+        "was": "the only tool tested that includes",
+        "now": "the only tool we compared that includes"
+      },
+      {
+        "was": "Most expensive mainstream option at $79 for Premium",
+        "now": "Most expensive mainstream option at $79 for Expert"
+      },
+      {
+        "was": "$35 for 25 headshots",
+        "now": "$35 for 20 headshots"
+      }
+    ]
   },
   "bolt-new": {
     "pricing": {
@@ -105,7 +163,21 @@
       "now": "Free: 30 min. Subscription $11/month (10 h), $28/month (30 h), $90/month (100 h); USD, excl. VAT",
       "source": "https://cleanvoice.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Affordable pricing model based on usage",
+        "now": ""
+      },
+      {
+        "was": "The pricing starts at a competitive $0.10 per minute, making it accessible for individuals and small businesses alike.",
+        "now": ""
+      },
+      {
+        "was": "This pricing strategy is particularly appealing when compared to similar tools in the market, many of which charge a flat monthly fee regardless of usage, potentially leading to higher costs for infrequent users.",
+        "now": ""
+      }
+    ]
   },
   "clearscope": {
     "pricing": {
@@ -113,7 +185,13 @@
       "now": "Essentials $129/month; Business $399/month; 14-day trial",
       "source": "https://www.clearscope.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "The pricing model, starting at $170 per month, may be prohibitive for solo writers or smaller businesses, especially when compared to other tools in the market that offer similar functionalities at lower price points.",
+        "now": ""
+      }
+    ]
   },
   "coda-ai": {
     "pricing": {
@@ -131,7 +209,13 @@
       "was": "Coda AI",
       "now": "Superhuman Docs (formerly Coda)",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "For those who require more advanced features, the Pro version at $10 per month is competitively priced compared to alternatives like Notion or Airtable, which often charge higher fees for similar functionalities.",
+        "now": ""
+      }
+    ]
   },
   "codeium": {
     "description": {
@@ -151,7 +235,18 @@
       "now": "Usage-based: 1 Carrot = $1; Essentials 1 Carrot/review, Advanced 3 Carrots/review; 14-day trial",
       "source": "https://www.coderabbit.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "offer": null,
+    "text": [
+      {
+        "was": "• Pro Plus at $48/user/month gets expensive for large teams",
+        "now": ""
+      },
+      {
+        "was": "The free tier is genuinely usable — not a trial with an expiration date.",
+        "now": ""
+      }
+    ]
   },
   "codium-ai": {
     "pricing": {
@@ -169,7 +264,33 @@
       "was": "Codium AI",
       "now": "Qodo (formerly Codium AI)",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Free for individual users, making it accessible for newcomers and hobbyists",
+        "now": ""
+      },
+      {
+        "was": "• Limited features in the free version compared to paid alternatives",
+        "now": ""
+      },
+      {
+        "was": "While Codium AI is free for individual users, it may not offer the full suite of features found in paid alternatives.",
+        "now": ""
+      },
+      {
+        "was": "This could be a drawback for developers who require more advanced functionalities.",
+        "now": ""
+      },
+      {
+        "was": "In comparison to alternatives, Codium AI offers a competitive edge due to its free access for individuals, making it an attractive option for those who are just starting or working on personal projects.",
+        "now": ""
+      },
+      {
+        "was": "improve their efficiency without incurring costs",
+        "now": "improve their efficiency"
+      }
+    ]
   },
   "colossyan": {
     "pricing": {
@@ -177,7 +298,17 @@
       "now": "Starter: Free, no credit card; Professional: $59/month billed yearly",
       "source": "https://www.colossyan.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "The platform's pricing starts at $27 per month, which positions it as an affordable option when compared to traditional video production costs.",
+        "now": ""
+      },
+      {
+        "was": "For small to medium enterprises, this can represent significant savings, as hiring professionals or purchasing expensive software can quickly add up.",
+        "now": ""
+      }
+    ]
   },
   "comet-perplexity": {
     "description": {
@@ -192,7 +323,13 @@
       "now": "Chat $29/mo monthly ($24/mo billed $288/yr); Growth $1,000/mo, Expansion $2,000/mo (billed yearly)",
       "source": "https://www.copy.ai/prices",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Agents plan ($249/month) unlocks Content Agents and advanced workflows.",
+        "now": ""
+      }
+    ]
   },
   "copyai": {
     "pricing": {
@@ -200,12 +337,26 @@
       "now": "Chat $29/mo monthly ($24/mo billed $288/yr); Growth $1,000/mo, Expansion $2,000/mo (billed yearly)",
       "source": "https://www.copy.ai/prices",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• 500 workflow credits/month on Pro — covers automated rewriting, not just one-off edits",
+        "now": ""
+      },
+      {
+        "was": "• $49/mo minimum for useful features is steep if you're a solo writer",
+        "now": ""
+      },
+      {
+        "was": "No free plan worth using for rewriting — 2,000 words in chat is about one blog post",
+        "now": "No free plan"
+      }
+    ]
   },
   "crewai": {
     "pricing": {
       "was": "",
-      "now": "Basic: free, 50 workflow executions/month; Enterprise: custom pricing (contact sales)",
+      "now": "Basic: Free, 50 workflow executions/month; Enterprise: custom pricing (contact sales)",
       "source": "https://crewai.com/pricing",
       "checked": "2026-12-22"
     }
@@ -216,7 +367,42 @@
       "now": "14-day trial $0; Lite $4.7/mo, Pro $16/mo, Advanced $108/mo, all billed yearly (USD)",
       "source": "https://www.d-id.com/pricing/",
       "checked": "2026-12-22"
-    }
+    },
+    "offer": 4.7,
+    "text": [
+      {
+        "was": "• Free tier available for basic use",
+        "now": ""
+      },
+      {
+        "was": "• Free tier has limited features and video length",
+        "now": ""
+      },
+      {
+        "was": "Starting with the pricing, D-ID offers a free tier that allows users to explore the basic functionalities without any financial commitment.",
+        "now": ""
+      },
+      {
+        "was": "However, for those looking to unlock more advanced features, the Pro plan at $5.99 per month provides excellent value.",
+        "now": ""
+      },
+      {
+        "was": "This pricing is competitive when compared to other video creation tools that often require significantly higher subscription fees.",
+        "now": ""
+      },
+      {
+        "was": "Users on the free tier may find that their creative options are restricted, particularly regarding video length and access to premium templates.",
+        "now": ""
+      },
+      {
+        "was": "Additionally, while the interface is user-friendly",
+        "now": "While the interface is user-friendly"
+      },
+      {
+        "was": "including a free tier",
+        "now": "including a 14-day trial"
+      }
+    ]
   },
   "dall-e-3": {
     "description": {
@@ -238,15 +424,35 @@
       "now": "Free web chat; API per 1M input tokens (USD): cache hit from $0.003, cache miss from $0.15 off-peak (Flash); pay-as-you-go",
       "source": "https://api-docs.deepseek.com/quick_start/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": ", noting the competitive pricing structure starting at $0.28 per million tokens",
+        "now": ""
+      }
+    ]
   },
   "deepsource": {
     "pricing": {
       "was": "Free (public repos) / Pro $12/user/mo / Team $24/user/mo (annual, includes AI credits) / 14-day free trial",
-      "now": "Team $24/user/month billed yearly (USD); 14-day trial; free Open Source plan for public repos; Enterprise custom",
+      "now": "Team $24/user/month billed yearly (USD); 14-day trial; Open Source plan $0 for public repos; Enterprise custom",
       "source": "https://deepsource.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Lowest paid tier at $12/user/month — undercutting CodeRabbit ($24), Greptile ($30), and Codacy ($21)",
+        "now": ""
+      },
+      {
+        "was": "positions itself as the affordable alternative — roughly 37% cheaper than the category average — while still delivering",
+        "now": "delivers"
+      },
+      {
+        "was": " but can't justify $24-30/user/month",
+        "now": ""
+      }
+    ]
   },
   "descript": {
     "pricing": {
@@ -270,7 +476,13 @@
       "now": "Free $0/mo; Starter $6/mo (yearly: $5/mo); Pro $99/mo monthly billing ($82.50/mo yearly) (USD)",
       "source": "https://elevenlabs.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Starter ($5/month)",
+        "now": "Starter ($6/month)"
+      }
+    ]
   },
   "ellipsis": {
     "pricing": {
@@ -283,7 +495,13 @@
       "was": "Small teams that want AI code review running in 10 minutes without enterprise complexity",
       "now": "Ellipsis is a model agnostic managed agent platform. Its site offers $100 in starting credit. After that, users pay for tokens, CPU and memory, plus a 10% platform fee.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Single pricing tier at $20/user/month with no volume discounts",
+        "now": ""
+      }
+    ]
   },
   "eraser": {
     "pricing": {
@@ -296,7 +514,17 @@
       "was": "Engineering teams creating architecture diagrams, system design docs, and sequence diagrams",
       "now": "Eraser is a tool for architecture diagrams and technical documentation. Its vendor now describes it as AI-native IT architecture governance.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Pricing jumps steeply from Starter ($15) to Business ($45) with usage-based overages on both",
+        "now": ""
+      },
+      {
+        "was": "3 files, 5 AI diagram generations total",
+        "now": "3 files and 3 AI credits"
+      }
+    ]
   },
   "fliki": {
     "pricing": {
@@ -304,7 +532,13 @@
       "now": "Free $0; Standard $28/user/mo monthly ($21 billed yearly); Premium $88 monthly ($66 yearly) (USD)",
       "source": "https://fliki.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "The Pro version is priced at $28 per month",
+        "now": "The Standard plan is priced at $28 per month"
+      }
+    ]
   },
   "flowchart-ai": {
     "pricing": {
@@ -312,7 +546,17 @@
       "now": "Free $0 (20 trial credits, valid 30 days); Starter $9/month; Pro $19/month (USD, monthly billing)",
       "source": "https://flowchartai.org/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Completely free with unlimited creation",
+        "now": ""
+      },
+      {
+        "was": "it is free, fast, and surprisingly",
+        "now": "it is fast and surprisingly"
+      }
+    ]
   },
   "flux-ai": {
     "description": {
@@ -332,7 +576,45 @@
       "now": "AI headshots one-time, no subscription: 20 images US$26.99, 40 US$37.99, 80 US$50.99",
       "source": "https://www.fotor.com/pricing/",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Free tier available — the only mainstream tool where you can test before paying anything",
+        "now": ""
+      },
+      {
+        "was": "• Subscription model means unlimited ongoing access (vs. one-time competitors)",
+        "now": ""
+      },
+      {
+        "was": "• Subscription pricing adds up vs. one-time competitors ($108/yr for Pro vs. $49 one-time for Secta)",
+        "now": ""
+      },
+      {
+        "was": "• Free tier is heavily limited in resolution and quantity",
+        "now": ""
+      },
+      {
+        "was": "Fotor is the only major AI headshot tool with a genuinely usable free tier.",
+        "now": ""
+      },
+      {
+        "was": "You get a limited number of generations at lower resolution, but it's enough to see what AI headshots look like with your face before deciding whether to pay for a premium tool.",
+        "now": ""
+      },
+      {
+        "was": "Skeptics who want proof before paying, hobbyists who need an occasional headshot, and existing Fotor users who can get headshots as part of a tool they already pay for.",
+        "now": "People who need an occasional headshot and prefer a one-time purchase over a subscription."
+      },
+      {
+        "was": "Batch team headshots available on paid tiers",
+        "now": "Batch team headshots available"
+      },
+      {
+        "was": "skin textures in the free tier",
+        "now": "skin textures"
+      }
+    ]
   },
   "framer-ai-agents": {
     "pricing": {
@@ -348,7 +630,21 @@
       "now": "Starter $55/mo billed yearly ($660/yr) or $69/mo monthly (USD); 7-day trial",
       "source": "https://www.frase.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "With pricing starting at $14.99 per month, Frase offers a range of features that can streamline the writing process and enhance productivity.",
+        "now": ""
+      },
+      {
+        "was": "Pricing is another consideration.",
+        "now": ""
+      },
+      {
+        "was": "While the starting price of $14.99/month is competitive for entry-level users, small businesses or freelancers may find the cost to be on the higher side, especially if they require multiple licenses or advanced features.",
+        "now": ""
+      }
+    ]
   },
   "gemini": {
     "pricing": {
@@ -361,7 +657,13 @@
       "was": "Gemini is an innovative productivity tool designed to streamline workflows and enhance collaboration for individuals and teams. It is particularly useful for professionals seeking to automate repetitive tasks and improve their time management skills.",
       "now": "Gemini is Google's AI assistant. You sign in with a Google account to chat with it. Google lists a free plan and several paid plans for individuals, teams and enterprises, from Google AI Plus to Google AI Ultra.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "the $20/month subscription offers",
+        "now": "the paid plans offer"
+      }
+    ]
   },
   "getimg-ai": {
     "pricing": {
@@ -374,7 +676,37 @@
       "was": "Getimg.ai is an innovative AI-powered image generation tool designed for marketers, designers, and content creators looking to produce high-quality images quickly and efficiently. With both a free tier and a Pro subscription, users can leverage advanced AI capabilities to create stunning visuals tailored to their needs.",
       "now": "getimg.ai is an AI creative platform that now covers images, video and audio, not only image generation. The vendor says it is meant for social posts, products and campaigns. It sells monthly subscription plans named Entry, Core, Plus and Ultra, and says yearly billing is cheaper.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Affordable pricing, especially with the Pro tier at $12/mo",
+        "now": ""
+      },
+      {
+        "was": "• The free tier has limited features and output quality",
+        "now": ""
+      },
+      {
+        "was": "One of the most compelling aspects of Getimg.ai is its pricing structure.",
+        "now": ""
+      },
+      {
+        "was": "With a free tier available, users can explore the basics of the tool without financial commitment, although they will encounter some limitations in features and output quality.",
+        "now": ""
+      },
+      {
+        "was": "The Pro tier, priced at just $12 per month, unlocks more advanced capabilities and higher resolution outputs, making it a worthwhile investment for those who frequently require high-quality images.",
+        "now": ""
+      },
+      {
+        "was": "While the free tier has its limitations, the Pro subscription is competitively priced for the quality and speed it delivers.",
+        "now": ""
+      },
+      {
+        "was": "support options for the free tier users",
+        "now": "support options"
+      }
+    ]
   },
   "github-copilot": {
     "description": {
@@ -397,12 +729,22 @@
       "now": "Free $0; Google AI Plus $4.99/mo; AI Pro $19.99/mo; AI Ultra $99.99/mo (5x) or $199.99/mo (20x), monthly",
       "source": "https://gemini.google/subscriptions/",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• $20/mo is the same price as Perplexity Pro, ChatGPT Plus, Kagi Professional, and You.com Pro — crowded price point",
+        "now": ""
+      },
+      {
+        "was": "the $20/mo Advanced tier adds",
+        "now": "the $19.99/mo AI Pro plan adds"
+      }
+    ]
   },
   "google-gemini-study-tools": {
     "pricing": {
       "was": "Free (Gemini) · AI Pro: free for eligible U.S. college students (1 year) · AI Plus: free for international students",
-      "now": "Gemini free $0/mo; AI Plus $4.99/mo; AI Pro $19.99/mo (USD)",
+      "now": "Gemini: Free $0/mo; AI Plus $4.99/mo; AI Pro $19.99/mo (USD)",
       "source": "https://gemini.google/subscriptions/ and https://gemini.google/students/",
       "checked": "2026-12-22"
     }
@@ -433,7 +775,18 @@
       "now": "100 starter credits; Pro pay as you go $1/credit; Core $100/month (solo dev); Enterprise custom",
       "source": "https://www.greptile.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "offer": null,
+    "text": [
+      {
+        "was": "• Free tier launched June 2026 — 50 reviews/month with unlimited team members",
+        "now": ""
+      },
+      {
+        "was": "• $30/seat/month is the highest price point among standalone tools",
+        "now": ""
+      }
+    ]
   },
   "grok": {
     "description": {
@@ -471,7 +824,13 @@
       "now": "Free $0/mo (3 videos, watermarked); Creator $29/mo; Pro $49/mo; Business $149/mo (Monthly view)",
       "source": "https://www.heygen.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "a Pro version available at $29 per month",
+        "now": "a Creator plan at $29 per month"
+      }
+    ]
   },
   "hixai": {
     "pricing": {
@@ -479,7 +838,21 @@
       "now": "Free $0 (20 credits); Pro $19.99/mo or $9.99/mo yearly; Max $29.99/mo or $14.99/mo yearly (USD)",
       "source": "https://hix.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Aggressive pricing — the Standard plan at $7.99/mo for 10,000 words undercuts most competitors. Unlimited at $29.99/mo removes word caps entirely",
+        "now": ""
+      },
+      {
+        "was": "• The 10,000-word cap on Standard is tight if you're rewriting daily. You'll likely need Pro or Unlimited",
+        "now": ""
+      },
+      {
+        "was": " at $7.99/mo starting price",
+        "now": ""
+      }
+    ]
   },
   "humata-ai": {
     "pricing": {
@@ -487,7 +860,41 @@
       "now": "Free $0 (60 pages/mo); Expert $9.99/mo; Team $49/user/mo; Enterprise custom",
       "source": "https://www.humata.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• $1.99/month student plan — requires a .edu email, but there's nothing else this cheap. Most competitors charge $10-15/month for their cheapest paid tier",
+        "now": ""
+      },
+      {
+        "was": "• Team plan jumps to $99/month per workspace, which is expensive for small teams compared to alternatives",
+        "now": ""
+      },
+      {
+        "was": "Humata's $1.99/month student plan is the cheapest meaningful AI PDF subscription anywhere.",
+        "now": ""
+      },
+      {
+        "was": "For less than the price of a coffee, students get GPT-4-powered document analysis that would cost $10-20/month on any other platform.",
+        "now": ""
+      },
+      {
+        "was": "The .edu pricing is the entire value proposition for students — nowhere else offers GPT-4-level PDF analysis for $2/month.",
+        "now": ""
+      },
+      {
+        "was": "For non-students, the Expert plan",
+        "now": "The Expert plan"
+      },
+      {
+        "was": "If you're not a student and don't need the budget option, ChatPDF",
+        "now": "ChatPDF"
+      },
+      {
+        "was": "is also more generous",
+        "now": "is more generous"
+      }
+    ]
   },
   "ideogram": {
     "pricing": {
@@ -495,7 +902,49 @@
       "now": "Plus $20/mo; Pro $60/mo (monthly billing); or pay as you go from $10 in credits",
       "source": "https://ideogram.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Offers a free tier for casual users",
+        "now": ""
+      },
+      {
+        "was": "• Affordable Pro subscription at $7/month",
+        "now": ""
+      },
+      {
+        "was": "• Limited features on the free tier",
+        "now": ""
+      },
+      {
+        "was": "Pricing is another aspect where Ideogram shines.",
+        "now": ""
+      },
+      {
+        "was": "The free tier provides a great introduction to the tool, allowing users to experiment with its features without financial commitment.",
+        "now": ""
+      },
+      {
+        "was": "For those looking for more advanced options, the Pro subscription at $7 per month is competitively priced, making it accessible for freelancers and small businesses alike.",
+        "now": ""
+      },
+      {
+        "was": "This pricing model offers significant value compared to other AI image generators on the market, many of which charge substantially more for similar capabilities.",
+        "now": ""
+      },
+      {
+        "was": "However, it's worth noting that the free tier comes with limitations, which may deter users who require more robust functionalities.",
+        "now": ""
+      },
+      {
+        "was": "With its appealing pricing structure and user-centric design",
+        "now": "With its user-centric design"
+      },
+      {
+        "was": "with its affordability and ease of use",
+        "now": "with its ease of use"
+      }
+    ]
   },
   "invideo": {
     "pricing": {
@@ -503,7 +952,33 @@
       "now": "Starter $20/seat/mo ($10 promo, billed yearly); Plus $60 ($30 promo); Max $150 ($37 promo)",
       "source": "https://invideo.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Competitive pricing with a free tier available",
+        "now": ""
+      },
+      {
+        "was": "• Limited features in the free tier compared to paid plans",
+        "now": ""
+      },
+      {
+        "was": "The platform offers a free tier that allows users to explore its features without any financial commitment, which is a significant advantage for those just starting out.",
+        "now": ""
+      },
+      {
+        "was": "However, the free plan comes with limitations, such as watermarked videos and restricted access to some premium features.",
+        "now": ""
+      },
+      {
+        "was": "For more serious users, the Pro plan at $15 per month provides access to a broader range of tools, including an expanded stock media library, advanced editing features, and collaboration tools that are invaluable for teams working on video projects.",
+        "now": ""
+      },
+      {
+        "was": "such as the limitations of the free tier and occasional bugs",
+        "now": "such as occasional bugs"
+      }
+    ]
   },
   "jasper": {
     "pricing": {
@@ -511,7 +986,17 @@
       "now": "Pro $69/seat/month billed monthly, or $59/seat/month billed yearly; Business: contact sales",
       "source": "https://www.jasper.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Premium pricing ($49+/month) vs. newer competitors",
+        "now": "Premium pricing compared with newer competitors"
+      },
+      {
+        "was": "At $49/month for Creator (individual) and higher for Teams/Business, Jasper costs more",
+        "now": "Jasper costs more"
+      }
+    ]
   },
   "kagi": {
     "pricing": {
@@ -532,10 +1017,20 @@
   "knowt": {
     "pricing": {
       "was": "Free (unlimited flashcards + AI generation) · Premium: $5/mo / $35/yr · Ultra: $12.49/mo (annual at $149.99/yr) / $19.99/mo",
-      "now": "Basic free; Ultra $7.99/mo billed yearly ($95.99/yr) or $24.99 billed monthly",
+      "now": "Basic: Free; Ultra $7.99/mo billed yearly ($95.99/yr) or $24.99 billed monthly",
       "source": "https://knowt.com/plans",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Upgrade to Premium ($5/mo) for advanced analytics or Ultra ($12.49/mo) only if you want the AI chat tutor.",
+        "now": ""
+      },
+      {
+        "was": "The Ultra tier at $12.49-19.99/month is",
+        "now": "The Ultra tier is"
+      }
+    ]
   },
   "krea-ai": {
     "pricing": {
@@ -543,12 +1038,18 @@
       "now": "Free (100 units/day); Basic $5.25, Pro $21, Max $42 per month, yearly billing (70% off promo)",
       "source": "https://www.krea.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "As users delve deeper into their creative needs, they can opt for the Basic plan at $8 per month, the Pro plan at $28, or the Max plan at $48 for enhanced features such as high-resolution output and additional customization options.",
+        "now": ""
+      }
+    ]
   },
   "langgraph": {
     "pricing": {
       "was": "",
-      "now": "LangSmith/LangGraph: Developer $0/seat; Plus $39/seat/month then pay as you go; Enterprise custom",
+      "now": "LangSmith/LangGraph: Developer Free $0/seat; Plus $39/seat/month then pay as you go; Enterprise custom",
       "source": "https://www.langchain.com/pricing",
       "checked": "2026-12-22"
     }
@@ -567,7 +1068,17 @@
       "now": "Free $0 · Individual $19/mo · Solo $39/mo · Agency $99/mo, billed monthly (yearly: $190/$390/$990)",
       "source": "https://www.listnr.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Affordable Pro subscription at $9/month for additional features",
+        "now": ""
+      },
+      {
+        "was": "For just $9 a month, the Pro version unlocks a lot more capabilities, enabling users to fully leverage the platform's potential.",
+        "now": ""
+      }
+    ]
   },
   "luma-dream-machine": {
     "pricing": {
@@ -575,7 +1086,17 @@
       "now": "Plus $30/mo · Pro $90/mo · Ultra $300/mo, billed monthly (yearly: $300/$900/$3,000)",
       "source": "https://lumalabs.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Limited free tier capabilities, ",
+        "now": ""
+      },
+      {
+        "was": "While the free tier provides basic functionality, the paid tiers unlock",
+        "now": "The higher tiers unlock"
+      }
+    ]
   },
   "lumen5": {
     "pricing": {
@@ -583,7 +1104,17 @@
       "now": "Free $0 · Basic $19/mo · Starter $59/mo · Pro $149/mo, all paid plans billed yearly",
       "source": "https://lumen5.com/pricing/",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": ", while the Pro plan at $19 per month provides additional functionalities that enhance video creation, such as access to premium stock footage and advanced customization options",
+        "now": ""
+      },
+      {
+        "was": "may find the Pro plan necessary",
+        "now": "may find a paid plan necessary"
+      }
+    ]
   },
   "mermaid-chart": {
     "description": {
@@ -612,7 +1143,21 @@
       "now": "Included in Notion Business at $20/seat/mo; limited trial on lower plans",
       "source": "https://www.notion.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Additional cost of $10/mo may not be justified for all users",
+        "now": ""
+      },
+      {
+        "was": "The additional cost of $10 per month might deter some users, particularly those who may only use Notion sporadically or who do not require advanced AI features.",
+        "now": ""
+      },
+      {
+        "was": "Priced at $10 per month, it offers",
+        "now": "It offers"
+      }
+    ]
   },
   "omneky": {
     "pricing": {
@@ -620,7 +1165,21 @@
       "now": "Lite $29/mo, Standard $99/mo, Pro $249/mo billed monthly ($24/$79/$199 yearly); 7-day trial; Enterprise custom",
       "source": "https://www.omneky.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Enterprise pricing may be prohibitive for smaller businesses",
+        "now": ""
+      },
+      {
+        "was": "The pricing structure, categorized as enterprise-level, reflects the extensive capabilities of the platform but may deter smaller businesses or startups with limited budgets.",
+        "now": ""
+      },
+      {
+        "was": "While the enterprise pricing model may not be suitable for all businesses, those that can",
+        "now": "Businesses that can"
+      }
+    ]
   },
   "openai-codex": {
     "pricing": {
@@ -636,7 +1195,13 @@
       "now": "Free $0 · Starter $15/mo (monthly only) · Pro $29/mo billed monthly ($14.50/mo billed annually)",
       "source": "https://www.opus.pro/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "The Pro version, priced at $15 per month",
+        "now": "The Starter plan, priced at $15 per month"
+      }
+    ]
   },
   "originalityai": {
     "pricing": {
@@ -644,7 +1209,17 @@
       "now": "Free $0 (10K words once) · Pro $14.95/mo billed monthly ($12.95/mo yearly), 200K words/mo",
       "source": "https://originality.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• No free tier — $30 minimum commitment before you can evaluate it",
+        "now": ""
+      },
+      {
+        "was": "among tested tools",
+        "now": "among the tools we compared"
+      }
+    ]
   },
   "outseta": {
     "pricing": {
@@ -652,7 +1227,13 @@
       "now": "From $37/mo billed yearly ($47/mo billed monthly) · 14-day trial",
       "source": "https://www.outseta.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "starting at $39 per month",
+        "now": "starting at $37 per month billed yearly"
+      }
+    ]
   },
   "pdfai": {
     "pricing": {
@@ -660,7 +1241,13 @@
       "now": "Free $0; Pro $10/mo, Ultimate $20/user/mo, Enterprise $30/user/mo (USD, all billed yearly)",
       "source": "https://pdf.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Pricing starts higher than most at $15/month — the free tier",
+        "now": "The free tier"
+      }
+    ]
   },
   "pencil": {
     "pricing": {
@@ -668,7 +1255,25 @@
       "now": "Core $14/mo · Growth $55/mo billed monthly ($11/$44 yearly) · Pro custom pricing",
       "source": "https://trypencil.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Enterprise pricing may be a barrier for small businesses",
+        "now": ""
+      },
+      {
+        "was": "However, the pricing model is geared towards enterprise-level clients, which may deter small to mid-sized businesses that are looking for more affordable solutions.",
+        "now": ""
+      },
+      {
+        "was": "While the value offered is substantial, smaller teams may find it challenging to justify the expense without guaranteed returns.",
+        "now": ""
+      },
+      {
+        "was": "However, the high pricing and potential limitations in customization",
+        "now": "However, potential limitations in customization"
+      }
+    ]
   },
   "perplexity-ai": {
     "pricing": {
@@ -676,7 +1281,13 @@
       "now": "Free; Pro $17/mo and Max $167/mo, both billed yearly (USD)",
       "source": "https://www.perplexity.ai/pro",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "the $20/month Pro subscription",
+        "now": "the Pro subscription"
+      }
+    ]
   },
   "persado": {
     "pricing": {
@@ -689,7 +1300,29 @@
       "was": "Persado is a powerful AI-driven marketing tool that specializes in generating persuasive and emotionally resonant copy for various marketing channels. It is designed for enterprise-level businesses looking to enhance their customer engagement and optimize their messaging strategies.",
       "now": "Persado is a marketing performance platform. It predicts how customers will respond to campaign content before launch, scores and ranks that content, and rewrites it to improve predicted conversions. Predictions come from models trained on real campaign results. It is offered as Persado Studio for enterprise teams, Persado MCP for AI assistants, and an API.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• High cost may be prohibitive for smaller businesses",
+        "now": ""
+      },
+      {
+        "was": "In terms of pricing, Persado operates on an enterprise model, which means that costs can be quite high.",
+        "now": ""
+      },
+      {
+        "was": "This pricing structure may deter smaller businesses or startups that are looking for budget-friendly marketing solutions.",
+        "now": ""
+      },
+      {
+        "was": "While the pricing may be a barrier for smaller companies, the potential benefits in terms of engagement and conversions make it a worthwhile investment for larger organizations.",
+        "now": ""
+      },
+      {
+        "was": "However, for larger organizations",
+        "now": "For larger organizations"
+      }
+    ]
   },
   "phrasee": {
     "description": {
@@ -709,7 +1342,29 @@
       "now": "From $25/mo billed yearly ($29/mo billed monthly) · 14-day trial",
       "source": "https://pictory.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Affordable entry point ($19-23/month)",
+        "now": ""
+      },
+      {
+        "was": "**Pricing Breakdown**",
+        "now": ""
+      },
+      {
+        "was": "Standard ($23/month): 30 videos, 60 min transcription, 34 voices, 2M stock clips",
+        "now": ""
+      },
+      {
+        "was": "Premium ($47/month): 60 videos, 120 min, 51 ElevenLabs voices, 12M stock clips",
+        "now": ""
+      },
+      {
+        "was": "Teams ($119/month): 90 videos, 180 min, 3 users, collaboration features",
+        "now": ""
+      }
+    ]
   },
   "pieces": {
     "pricing": {
@@ -722,7 +1377,45 @@
       "was": "Pieces is a powerful coding tool designed to help developers manage, organize, and share their code snippets effectively. It's ideal for programmers, software engineers, and anyone who frequently works with reusable code components.",
       "now": "Pieces is an AI memory app that runs in the background on your computer. It builds a searchable record of your work so you can find, summarize or continue it later. Pieces Desktop is the core product. A Pieces MCP Server connects that memory to tools such as Claude and Cursor, and an enterprise tier exists for teams.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Free to use, making it accessible for individual developers and teams",
+        "now": ""
+      },
+      {
+        "was": "Pricing is a critical factor for many developers, and Pieces shines in this regard as it is entirely free.",
+        "now": ""
+      },
+      {
+        "was": "This positions it favorably against paid alternatives like Snippet Manager or GitHub Gists, which may offer advanced features but at a cost.",
+        "now": ""
+      },
+      {
+        "was": "However, while the free model is a significant advantage, some users might find the lack of certain advanced features that come with premium tools limiting.",
+        "now": ""
+      },
+      {
+        "was": "For individual developers or small teams, the value that Pieces provides without any financial investment is hard to beat.",
+        "now": ""
+      },
+      {
+        "was": "more feature-rich paid alternatives",
+        "now": "more feature-rich alternatives"
+      },
+      {
+        "was": " without the burden of a subscription fee",
+        "now": ""
+      },
+      {
+        "was": ", while individual developers will appreciate the cost-free access",
+        "now": ""
+      },
+      {
+        "was": "a reliable, no-cost solution",
+        "now": "a reliable solution"
+      }
+    ]
   },
   "pika": {
     "pricing": {
@@ -745,14 +1438,26 @@
       "now": "Free $0; Essentials $11.99/mo, Pro $23.99/mo, Teams $49.99/mo (USD, yearly toggle); Business custom",
       "source": "https://podcastle.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "The Pro version, priced at $11.99 per month, unlocks",
+        "now": "Paid plans start at $11.99 per month and unlock"
+      }
+    ]
   },
   "profilepictureai": {
     "description": {
       "was": "Budget-conscious users who need a decent headshot without spending $30+",
       "now": "ProfilePicture.AI offers a free, browser-based profile picture maker, with no sign-up, watermark or credit card according to its site.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "the highest input requirement of any tool tested",
+        "now": "the highest input requirement of the tools we compared"
+      }
+    ]
   },
   "qodo-merge": {
     "pricing": {
@@ -772,10 +1477,16 @@
   "reclaim-ai": {
     "pricing": {
       "was": "Free tier - Pro $10/mo",
-      "now": "Lite free forever; Starter $10/seat/mo billed yearly ($12 monthly); Business $15 ($18 monthly); USD",
+      "now": "Lite: Free forever; Starter $10/seat/mo billed yearly ($12 monthly); Business $15 ($18 monthly); USD",
       "source": "https://reclaim.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "the Pro version at $10 per month",
+        "now": "the Starter plan at $10 per month"
+      }
+    ]
   },
   "rehumanize": {
     "pricing": {
@@ -783,7 +1494,21 @@
       "now": "Free: 5 Base runs/month (500 words/run); Lite $9.99/mo, Basic $19.99/mo, Premium $29.99/mo; USD, monthly",
       "source": "https://rehumanize.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Completely free with no usage limits",
+        "now": ""
+      },
+      {
+        "was": "While paid tools like Undetectable.ai charge monthly fees, Rehumanize delivers comparable results at zero cost.",
+        "now": ""
+      },
+      {
+        "was": "Rehumanize stands out in the AI humanizer space by offering genuinely free, unlimited access.",
+        "now": "Rehumanize has a free plan with 5 runs a month next to its paid plans."
+      }
+    ]
   },
   "resemble-ai": {
     "pricing": {
@@ -791,7 +1516,17 @@
       "now": "Free: Flex $0/mo + pay-as-you-go (audio detect $0.035/sec); Team $350/mo ($280/mo billed yearly); USD",
       "source": "https://www.resemble.ai/pricing/",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "The pricing structure is relatively accessible, with a free tier that charges $0.006 per second for audio generation.",
+        "now": ""
+      },
+      {
+        "was": "This competitive pricing makes it feasible for small businesses and individual users to experiment with the tool without a significant upfront investment.",
+        "now": ""
+      }
+    ]
   },
   "runway-ml": {
     "pricing": {
@@ -799,7 +1534,13 @@
       "now": "Free $0 (125 one-time credits); Standard $15/mo monthly ($12 yearly); Pro $35/mo ($28 yearly); USD",
       "source": "https://runway.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "The Pro tier, priced at $15 per month",
+        "now": "The Standard plan, priced at $15 per month"
+      }
+    ]
   },
   "sapling-ai": {
     "pricing": {
@@ -807,7 +1548,13 @@
       "now": "Free $0/mo (5,000 chars/check); Pro $25/mo billed monthly ($12/mo billed yearly), 100,000 chars; USD",
       "source": "https://sapling.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Free tier at 2,000 characters is minimal — roughly 300 words, enough for one paragraph",
+        "now": "Free tier is limited to 5,000 characters per check"
+      }
+    ]
   },
   "signwell": {
     "pricing": {
@@ -831,7 +1578,13 @@
       "now": "Pay As You Go $10/hr; Core $25/mo; Advanced $50/mo; Pro $80/mo (monthly billing; yearly cheaper); USD",
       "source": "https://sonix.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• The Premium plan at $22/month + $5/hour has a confusing hybrid pricing model. You're paying a subscription AND per-hour usage fees. At low volumes, the pay-as-you-go plan is cheaper. The Premium plan only saves money if you're consistently processing 4+ hours per month",
+        "now": ""
+      }
+    ]
   },
   "sourcegraph-cody": {
     "pricing": {
@@ -839,15 +1592,48 @@
       "now": "Enterprise only: from $16K minimum annual contract (USD, yearly); trial via sales",
       "source": "https://sourcegraph.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "offer": null,
+    "text": [
+      {
+        "was": "• Offers a free tier, making it accessible for individual developers and small teams",
+        "now": ""
+      },
+      {
+        "was": "• The Pro version, while affordable, may not offer enough features for larger enterprises",
+        "now": ""
+      },
+      {
+        "was": "The pricing structure is appealing, starting with a free tier that allows individual developers and small teams to explore the capabilities of Cody without any financial commitment.",
+        "now": ""
+      },
+      {
+        "was": "The Pro version, priced at $9 per month, adds extra features that are useful for more serious development work, although it may not be sufficient for larger teams needing extensive collaboration tools or project management features.",
+        "now": ""
+      },
+      {
+        "was": "Additionally, while the Pro tier is reasonably priced, larger enterprises may find it lacking in features tailored for extensive project management.",
+        "now": ""
+      },
+      {
+        "was": "individual developers and small teams looking for",
+        "now": "larger development teams looking for"
+      }
+    ]
   },
   "sourcery": {
     "pricing": {
       "was": "Free (public/open-source repos) / Pro $15/user/mo ($12 annual) / Team $30/user/mo",
-      "now": "Open Source free (10k lines/mo); Team $30/dev/mo monthly ($24 yearly); Scale $60 ($48); 14-day trial; USD",
+      "now": "Team $30/dev/mo monthly ($24 yearly); Scale $60 ($48); Open Source $0 (10k lines/mo); 14-day trial; USD",
       "source": "https://www.sourcery.ai/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Team tier at $30/user/month doesn't add enough over Pro to justify the price for most teams",
+        "now": ""
+      }
+    ]
   },
   "spark-mail": {
     "pricing": {
@@ -855,7 +1641,13 @@
       "now": "Free $0; Plus $10/mo or $8.25/mo billed yearly ($99); Pro $20/mo or $16.58/mo billed yearly ($199)",
       "source": "https://sparkmailapp.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "the $5/month Premium plan unlocks",
+        "now": "the paid Plus plan unlocks"
+      }
+    ]
   },
   "surfer-seo": {
     "pricing": {
@@ -863,7 +1655,13 @@
       "now": "From $49/month billed yearly (Discovery); other plans $95-$359/month list price, billed yearly",
       "source": "https://surferseo.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Priced starting at $69 per month, it offers",
+        "now": "It offers"
+      }
+    ]
   },
   "synthesia": {
     "pricing": {
@@ -871,7 +1669,13 @@
       "now": "Free Basic $0; Starter $19/month billed monthly, or $14/month billed yearly ($168)",
       "source": "https://www.synthesia.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Plans start at $18/month (annual) for 120 minutes/year on Starter, scaling to $64/month for 360 minutes on Creator.",
+        "now": "Paid plans start at $19/month, or $14/month billed yearly (Starter)."
+      }
+    ]
   },
   "systeme-io": {
     "pricing": {
@@ -892,7 +1696,13 @@
       "was": "Taskade is a versatile productivity tool designed for teams and individuals to manage tasks, collaborate in real-time, and organize projects efficiently. It caters to users looking for a streamlined and intuitive platform to enhance their workflow and improve team communication.",
       "now": "Taskade is an AI-native workspace and app builder. Its Genesis feature turns a plain-language prompt into a hosted business app with data, AI agents and automations. It has a free plan with one AI agent.",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "For just $5 per month, users",
+        "now": "From $6 per month billed yearly, users"
+      }
+    ]
   },
   "try-it-on-ai": {
     "pricing": {
@@ -900,7 +1710,13 @@
       "now": "Personal headshots from $35; team headshots from $26 per person",
       "source": "https://studio.tryitonai.com/?view=headshots",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "Express plan ($21) delivers",
+        "now": "Express plan delivers"
+      }
+    ]
   },
   "tubebuddy": {
     "pricing": {
@@ -961,7 +1777,13 @@
       "now": "14-day trial (2,000 credits); Individual $10/mo billed yearly; Professional $26/mo billed yearly",
       "source": "https://gowinston.ai/pricing/",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "No free tier — lowest entry is $16/mo",
+        "now": "No free tier, only a 14-day trial"
+      }
+    ]
   },
   "youtube-transcript-tool": {
     "pricing": {
@@ -969,7 +1791,13 @@
       "now": "Free $0 (25 transcripts/mo); Plus $9.99/mo; Pro $24.99/mo (monthly billing)",
       "source": "https://www.youtube-transcript.io/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "• Completely free with no usage limits",
+        "now": ""
+      }
+    ]
   },
   "zaap": {
     "pricing": {
@@ -978,5 +1806,49 @@
       "source": "https://zaap.ai/pricing",
       "checked": "2026-12-22"
     }
+  },
+  "fragcut": {
+    "text": [
+      {
+        "was": "The 94% accuracy claim on FPS titles holds up in practice, making it",
+        "now": "The vendor claims 94% accuracy on FPS titles, which would make it"
+      }
+    ]
+  },
+  "gauth": {
+    "text": [
+      {
+        "was": "faster than any other camera-scanning tool tested",
+        "now": "faster than the other camera-scanning tools we compared"
+      }
+    ]
+  },
+  "secta-ai": {
+    "text": [
+      {
+        "was": "the only tool tested that offers",
+        "now": "the only tool we compared that offers"
+      }
+    ]
+  },
+  "studioshot": {
+    "text": [
+      {
+        "was": "the slowest of any tool tested",
+        "now": "the slowest of the tools we compared"
+      },
+      {
+        "was": "the most consistently photorealistic of any tool tested",
+        "now": "the most consistently photorealistic of the tools we compared"
+      }
+    ]
+  },
+  "the-multiverse-ai": {
+    "text": [
+      {
+        "was": "fastest of any tool tested by a significant margin",
+        "now": "fastest of the tools we compared"
+      }
+    ]
   }
 }

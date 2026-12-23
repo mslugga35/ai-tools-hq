@@ -44,6 +44,8 @@ export interface Tool {
   website: string;
   affiliateLink: string;
   pricing: string;
+  /** Price for structured data when the first amount in `pricing` is not the plan price; null = state no price. */
+  offerPrice?: number | null;
   features: string;
   pros: string;
   cons: string;
@@ -119,21 +121,20 @@ function corrected(record: any, field: 'name' | 'description' | 'website' | 'pri
 }
 
 /**
- * When a price was corrected, drops the sentences and bullets that still name another dollar amount,
- * so a page never shows the new price next to an old one.
+ * Applies the exact text fixes of one tool (old prices, free plans that no longer exist, testing claims).
+ * Each one works only while the database still has that text. A bullet or line left empty is dropped.
  */
-export function withoutOldPrices(text: string, wasPrice: string, nowPrice: string): string {
-  if (!text || wasPrice === nowPrice) return text;
-  const amounts = (t: string) => t.match(/\$\s?\d[\d,]*(?:\.\d+)?/g) || [];
-  const current = new Set(amounts(nowPrice));
-  return text
+export function withTextFixes(text: string, fixes: Correction[] = []): string {
+  let out = text || '';
+  const before = out;
+  for (const { was, now } of fixes) out = out.replaceAll(was, () => now);
+  if (out === before) return out;
+  return out
     .split('\n')
-    .map(line => {
-      const kept = line.split(/(?<=[.!?])\s+/).filter(part => amounts(part).every(a => current.has(a)));
-      return kept.join(' ');
-    })
-    .filter((line, i) => line !== '' || text.split('\n')[i] === '')
-    .join('\n');
+    .map(line => line.replace(/ {2,}/g, ' ').trim())
+    .filter((line, i, all) => line !== '' || (i > 0 && all[i - 1] !== ''))
+    .join('\n')
+    .trim();
 }
 
 /**
@@ -145,7 +146,8 @@ export function withoutOldPrices(text: string, wasPrice: string, nowPrice: strin
  */
 function mapTool(record: any): Tool {
   const pricing = corrected(record, 'pricing');
-  const clean = (text: string) => withoutOldPrices(text || '', record.pricing || '', pricing);
+  const fix = (toolCorrections as Record<string, { text?: Correction[]; offer?: number | null }>)[record.slug];
+  const clean = (text: string) => withTextFixes(text, fix?.text);
   return {
     id: record.id?.toString() ?? record.slug,
     name: corrected(record, 'name'),
@@ -155,6 +157,7 @@ function mapTool(record: any): Tool {
     website: corrected(record, 'website'),
     affiliateLink: record.affiliate_link || corrected(record, 'website'),
     pricing: pricing || 'Contact for pricing',
+    offerPrice: pricing !== (record.pricing || '') ? fix?.offer : undefined,
     features: clean(record.features),
     pros: clean(record.pros),
     cons: clean(record.cons),
