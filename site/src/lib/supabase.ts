@@ -119,6 +119,24 @@ function corrected(record: any, field: 'name' | 'description' | 'website' | 'pri
 }
 
 /**
+ * When a price was corrected, drops the sentences and bullets that still name another dollar amount,
+ * so a page never shows the new price next to an old one.
+ */
+export function withoutOldPrices(text: string, wasPrice: string, nowPrice: string): string {
+  if (!text || wasPrice === nowPrice) return text;
+  const amounts = (t: string) => t.match(/\$\s?\d[\d,]*(?:\.\d+)?/g) || [];
+  const current = new Set(amounts(nowPrice));
+  return text
+    .split('\n')
+    .map(line => {
+      const kept = line.split(/(?<=[.!?])\s+/).filter(part => amounts(part).every(a => current.has(a)));
+      return kept.join(' ');
+    })
+    .filter((line, i) => line !== '' || text.split('\n')[i] === '')
+    .join('\n');
+}
+
+/**
  * Maps raw Supabase record to Tool interface
  * Handles field name differences (snake_case -> camelCase)
  *
@@ -126,6 +144,8 @@ function corrected(record: any, field: 'name' | 'description' | 'website' | 'pri
  * @returns Normalized Tool object
  */
 function mapTool(record: any): Tool {
+  const pricing = corrected(record, 'pricing');
+  const clean = (text: string) => withoutOldPrices(text || '', record.pricing || '', pricing);
   return {
     id: record.id?.toString() ?? record.slug,
     name: corrected(record, 'name'),
@@ -134,11 +154,11 @@ function mapTool(record: any): Tool {
     description: corrected(record, 'description'),
     website: corrected(record, 'website'),
     affiliateLink: record.affiliate_link || corrected(record, 'website'),
-    pricing: corrected(record, 'pricing') || 'Contact for pricing',
-    features: record.features || '',
-    pros: record.pros || '',
-    cons: record.cons || '',
-    review: record.review || '',
+    pricing: pricing || 'Contact for pricing',
+    features: clean(record.features),
+    pros: clean(record.pros),
+    cons: clean(record.cons),
+    review: clean(record.review),
     rating: record.rating ?? undefined,
     reviewCount: record.review_count ?? undefined,
     featured: record.featured === true,
