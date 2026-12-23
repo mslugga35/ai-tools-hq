@@ -20,7 +20,7 @@ The insurance industry is undergoing a seismic shift. AI-powered automation is n
 
 In 2026, agencies adopting AI are seeing measurable wins: 35% faster quote processing, 40% improvement in client retention through personalized communication, and 25% reduction in administrative overhead. The question isn't whether to adopt AI—it's which tools will deliver the highest ROI for your specific workflow.
 
-This guide covers eight battle-tested AI solutions transforming insurance agencies right now, complete with real-world usage patterns, pricing, and honest assessments of what each tool does best.
+This guide covers eight AI solutions transforming insurance agencies right now, complete with real-world usage patterns, pricing, and honest assessments of what each tool does best.
 
 ## 1. EZLynx: The AMS Integration Powerhouse
 
@@ -315,27 +315,16 @@ Complete client migration. Archive old system data for compliance but stop using
 
 ---
 
-## Real ROI: What Agencies Actually See
+## How to Work Out Your Own ROI
 
-Don't just take our word for it. Here's what three real agencies measured after 6 months of AI tool adoption:
+We don't publish ROI figures for these tools because we have no verified agency results to show. Use the baseline you recorded in week 1 and compare these numbers after a few months:
 
-**Case Study 1: Solo Agent, Texas, Property & Casualty**
-- Tool stack: HawkSoft + Jenni AI
-- Monthly investment: $119
-- Results: Quote turnaround improved from 48 hours to 6 hours; new business increased 28%; renewed 94% of policies (vs. 88% baseline); 12 additional policies written with same time investment
-- ROI: Additional $18,000 annual premium / $1,428 annual investment = **12.6x ROI**
+- Quote turnaround time
+- Renewal and retention rate
+- Hours spent on admin work each week
+- New policies written per agent
 
-**Case Study 2: 4-Agent Team, Florida, Multi-line**
-- Tool stack: Zywave + Canopy Connect + EZLynx
-- Monthly investment: $425
-- Results: Client retention improved 7 percentage points; average renewal processed in 10 days (vs. 3 weeks); 40% of team time freed for business development
-- ROI: 65 additional policies written / $5,100 annual investment = **11.2x ROI** (conservative estimate)
-
-**Case Study 3: 12-Agent Group, California, Diversified**
-- Tool stack: Salesforce FSC + AgentSync + Canopy Connect
-- Monthly investment: $2,200
-- Results: Compliance violations dropped to zero; identified $2.3M in upsell opportunities; churn rate improved 3 points; per-agent productivity +22%
-- ROI: $180,000 additional annual premium / $26,400 annual investment = **6.8x ROI**
+Then weigh the change against what you pay for the tools in a year, setup and training time included.
 
 ---
 

@@ -103,12 +103,12 @@ const softwareAppSchema = {
   "url": tool.website,
   "applicationCategory": appCategory,
   "operatingSystem": "Web",
-  "offers": {
+  ...(tool.offerPrice === null ? {} : { "offers": {
     "@type": "Offer",
-    "price": isFree ? "0" : (numericPrice || undefined),
+    "price": tool.offerPrice?.toString() ?? (isFree ? "0" : (numericPrice || undefined)),
     "priceCurrency": "USD",
     "availability": "https://schema.org/OnlineOnly"
-  },
+  } }),
   ...(tool.rating && tool.reviewCount ? {
     "aggregateRating": {
       "@type": "AggregateRating",
@@ -348,8 +348,8 @@ const faqSchema = {
         <h2>Our Verdict</h2>
         <div class="verdict-box">
           <p>
-            <strong>{tool.name}</strong> stands out in the {tool.category.toLowerCase()} category
-            {tool.pricing?.includes('Free') ? ' with a free tier that lets you get started immediately' : ` at ${tool.pricing}`}.
+            <strong>{tool.name}</strong> stands out in the {tool.category.toLowerCase()} category{tool.pricing?.includes('Free') ? ' with a free tier that lets you get started immediately' : ''}.
+            {tool.pricing && !tool.pricing.includes('Free') ? ` Pricing: ${tool.pricing}.` : ''}
             {tool.pros ? ` Its key strengths include ${toolPros.slice(0, 2).map(p => p.toLowerCase()).join(' and ')}.` : ''}
             {tool.cons ? ` Keep in mind that ${toolCons.slice(0, 1).map(c => c.toLowerCase()).join('')}.` : ''}
           </p>
@@ -394,11 +394,6 @@ const faqSchema = {
                     <td class="compare-dash">—</td>
                   </tr>
                 ))}
-                <tr>
-                  <td>Our Rating</td>
-                  <td class="compare-winner">⭐⭐⭐⭐⭐</td>
-                  <td><a href={`/tools/${relatedTools[0].slug}`}>See review →</a></td>
-                </tr>
               </tbody>
             </table>
           </div>

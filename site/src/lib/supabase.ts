@@ -17,6 +17,8 @@
  * @lastUpdated 2026-02-06
  */
 
+import toolCorrections from '../data/tool-corrections.json';
+
 // Supabase configuration
 // Note: Anon key is intentionally exposed - it's designed for public/read access
 // RLS policies on Supabase ensure data security
@@ -42,6 +44,8 @@ export interface Tool {
   website: string;
   affiliateLink: string;
   pricing: string;
+  /** Price for structured data when the first amount in `pricing` is not the plan price; null = state no price. */
+  offerPrice?: number | null;
   features: string;
   pros: string;
   cons: string;
@@ -103,6 +107,36 @@ async function supabaseFetch<T = any>(endpoint: string): Promise<T[]> {
   }
 }
 
+type Correction = { was: string; now: string };
+
+/**
+ * Name, description, website and price read on the vendor's own page (date, and for prices the source, in the file).
+ * A correction applies only while the database still has the old text it was checked against, so a later change in the
+ * database always wins.
+ */
+function corrected(record: any, field: 'name' | 'description' | 'website' | 'pricing'): string {
+  const value = record[field] || '';
+  const c = (toolCorrections as Record<string, Partial<Record<typeof field, Correction>>>)[record.slug]?.[field];
+  return c && c.was === value ? c.now : value;
+}
+
+/**
+ * Applies the exact text fixes of one tool (old prices, free plans that no longer exist, testing claims).
+ * Each one works only while the database still has that text. A bullet or line left empty is dropped.
+ */
+export function withTextFixes(text: string, fixes: Correction[] = []): string {
+  let out = text || '';
+  const before = out;
+  for (const { was, now } of fixes) out = out.replaceAll(was, () => now);
+  if (out === before) return out;
+  return out
+    .split('\n')
+    .map(line => line.replace(/ {2,}/g, ' ').trim())
+    .filter((line, i, all) => line !== '' || (i > 0 && all[i - 1] !== ''))
+    .join('\n')
+    .trim();
+}
+
 /**
  * Maps raw Supabase record to Tool interface
  * Handles field name differences (snake_case -> camelCase)
@@ -111,19 +145,23 @@ async function supabaseFetch<T = any>(endpoint: string): Promise<T[]> {
  * @returns Normalized Tool object
  */
 function mapTool(record: any): Tool {
+  const pricing = corrected(record, 'pricing');
+  const fix = (toolCorrections as Record<string, { text?: Correction[]; offer?: number | null }>)[record.slug];
+  const clean = (text: string) => withTextFixes(text, fix?.text);
   return {
     id: record.id?.toString() ?? record.slug,
-    name: record.name || '',
+    name: corrected(record, 'name'),
     slug: record.slug || '',
     category: record.category || 'Other',
-    description: record.description || '',
-    website: record.website || '',
-    affiliateLink: record.affiliate_link || record.website || '',
-    pricing: record.pricing || 'Contact for pricing',
-    features: record.features || '',
-    pros: record.pros || '',
-    cons: record.cons || '',
-    review: record.review || '',
+    description: corrected(record, 'description'),
+    website: corrected(record, 'website'),
+    affiliateLink: record.affiliate_link || corrected(record, 'website'),
+    pricing: pricing || 'Contact for pricing',
+    offerPrice: pricing !== (record.pricing || '') ? fix?.offer : undefined,
+    features: clean(record.features),
+    pros: clean(record.pros),
+    cons: clean(record.cons),
+    review: clean(record.review),
     rating: record.rating ?? undefined,
     reviewCount: record.review_count ?? undefined,
     featured: record.featured === true,

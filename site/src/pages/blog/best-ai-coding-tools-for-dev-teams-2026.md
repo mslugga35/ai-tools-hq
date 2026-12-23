@@ -143,7 +143,7 @@ Enterprise includes:
 - **MCP integrations** with JIRA, Confluence, Docker, CI/CD systems
 - **Multiple LLM support** (Anthropic, OpenAI, Google, Meta, Mistral, local models)
 
-**The honest limitation:** General code completion quality doesn't match Cursor or Copilot in side-by-side tests. You're buying the deployment model and compliance story, not the raw AI quality.
+**The honest limitation:** Raw code completion is not its main selling point the way it is for Cursor or Copilot. You're buying the deployment model and compliance story, not the raw AI quality.
 
 **Best for:** Enterprise teams in finance, healthcare, government, or defense where cloud deployment isn't an option.
 

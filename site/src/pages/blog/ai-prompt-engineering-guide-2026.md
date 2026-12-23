@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "AI Prompt Engineering Guide: How to Write Better Prompts for Any AI Tool"
-description: "Learn proven prompt engineering techniques that work across ChatGPT, Claude, Midjourney, and more. Practical examples, templates, and tips to get dramatically better AI outputs."
+description: "Learn proven prompt engineering techniques that work across ChatGPT, Claude, Midjourney, and more. Practical examples, templates, and tips to get better AI outputs."
 pubDate: 2026-05-30
 author: "AI Tools HQ"
 tags: ["prompt engineering", "ai tips", "how-to", "chatgpt", "claude", "2026"]
@@ -85,7 +85,7 @@ Constraints keep responses focused and prevent the AI from going off in directio
 
 ## 10+ Prompt Templates by Use Case
 
-Here are battle-tested templates you can copy, modify, and reuse immediately.
+Here are ready-to-use templates you can copy, modify, and reuse immediately.
 
 ### Content & Writing
 
@@ -405,7 +405,7 @@ AI outputs improve dramatically when you give clear feedback. Don't settle for "
 Different AI tools have different strengths. Your prompt strategy should match the tool:
 
 - **ChatGPT** (/tools/chatgpt): Best for conversational tasks, writing, brainstorming. Good at following detailed instructions.
-- **Claude** (/tools/claude): Excels at nuanced reasoning, long documents, and complex analysis. More consistent with complex prompts.
+- **Claude** (/tools/claude): Excels at nuanced reasoning, long documents, and complex analysis. Often chosen for complex prompts.
 - **Cursor** (/tools/cursor): Purpose-built for coding. Understands your codebase context automatically.
 - **Midjourney** (/tools/midjourney): Image generation requires visual-specific prompt language (detailed descriptions, style references, no buzzwords).
 

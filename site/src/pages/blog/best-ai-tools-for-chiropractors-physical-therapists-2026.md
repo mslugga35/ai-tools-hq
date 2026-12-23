@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "8 Best AI Tools for Chiropractors & Physical Therapists in 2026 (Tested and Ranked)"
+title: "8 Best AI Tools for Chiropractors & Physical Therapists in 2026 (Compared)"
 description: "We reviewed 8 AI tools transforming patient management, clinical documentation, and practice growth for chiropractic and PT clinics. Real pricing, honest assessments, and implementation guidance."
 pubDate: 2026-05-11
 author: "AI Tools HQ"

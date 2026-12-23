@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "8 Best AI Tools for Dentists & Dental Practices in 2026 (Tested and Ranked)"
+title: "8 Best AI Tools for Dentists & Dental Practices in 2026 (Compared)"
 description: "We reviewed 8 AI tools transforming dental practice management, patient care, and clinical workflows. Real pricing, honest assessments, and an implementation roadmap for modern dental practices."
 pubDate: 2026-05-03
 author: "AI Tools HQ"

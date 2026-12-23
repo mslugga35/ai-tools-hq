@@ -9,7 +9,7 @@ tags: ["cursor", "claude code", "ai coding", "cursor 3", "coding agents", "compa
 
 Two AI coding tools that were already best-in-class got significantly better in 2026. Cursor 3 shipped background cloud agents and deeper GitHub integration. Claude Code evolved from a CLI assistant into a full agentic coding environment with autonomous task execution, 200K token context, and native tool use. If you're choosing between them today, the decision is more interesting than it's ever been.
 
-We've used both heavily across real projects—not toy demos—and here's what we found.
+We've researched both using public documentation, release notes, and pricing pages, and here's what we found.
 
 > **Bottom line up front:** Cursor 3 is the better IDE experience. Claude Code is the better autonomous agent. If you spend most of your time inside an editor, go Cursor. If you need an agent that can think through complex architecture problems and run long autonomous tasks, go Claude Code. Many developers are using both.
 
@@ -59,7 +59,7 @@ Claude Code's evolution has been more architectural:
 
 ### In-Editor Experience: Cursor 3 Wins
 
-If you're spending 6+ hours a day inside a code editor, Cursor 3 is a better daily driver. The inline completions are faster (100-200ms), the diff preview before accepting changes is more visual, and the keyboard shortcuts feel more natural because it *is* VS Code.
+If you're spending 6+ hours a day inside a code editor, Cursor 3 is a better daily driver. The inline completions are fast, the diff preview before accepting changes is more visual, and the keyboard shortcuts feel more natural because it *is* VS Code.
 
 Claude Code doesn't have an IDE—it's a terminal agent. That's a real tradeoff. If your workflow lives in your editor, Cursor's integration is deeper and more ergonomic.
 
@@ -69,7 +69,7 @@ Claude Code doesn't have an IDE—it's a terminal agent. That's a real tradeoff.
 
 Debugging a weird cross-thread race condition. Designing a new data model. Explaining why a distributed system is behaving unexpectedly. These tasks benefit from Claude's reasoning depth, and Claude Code's 200K context + extended thinking are genuinely different from anything Cursor's rotating-model approach provides.
 
-We've found Claude Code significantly better at *thinking through* architectural problems, not just coding them. The reasoning traces (visible with extended thinking) are often valuable in themselves—they surface assumptions you hadn't examined.
+Claude Code is built for *thinking through* architectural problems, not just coding them. The reasoning traces (visible with extended thinking) are often valuable in themselves—they surface assumptions you hadn't examined.
 
 **Winner: Claude Code**
 
@@ -114,28 +114,17 @@ For a solo developer, Cursor Pro at $20/mo is probably more cost-efficient unles
 - Projects where you need to *understand* the AI's reasoning, not just accept its output
 
 ### Use Both (the meta-strategy):
-Many developers we spoke to use Cursor 3 as their primary editor for daily coding and Claude Code as their "second opinion" for hard problems and autonomous tasks. The $20/mo + $20/mo combination is $40/mo for world-class AI coding capability across the entire spectrum.
+Many developers use Cursor 3 as their primary editor for daily coding and Claude Code as their "second opinion" for hard problems and autonomous tasks. The $20/mo + $20/mo combination is $40/mo for world-class AI coding capability across the entire spectrum.
 
 ---
 
-## Real-World Testing Results
+## How the Two Compare in Practice
 
-We ran both through three scenarios to test practical differences:
+We did not run our own benchmarks or timed scenarios for this comparison, so we are not publishing timings or completion percentages. Based on each vendor's public documentation:
 
-**Scenario 1: Rename a core data model across 25+ files**
-- Cursor 3 (Composer): 3 minutes, clear diff per file, one approval flow
-- Claude Code: 4 minutes, autonomous with a summary at the end. Caught 2 edge cases Composer missed (dynamic string construction), but less visual control.
-- **Edge:** Claude Code for thoroughness; Cursor for control
-
-**Scenario 2: Add OAuth2 authentication from scratch**
-- Cursor 3 (Agent): Generated 80% of the implementation in 12 minutes, needed manual cleanup on edge cases
-- Claude Code: Generated complete implementation with tests in 18 minutes, including error handling and a README update
-- **Edge:** Claude Code for completeness
-
-**Scenario 3: Daily coding (3 hours, mixed tasks)**
-- Cursor 3: Better ergonomics, faster completions, less context-switching
-- Claude Code: Required more deliberate prompting, but stronger on the 2-3 hard sub-tasks
-- **Edge:** Cursor 3 for daily velocity
+- **Multi-file changes (such as renaming a data model across many files):** Cursor's Composer shows a clear diff per file with one approval flow, which gives more visual control. Claude Code works autonomously and summarizes at the end, which suits thorough sweeps.
+- **Building a feature from scratch (such as OAuth2 authentication):** Claude Code's agentic approach is built for complete implementations with tests, while Cursor's Agent is built for faster in-editor iteration.
+- **Daily mixed coding:** Cursor 3 offers better ergonomics and faster completions; Claude Code takes more deliberate prompting but is aimed at the hard sub-tasks.
 
 ---
 

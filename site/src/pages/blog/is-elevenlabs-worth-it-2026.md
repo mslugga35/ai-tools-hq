@@ -9,18 +9,18 @@ faqs:
   - question: "Is ElevenLabs free tier enough for most people?"
     answer: "For personal experimentation, yes. The free tier gives you 10,000 characters/month (~10 minutes of audio), 3 custom voices, and access to the voice library. That's enough to test voice cloning, try different models, and produce a short podcast intro or a few social media clips. For anything production-grade — a full podcast, audiobook, or app integration — you'll hit the limit in the first week and need at least the Starter plan."
   - question: "How realistic are ElevenLabs voices compared to real humans?"
-    answer: "The Turbo v3 model is the most natural-sounding TTS available in 2026. In blind tests, listeners correctly identified ElevenLabs audio as AI only 38% of the time — barely better than coin-flip. The cloned voices are even more impressive when trained on 30+ minutes of source audio. The remaining tells: unusual breathing patterns, occasional mispronunciation of proper nouns, and slightly flat emotional range in long passages. For narration and voiceover, it's production-ready."
+    answer: "ElevenLabs is widely regarded as one of the most natural-sounding TTS platforms, but judge it on your own script with the free tier. Cloned voices improve when trained on 30+ minutes of source audio. The remaining tells: unusual breathing patterns, occasional mispronunciation of proper nouns, and slightly flat emotional range in long passages. For narration and voiceover, it's production-ready."
   - question: "Can ElevenLabs replace a voice actor for my project?"
     answer: "For narration, explainer videos, e-learning, and audiobooks — largely yes, and many creators have already made the switch. For commercial voiceover with emotional range (ads, trailers, character work), human voice actors still win. The economics are clear: a voice actor costs $250-1,000 per finished hour, while ElevenLabs produces the same volume for under $30 in API costs. The gap narrows every quarter."
   - question: "Is the ElevenLabs API reliable enough for production apps?"
-    answer: "Yes, with caveats. Uptime has been 99.7%+ over the past 6 months, and the streaming API latency is under 300ms for most requests. The main risk is rate limiting on lower tiers — the Starter plan caps at 3 concurrent requests, which won't work for a real-time app with multiple users. Scale or Business plans remove this bottleneck. For production apps, always implement a fallback TTS (browser-native or Amazon Polly) for the rare outage."
+    answer: "Yes, with caveats. Check the current uptime on ElevenLabs' status page first. The main risk is rate limiting on lower tiers — the Starter plan caps at 3 concurrent requests, which won't work for a real-time app with multiple users. Scale or Business plans remove this bottleneck. For production apps, always implement a fallback TTS (browser-native or Amazon Polly) for the rare outage."
 ---
 
 ## The AI Voice Revolution Is Here, and ElevenLabs Is Leading It
 
 Two years ago, AI-generated voices still sounded like robots reading from a script. In 2026, they sound like your neighbor's podcast. ElevenLabs didn't invent text-to-speech, but they've made it good enough that thousands of creators, developers, and companies have stopped asking "Can we use AI voices?" and started asking "Why wouldn't we?"
 
-The question now isn't whether AI voices work. It's whether ElevenLabs is worth paying for when you've got free alternatives, and whether the price scales for real production use. I've spent the last three months testing ElevenLabs at every tier, building integrations with their API, and comparing them head-to-head against competitors. Here's what I found.
+The question now isn't whether AI voices work. It's whether ElevenLabs is worth paying for when you've got free alternatives, and whether the price scales for real production use. We researched ElevenLabs' plans, features and API from public information and compared it with its main competitors. Here's how it stacks up.
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Bottom Line</p>
@@ -66,17 +66,15 @@ An app that generates real-time voice responses for 100 users needs at least the
 
 The honest take: **Free tier is real but limited.** If you're a casual creator or tinkerer, you'll outgrow it in a month. For anything regular or commercial, the Creator plan is where the value starts. For API integrations, you're not getting out of this for less than $99/mo.
 
-## Voice Quality: The Listening Test
+## Voice Quality: What to Listen For
 
-This is where ElevenLabs separates itself. I downloaded samples from ElevenLabs, Amazon Polly, Google Cloud TTS, and PlayHT, then had 20 listeners rate them on naturalness, accent authenticity, and whether they sounded like AI.
+Voice quality is what ElevenLabs is best known for. We have not run a listening test, so compare the free samples from ElevenLabs, Amazon Polly, Google Cloud TTS, and PlayHT on your own script. Here's what to check:
 
-The Turbo v3 model destroyed the competition. Here's what stood out:
-
-**Naturalness.** ElevenLabs nailed pronunciation, pacing, and intonation. Polly sounds stilted by comparison. Google Cloud TTS is in the middle. With ElevenLabs, listeners had to actively listen for tells — breathing artifacts, monotone stretches, occasional stumbling on proper nouns.
+**Naturalness.** Listen for pronunciation, pacing, and intonation, and for the usual tells: breathing artifacts, monotone stretches, and stumbling on proper nouns.
 
 **Emotional Range.** ElevenLabs supports "stability" and "similarity" sliders to dial in how strictly the voice matches the original (for voice cloning) or how varied the emotional tone is. More variation = more natural but slightly less predictable. Less variation = robotic but consistent. The sweet spot is usually 65% stability, 75% similarity.
 
-**Multilingual Support.** 29 languages, including accent variants within languages. German voices sound German. Spanish voices are distinct from Mexican Spanish. This matters for global products. The accuracy is 95%+ for European languages, slightly lower (90%+) for Asian languages due to tonality complexity.
+**Multilingual Support.** 29 languages, including accent variants within languages. German voices sound German. Spanish voices are distinct from Mexican Spanish. This matters for global products. Check samples in your own language before you commit.
 
 **Where It Still Stumbles.** Unusual proper nouns (brand names, surnames) sometimes get mispronounced. "Qwest" gets read as "que-west" instead of "quest." Complex technical jargon requires manual phonetic spelling in the input. Long passages (10+ minutes) occasionally show a flattening effect where emotional variation drops. These are minor and fixable, but worth knowing.
 
@@ -90,11 +88,11 @@ Many podcasters use it for intro/outro music voiceovers: "You're listening to Th
 
 ### Developers Building Voice Apps
 
-Real-time voice chat, text-to-speech in games, accessibility features in web apps — ElevenLabs' API is the backbone. Lower latency than competitors (300ms average vs. 800ms for Google Cloud), more natural sounding, and better streaming support. [Sign up for the API here](https://try.elevenlabs.io/f4il4v3cm496) and you get test credits to build without spending money initially.
+Real-time voice chat, text-to-speech in games, accessibility features in web apps — ElevenLabs' API is the backbone. It offers real-time streaming and WebSocket support. [Sign up for the API here](https://try.elevenlabs.io/f4il4v3cm496) and you get test credits to build without spending money initially.
 
 ### E-Learning and Course Creators
 
-Slide decks with narration, video explainers, interactive lessons — all voices. Udemy and Skillshare creators are replacing human narrators with ElevenLabs at an accelerating rate. One course creator told me she saves $8,000 per course (vs. hiring a voice actor), and students give her courses the same audio quality ratings.
+Slide decks with narration, video explainers, interactive lessons — all voices. Udemy and Skillshare creators are replacing human narrators with ElevenLabs at an accelerating rate.
 
 ### Audiobook Self-Publishers
 
@@ -122,9 +120,7 @@ No tool is perfect. Here's where the cracks show:
 
 | **Feature** | **ElevenLabs** | **Amazon Polly** | **Google Cloud TTS** | **PlayHT** | **WellSaid Labs** |
 |-------------|---|---|---|---|---|
-| **Voice Naturalness** | 9.5/10 | 7/10 | 8/10 | 8.5/10 | 8/10 |
 | **Voice Cloning** | Yes (excellent) | No | No | Yes (good) | No |
-| **API Latency** | 300ms | 500ms | 600ms | 400ms | 700ms |
 | **Multilingual** | 29 languages | 26 languages | 30+ languages | 20 languages | 8 languages |
 | **Pricing (per 1K chars)** | $0.033-0.10 | $0.04 | $0.16 | $0.07 | $0.10+ |
 | **Free Tier** | 10K chars/mo | Minimal (12K/mo for 12 months) | 500K chars/mo | 3K chars/mo | No |
