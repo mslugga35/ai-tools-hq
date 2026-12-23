@@ -348,8 +348,7 @@ const faqSchema = {
         <h2>Our Verdict</h2>
         <div class="verdict-box">
           <p>
-            <strong>{tool.name}</strong> stands out in the {tool.category.toLowerCase()} category
-            {tool.pricing?.includes('Free') ? ' with a free tier that lets you get started immediately' : ''}.
+            <strong>{tool.name}</strong> stands out in the {tool.category.toLowerCase()} category{tool.pricing?.includes('Free') ? ' with a free tier that lets you get started immediately' : ''}.
             {tool.pricing && !tool.pricing.includes('Free') ? ` Pricing: ${tool.pricing}.` : ''}
             {tool.pros ? ` Its key strengths include ${toolPros.slice(0, 2).map(p => p.toLowerCase()).join(' and ')}.` : ''}
             {tool.cons ? ` Keep in mind that ${toolCons.slice(0, 1).map(c => c.toLowerCase()).join('')}.` : ''}

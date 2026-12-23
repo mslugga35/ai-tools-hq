@@ -91,6 +91,18 @@
     },
     "text": [
       {
+        "was": "• Group Plan — Launched April 2026. Up to 6 people for $30.95/month. Perfect for families or friend groups learning together at different levels",
+        "now": ""
+      },
+      {
+        "was": "• Babbel Live — $99/month gets you unlimited small-group classes with certified tutors. Expensive, but the combination of self-study + live classes + AI conversation covers every learning modality",
+        "now": ""
+      },
+      {
+        "was": "• Babbel Live at $99/month is hard to justify when AI conversation tools are getting so good",
+        "now": ""
+      },
+      {
         "was": "Lifetime access at $299 ",
         "now": "Lifetime access at $299.99 "
       },
@@ -190,6 +202,10 @@
       {
         "was": "The pricing model, starting at $170 per month, may be prohibitive for solo writers or smaller businesses, especially when compared to other tools in the market that offer similar functionalities at lower price points.",
         "now": ""
+      },
+      {
+        "was": "Additionally, some users may find that they need",
+        "now": "Some users may find that they need"
       }
     ]
   },
@@ -267,6 +283,10 @@
     },
     "text": [
       {
+        "was": "While there are paid tools that may offer more comprehensive features, the value provided by Codium AI for individual users is significant.",
+        "now": ""
+      },
+      {
         "was": "• Free for individual users, making it accessible for newcomers and hobbyists",
         "now": ""
       },
@@ -285,6 +305,14 @@
       {
         "was": "In comparison to alternatives, Codium AI offers a competitive edge due to its free access for individuals, making it an attractive option for those who are just starting or working on personal projects.",
         "now": ""
+      },
+      {
+        "was": "Furthermore, while the AI suggestions",
+        "now": "While the AI suggestions"
+      },
+      {
+        "was": "enhance their productivity without breaking the bank",
+        "now": "enhance their productivity"
       },
       {
         "was": "improve their efficiency without incurring costs",
@@ -307,6 +335,10 @@
       {
         "was": "For small to medium enterprises, this can represent significant savings, as hiring professionals or purchasing expensive software can quickly add up.",
         "now": ""
+      },
+      {
+        "was": "tiered pricing structure also accommodates",
+        "now": "tiered pricing structure accommodates"
       }
     ]
   },
@@ -479,6 +511,10 @@
     },
     "text": [
       {
+        "was": "Creator ($22/month) adds Professional Voice Cloning.",
+        "now": ""
+      },
+      {
         "was": "Starter ($5/month)",
         "now": "Starter ($6/month)"
       }
@@ -604,7 +640,7 @@
       },
       {
         "was": "Skeptics who want proof before paying, hobbyists who need an occasional headshot, and existing Fotor users who can get headshots as part of a tool they already pay for.",
-        "now": "People who need an occasional headshot and prefer a one-time purchase over a subscription."
+        "now": "Fotor sells AI headshots as one-time packages of 20, 40 or 80 images. They are one part of a broader photo editing suite, so they suit people who need an occasional headshot and prefer a one-time purchase over a subscription."
       },
       {
         "was": "Batch team headshots available on paid tiers",
@@ -614,7 +650,12 @@
         "was": "skin textures in the free tier",
         "now": "skin textures"
       }
-    ]
+    ],
+    "description": {
+      "was": "Anyone who wants to try AI headshots before committing money",
+      "now": "Fotor sells AI headshots as one-time image packages, next to its photo editing suite.",
+      "checked": "2026-12-23"
+    }
   },
   "framer-ai-agents": {
     "pricing": {
@@ -863,6 +904,10 @@
     },
     "text": [
       {
+        "was": "Students first, researchers second.",
+        "now": ""
+      },
+      {
         "was": "• $1.99/month student plan — requires a .edu email, but there's nothing else this cheap. Most competitors charge $10-15/month for their cheapest paid tier",
         "now": ""
       },
@@ -935,6 +980,10 @@
       {
         "was": "However, it's worth noting that the free tier comes with limitations, which may deter users who require more robust functionalities.",
         "now": ""
+      },
+      {
+        "was": "Additionally, while Ideogram",
+        "now": "While Ideogram"
       },
       {
         "was": "With its appealing pricing structure and user-centric design",
@@ -1152,6 +1201,10 @@
       {
         "was": "The additional cost of $10 per month might deter some users, particularly those who may only use Notion sporadically or who do not require advanced AI features.",
         "now": ""
+      },
+      {
+        "was": "Additionally, while Notion AI enhances",
+        "now": "While Notion AI enhances"
       },
       {
         "was": "Priced at $10 per month, it offers",
@@ -1818,8 +1871,8 @@
   "gauth": {
     "text": [
       {
-        "was": "faster than any other camera-scanning tool tested",
-        "now": "faster than the other camera-scanning tools we compared"
+        "was": "Gauth returns solutions faster than any other camera-scanning tool tested. Point, scan, answer — usually under 3 seconds for standard problems.",
+        "now": "Point, scan and get an answer for standard problems."
       }
     ]
   },
@@ -1834,12 +1887,12 @@
   "studioshot": {
     "text": [
       {
-        "was": "the slowest of any tool tested",
-        "now": "the slowest of the tools we compared"
+        "was": ", but the results are the most consistently photorealistic of any tool tested",
+        "now": ""
       },
       {
-        "was": "the most consistently photorealistic of any tool tested",
-        "now": "the most consistently photorealistic of the tools we compared"
+        "was": "the slowest of any tool tested",
+        "now": "the slowest of the tools we compared"
       }
     ]
   },
