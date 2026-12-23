@@ -41,7 +41,7 @@ But not all chatbot platforms are created equal. Some excel at sales conversatio
 
 Intercom Fin is the closest thing to a "complete platform" for AI-driven customer support. Built on top of Intercom's established customer communication layer, Fin uses generative AI to handle incoming support requests across email, chat, and social media. The standout feature is **contextual understanding**—Fin reads your entire customer conversation history, previous tickets, and knowledge base before responding.
 
-In a real-world test with a SaaS company handling 800 daily inquiries, Fin resolved 71% of incoming tickets without human involvement. That's higher than the industry average of 65%. The platform automatically escalates complex issues to human agents while maintaining conversation continuity. What's particularly effective is Fin's ability to write follow-up messages in your brand voice. After resolution, it drafts personalized follow-ups that improve customer satisfaction scores by 12-15%.
+The platform automatically escalates complex issues to human agents while maintaining conversation continuity. What's particularly effective is Fin's ability to write follow-up messages in your brand voice. After resolution, it drafts personalized follow-ups.
 
 The integration ecosystem is mature. Fin connects with Salesforce, HubSpot, Stripe, and 50+ other platforms, making it ideal for companies with established tool stacks. Setup takes 2-3 days for a typical implementation, though more complex knowledge base integrations can extend that to 2 weeks.
 

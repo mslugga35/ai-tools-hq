@@ -89,7 +89,7 @@ Stable Diffusion is open-source, meaning anyone can download and run it locally 
 Ideogram specializes in rendering text accurately within images—a notoriously difficult problem for AI. If you need captions, quotes, or headlines embedded in your images, this is your tool.
 
 **Strengths:**
-- Best-in-class text rendering (rarely misspells)
+- Text rendering is its main focus
 - Very fast generation
 - Clean, modern aesthetic
 - Generous free tier (unlimited free generation with limited upscaling)
@@ -385,7 +385,7 @@ The AI image generation landscape is evolving rapidly. New tools and capabilitie
 
 <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 2rem; border-radius: 8px; margin: 3rem 0; text-align: center; color: white;">
   <h3 style="margin-top: 0; color: white;">Ready to Compare All the Tools?</h3>
-  <p>We've tested and benchmarked the top AI image generators. See detailed comparisons of quality, speed, pricing, and best use cases.</p>
+  <p>We've compared the top AI image generators. See detailed comparisons of quality, speed, pricing, and best use cases.</p>
   <a href="/blog/best-ai-image-generators-2026" style="background: #ffffff; color: #1a1a2e; padding: 0.75rem 1.5rem; border-radius: 4px; text-decoration: none; font-weight: bold; display: inline-block;">View the Complete Comparison</a>
 </div>
 
