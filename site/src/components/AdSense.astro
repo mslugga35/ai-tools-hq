@@ -1,0 +1,22 @@
+---
+/**
+ * Google AdSense (owner's account). Google places the ads itself (Auto ads, switched on in the account).
+ * Not personalized anywhere. In the EEA, UK and Switzerland no advertising cookies either: this site has no consent banner.
+ * The consent lines must run before gtag.js and adsbygoogle.js, so this component stays above <Analytics />.
+ */
+const CLIENT = 'ca-pub-4971966903803570';
+const STRICT = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH','AX','GF','GP','MQ','RE','YT','MF'];
+---
+{import.meta.env.PROD && (
+  <>
+    <script is:inline define:vars={{ STRICT }}>
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', region: STRICT });
+      window.gtag('consent', 'default', { ad_user_data: 'denied', ad_personalization: 'denied' });
+      window.gtag('set', 'ads_data_redaction', true);
+      (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
+    </script>
+    <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${CLIENT}`} crossorigin="anonymous"></script>
+  </>
+)}
