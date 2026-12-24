@@ -1,5 +1,6 @@
 ---
 import Schema from '../components/Schema.astro';
+import AdSense from '../components/AdSense.astro';
 import Analytics from '../components/Analytics.astro';
 import Newsletter from '../components/Newsletter.astro';
 import ExitIntentPopup from '../components/ExitIntentPopup.astro';
@@ -66,6 +67,9 @@ const canonicalURL = new URL(canonical || Astro.url.pathname, Astro.site);
       breadcrumbs={breadcrumbs}
       listName={listName}
     />
+
+    <!-- Ads: not on pages kept out of search (admin, redirects). Must come before Analytics. -->
+    {!noindex && <AdSense />}
 
     <!-- Analytics -->
     <Analytics />
