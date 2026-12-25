@@ -44,7 +44,7 @@ This guide covers 10 tools worth a look for affiliate sites. Not every tool in t
 | Canva AI | Affiliate graphics & banners | $14.99/mo | Design | No |
 | Frase | Content briefs & SERP analysis | $55/mo (yearly) | SEO Tool | Yes (affiliate template) |
 | Link Whisper | Internal linking automation | $57/mo | WordPress Plugin | No |
-| Lasso | Affiliate link management | $19/mo | Link Manager | Yes |
+| Lasso | Affiliate link management | Free; paid from $19/mo | Link Manager | Yes |
 | Predis.ai | Social media promotion | $19/mo (yearly) | Social Content | No |
 
 ---
@@ -286,7 +286,7 @@ The workflow is simple: finish drafting a post in WordPress, run Link Whisper, r
 
 **What it's best for:** Managing dozens of affiliate links, keeping track of which programs are still active, handling link rotations, and preventing broken affiliate links from tanking your site's credibility.
 
-**Pricing:** $19/month (Creator), $29/month (Pro) or $59/month (Studio); $190, $289 or $549 billed yearly.
+**Pricing:** Free plan (one site); $19/month (Creator), $29/month (Pro) or $59/month (Studio); $190, $289 or $549 billed yearly.
 
 **Best AI feature:** Automatic link health checks and broken link alerts. If an affiliate program shuts down or changes domain, Lasso flags it before your readers hit a broken link.
 
@@ -296,7 +296,7 @@ The real value is link health monitoring. Lasso periodically checks if affiliate
 
 The $29/month Pro plan adds per-link and per-page click tracking, so you know which affiliate links drive most clicks. This is valuable for deciding which products to recommend more heavily.
 
-Solo affiliates can start on Creator ($19/month) and move to Pro ($29/month) when they want click tracking or up to 3 sites.
+Solo affiliates can start on the Free plan, step up to Creator ($19/month) and move to Pro ($29/month) when they want click tracking or up to 3 sites.
 
 **Pros:**
 - Centralized affiliate link management (no scattered bookmarks)
@@ -358,7 +358,7 @@ This is a low-cost way to start, with more manual editing.
 - Surfer SEO ($119/month) for keyword research and content optimization
 - Koala AI ($25/month) for generation
 - Canva Pro ($14.99/month) for graphics
-- Lasso ($19/month) for link management
+- Lasso Creator ($19/month) for link management
 - Predis.ai ($19/month, billed yearly) for social repurposing
 
 This is the sweet spot. You're researching properly, generating at scale, managing links, and building social presence.
@@ -369,7 +369,7 @@ This is the sweet spot. You're researching properly, generating at scale, managi
 - Ahrefs ($129/month) for competitive research
 - Canva Pro ($14.99/month)
 - Link Whisper ($57/month) for WordPress sites
-- Lasso ($29/month)
+- Lasso Pro ($29/month)
 - Predis.ai ($19/month, billed yearly)
 
 This stack is built for scaling across multiple niches.

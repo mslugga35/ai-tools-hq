@@ -22,7 +22,7 @@ faqs:
 
 The AI writing landscape in 2026 looks nothing like the keyword-stuffing generators of 2023. Today's tools understand brand voice, optimize for search intent, and produce drafts that need light editing rather than complete rewrites. The challenge isn't finding an AI writing tool — it's picking the right one from a crowded market.
 
-We compared 14 AI writing tools across common content workflows in 2026: blog production, sales email sequences, SEO-optimized landing pages, and long-form fiction. This guide covers the 10 tools that look strongest for each workflow.
+We compared 14 AI writing tools across common content workflows in 2026: blog production, sales email sequences, SEO-optimized landing pages, and long-form fiction. This guide covers nine tools that look strong for these workflows, plus Rytr, which has changed.
 
 ## Quick Summary
 
@@ -342,7 +342,7 @@ Real-time landing page optimization is the newest addition: Anyword analyzes you
 
 ## The Stack: Recommended Combinations by Use Case
 
-Most writers need 2-3 tools, not all 10. Here's what works for each use case:
+Most writers need 2-3 tools, not all of them. Here's what works for each use case:
 
 **Solo blogger (budget: $55-60/month):**
 - Frase Starter ($55 annual) for SEO research, content briefs, and first drafts

@@ -164,7 +164,7 @@ Agencies can use this for: client onboarding videos, SaaS product explainers, tr
 
 Script-to-video turnaround: 30 minutes. Revisions: 5 minutes (change text, regenerate).
 
-**Price:** Starter $19/month or Pro $89/month billed monthly ($14 and $59 billed yearly); Team and Enterprise are quoted
+**Price:** Starter $19/month or Pro $89/month billed monthly ($14 and $59 billed yearly); Team $99/month billed monthly ($79 billed yearly); Enterprise is custom
 
 **Free Tier:** Free Basic plan with 10 minutes of video a month
 

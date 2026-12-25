@@ -29,7 +29,7 @@ Below are the 9 AI PDF tools worth using in 2026 — ranked by AI quality, prici
 | **Best for Multi-Device** | UPDF AI | $79.99 lifetime (AI $69/year extra) | 10+ specialized agents, covers 4 devices, GPT-5 + DeepSeek R1 |
 | **Best for Researchers** | SciSpace | Free / $12/mo | 280M paper index, citation generator, literature review automation |
 | **Best for All-in-One Workflow** | Smallpdf | Free / $9/mo (annual) | Compress, merge, convert, eSign + AI summarization in one tool |
-| **Best Budget Desktop Editor** | Foxit PDF Editor | $129.99/year or $209.99 one-time | Perpetual license option, 300 free AI credits/month, enterprise discounts |
+| **Best Budget Desktop Editor** | Foxit PDF Editor | $129.99/year or $209.99 one-time | Perpetual license option (no AI Assistant), 300 free AI credits/month on subscriptions, enterprise discounts |
 
 ---
 
@@ -261,11 +261,11 @@ UPDF's pitch is simple: pay once, use everywhere. The $79.99 lifetime license co
 **Best for:** Cost-conscious businesses wanting a perpetual license alternative to Adobe
 **Platforms:** Windows, macOS, Web
 
-Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, and the AI features added to recent versions maintain that strategy. The perpetual license at $209.99 is particularly attractive — pay once and own it forever, while Adobe charges about $240/year for Acrobat Pro. The AI capabilities (300 free credits a month) are modest compared to dedicated AI PDF tools, but they're included rather than sold as an add-on.
+Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, and the AI features added to recent versions maintain that strategy. The perpetual license at $209.99 is particularly attractive — pay once and own it forever, while Adobe charges about $240/year for Acrobat Pro. The perpetual license does not include the AI Assistant. The subscriptions do, with 300 free credits a month, which is modest compared to dedicated AI PDF tools.
 
 **What makes it stand out:**
 - **Perpetual license at $209.99** — no subscription required. After one year, you've saved versus Adobe's annual pricing. After two years, you've saved $270+. For businesses that hate subscriptions, this is the last major PDF editor offering a buy-once option
-- **300 free AI credits/month** — PDF Editor includes document summarization, AI-assisted redaction, and chat-with-PDF at no additional cost. Not unlimited, but enough for occasional use without paying extra
+- **300 free AI credits/month** — the PDF Editor subscription includes document summarization, AI-assisted redaction, and chat-with-PDF at no additional cost. Not unlimited, but enough for occasional use without paying extra
 - **Enterprise volume discounts** — up to 30% off for teams of 15+. Adobe's enterprise pricing is notoriously opaque; Foxit publishes theirs
 - **Cloud document management** — subscription plans include cloud storage and collaboration features, bridging the gap between desktop editor and team workflow tool
 
@@ -275,7 +275,7 @@ Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, an
 - Mac version historically lags behind Windows in features and stability
 - The interface looks dated compared to Adobe and UPDF — functional but not modern
 
-**Who it's for:** Businesses and professionals who want a full-featured PDF editor with occasional AI assistance and don't want to pay Adobe's subscription prices. The perpetual license is the key differentiator — if your team edits PDFs regularly but doesn't need deep AI features, Foxit delivers 80% of Adobe's capability at 40% of the cost. If AI is your primary need, the dedicated tools above are better.
+**Who it's for:** Businesses and professionals who want a full-featured PDF editor and don't want to pay Adobe's subscription prices. The perpetual license (which has no AI Assistant) is the key differentiator — if your team edits PDFs regularly but doesn't need deep AI features, Foxit delivers 80% of Adobe's capability at 40% of the cost. If AI is your primary need, the dedicated tools above are better.
 
 ---
 
@@ -307,7 +307,7 @@ Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, an
 
 **If your organization already uses Acrobat:** Move to Acrobat Studio ($24.99/month, annual, billed monthly), which includes the AI Assistant. The native integration and cross-document analysis across 100 PDFs justify the premium over standalone tools.
 
-**If you want one purchase for the editor:** UPDF at $79.99 lifetime (AI Assistant is a yearly extra) or Foxit at $209.99 perpetual. UPDF is better for AI features; Foxit is better for traditional PDF editing.
+**If you want one purchase for the editor:** UPDF at $79.99 lifetime (AI Assistant is a yearly extra) or Foxit at $209.99 perpetual (no AI Assistant). UPDF is better for AI features; Foxit is better for traditional PDF editing.
 
 **If you do academic research:** SciSpace. The 280M paper index and literature review automation aren't features you'll find anywhere else.
 

@@ -31,14 +31,14 @@ The AI coding market has gotten crowded. GitHub Copilot added a free tier, Curso
 
 **Update:** Cursor was renamed Grok Build on November 30, 2026. Where this article still says Cursor, it means the same editor.
 
-**Price:** Free / $8/mo (Plus) / $30/mo (Premium) / $100/mo (Super) / $200/mo (Ultra), billed monthly; $80 / $300 / $1,000 / $2,000 billed yearly. Teams: $30, $100 or $200 per seat/mo. The old Pro and Pro+ plans are closed to new customers.
+**Price:** Free / $8/mo (Plus) / $30/mo (Premium) / $100/mo (Super) / $200/mo (Ultra), billed monthly. The old Pro and Pro+ plans are closed to new customers.
 **Free Tier:** Yes, with limited usage
 
 Cursor isn't just another VS Code extension. It's a full code editor (forked from VS Code) rebuilt from the ground up with AI at its core. That distinction matters. Instead of bolting AI suggestions onto an existing editor, Cursor indexes your entire codebase and keeps that context alive as you work. When you ask it to refactor a function, it understands how that function connects to everything else in your project.
 
 The real magic is in Cursor's agentic mode. You can describe what you want in natural language ("add error handling to all API routes and write tests for each one"), and the agent will plan, execute across multiple files, and show you exactly what changed. Multi-file editing is a core strength of Cursor. It is designed to maintain type safety, import paths, and project conventions across changes that span many files.
 
-Background Agents, available on paid plans, let you kick off a task and keep coding while Cursor works in the background. For teams, the Teams plan ($30, $100 or $200 per seat per month) adds admin controls, audit logs, and SCIM provisioning. The one catch is model usage: heavy users will bump against caps and may want Super ($100/mo) or Ultra ($200/mo), which include 15x and 50x the usage of Plus.
+Background Agents, available on paid plans, let you kick off a task and keep coding while Cursor works in the background. For teams, the team plan adds admin controls, audit logs, and SCIM provisioning. The one catch is model usage: heavy users will bump against caps and may want Super ($100/mo) or Ultra ($200/mo), which include 15x and 50x the usage of Plus.
 
 **Pros:**
 - Full-codebase indexing means the AI actually understands your project structure
@@ -180,7 +180,7 @@ Tabnine occupies a unique position in this list: it's the only tool that offers 
 
 Beyond security, Tabnine's Context Engine connects to your organization's codebase across Bitbucket, GitHub, GitLab, and Perforce. It learns your team's coding standards, APIs, and patterns, then applies them consistently across suggestions. The platform supports autonomous agents with optional user-in-the-loop oversight, AI chat in the IDE, and full CLI access. MCP support means it integrates with Git operations, testing frameworks, JIRA, Confluence, Docker, and CI/CD systems.
 
-At $59/user/month, Tabnine is the most expensive tool on this list by a wide margin. That price only makes sense for enterprises where compliance and data sovereignty aren't optional. For a 50-developer team, you're looking at $35,400/year. Compare that to GitHub Copilot Enterprise at $23,400/year or Grok Build (formerly Cursor) Teams at $18,000/year on $30 seats. The premium buys you deployment flexibility and privacy guarantees that no other tool matches. But if you don't need air-gapped deployment, you're overpaying for code completion that may not be as strong as Cursor or Copilot.
+At $59/user/month, Tabnine is the most expensive tool on this list by a wide margin. That price only makes sense for enterprises where compliance and data sovereignty aren't optional. For a 50-developer team, you're looking at $35,400/year. Compare that to GitHub Copilot Enterprise at $23,400/year. The premium buys you deployment flexibility and privacy guarantees that no other tool matches. But if you don't need air-gapped deployment, you're overpaying for code completion that may not be as strong as Cursor or Copilot.
 
 **Pros:**
 - Only tool with true air-gapped, on-premises deployment for regulated environments
