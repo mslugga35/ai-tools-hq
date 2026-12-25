@@ -34,17 +34,17 @@ I've researched and compared AI tools for agency workflows—from pitch decks to
 | Workflow | Best Pick | Price | What It Replaces |
 |----------|-----------|-------|------------------|
 | Strategy, briefs, research | [Claude](/tools/claude) | Free–$20/mo | Senior strategist research time |
-| Marketing copy at scale | [Jasper](/tools/jasper) | $39–$125/mo | Junior copywriter (4–6 weeks) |
+| Marketing copy at scale | [Jasper](/tools/jasper) | From $59/mo (billed yearly) | Junior copywriter (4–6 weeks) |
 | Social graphics & design | [Canva AI](/tools/canva-ai) | $13/mo | Graphic designer (20+ hours/mo) |
 | Concept art & moodboards | [Midjourney](/tools/midjourney) | $10–$120/mo | Art director + mood research |
-| Client-facing video | [Synthesia](https://synthesia.io?via=matt-morales) | $30–$200/mo | Video producer (3–5 days/project) |
-| Personalized outreach video | [HeyGen](/tools/heygen) | $15–$480/mo | Video shoot + talent (2–3 weeks) |
+| Client-facing video | [Synthesia](https://synthesia.io?via=matt-morales) | $19–$89/mo | Video producer (3–5 days/project) |
+| Personalized outreach video | [HeyGen](/tools/heygen) | $29–$149/mo | Video shoot + talent (2–3 weeks) |
 | Ad creative testing | [AdCreative AI](/tools/adcreative-ai) | $29–$99/mo | Creative director + designer |
-| SEO content optimization | [Surfer SEO](/tools/surfer-seo) | $89–$179/mo | SEO specialist (4–6 hours/article) |
+| SEO content optimization | [Surfer SEO](/tools/surfer-seo) | $49–$359/mo | SEO specialist (4–6 hours/article) |
 | Meeting notes & summaries | [Fireflies AI](/tools/fireflies-ai) | Free–$18/mo | Intern/assistant (3–4 hours/week) |
-| Project management & docs | [Notion AI](/tools/notion-ai) | $10/mo (Notion) | Project coordinator overhead |
+| Project management & docs | [Notion AI](/tools/notion-ai) | $20/seat/mo (Business) | Project coordinator overhead |
 | Brand voice consistency | [Grammarly](/tools/grammarly) | $12–$30/mo | Editor role (across team) |
-| Podcast/video editing | [Descript](/tools/descript) | $12–$25/mo | Editor + transcriber (6–8 hours/week) |
+| Podcast/video editing | [Descript](/tools/descript) | $16–$65/mo | Editor + transcriber (6–8 hours/week) |
 
 ---
 
@@ -56,11 +56,11 @@ Claude handles the work that directly impacts your hourly rate: competitive anal
 
 Example workflow: Your team lands a new D2C e-comm client. Instead of one strategist spending 8 hours researching the market, you dump 10 competitor websites + 3 industry reports into Claude with a prompt like "Analyze these 10 competitors' positioning statements. What 3 positioning angles are *not* being used? For a [client type], what would resonate?" You get back a structured brief with real gaps and angles. Your strategist uses that as a starting point, adds judgment and client history, and builds a positioning recommendation faster.
 
-Price-wise, Claude's free tier covers most small agencies. The paid tier ($20/month) removes rate limits and gets you access to better reasoning. For an agency billing $150+ per hour, a $20/month tool paying for itself 10x over is a no-brainer.
+Price-wise, Claude's free tier covers most small agencies. The paid tier ($20/month) raises the usage limits and gets you access to better reasoning. For an agency billing $150+ per hour, a $20/month tool paying for itself 10x over is a no-brainer.
 
 **Price:** Free, or $20/month for Pro
 
-**Free Tier:** 200K tokens/month in free tier, covers 3–4 strategy docs per week
+**Free Tier:** Limited usage, capped every 5 hours and every week
 
 **Pros:**
 - No hallucinations on document analysis (critical for client research)
@@ -85,9 +85,9 @@ The template system is where Jasper shines—it learns your client's voice, auto
 
 Real scenario: You're launching three simultaneous client campaigns (SaaS, e-comm, agency services). That's 15 different ad angles, email sequences, and landing page headlines. A copywriter doing this manually: 6–8 hours. Jasper with setup: 90 minutes for first drafts, 2–3 hours for editing and refinement.
 
-**Price:** $39–$125/month
+**Price:** Pro $69/month billed monthly or $59 billed yearly; Business is custom
 
-**Free Tier:** 5-day free trial (no credit card)
+**Free Tier:** 7-day free trial
 
 **Pros:**
 - Template library saves hours on setup (you're not starting from scratch)
@@ -164,9 +164,9 @@ Agencies can use this for: client onboarding videos, SaaS product explainers, tr
 
 Script-to-video turnaround: 30 minutes. Revisions: 5 minutes (change text, regenerate).
 
-**Price:** $30–$200/month, pay-per-project options available
+**Price:** Starter $19/month or Pro $89/month billed monthly ($14 and $59 billed yearly); Team and Enterprise are quoted
 
-**Free Tier:** Limited trial (1 video to test)
+**Free Tier:** Free Basic plan with 10 minutes of video a month
 
 **Affiliate:** [https://synthesia.io?via=matt-morales](https://synthesia.io?via=matt-morales)
 
@@ -191,9 +191,9 @@ Your BDR writes a script, HeyGen pulls prospect names and details from a CSV, an
 
 For agencies selling to other agencies, this is how you differentiate outreach.
 
-**Price:** $15–$480/month (depends on video minutes per month)
+**Price:** Creator $29/month billed monthly ($24 billed annually), Pro $49, Business $149 plus $20 per added seat
 
-**Free Tier:** Limited trial (test with 1–2 videos)
+**Free Tier:** 3 videos a month, watermarked, up to 1 minute each
 
 **Pros:**
 - Mass personalization without mass effort (100 videos in hours)
@@ -241,7 +241,7 @@ Surfer SEO analyzes the top 10 Google results for your keyword and tells you: wo
 
 For agencies managing content for multiple clients, Surfer is built to cut down on research and structure decisions.
 
-**Price:** $89–$179/month
+**Price:** Discovery $49/month (billed yearly); Standard $119, Pro $219, Peace of Mind $359 billed monthly (yearly billing costs less)
 
 **Free Tier:** Limited trial (1–2 audits to test)
 
@@ -291,9 +291,9 @@ Your team uses Notion for everything. Scope docs, client briefs, campaign checkl
 
 For agencies, this is where Notion becomes a strategic asset instead of just a workspace. Institutional knowledge becomes searchable, reusable, and shareable.
 
-**Price:** $10/month (Notion Plus, includes AI)
+**Price:** $20 per seat/month (Notion Business, includes AI credits); Plus is $10 but only has a trial of Notion AI
 
-**Free Tier:** Notion Free ($0) without AI features
+**Free Tier:** Notion Free ($0) includes only a limited AI trial
 
 **Pros:**
 - Works across your entire workspace (not isolated to one tool)
@@ -341,7 +341,7 @@ Descript transcribes the full episode, converts the transcript into an editable 
 
 For agencies producing client content (podcasts, YouTube shows, training videos), this is meant to cut editing time.
 
-**Price:** $12–$25/month
+**Price:** Hobbyist $24/month or Creator $35/month billed monthly ($16 and $24 billed yearly); Business $65 ($50 yearly)
 
 **Free Tier:** Limited to 1 hour/month (enough to test)
 
@@ -371,23 +371,23 @@ This tier is for agencies bootstrapping or testing before bigger investment. You
 
 ### Tier 2: Growing Agency ($200–$350/month)
 - [Claude](/tools/claude) — $20/mo (Pro)
-- [Jasper](/tools/jasper) — $75/mo (Team)
+- [Jasper](/tools/jasper) — $69/mo (Pro, one seat)
 - [Canva AI](/tools/canva-ai) — $13/mo
-- [Midjourney](/tools/midjourney) — $30/mo (Basic)
-- [Synthesia](https://synthesia.io?via=matt-morales) — $75/mo (Professional)
+- [Midjourney](/tools/midjourney) — $30/mo (Standard)
+- [Synthesia](https://synthesia.io?via=matt-morales) — $89/mo (Pro)
 - [Fireflies AI](/tools/fireflies-ai) — $10/mo
-- [Notion AI](/tools/notion-ai) — $10/mo
-- [Grammarly](/tools/grammarly) — $15/mo (Team)
-- **Total:** $248/month, covers strategy, copy, design, video, calls, operations
+- [Notion AI](/tools/notion-ai) — $20/mo (Business, per seat)
+- [Grammarly](/tools/grammarly) — $12/mo (Pro, billed annually)
+- **Total:** $263/month, covers strategy, copy, design, video, calls, operations
 
 This is where you start seeing ROI. You've got video production in-house, your calls are documented automatically, and your team moves 2–3x faster on deliverables. You can handle 3–4x client projects without adding headcount.
 
 ### Tier 3: Full-Service Shop ($500–$800/month)
 - All Tier 2 tools, plus:
 - [AdCreative AI](/tools/adcreative-ai) — $50/mo
-- [Surfer SEO](/tools/surfer-seo) — $99/mo
-- [HeyGen](/tools/heygen) — $60/mo (for outreach-heavy agencies)
-- [Descript](/tools/descript) — $25/mo
+- [Surfer SEO](/tools/surfer-seo) — $119/mo (Standard)
+- [HeyGen](/tools/heygen) — $49/mo (Pro, for outreach-heavy agencies)
+- [Descript](/tools/descript) — $24/mo (Creator, billed yearly)
 - Additional seats on Jasper, Synthesia, Midjourney — $100–$200/mo
 - **Total:** $600–$800/month, 10–15 person team supported
 

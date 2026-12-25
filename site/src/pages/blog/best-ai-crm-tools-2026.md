@@ -33,28 +33,28 @@ We researched 10 AI CRM tools and compared them across small-team, mid-market, a
 
 | Use Case | Best Pick | Price | What It Replaces |
 |----------|-----------|-------|------------------|
-| Growing SaaS teams (0-20 reps) | HubSpot CRM | Free–$120/user | Salesforce complexity, manual follow-ups |
-| Enterprise sales ops | Salesforce Einstein | $165+/user | Spreadsheet forecasting, manual lead scoring |
-| SMBs (5-15 people) | Freshsales | $29–$79/user | Scattered Slack channels, duplicate data |
+| Growing SaaS teams (0-20 reps) | HubSpot CRM | Free–$150/seat | Salesforce complexity, manual follow-ups |
+| Enterprise sales ops | Salesforce Einstein | $195+/user | Spreadsheet forecasting, manual lead scoring |
+| SMBs (5-15 people) | Freshsales | $9–$59/user | Scattered Slack channels, duplicate data |
 | Lean pipelines (1-5 reps) | Pipedrive AI | $14–$50/user | Gmail, Google Sheets, memory |
-| Multi-channel startups | Clay | $99–$499/month | Manual prospecting, list-building |
-| Visual deal tracking | Monday Sales CRM | $99–$799/month | Notion, Asana for sales |
-| Inside sales focus | Close CRM | $29–$99/user | Dialer software, separate call logs |
+| Multi-channel startups | Clay | Free–$495/month | Manual prospecting, list-building |
+| Visual deal tracking | Monday Sales CRM | $12–$41/seat | Notion, Asana for sales |
+| Inside sales focus | Close CRM | $9–$149/user | Dialer software, separate call logs |
 | Outbound prospecting | Apollo.io | $49–$299/month | LinkedIn stalking, cold email templates |
-| AI-first teams | Attio | $50–$250/user | Traditional CRM + Zapier stacks |
+| AI-first teams | Attio | Free–$125+/workspace | Traditional CRM + Zapier stacks |
 | All-in-one value | Zoho CRM | $18–$45/user | HubSpot upgrade costs, separate tools |
 
 ## 1. HubSpot CRM — Best Free AI CRM for Growing Teams
 
-HubSpot's free tier is genuinely free — no credit card, no time limit, no feature lockout after 30 days. You get basic contact management, deal tracking, and a feed that shows activity. Add HubSpot's AI features and you cover a good share of what growing teams need for zero dollars.
+HubSpot's free tier is genuinely free — no credit card, no time limit, no feature lockout after 30 days. You get basic contact management, deal tracking, and a feed that shows activity. Add HubSpot's AI features and you cover a good share of what a very small team needs for zero dollars, within 2 users and 1,000 contacts.
 
 The AI does contact scoring (which contacts are sales-ready based on engagement), suggests next steps in deals, and generates email drafts based on conversation history. It's not genius-level automation, but it is meant to flag stalled deals that would otherwise die because nobody had a system to catch them.
 
 **Workflow example:** A contact lands on your site, fills a form. HubSpot's AI reads your existing customer data, predicts if they're likely to close, and automatically sets their priority. Your rep sees it's a hot lead and reaches out that day instead of three weeks later.
 
-**Price:** Free (unlimited contacts, deals, basic AI) | $50–$120/user/month for Sales Hub
+**Price:** Free (2 users, 1,000 contacts) | Sales Hub per seat/month: Starter $20, Professional $100 monthly or $90 annually (plus $1,500 onboarding), Enterprise $150 (plus $3,500 onboarding)
 
-**Free tier?** Yes, genuinely unlimited free tier
+**Free tier?** Yes, with no time limit, for up to 2 users and 1,000 contacts
 
 **Pros:**
 - Zero cost for core CRM + basic AI features
@@ -65,7 +65,7 @@ The AI does contact scoring (which contacts are sales-ready based on engagement)
 **Cons:**
 - Free tier lacks reporting depth (limited dashboards)
 - Advanced AI features require paid tiers
-- Contact limit on email sequences in free tier (100 contacts)
+- Free plan is capped at 2 users and 1,000 contacts
 
 ---
 
@@ -77,9 +77,9 @@ The catch: Salesforce is complicated. It's built for 50+ person teams with dedic
 
 **Workflow example:** Your VP of Sales gets an alert: Einstein flagged 8 deals that have 45% risk of slipping based on email engagement, meeting frequency, and contact changes. She focuses on one strategic intervention per deal instead of manually reviewing 200 deals.
 
-**Price:** $165–$330/user/month (includes Salesforce license + Einstein features)
+**Price:** Core $195, Advanced $395, Max $550 per user/month, billed annually (Starter Suite $25 and Pro Suite $100 include less AI)
 
-**Free tier?** No, but 30-day trial available
+**Free tier?** No, but a free trial is offered
 
 **Pros:**
 - Predictions use your full dataset
@@ -89,7 +89,7 @@ The catch: Salesforce is complicated. It's built for 50+ person teams with dedic
 
 **Cons:**
 - Steep learning curve — requires admin or consultant to set up properly
-- Expensive for small teams (often $20K+/year minimum)
+- Expensive for small teams (10 Core seats is $23,400 a year)
 - Implementation takes 2-3 months
 
 ---
@@ -102,7 +102,7 @@ Freshworks' AI learns what your top deals look like and flags similar leads for 
 
 **Workflow example:** A rep closes a $50K deal. Freshworks' AI notices it came from a cold outreach on LinkedIn, involved 4 touchpoints, and took 6 weeks. When the next similar lead comes in, AI automatically surfaces that playbook and the rep replicates it.
 
-**Price:** $29–$79/user/month
+**Price:** Growth $9, Pro $39, Enterprise $59 per user/month, billed annually
 
 **Free tier?** 14-day trial, no free plan
 
@@ -150,11 +150,11 @@ Zoho CRM is the budget-conscious pick without sacrificing features. Zia (Zoho's 
 
 The Zoho ecosystem is deep: CRM, email, calls, analytics, and more, all integrated under one license. You're not building a Frankenstein stack of 5 different tools.
 
-**Workflow example:** A growing team that has outgrown HubSpot's free tier can look at Zoho for lead scoring and multi-channel tools at a lower per-seat price than HubSpot's paid tiers.
+**Workflow example:** A growing team that has outgrown HubSpot's free tier can look at Zoho for lead scoring and multi-channel tools at a lower per-seat price than HubSpot Professional.
 
 **Price:** $18–$45/user/month
 
-**Free tier?** Yes, free tier with 1 user and limited contacts
+**Free tier?** Yes, free for up to 3 users
 
 **Pros:**
 - Lowest cost per user for feature-rich CRM
@@ -177,9 +177,9 @@ If your bottleneck is finding prospects and building clean lists, Clay is built 
 
 **Workflow example:** Your team wants to target 500 marketing agencies with revenue $1-10M. Clay builds the list, enriches it with decision-maker emails and company tech stacks, and drops it into HubSpot. Your reps start making calls the next day instead of spending a week on list building.
 
-**Price:** $99–$499/month (not per user)
+**Price:** Flex $50/month; Launch $167 and Growth $446/month billed annually ($185 and $495 monthly); not per user
 
-**Free tier?** No, but $99/month is all you need for small teams
+**Free tier?** Yes, with 500 actions and 100 data credits a month
 
 **Pros:**
 - Automates list building
@@ -202,9 +202,9 @@ The interface is modern and keyboard-shortcut friendly (designed for fast teams)
 
 **Workflow example:** A Series A founder closes a customer and Attio automatically extracts the deal terms, contract dates, and decision timeline into structured fields. No manual data entry. By the time the founder hands off to customer success, all the context is already in Attio.
 
-**Price:** $50–$250/user/month
+**Price:** Free (up to 3 seats) | Plus $50/month billed monthly ($40 annually) | Pro $125 ($100 annually). Each includes 1 seat; extra seats are $44 ($35) on Plus and $99 ($79) on Pro
 
-**Free tier?** 14-day trial, no free plan
+**Free tier?** Yes, up to 3 seats; new workspaces also get a 14-day Pro trial
 
 **Pros:**
 - Modern, intuitive interface (no clunky CRM design)
@@ -215,7 +215,7 @@ The interface is modern and keyboard-shortcut friendly (designed for fast teams)
 **Cons:**
 - Smaller ecosystem (fewer integrations than HubSpot/Salesforce)
 - Reporting is functional but not as deep as enterprise options
-- Pricey for very small teams (start at $50/user minimum)
+- Paid plans add a charge per extra seat (Pro is $125/month before extra seats)
 
 ---
 
@@ -227,9 +227,9 @@ The AI isn't as sophisticated as HubSpot or Salesforce, but it handles the basic
 
 **Workflow example:** A deal moves to "negotiation" stage. Monday CRM automatically creates a task for legal review, notifies the VP, and sends a Slack reminder. No manual intervention needed.
 
-**Price:** $99–$799/month (per board, not per user)
+**Price:** Basic $12, Standard $17, Pro $28 per seat/month billed yearly ($18, $25 and $41 monthly), 3-seat minimum
 
-**Free tier?** Limited free tier available
+**Free tier?** No permanent free plan; 14-day trial
 
 **Pros:**
 - Excellent if team already uses Monday.com
@@ -238,7 +238,7 @@ The AI isn't as sophisticated as HubSpot or Salesforce, but it handles the basic
 - Reasonably priced for what you get
 
 **Cons:**
-- Pricing is per board, not per user (can get expensive at scale)
+- Pricing is per seat with a 3-seat minimum (can get expensive at scale)
 - Less mature than Salesforce or HubSpot
 - Reporting is visual-first but less detailed
 
@@ -252,7 +252,7 @@ If your sales process is phone-heavy (B2B SMB sales, staffing, insurance), Close
 
 **Workflow example:** A rep calls a prospect, pitches, and the prospect says "send over pricing." Close records the call, auto-transcribes it, and automatically sends a follow-up with pricing attached, tagged with the conversation summary, all while the rep is on the next call.
 
-**Price:** $29–$99/user/month
+**Price:** Solo $19 (1 user), Essentials $49, Growth $109, Scale $149 per user/month billed monthly; $9, $35, $99 and $139 billed annually
 
 **Free tier?** 14-day trial
 
@@ -297,19 +297,19 @@ You're not just managing deals, you're managing outbound campaigns. If your sale
 ## Building Your AI CRM Stack: 3 Tiers
 
 **Lean Tier ($0–$50/month):**
-- HubSpot CRM (free) + Clay ($99, shared across team) or Pipedrive solo ($14/user)
+- HubSpot CRM (free) + Clay (free, or $50 Flex shared across team) or Pipedrive solo ($14/user)
 - Best for: Founder-led sales, <5 people
 - Focus: Basic deal tracking, cold outreach
 
-**Growing Tier ($200–$400/month):**
-- Freshsales ($29–$79/user, 5 people = $145–$395) + optional Clay ($99) for prospecting
+**Growing Tier ($100–$400/month):**
+- Freshsales ($9–$59/user, 5 people = $45–$295) + optional Clay ($50+) for prospecting
 - Or: Pipedrive ($50/user, 4 people = $200) + Apollo ($99) for outbound
 - Best for: Scaling to 10–20 reps, need visibility and outbound volume
 - Focus: Sales ops visibility, lead enrichment, team collaboration
 
 **Enterprise Tier ($500–$1000+/month):**
-- Salesforce ($165+/user, 10 people = $1,650+) + specialized tools as needed (Clay, Apollo for SDR team)
-- Or: Attio ($150/user, 10 people = $1,500) for forward-thinking startups
+- Salesforce ($195+/user, 10 people = $1,950+) + specialized tools as needed (Clay, Apollo for SDR team)
+- Or: Attio Pro (10 people = about $811/month billed annually) for forward-thinking startups
 - Best for: 20+ reps, complex deal cycles, need forecasting and attribution
 - Focus: Predictive analytics, team performance, multi-stage pipeline visibility
 
@@ -339,7 +339,7 @@ You're not just managing deals, you're managing outbound campaigns. If your sale
 
 We don't have measured ROI figures for these tools, so use the list-price ranges below as a starting point and track your own results:
 
-- **Cost per rep per year:** HubSpot/Pipedrive ($600–$2,400) vs. Salesforce ($1,980–$3,960)
+- **Cost per rep per year:** HubSpot/Pipedrive paid plans ($168–$1,800) vs. Salesforce Core to Advanced ($2,340–$4,740)
 
 The payoff to aim for isn't "more reps." It's "same reps, more time selling."
 
