@@ -32,7 +32,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 | **ClickUp** | Mid-market teams, feature depth | $9/user/mo (billed yearly) | 30 days |
 | **Monday.com** | Visual teams, asynchronous work | $9/user/mo (billed yearly) | 14 days |
 | **Asana** | Cross-functional projects, UX polish | $10.99/user/mo (billed yearly) | 30 days |
-| **Notion AI** | Documentation-first teams | $10/seat/mo (billed monthly) | 30 days |
+| **Notion AI** | Documentation-first teams | $10 per user/month (Plus) | 30 days |
 | **Linear** | Software engineering teams | $10/user/mo (billed yearly) | 14 days |
 | **Shortcut** | Agile teams, sprints | $8.50/user/mo (billed yearly) | 30 days |
 | **Wrike** | Enterprise, complex workflows | $10/user/mo (billed yearly) | 14 days |
@@ -151,7 +151,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Table Relations Intelligence:** AI suggests database connections and reduces manual linking
 - **Integration Connectors:** Slack, email, forms, Google Drive embeds for unified workspace
 
-**Pricing:** $10/user/month billed monthly (Plus, includes a trial of Notion AI), $20/user/month billed monthly (Business, includes 1,500 Standard AI credits per seat per month). Free plan includes only a trial of Notion AI.
+**Pricing:** $10 per user/month (Plus), which includes a trial of Notion AI; $20 per user/month (Business), which includes 1,500 Standard AI credits per seat per month). Free plan includes only a trial of Notion AI.
 
 **Pros:**
 - Lowest adoption barrier if team already uses Notion (lightweight change)

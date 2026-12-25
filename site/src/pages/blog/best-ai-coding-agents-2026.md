@@ -171,7 +171,7 @@ Devin Desktop is likely to trail Grok Build on complex multi-file refactors and 
 | **OpenAI Codex** | Terminal-based, cloud-executed agent | GPT-4o powered; competes directly with Claude Code |
 | **Replit Agent** | Full-stack web app generation from prompts | Zero setup; deploys to Replit automatically |
 | **Continue.dev** | Open-source, self-hosted code assistant | Full control over models; no data leaves your infra |
-| **Cody (Sourcegraph)** | Codebase-aware agent for enterprise | Best context at massive scale (millions of lines) |
+| **Cody (Sourcegraph)** | Codebase-aware agent for enterprise | Sourcegraph's pricing page no longer mentions Cody; confirm it is offered |
 
 ---
 
@@ -184,7 +184,7 @@ Devin Desktop is likely to trail Grok Build on complex multi-file refactors and 
 | Live inside GitHub Issues → PRs | **Copilot Workspace** |
 | Have well-scoped tasks and want to fully delegate | **Devin** |
 | Want agent mode on a budget | **Devin Desktop Cascade** |
-| Have massive enterprise codebases | **Cody (Sourcegraph)** |
+| Have massive enterprise codebases | **Cody (Sourcegraph)**, if still offered |
 
 ---
 

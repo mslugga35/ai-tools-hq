@@ -151,7 +151,7 @@ Grammarly has matured beyond grammar checking. The 2026 version uses AI to detec
 
 **Price:** $119/month (Standard); $219/month (Pro); both billed yearly
 
-Surfer SEO combines AI content generation with competitive SERP analysis and real-time SEO metrics. Generate an outline, write a first draft, then refine with Surfer's recommendations for keyword density, semantic related terms, content structure, and competitor analysis. The editor shows readability scores, search intent alignment, and word count targets based on top-ranking content.
+Surfer SEO (now at surfer.ai) combines AI content generation with competitive SERP analysis and real-time SEO metrics. Generate an outline, write a first draft, then refine with Surfer's recommendations for keyword density, semantic related terms, content structure, and competitor analysis. The editor shows readability scores, search intent alignment, and word count targets based on top-ranking content.
 
 **Pros:**
 - Real-time SERP analysis and competitor benchmarking

@@ -14,7 +14,7 @@ faqs:
     answer: "Start with Notion AI or ChatGPT for foundational planning and communication templates, then add Canva for design work. Once your business scales, invest in HoneyBook or Moxo for full client management. This phased approach lets you test workflows before committing to premium platforms."
   
   - question: "How much can I save using AI tools instead of hiring staff?"
-    answer: "Administrative work takes up a large share of a planner's time on each event, and AI tools can reduce some of it. Premium tools like HoneyBook ($30-83/month, billed annually) can pay for themselves if the time you save is worth more than the subscription."
+    answer: "Administrative work takes up a large share of a planner's time on each event, and AI tools can reduce some of it. Premium tools like HoneyBook ($36-129/month at list price) can pay for themselves if the time you save is worth more than the subscription."
   
   - question: "Are AI-generated wedding copy and content original enough?"
     answer: "AI tools generate solid first drafts but require personalization. Jasper and ChatGPT excel at creating email templates, social media copy, and timeline descriptions—but successful planners edit them to match their brand voice. The AI handles the first draft; you refine the rest."
@@ -93,9 +93,9 @@ Client questionnaire analysis is a useful feature. When a bride submits her ques
 
 **Pricing**
 
-- Starter: $30/month (billed annually)
-- Essentials: $38/month (billed annually)
-- Premium: $83/month (billed annually)
+- Starter: $36/month (list price)
+- Essentials: $59/month (list price)
+- Premium: $129/month (list price)
 
 **Pros**
 
@@ -108,7 +108,7 @@ Client questionnaire analysis is a useful feature. When a bride submits her ques
 
 **Cons**
 
-- Pricing adds up for solo planners starting out ($30/month minimum, billed annually)
+- Pricing adds up for solo planners starting out ($36/month minimum at list price)
 - Steep learning curve for setting up automation workflows
 - Limited social media integration (you manage Instagram/Pinterest separately)
 - AI questionnaire analysis sometimes misses context (requires human review)
@@ -357,8 +357,8 @@ A client onboarding template can include a set of questions about the event, and
 **Pricing**
 
 - Free: Basic workspace, limited blocks
-- Plus: $10/seat/month (trial of Notion AI only)
-- Business: $20/seat/month (includes monthly AI credits per seat)
+- Plus: $10 per user/month (Plus), trial of Notion AI only
+- Business: $20 per user/month (Business) (includes monthly AI credits per seat)
 
 **Pros**
 
@@ -386,7 +386,7 @@ A client onboarding template can include a set of questions about the event, and
 | Tool | Best For | Cost | Learning Curve |
 |------|----------|------|----------------|
 | **Aisle Planner** | Weddings specialists | $54.99-244.99/mo | Low |
-| **HoneyBook** | Full business automation | $30-83/mo (billed annually) | Medium |
+| **HoneyBook** | Full business automation | $36-129/mo (list price) | Medium |
 | **Canva** | Visual design (invites, mood boards) | $13/mo | Low |
 | **ChatGPT** | Timelines, copy, brainstorming | $20/mo | Low |
 | **Flodesk** | Client email automation | $38-79/mo (billed yearly) | Low |
@@ -408,12 +408,12 @@ A client onboarding template can include a set of questions about the event, and
 
 **Phase 3: Full Automation (Months 4-6)**
 - Add HoneyBook or Moxo for client management
-- Cost: $71 + $38 = $109/month (using HoneyBook Essentials, billed annually)
+- Cost: $71 + $59 = $130/month (using HoneyBook Essentials at list price)
 
 **For agencies or high-volume planners:**
 - Consider Notion AI for vendor/client databases
 - Keep Jasper for content marketing
-- Full stack: ChatGPT + Canva + Flodesk + HoneyBook + Notion = ~$120/month
+- Full stack: ChatGPT + Canva + Flodesk + HoneyBook + Notion = ~$140/month
 
 ---
 
@@ -425,12 +425,12 @@ Without AI tools:
 - 25 hours admin/planning work per event × 18 events = 450 hours/year
 - At $50/hour value = $22,500 in labor
 
-With AI tools ($120/month stack):
+With AI tools ($140/month stack):
 - 12 hours admin/planning work per event × 18 events = 216 hours/year
 - Savings: 234 hours/year
 - At $50/hour = $11,700 saved in labor
-- Tool costs: $120 × 12 = $1,440/year
-- **Net ROI: $10,260/year** (or +710% return on investment)
+- Tool costs: $140 × 12 = $1,680/year
+- **Net ROI: $10,020/year** (or +596% return on investment)
 
 Plus indirect benefits: higher client satisfaction, capacity to take more events, reduced burnout.
 

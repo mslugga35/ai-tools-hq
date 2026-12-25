@@ -228,7 +228,7 @@ Notion's template gallery includes freelance-specific setups: CRM databases, pro
 - Template gallery includes freelance-specific workflows
 
 **Cons:**
-- Notion AI is only a trial on Plus; AI credits come with the $20/month Business plan
+- Notion AI is only a trial on Plus; AI credits come with the plan at $20 per user/month (Business)
 - Learning curve — Notion's flexibility means more setup time upfront
 - Can become over-engineered if you build complex systems you don't maintain
 

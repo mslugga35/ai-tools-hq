@@ -30,8 +30,8 @@ The best tools don't just store knowledge — they surface the right information
 
 | Tool | Best For | Starting Price | Free Tier | Category |
 |------|----------|-----------------|-----------|----------|
-| Notion | Small-to-mid teams, startups | Free / $10/user/mo (monthly billing) | Yes | Wiki + Workspace |
-| Confluence | Enterprise teams, Jira users | $5.78/user/mo (monthly billing) | Free (10 users) | Enterprise Wiki |
+| Notion | Small-to-mid teams, startups | Free / $10 per user/month (Plus) | Yes | Wiki + Workspace |
+| Confluence | Enterprise teams, Jira users | $5.78/user/mo | Free (10 users) | Enterprise Wiki |
 | Guru | Customer-facing teams | Custom pricing (not listed) | Not listed | Knowledge Cards |
 | Slite | Remote-first teams | $10/user/mo (billed yearly) | No (14-day trial) | Team Wiki |
 | Tettra | Internal Q&A teams | $8/user/mo (10-user minimum) | No (30-day trial) | Wiki + Q&A |
@@ -46,7 +46,7 @@ The best tools don't just store knowledge — they surface the right information
 
 ### 1. Notion — Best All-in-One Wiki + Workspace
 
-**Price:** Free (personal) / $10/user/mo (Plus, monthly billing) / $20/user/mo (Business, monthly billing) / Custom (Enterprise)
+**Price:** Free (personal) / $10 per user/month (Plus) / $20 per user/month (Business) / Custom (Enterprise)
 **Best for:** Teams that want wiki, project management, and databases in one platform with strong AI features
 
 Notion has evolved from a note-taking app into a genuine knowledge management platform. The wiki features — nested pages, databases, templates, and permissions — are table stakes. What makes Notion a top pick in 2026 is the AI layer: natural language Q&A across your entire workspace, AI writing assistance, automated content summaries, and translation.
@@ -62,7 +62,7 @@ The Q&A feature is the standout. Ask "what's the process for requesting PTO?" an
 - **Integrations** — 100+ integrations including Slack, GitHub, Jira, Google Drive, and Figma
 
 #### Pricing
-Free for personal use. Plus at $10/user/month (monthly billing) adds unlimited file uploads and 30-day version history. Business at $20/user/month (monthly billing) adds advanced permissions, SAML SSO, and bulk export. Enterprise pricing is custom.
+Free for personal use. Plus at $10 per user/month (Plus) adds unlimited file uploads and 30-day version history. Business at $20 per user/month (Business) adds advanced permissions, SAML SSO, and bulk export. Enterprise pricing is custom.
 
 #### Pros
 - One platform replaces wiki + project management + simple databases
@@ -82,7 +82,7 @@ Free for personal use. Plus at $10/user/month (monthly billing) adds unlimited f
 
 ### 2. Confluence — Best for Enterprise & Jira Teams
 
-**Price:** Free (10 users) / $5.78/user/mo (Standard, monthly billing) / $11.16/user/mo (Premium, monthly billing) / Custom (Enterprise)
+**Price:** Free (10 users) / $5.78/user/mo (Standard) / $11.16/user/mo (Premium) / Custom (Enterprise)
 **Best for:** Large organizations, especially those already using Jira and the Atlassian ecosystem
 
 Confluence is the enterprise wiki standard. It's not the prettiest or most innovative, but it handles the hard problems that matter at scale: granular permissions, compliance controls, structured content hierarchies, and deep integration with Jira for linking documentation to tickets and projects.
@@ -98,7 +98,7 @@ Atlassian Intelligence (the AI layer) adds natural language search, content summ
 - **Compliance Controls** — Audit logging, data residency controls, and retention policies for regulated industries
 
 #### Pricing
-Free for up to 10 users. Standard at $5.78/user/month (monthly billing). Premium at $11.16/user/month (monthly billing) adds analytics, AI features, and advanced admin controls. Enterprise pricing is custom with dedicated support.
+Free for up to 10 users. Standard at $5.78/user/month. Premium at $11.16/user/month adds analytics, AI features, and advanced admin controls. Enterprise pricing is custom with dedicated support.
 
 #### Pros
 - Industry standard with massive ecosystem of extensions

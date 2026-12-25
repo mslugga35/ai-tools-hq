@@ -36,7 +36,7 @@ These 10 tools cover the full coaching and consulting lifecycle: winning clients
 | **Client Strategy & Prep** | [Claude](/tools/claude) | Free – $20/mo | Hours of pre-session research |
 | **Session Notes & Summaries** | [Otter.ai](/tools/otter-ai) | Free – $17/mo | Scribbling during sessions |
 | **Proposals & Contracts** | [Claude](/tools/claude) | Free – $20/mo | Template proposals that don't convert |
-| **Scheduling** | Calendly | Free – $16/mo | Back-and-forth email chains |
+| **Scheduling** | Calendly | Free – $16/mo (billed yearly) | Back-and-forth email chains |
 | **Client Portal & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/mo | Scattered spreadsheets |
 | **Content Creation** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | The "I should post more" guilt |
 | **Video Content** | [Descript](/tools/descript) | Free – $24/mo | Expensive video editors |
@@ -134,7 +134,7 @@ The free tier at 300 minutes covers approximately 10 one-hour sessions per month
 
 ### 4. Notion AI — Best for Client CRM and Knowledge Management
 
-**Price:** Free / $10/mo (Plus) / $20/mo (Business, AI included)
+**Price:** Free / $10 per user/month (Plus) / $20 per user/month (Business), AI included
 **Free Tier:** Yes (limited AI queries)
 
 Most coaches manage client information across email, spreadsheets, note apps, and memory. This works at 5 clients. It breaks at 15. Notion consolidates everything into a client management system that scales with your practice.
@@ -162,7 +162,7 @@ For group coaching programs, Notion databases track participant progress, cohort
 
 ### 5. Calendly — Best for Scheduling Without the Back-and-Forth
 
-**Price:** Free / $10/mo (Standard) / $16/mo (Teams)
+**Price:** Free / $10/mo (Standard) / $16/mo (Teams), billed yearly
 **Free Tier:** Yes — one event type
 
 The average coach wastes 2-3 hours per week on scheduling logistics: proposing times, handling reschedules, sending reminders, and managing time zones. Calendly eliminates all of it.
@@ -328,7 +328,7 @@ Your stack should match your practice stage. Over-investing in tools before you 
 [Claude](/tools/claude) (free) for proposals, client prep, and content drafts. [Canva AI](/tools/canva-ai) (free) for all visual materials. [EmailOctopus](https://emailoctopus.com/?ref=matt) (free) for email list building. Calendly (free) for scheduling. [Notion AI](/tools/notion-ai) (free) for client tracking. Total: $0/month. Focus on landing your first 5 clients and proving your methodology before investing in tools.
 
 **Growing practice (5-15 clients, $40-60/month):**
-Upgrade Claude to Pro ($20/month) for unlimited client prep and content. Add [Otter.ai](/tools/otter-ai) ($17/month) for session transcription. Add [ChatGPT](/tools/chatgpt) Plus ($20/month) for content creation at scale. Upgrade Calendly to Standard ($10/month) for multiple event types. Total: $47-67/month. Every tool either saves you 5+ hours per week or directly improves client retention.
+Upgrade Claude to Pro ($20/month) for unlimited client prep and content. Add [Otter.ai](/tools/otter-ai) ($17/month) for session transcription. Add [ChatGPT](/tools/chatgpt) Plus ($20/month) for content creation at scale. Upgrade Calendly to Standard ($10/month billed yearly) for multiple event types. Total: $47-67/month. Every tool either saves you 5+ hours per week or directly improves client retention.
 
 **Scaling to six figures ($80-120/month):**
 Everything above, plus [Descript](/tools/descript) ($24/month) for video content and course creation. Add [Perplexity AI](/tools/perplexity-ai) Pro ($20/month) for deep client and industry research. Consider [SignWell](https://www.signwell.com/?via=matt-morales) ($10/month) for professional contract workflows. Total: $101-121/month. At this stage, the tools aren't a cost — they're what lets you serve 20+ clients at a premium level without burning out or hiring.

@@ -45,7 +45,7 @@ Here are the 11 tools that actually move the needle.
 | Donor email campaigns | Mailchimp | Free (up to 250 contacts; 15% nonprofit discount on paid plans) | Constant Contact/HubSpot ($100+/mo) |
 | Polishing communications | Grammarly | $12/mo (50% nonprofit discount) | Copyeditor ($50-100/hr) |
 | Meeting transcription | Fireflies AI | Free (up to 800 min/mo) | Manual note-taking + assistant |
-| Operations & docs | Notion AI | $20/seat/mo (Business, includes AI; free base Notion) | Shared drives + tribal knowledge |
+| Operations & docs | Notion AI | $20 per user/month (Business), includes AI; free base Notion | Shared drives + tribal knowledge |
 | Impact video creation | Lumen5 | Free tier available | Video editor ($100-500/project) |
 | Audio transcription | Otter AI | Free (300 min/mo) | Temi ($25+) or manual transcription |
 | Podcast/video editing | Descript | $24/mo | Video editor ($2K-5K per project) |
@@ -240,7 +240,7 @@ Real workflow example: A community services nonprofit built a volunteer manageme
 
 **Price:** 
 - Free Notion: $0
-- Notion AI is included in Business: $20/seat/month (Plus is $10/seat/month with a limited AI trial)
+- Notion AI is included in Business: $20 per user/month (Business); Plus is $10 per user/month (Plus) with a limited AI trial
 
 **Free Tier:**
 - Entire Notion workspace is free (databases, documents, wikis)
