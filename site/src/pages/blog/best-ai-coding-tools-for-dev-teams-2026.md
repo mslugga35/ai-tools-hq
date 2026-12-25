@@ -195,7 +195,7 @@ The most rigorous study (McKinsey, 2024) found developers completed tasks 35–4
 ### Is there a trial available before committing?
 
 - **GitHub Copilot**: 30-day free trial for organizations
-- **Grok Build Teams**: No formal team trial, but individual Pro plan ($20/mo) is functionally identical
+- **Grok Build Teams**: No formal team trial; the personal Free and Plus ($8/mo) plans let one developer try it first
 - **Replit Teams**: closed; replaced by the Pro plan
 - **Amazon Q Developer**: Free tier (50 agentic requests/month) is effectively a permanent trial
 

@@ -13,7 +13,7 @@ AI paraphrasing tools solve this by generating alternative versions of your text
 
 The market in 2026 splits into three categories. Dedicated paraphrasers like QuillBot and Wordtune were built specifically for rewriting and do it better than anything else. Full writing suites like Jasper and Copy.ai include rewriting as one feature among many — useful if you need the whole toolkit, overkill if you just want to rephrase a few paragraphs. And grammar tools like Grammarly have bolted paraphrasing onto their existing editing features, which works well if you already pay for them.
 
-Below are seven AI paraphrasing and rewriting tools worth using in 2026, plus two (Rytr and Writesonic) that have changed — ranked by features, pricing, and who they're built for. Every price listed is current as of August 2026.
+Below are seven AI paraphrasing and rewriting tools worth using in 2026, plus two (Rytr and Writesonic) that have changed — ranked by features, pricing, and who they're built for. Most prices were checked on the makers' own pages in December 2026.
 
 ---
 
