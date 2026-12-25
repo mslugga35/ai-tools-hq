@@ -23,7 +23,7 @@ Below are the 9 AI flashcard and study tools worth using in 2026 — ranked by o
 |----------|----------|-------|-------------|
 | **Best Overall** | Quizlet | $2.99/mo (annual) | Market leader, Q-Chat AI tutor, Magic Notes, ChatGPT integration, Google Classroom — the full ecosystem |
 | **Best AI Tutor** | StudyFetch | $7.99/mo | Spark.E AI tutor, Live Lecture Assistant records classes in real-time, 7M+ users |
-| **Best Free Tier** | Knowt | Free / $5/mo | Unlimited AI flashcard generation on free plan, Kai AI chat, one-click Quizlet import |
+| **Best Free Tier** | Knowt | Free / $7.99/mo (annual) | Unlimited AI flashcard generation on free plan, Kai AI chat, one-click Quizlet import |
 | **Best for Knowledge Workers** | Remnote | $18/mo (with AI) | Notes + flashcards + spaced repetition in one app — the closest thing to a second brain |
 | **Best Spaced Repetition** | Brainscape | $7.99/mo (annual) | Confidence-based repetition algorithm backed by cognitive science research |
 | **Best for Power Users** | Anki | Free (+ $24.99 iOS) | Open-source, infinitely extensible, AI plugins for auto-generation — zero recurring cost |
@@ -97,7 +97,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 ## 3. Knowt — Best Free AI Study Tool
 
-**Price:** Free (unlimited flashcards + AI generation) · Premium: $5/mo / $35/yr · Ultra: $12.49/mo (annual at $149.99/yr) / $19.99/mo
+**Price:** Free (unlimited flashcards + AI generation) · Ultra: $7.99/mo (annual, billed $95.99/yr) / $24.99/mo (monthly)
 **Best for:** Students who want AI flashcard generation without paying anything
 **Platforms:** Web, iOS, Android
 
@@ -110,11 +110,11 @@ Before the reviews, five things separate AI study tools that improve retention f
 - **Auto-graded assessments** (Ultra) — AI generates and grades practice tests, giving you detailed feedback on wrong answers. More structured than flashcard review alone
 
 **What could be better:**
-- The Ultra tier at $12.49-19.99/month is expensive for what it adds over the free plan — the jump from free to paid doesn't feel proportional
+- The Ultra tier at $7.99-24.99/month is expensive for what it adds over the free plan — the jump from free to paid doesn't feel proportional
 - We haven't verified how Knowt's AI card quality compares with Quizlet's Magic Notes, so try both on your own notes
 - Smaller user base means fewer community-created study sets to browse
 
-**Who it's for:** Budget-conscious students who want AI flashcard generation without paying. The free tier covers the core features most students need. Upgrade to Premium ($5/mo) for advanced analytics or Ultra ($12.49/mo) only if you want the AI chat tutor.
+**Who it's for:** Budget-conscious students who want AI flashcard generation without paying. The free tier covers the core features most students need. Upgrade to Ultra ($7.99/mo, billed yearly) only if you want the AI chat tutor.
 
 **[Try Knowt →](/tools/knowt)**
 
@@ -122,7 +122,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 ## 4. Remnote — Best for Serious Knowledge Management
 
-**Price:** Free (unlimited notes, 100 AI credits/mo) · Pro: $10/mo / $96/yr · Pro with AI: $18/mo / $216/yr
+**Price:** Free (unlimited notes, 250 AI credits/mo) · Pro: $8/mo / $96/yr (billed yearly) · Pro with AI: $18/mo / $216/yr (billed yearly)
 **Best for:** Graduate students, researchers, and knowledge workers who want notes and flashcards in one system
 **Platforms:** Web, iOS, Android, Windows, macOS, Linux (offline sync)
 
@@ -136,7 +136,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 **What could be better:**
 - The learning curve is steep — Remnote is more powerful than most tools here, but it takes longer to set up and learn. Students who want to upload a PDF and start studying in 5 minutes will find it overwhelming initially
-- Pro with AI at $18/month is the most expensive subscription on this list. The $10/month Pro tier without AI features feels like paying for half a product
+- Pro with AI at $18/month is the most expensive subscription on this list. The $8/month Pro tier without AI features feels like paying for half a product
 - The mobile app is functional but not as polished as Quizlet's or StudyFetch's — note-taking on phones is always awkward
 
 **Who it's for:** Graduate students, medical students, researchers, and knowledge workers who want a single system for notes, flashcards, and long-term knowledge retention. If you're studying for a one-off exam, Quizlet is simpler. If you're building expertise over years, Remnote's integrated approach compounds.

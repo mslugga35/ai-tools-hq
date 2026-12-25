@@ -11,7 +11,7 @@ faqs:
   - question: "Can AI diagnose animal diseases?"
     answer: "AI can assist in diagnosis with impressive accuracy rates—many diagnostic imaging tools report 85-92% agreement with board-certified radiologists on radiographs and ultrasounds. However, AI is always a second opinion, never a replacement for clinical judgment. Veterinarians remain responsible for final diagnoses, physical exams, and treatment plans. The best AI tools flag ambiguous cases for specialist review and include confidence scores so clinicians know when to escalate. FDA-cleared veterinary diagnostic AI tools undergo clinical validation, but they work alongside your expertise, not instead of it."
   - question: "How much do veterinary AI tools cost?"
-    answer: "Costs break down by practice size: solo practitioners pay $150-400/month for integrated platforms with basic diagnostic AI and practice management. Multi-location practices (5+ clinics) budget $800-2,000/month with enterprise pricing and priority support. Diagnostic imaging AI specifically runs $250-800/month depending on case volume and specialization (general radiography vs. exotic medicine). Most tools offer 30-day free trials and monthly subscription models—no large upfront licensing. Some practices report ROI within 6-12 months through reduced diagnostic errors, faster documentation, and recovered billable time."
+    answer: "Costs break down by practice size: solo practitioners pay $150-400/month for integrated platforms with basic diagnostic AI and practice management. Multi-location practices (5+ clinics) budget $800-2,000/month with enterprise pricing and priority support. Diagnostic imaging AI runs from $200/month (Vetology AI bundle) to per-study fees (SignalPET Complete Reports are $30-60 each). Most tools offer free trials and monthly subscription models—no large upfront licensing. Some practices report ROI within 6-12 months through reduced diagnostic errors, faster documentation, and recovered billable time."
   - question: "Which veterinary AI tool should my practice start with?"
     answer: "Start with your biggest bottleneck. If diagnostic certainty is your challenge (missing early-stage conditions), prioritize diagnostic imaging AI like SignalPET. If administrative burden is burning out staff, deploy dictation (Talkatoo) or medical records AI (VetRec) first. If your telemedicine capability needs work, Anipanion or Petriage handle triage and initial assessments. Most successful practices pilot one tool with a subset of staff for 30 days, measure time savings and case improvements, then expand. Enterprise platforms like Digitail or Shepherd work best if you're redesigning your workflow, not just patching problems."
 ---
@@ -30,11 +30,11 @@ The question isn't whether to adopt AI in 2026. It's which tools to implement fi
 
 | Tool | Best For | Price | Free Trial | Integration |
 |------|----------|-------|-----------|-------------|
-| **SignalPET** | AI radiology & radiograph analysis | $400-600/mo | 30 days | PACS, cloud-based |
-| **Vetology AI** | Multi-modal diagnostic imaging (X-ray, ultrasound, CT) | $350-500/mo | 30 days | API, HIPAA-linked |
-| **Shepherd Veterinary Software** | All-in-one practice management + AI | $600-1,500/mo | 14 days | Native integration |
-| **Talkatoo** | Voice-to-text medical documentation | $120-300/mo | Free tier (limited) | Via email/webhook |
-| **VetRec** | AI SOAP notes & medical record synthesis | $200-400/mo | 30 days | EHR plugin |
+| **SignalPET** | AI radiology & radiograph analysis | $30-60 per study | 14 days | PACS, cloud-based |
+| **Vetology AI** | Multi-modal diagnostic imaging (X-ray, ultrasound, CT) | $200/mo AI + teleradiology bundle | Free trial, no card | API, HIPAA-linked |
+| **Shepherd Veterinary Software** | All-in-one practice management + AI | $349-899/mo per practice (Core to Platinum) | No free trial listed (demo) | Native integration |
+| **Talkatoo** | Voice-to-text medical documentation | From $117/mo (billed annually) | 30-day trial | Via email/webhook |
+| **VetRec** | AI SOAP notes & medical record synthesis | $99/vet/mo (annual) or $150/mo (monthly) | 14-day trial | EHR plugin |
 | **Anipanion** | Telemedicine + AI symptom tracking | $250-450/mo | 30 days | Web/app-based |
 | **Petriage** | AI triage & symptom-driven referrals | $180-350/mo | 30 days | Phone, SMS, web |
 | **Digitail** | Unified AI platform (diagnostics, comms, records) | $800-2,000/mo | Free tier (basic) | API, mobile app |
@@ -66,10 +66,10 @@ Vets typically use SignalPET as a second reader during high-caseload periods (em
 **Cons:**
 - Designed for radiography only—doesn't analyze ultrasound or CT (yet)
 - Requires high-resolution digital radiographs; older analog systems need upgrading
-- Pricing scales with case volume; solo practices at lower end, busy EDs $600+/mo
+- Priced per study ($30-60 per Complete Report), so cost scales with case volume
 - Training time required—radiologists need to adjust to AI confidence thresholds
 
-**Bottom Line:** SignalPET is the most widely adopted veterinary diagnostic AI, and for good reason. If your practice handles 50+ radiographs weekly, the cost (approximately $0.50 per case for high-volume users) is offset by faster reporting and reduced missed findings. Start with the 30-day trial, pilot it with one radiologist, and measure turnaround time before full deployment.
+**Bottom Line:** SignalPET is the most widely adopted veterinary diagnostic AI, and for good reason. If your practice handles 50+ radiographs weekly, the cost ($30-60 per Complete Report) is offset by faster reporting and reduced missed findings. Start with the 14-day introduction, pilot it with one radiologist, and measure turnaround time before full deployment.
 
 ---
 
@@ -90,7 +90,7 @@ Vetology integrates via API with major EHR systems (VetSoftVision, ezyVet, Corne
 
 **Cons:**
 - Steeper learning curve; vets need to trust multi-modal synthesis
-- Slightly higher price point than single-modality tools ($500+/mo for active users)
+- Teleradiology reports are extra (from $86/report) on top of the $200/mo AI bundle
 - Ultrasound analysis less mature than radiography; performance varies with probe technique
 - Requires standardized image quality; poor-technique images get low confidence scores
 
@@ -116,7 +116,7 @@ This is a "tear out and replace" system, not a bolt-on. If your practice has bee
 
 **Cons:**
 - Implementation takes 6-8 weeks; requires dedicated staff time for data migration
-- Higher monthly cost ($600-1,500+/mo depending on practice size and modules)
+- Higher monthly cost ($349-899/mo per practice depending on plan and DVM seats; Enterprise custom)
 - Switching from legacy EHR means retraining entire team on new workflows
 - Customization limited compared to open-API platforms
 
@@ -130,10 +130,10 @@ Talkatoo is the simplest tool on this list: veterinary-trained speech-to-text AI
 
 The tool supports voice messages via email or Slack, making it seamless to use. A vet finishes an exam, dictates a quick note while walking to the next room, and Talkatoo drops structured text into their inbox or EHR within 60 seconds. No typing, no handwriting, no waiting. For high-volume clinics, this saves 8-12 minutes per veterinarian per day.
 
-Talkatoo includes a free tier (100 notes/month) that lets solo practitioners try it risk-free. Paid tiers ($120-300/mo) add unlimited dictation, custom terminology training, and EHR integrations via Zapier.
+Talkatoo offers a 30-day trial with full access to every feature. Plans start at $117/mo when paid annually.
 
 **Pros:**
-- Lowest barrier to entry; free tier works for many solo practitioners
+- Low barrier to entry; 30-day trial with full access
 - Veterinary-trained terminology reduces manual editing
 - Voice-first approach fits naturally into exam workflow (no typing during patient time)
 - Works via email, Slack, or web app; no separate software installation
@@ -145,7 +145,7 @@ Talkatoo includes a free tier (100 notes/month) that lets solo practitioners try
 - Backend audio processing takes 30-120 seconds per note (not real-time)
 - No heatmaps or confidence scores; purely a documentation speed tool
 
-**Bottom Line:** Talkatoo is the fastest ROI tool if documentation burden is your main pain point. A $150/mo subscription saves 10 hours per month in typing time—equivalent to $4-6/hour labor savings. Start with the free tier, measure your usage, then upgrade if you exceed 100 notes monthly.
+**Bottom Line:** Talkatoo is the fastest ROI tool if documentation burden is your main pain point. A $117/mo subscription saves 10 hours per month in typing time—equivalent to $4-6/hour labor savings. Start with the 30-day trial, measure your usage, then decide whether to subscribe.
 
 ---
 
@@ -167,7 +167,7 @@ VetRec also handles medical record requests faster. Owners requesting discharge 
 **Cons:**
 - Requires clean data; garbage input (missing vital signs, incomplete histories) = lower-quality synthesis
 - Can be over-verbose for simple cases (healthy puppy vaccination); requires clinician editing
-- Pricing scales with note volume; high-throughput emergency clinics hit $400+/mo
+- Priced per vet ($99/mo billed annually, $150/mo billed monthly), so cost scales with the number of vets
 - Some vets find AI-generated notes require heavy editing initially (learning curve on customization)
 
 **Bottom Line:** VetRec is essential for practices where medical record quality is inconsistent or documentation consumes significant staff time. Emergency clinics and multi-location practices see the highest ROI. Start by measuring baseline documentation time per case, then pilot VetRec on a subset of cases to quantify speedup before committing to full deployment.
@@ -260,10 +260,10 @@ The free tier is sufficient for solo practices to test (50 patient records, basi
 **Step 2: Estimate ROI**
 Calculate your baseline: How many hours per week do staff spend on documentation, phone triage, or diagnostic review? At your average staff cost ($25-40/hour), how much would you save if that time cut in half?
 
-Example: 10 hours of documentation per week at $30/hour = $300/week = $1,200/month baseline. Talkatoo at $200/mo would save $1,000/month after implementation.
+Example: 10 hours of documentation per week at $30/hour = $300/week = $1,200/month baseline. Talkatoo at $117/mo would save $1,083/month after implementation.
 
 **Step 3: Pilot Before Committing**
-All tools offer free trials (14-30 days). Use the trial to:
+Most tools offer free trials (14-30 days). Use the trial to:
 - Measure baseline metrics (documentation time per case, phone triage calls/day, diagnostic turnaround)
 - Test integration with your existing systems
 - Train 2-3 key staff members (don't test with half-trained team)

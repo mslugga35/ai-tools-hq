@@ -23,7 +23,7 @@ We researched over 20 AI Chrome extensions across writing, research, automation,
 | **Research & Search** | Perplexity | Free / $20/mo (Pro) | Context-aware search with real citations, not hallucinated links |
 | **Writing** | Grammarly | Free / $12/mo | Still the most reliable real-time grammar + AI rewriting |
 | **Multi-Model Comparison** | Sider | Free / $8.99/mo | Query multiple models simultaneously, compare answers side-by-side |
-| **Browser Automation** | HARPA AI | Free (BYOK) / $12/mo | Page-aware commands, web scraping, price monitoring |
+| **Browser Automation** | HARPA AI | Free (BYOK) / $14/mo | Page-aware commands, web scraping, price monitoring |
 | **Web Research + Docs** | Merlin AI | Free / $14.25/mo | Live web search, document analysis, YouTube summaries |
 | **No-Code Workflows** | Bardeen | Free (100 credits) / Paid | Natural-language playbooks that connect browser actions to apps |
 | **Meeting Transcription** | Fireflies.ai | Free / $10/user/mo | Real-time transcription, AI summaries, searchable meeting archive |
@@ -159,7 +159,7 @@ Beyond group chat, Sider functions as a capable AI sidebar for reading assistanc
 
 ## 5. HARPA AI — Best for Browser Automation & Monitoring
 
-**Price:** Free (bring your own API key) / Pro $12/mo annually / Lifetime $240
+**Price:** Free (bring your own API key) / S1 $14/mo billed monthly / Lifetime $240
 **Category:** Automation / Monitoring
 **Best for:** People who want to automate repetitive browser tasks — monitoring prices, extracting data, running page-aware AI commands
 
@@ -219,7 +219,7 @@ Document analysis is the other standout feature. Upload PDFs, paste URLs, or hig
 
 ## 7. Bardeen — Best for No-Code Workflow Automation
 
-**Price:** Free (100 automation credits/mo) / Pro (credit-based, starts ~$10/mo) / Business (custom)
+**Price:** Free (100 automation credits/mo) / Basic (credit-based, from $10/mo) / Premium ($50/mo) / Enterprise (custom)
 **Category:** Workflow Automation
 **Best for:** Non-technical users who want to automate browser tasks connecting web apps — scraping, enrichment, CRM workflows
 
@@ -248,7 +248,7 @@ The AI layer generates automation playbooks from natural language prompts, but t
 
 ## 8. Fireflies.ai — Best for Meeting Transcription
 
-**Price:** Free (limited transcription, 800 min storage) / Pro $10/user/mo annually / Business $19/user/mo
+**Price:** Free (limited transcription, 400 min storage per team) / Pro $10/user/mo annually / Business $19/user/mo
 **Category:** Meeting Intelligence
 **Best for:** Remote teams and freelancers who need automated meeting notes, action items, and searchable transcripts
 
@@ -264,7 +264,7 @@ The transcript quality is strong across English and 100+ languages, with speaker
 - Analytics dashboard shows talk time, sentiment, and question patterns
 
 **Limitations:**
-- Free tier limits storage to 800 minutes and omits some AI features
+- Free tier limits storage to 400 minutes per team and omits some AI features
 - Transcription accuracy drops noticeably with heavy accents or background noise
 - The bot joining your call is visible to all participants — some find this awkward
 - $10/user/mo adds up for teams — 10-person team is $100/mo
@@ -307,7 +307,7 @@ The standout feature: equation and table interpretation. Highlight a complex equ
 
 ## 10. Glasp — Best Free Research & Highlighting Tool
 
-**Price:** Free (core features) / Pro $15/mo (advanced AI features)
+**Price:** Free (core features) / Pro $15/mo billed monthly or $12.50/mo billed yearly (advanced AI features)
 **Category:** Research / Knowledge Management
 **Best for:** Researchers, students, and content creators who want to highlight, annotate, and summarize web content
 
@@ -323,7 +323,7 @@ The free tier is the most generous on this list. Core highlighting, YouTube tran
 - Social layer lets you see what others highlighted on the same page (opt-in)
 
 **Limitations:**
-- Pro at $15/mo is high for a highlighting tool — the free tier might be enough
+- Pro at $15/mo (monthly billing) is high for a highlighting tool — the free tier might be enough
 - AI summary quality is good but not best-in-class compared to purpose-built summarizers
 - Social features can feel distracting if you just want a private research tool (toggle off)
 - Mobile experience is limited compared to desktop
@@ -345,7 +345,7 @@ Our recommended combos by role:
 |-----------|-------------|-------------|--------------|
 | **Writer** | Grammarly (free or Pro) | Monica AI | $0 – $22/mo |
 | **Researcher** | Perplexity | Glasp | $0 – $20/mo |
-| **Developer** | Sider (model comparison) | HARPA AI (automation) | $0 – $21/mo |
+| **Developer** | Sider (model comparison) | HARPA AI (automation) | $0 – $23/mo |
 | **Sales / Marketing** | Bardeen | Merlin AI | $10 – $24/mo |
 | **Student** | SciSpace | Perplexity | $0 – $32/mo |
 | **Manager** | Fireflies.ai | Grammarly | $0 – $22/mo |

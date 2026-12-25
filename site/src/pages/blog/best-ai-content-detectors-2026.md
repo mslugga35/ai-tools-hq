@@ -19,10 +19,10 @@ We researched 12 AI detection tools using vendor pages, published benchmarks, an
 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
-| **Best Overall** | GPTZero | Free / $14.99/mo | 95.7% RAID benchmark, publishes false positive data, now backed by Superhuman |
+| **Best Overall** | GPTZero | Free / $12.99/mo billed annually | 95.7% RAID benchmark, publishes false positive data, now backed by Superhuman |
 | **SEO & Content Teams** | Originality.ai | $0.01/100 words (min $30) | Site-wide scanning, paraphrase resistance, built for publishers |
 | **Enterprise & Multilingual** | Copyleaks | ~$11/mo individual | 30+ language AI detection, ISO 27001/SOC 2, text + image + video |
-| **Highest Claimed Accuracy** | Winston AI | $16/mo (200K words) | 99.98% claimed, HUMN-1 certified, deepfake image detection |
+| **Highest Claimed Accuracy** | Winston AI | $10/mo billed annually, $18 monthly (300K words) | 99.98% claimed, HUMN-1 certified, deepfake image detection |
 | **Best Free Option** | Scribbr | Free (no account) | Unlimited free scans, no sign-up required, student-friendly |
 | **Developer API** | Sapling AI | Free / $25/mo | Best API docs, enterprise security, named-model retraining |
 | **Education Standard** | Turnitin | Institutional pricing | LMS integration — but disabled by several top universities |
@@ -56,7 +56,7 @@ We compared each tool across five criteria:
 
 ## 1. GPTZero — Best Overall AI Detector
 
-**Price:** Free (5,000 words/month) / Essential $14.99/mo (150,000 words) / Custom enterprise plans
+**Price:** Free (5,000 words/month) / Premium $12.99/mo billed annually, $23.99 billed monthly (300,000 words) / Custom enterprise plans
 **Accuracy:** 95.7% on RAID benchmark, 6% false positive rate, 6% false negative rate
 **Best for:** Educators, editors, and content teams who need detection with a documented false positive rate
 
@@ -73,7 +73,7 @@ What matters for users: GPTZero publishes its false positive rate. Its RAID benc
 
 **Limitations:**
 - Free tier at 5,000 words/month is tight for regular use — roughly 2-3 essays
-- $14.99/mo Essential plan is reasonable but more expensive than some competitors
+- $12.99/mo Premium plan (billed annually) is reasonable but more expensive than some competitors
 - Shorter texts (under 250 words) produce less reliable results — common across all detectors
 - Superhuman acquisition raises questions about long-term product independence
 
@@ -145,7 +145,7 @@ The enterprise positioning shows in its compliance certifications (ISO 27001, SO
 
 ## 4. Winston AI — Highest Accuracy Claims
 
-**Price:** Advanced $16/mo (200,000 words, billed annually) / Elite $26/mo (500,000 words, billed annually)
+**Price:** Individual $10/mo billed annually, $18/mo billed monthly (300,000 words) / Professional $26/mo billed annually, $49/mo billed monthly (1,000,000 words, shared by the team)
 **Accuracy:** Claims 99.98% — the highest claim of any detector, which we have not verified
 **Best for:** Users who want comprehensive detection (AI text + plagiarism + AI images) in one dashboard
 
@@ -163,7 +163,7 @@ The 99.98% claim deserves scrutiny. Vendor-claimed accuracy and independently me
 
 **Limitations:**
 - The 99.98% accuracy claim is the vendor's own and has not been verified by us — temper expectations
-- No free tier — lowest entry is $16/mo
+- No free tier beyond a 14-day trial (2,000 credits) — lowest entry is $10/mo billed annually
 - Annual billing required for advertised prices — monthly billing is higher
 - Plagiarism detection is adequate but not as thorough as dedicated tools like Turnitin's plagiarism engine
 - Relatively newer entrant — smaller user base than GPTZero or Copyleaks
@@ -206,7 +206,7 @@ The trade-off for that accessibility: Scribbr doesn't publish independent benchm
 
 ## 6. Sapling AI — Best Developer API
 
-**Price:** Free (2,000 characters per check) / Pro $25/mo (100,000 characters)
+**Price:** Free (5,000 characters per check, 10 checks/day) / Pro $25/mo billed monthly, $12/mo billed annually (100,000 characters)
 **Accuracy:** Not independently verified by us
 **Best for:** Developers building AI detection into their own products, and teams needing enterprise-grade API access
 
@@ -222,7 +222,7 @@ What "named-model retraining" means: Sapling tells you which specific AI models 
 - Sentence-level detection granularity via API
 
 **Limitations:**
-- Free tier at 2,000 characters is minimal — roughly 300 words, enough for one paragraph
+- Free tier at 5,000 characters is minimal — roughly 800 words, enough for a few paragraphs
 - Pro at $25/mo is the most expensive per-word option if you're not using the API
 - Web interface is functional but basic compared to GPTZero or Originality.ai
 - Smaller brand presence — less community support and fewer tutorials available
@@ -296,7 +296,7 @@ The significant caveat: ZeroGPT does not publish accuracy benchmarks, false posi
 
 ## How to Choose: Decision Framework
 
-**Choose GPTZero if:** You need one detector with documented accuracy and false positive rates. The free tier is good enough for occasional use; Essential at $14.99/mo covers most professional needs.
+**Choose GPTZero if:** You need one detector with documented accuracy and false positive rates. The free tier is good enough for occasional use; Premium at $12.99/mo billed annually covers most professional needs.
 
 **Choose Originality.ai if:** You manage a content team or website and need to scan at scale. Site-wide crawling, team dashboards, and paraphrase resistance are designed for publishers, not classrooms.
 

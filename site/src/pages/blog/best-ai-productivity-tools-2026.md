@@ -22,7 +22,7 @@ The productivity AI market splits into a few clear lanes: general assistants (Ch
 
 ## 1. ChatGPT — Best All-Around AI Assistant
 
-**Price:** Free / $20/mo (Plus) / $200/mo (Pro)
+**Price:** Free / $20/mo (Plus) / From $100/mo (Pro)
 **Free Tier:** Yes, with GPT-4o-mini access
 
 ChatGPT remains the default starting point for AI-assisted productivity. The free tier gives you access to GPT-4o-mini for everyday tasks: drafting emails, summarizing documents, brainstorming ideas, and answering research questions. Plus at $20/month upgrades you to GPT-4o and o1 reasoning models with higher limits, file uploads, image generation, and browsing.
@@ -50,14 +50,14 @@ The tradeoff is depth. For long-form writing, Claude produces better-structured 
 
 ## 2. Notion AI — Best for Team Knowledge Management
 
-**Price:** Add-on to Notion plans, $10/member/month
-**Free Tier:** No (requires Notion subscription plus AI add-on)
+**Price:** Included in the Business plan, $20/member/month (billed monthly); Free plan has a limited trial
+**Free Tier:** Limited trial only (full Notion AI requires the Business plan)
 
 Notion AI works because it lives where your team already works. Instead of switching to a separate AI tool, you highlight text in a Notion doc and ask the AI to summarize it, rewrite it, or extract action items. It searches across your entire workspace, so when you ask "what did we decide about the Q2 roadmap?", it pulls the answer from meeting notes, project docs, and database entries you've already written.
 
 The Q&A feature is the standout. Notion AI can answer questions about internal processes, project timelines, and past decisions from across your workspace. The AI also auto-fills database properties, generates summaries of long documents, and creates first drafts based on your team's existing content style.
 
-At $10/member/month on top of your Notion subscription, costs add up for larger teams. A 20-person team pays $200/month just for the AI add-on. And Notion AI is only as good as your Notion workspace. If your team's docs are scattered or poorly organized, the AI inherits that chaos.
+At $20/member/month for the Business plan that includes Notion AI, costs add up for larger teams. A 20-person team pays $400/month on monthly billing. And Notion AI is only as good as your Notion workspace. If your team's docs are scattered or poorly organized, the AI inherits that chaos.
 
 **Pros:**
 - Searches your entire workspace for context-aware answers
@@ -66,7 +66,7 @@ At $10/member/month on top of your Notion subscription, costs add up for larger 
 - Maintains your team's writing style and terminology
 
 **Cons:**
-- $10/member/month adds up fast for larger teams
+- $20/member/month (Business plan, billed monthly) adds up fast for larger teams
 - Only useful if your team already uses Notion as their primary workspace
 - Quality depends on how well-organized your existing docs are
 
@@ -218,10 +218,10 @@ At $34/month for individuals (no free tier), Motion is the most expensive produc
 
 ## 8. Gemini — Best Google Workspace Integration
 
-**Price:** Free / $20/mo (Advanced, included with Google One AI Premium)
+**Price:** Free / $19.99/mo (Google AI Pro)
 **Free Tier:** Yes, with Gemini 1.5 Flash
 
-Gemini's biggest advantage isn't the model itself. It's the integration with Google Workspace. If your team lives in Gmail, Docs, Sheets, and Meet, Gemini weaves AI into every surface: draft emails in Gmail, summarize docs in Drive, create formulas in Sheets, and generate meeting notes in Meet. The Advanced plan at $20/month includes 2TB of storage, Gemini in all Workspace apps, and access to Gemini 1.5 Pro.
+Gemini's biggest advantage isn't the model itself. It's the integration with Google Workspace. If your team lives in Gmail, Docs, Sheets, and Meet, Gemini weaves AI into every surface: draft emails in Gmail, summarize docs in Drive, create formulas in Sheets, and generate meeting notes in Meet. The Google AI Pro plan at $19.99/month includes 5 TB of storage, Gemini in all Workspace apps, and access to Gemini 1.5 Pro.
 
 The "Help me write" feature in Gmail is one of Gemini's most prominent integrations. It drafts contextual replies based on the email thread, matching your tone. In Docs, Gemini can summarize long documents, generate outlines, and edit for clarity. Sheets integration generates formulas and pivot tables from plain English descriptions. The Workspace integrations are aimed at saving time on routine tasks.
 
@@ -230,7 +230,7 @@ As a standalone assistant, Gemini trails ChatGPT and Claude in output quality fo
 **Pros:**
 - Native integration with Gmail, Docs, Sheets, Slides, and Meet
 - "Help me write" in Gmail drafts contextual replies matching your tone
-- $20/month includes 2TB storage alongside all AI features
+- $19.99/month includes 5 TB storage alongside all AI features
 - Works across Android, iOS, web, and desktop without switching apps
 
 **Cons:**
@@ -246,19 +246,19 @@ As a standalone assistant, Gemini trails ChatGPT and Claude in output quality fo
 
 ## 9. Granola — Best AI Notepad for Meetings
 
-**Price:** Free / $18/mo (Pro) / $22/user/mo (Business)
-**Free Tier:** Yes, 25 meetings/month
+**Price:** Free / $14/user/mo (Business, billed monthly) / From $35/user/mo (Enterprise)
+**Free Tier:** Yes, with 30 days of meeting history
 
 Granola takes a different approach to meeting AI. Instead of joining as a visible bot (which makes some meeting participants uncomfortable), Granola runs as a desktop notepad that listens to your system audio. You type rough notes during the meeting, and Granola combines your notes with the transcript to create polished, structured meeting notes. The result feels more personal than a pure AI transcript because your observations and highlights shape the output.
 
-The free tier includes 25 meetings per month, which covers most individual contributors. Pro at $18/month adds unlimited meetings, custom templates, and CRM integrations. Granola's approach should help capture context, because the AI has your manual notes as a guide for what mattered most.
+The free tier keeps 30 days of meeting history, which covers light individual use. Business at $14/user/month (billed monthly) adds unlimited meeting history and more integrations. Granola's approach should help capture context, because the AI has your manual notes as a guide for what mattered most.
 
 The limitation is platform support. Granola currently runs on Mac and Windows desktop only, and it only works with meetings on your computer (Zoom, Meet, Teams via the desktop apps). No mobile support, and it won't work with phone calls or in-person meetings unless you're running audio through your computer.
 
 **Pros:**
 - No visible bot joining your meeting; runs as a local desktop notepad
 - Combines your rough notes with AI transcription for higher-quality output
-- Free tier covers 25 meetings/month, enough for most individuals
+- Free tier keeps 30 days of meeting history, enough for light individual use
 - Custom templates shape output format to your preferences
 
 **Cons:**
@@ -274,25 +274,25 @@ The limitation is platform support. Granola currently runs on Mac and Windows de
 
 ## 10. Taskade — Best for AI-Powered Project Management
 
-**Price:** Free / $8/user/mo (Pro) / Custom (Enterprise)
-**Free Tier:** Yes, with limited AI credits
+**Price:** Free / $10/user/mo billed annually, $20 monthly (Pro) / Custom (Enterprise)
+**Free Tier:** Yes, with no monthly AI credits
 
 Taskade combines project management, note-taking, and AI agents into a single workspace. You can create tasks, mind maps, org charts, and documents, then use AI agents to automate workflows across them. The agents can research topics, generate content, organize information, and even execute multi-step workflows you define.
 
-What makes Taskade interesting is the AI agent builder. You create custom agents with specific roles (researcher, writer, project manager), give them access to your workspace data, and let them run. For example, you could build a "standup bot" agent that pulls incomplete tasks from your project boards and generates a daily standup summary every morning. The $8/user/month Pro plan is competitively priced for what you get.
+What makes Taskade interesting is the AI agent builder. You create custom agents with specific roles (researcher, writer, project manager), give them access to your workspace data, and let them run. For example, you could build a "standup bot" agent that pulls incomplete tasks from your project boards and generates a daily standup summary every morning. The $10/user/month Pro plan (billed annually) is competitively priced for what you get.
 
 The tradeoff is maturity. Taskade does many things but masters none of them individually. The project management features are simpler than Asana or Linear. The note-taking is less refined than Notion. The AI agents are less powerful than building custom GPTs. But if you want an affordable all-in-one workspace with AI built in, Taskade covers more ground than any single competitor at its price point.
 
 **Pros:**
 - All-in-one workspace: tasks, docs, mind maps, and AI agents in one tool
 - Custom AI agent builder for automated workflows without code
-- $8/user/month Pro plan is significantly cheaper than comparable tools
+- $10/user/month Pro plan (billed annually) is significantly cheaper than comparable tools
 - Multiple views: list, board, calendar, mind map, and org chart
 
 **Cons:**
 - Jack-of-all-trades; individual features aren't as polished as specialized tools
 - AI agent capabilities are basic compared to custom GPT or Claude workflows
-- Free tier AI credits are limited; heavy AI users need Pro quickly
+- Free tier has no monthly AI credits; heavy AI users need Pro quickly
 
 **Best for:** Small teams and freelancers who want an affordable all-in-one workspace with built-in AI agents, rather than paying for separate project management, note-taking, and AI tools.
 
@@ -305,15 +305,15 @@ The tradeoff is maturity. Taskade does many things but masters none of them indi
 | Tool | Price (Individual) | Free Tier | Best For | Key Feature |
 |------|-------------------|-----------|----------|-------------|
 | **ChatGPT** | $20/mo | Yes | General AI assistant | Broadest capability range |
-| **Notion AI** | $10/member/mo add-on | No | Team knowledge management | Workspace-aware Q&A |
+| **Notion AI** | $20/member/mo (Business plan, billed monthly) | Limited trial | Team knowledge management | Workspace-aware Q&A |
 | **Otter.ai** | $16.99/mo | Yes (300 min) | Meeting transcription | Auto-join + action items |
 | **Perplexity AI** | $20/mo | Yes (5/day) | Research | Sourced answers with citations |
 | **Claude** | $20/mo | Yes (limited) | Deep analysis | 200K context + Projects |
 | **Fireflies.ai** | $18/user/mo | Yes (limited) | Meeting analytics | Sentiment + topic tracking |
 | **Motion** | $34/mo | No (7-day trial) | Auto-scheduling | AI builds your daily schedule |
-| **Gemini** | $20/mo | Yes | Google Workspace | Native Gmail/Docs/Sheets AI |
-| **Granola** | $18/mo | Yes (25 meetings) | Meeting notepad | Invisible bot + hybrid notes |
-| **Taskade** | $8/user/mo | Yes (limited) | All-in-one workspace | Custom AI agents |
+| **Gemini** | $19.99/mo | Yes | Google Workspace | Native Gmail/Docs/Sheets AI |
+| **Granola** | $14/user/mo (billed monthly) | Yes (30-day history) | Meeting notepad | Invisible bot + hybrid notes |
+| **Taskade** | $10/user/mo (billed annually) | Yes (no monthly AI credits) | All-in-one workspace | Custom AI agents |
 
 ## How We Compared
 
@@ -341,7 +341,7 @@ If you're not using any AI tools yet, start with [ChatGPT](/tools/chatgpt) (free
 
 For standard meetings, yes. [Otter.ai](/tools/otter-ai) and [Fireflies.ai](/tools/fireflies-ai) both capture transcripts and generate action items reliably. But for sensitive discussions, strategy sessions, or meetings with complex technical content, we recommend skimming the AI summary and editing rather than trusting it blindly.
 
-### Is Notion AI worth the extra $10/member/month?
+### Is Notion AI worth the $20/member/month Business plan?
 
 If your team already uses Notion daily, yes. The workspace-aware Q&A feature alone saves time hunting through old docs. If your team only uses Notion occasionally, the value drops significantly. The AI needs a well-maintained workspace to give good answers.
 

@@ -38,13 +38,13 @@ In 2026, there's no reason to play calendar Tetris anymore. Here are the eight t
 | Use Case | Best Pick | Price | What It Replaces |
 |----------|-----------|-------|------------------|
 | **Overall AI scheduling** | Motion | $19/mo | Calendly + time blocking app + calendar mgmt |
-| **Time blocking + habit tracking** | Reclaim AI | $8-14/mo | Google Calendar + Fantastical + manual planning |
-| **External booking links** | Calendly | Free-$20/mo | Email ping-pong |
-| **Team calendar sync** | Clockwise | $7/mo | Slack status updates + manual coordination |
-| **Flexible group scheduling** | SavvyCal | Free-$20/mo | Doodle polls |
+| **Time blocking + habit tracking** | Reclaim AI | Free-$15/mo billed yearly | Google Calendar + Fantastical + manual planning |
+| **External booking links** | Calendly | Free-$10/seat/mo | Email ping-pong |
+| **Team calendar sync** | Clockwise | Shut down March 27, 2026 | Slack status updates + manual coordination |
+| **Flexible group scheduling** | SavvyCal | $12-20/mo billed monthly | Doodle polls |
 | **Open-source self-hosted** | Cal.com | Free (self-hosted) | Proprietary scheduling vendors |
-| **Speed + keyboard-first** | Vimcal | $15/mo | Traditional calendar apps + meetings tool |
-| **Multi-calendar chaos** | Morgen | Free-$19/mo | Three calendar tabs + manual aggregation |
+| **Speed + keyboard-first** | Vimcal | $30/mo billed monthly | Traditional calendar apps + meetings tool |
+| **Multi-calendar chaos** | Morgen | $15/mo billed yearly | Three calendar tabs + manual aggregation |
 
 ---
 
@@ -83,8 +83,8 @@ Real example: You've blocked 9-11 AM Monday-Friday for "deep work." Every Monday
 
 The habit sync is underrated: you want to lift weights three days a week. Reclaim auto-creates those blocks at smart times (not during your busiest hours), and when conflicts arise, Reclaim auto-reschedules the gym, not your meeting. Your health actually becomes a calendar commitment instead of something you *mean* to do.
 
-**Pricing:** $8/month (lite) or $14/month (full features). Free tier available.  
-**Free Tier:** Yes, with limits on recurring blocks.
+**Pricing:** Free (Lite), $10/month (Starter) or $15/month (Business), billed yearly ($12 and $18 billed monthly).  
+**Free Tier:** Yes (Lite), with limits on scheduling range and calendar syncs.
 
 **Pros:**
 - Best-in-class time blocking and habit protection
@@ -110,7 +110,7 @@ The psychology is underrated: a booking link feels more professional than "let m
 
 Real example: You used to spend 15 minutes per client onboarding call scheduling it. Now: you share one Calendly link in your welcome email, client books at 3 AM if they want, Zoom link auto-appears on both calendars. You're down to 2 minutes.
 
-**Pricing:** Free-$20/month depending on features. Pro plan ($20) includes unlimited calendars, custom links, and unlimited events.  
+**Pricing:** Free, Standard $10 per seat/month, Teams $16 per seat/month.  
 **Free Tier:** Yes, generous. Single calendar, limited customization.
 
 **Pros:**
@@ -138,8 +138,8 @@ The Slack integration is natural: request a meeting in Slack, Clockwise finds th
 
 Real example: Your design team needs a 1-hour sync. Old way: "Is 3 PM Tuesday good?" → one person has a conflict → "How about 4 PM?" → another conflict → eventually someone joins at 4 but is frustrated. Clockwise way: "Need a design sync Tuesday" → Clockwise scans all four design calendars, proposes 11 AM (when everyone is free and no one is mid-task), confirms in Slack, and calendar updates happen silently.
 
-**Pricing:** $7/month per person (billed annually). Free tier available.  
-**Free Tier:** Limited features, but usable for small teams.
+**Pricing:** Clockwise shut down on March 27, 2026 and is no longer available, so we no longer recommend it.  
+**Free Tier:** No longer available.
 
 **Pros:**
 - Team-first approach (not just individual scheduling)
@@ -163,13 +163,13 @@ The AI then finds the "consensus" time — the slot that works for the most peop
 
 Real example: Organizing a team offsite across four time zones. Old way: make a Doodle poll, watch 20 back-and-forth messages trying to figure out if Tuesday works better, and eventually just pick a time that makes Asia unhappy. SavvyCal way: send one link, everyone indicates their windows, SavvyCal highlights "Tuesday 5 PM PT works for everyone except 15 minutes for someone in Singapore." Decision made in seconds.
 
-**Pricing:** Free for basic use. $20/month for advanced features like email reminders and integrations.  
-**Free Tier:** Very generous — most teams stay on free.
+**Pricing:** Basic $12/month ($10/month billed yearly), Premium $20/month ($17/month billed yearly).  
+**Free Tier:** No permanent free plan — signing up and meeting polls are free, booking links need a paid plan.
 
 **Pros:**
 - Best UX for group scheduling (superior to Doodle)
 - AI consensus-finding actually works
-- Free tier is fully functional
+- Meeting polls are free to use, with a 30-day money-back guarantee on paid plans
 - Minimal friction for people you're scheduling with
 - Simple, clean interface
 
@@ -214,7 +214,7 @@ The interface is dense and information-rich (not minimalist), which means less c
 
 Real example: You coordinate a lot of meetings. Old calendar: click to see Tuesday, click to invite people, wait for their calendars to load, see conflicts, close and re-open to try a different time. Vimcal: type the meeting time, hit Tab, Vimcal shows you all attendee availability *and* your task list for that day, highlight a time, done.
 
-**Pricing:** $15/month. Free trial available.  
+**Pricing:** $30/month billed monthly ($24/month billed yearly). Free trial available.  
 **Free Tier:** Limited trial period.
 
 **Pros:**
@@ -240,13 +240,13 @@ Morgen unifies all of them in one interface. Add your calendars, color-code by t
 
 Real example: You're deciding between a 3 PM client call (on your Calendly calendar) and a 3 PM personal gym block (on Apple Calendar). Without Morgen, you'd have two apps open. With Morgen, one view, conflict resolved instantly, and the calendar choice is automatically optimized.
 
-**Pricing:** Free tier (limited), $10/month (pro), $19/month (business).  
-**Free Tier:** Yes, single calendar aggregation works fine.
+**Pricing:** Pro $15/month billed yearly ($30/month billed monthly); Team $10/seat/month billed yearly ($25 billed monthly). 14-day trial.  
+**Free Tier:** No — Morgen has one paid plan, with a 14-day trial, no card required.
 
 **Pros:**
 - Best multi-calendar aggregation on the market
 - Supports 40+ calendar sources (including Slack, Teams)
-- Free tier is very usable
+- 14-day trial with no card required
 - Clean, minimal interface
 - Works with any calendar provider
 
@@ -254,31 +254,31 @@ Real example: You're deciding between a 3 PM client call (on your Calendly calen
 - Doesn't optimize your schedule like Motion or Reclaim
 - Primarily a view/aggregation tool, not a management tool
 - Automation is limited compared to AI-first tools
-- Free tier shows ads
+- No free plan after the 14-day trial
 
 ---
 
 ## Pricing Tiers and Real-World Budget
 
-**Free/Lean ($0-8/month):**
+**Free/Lean ($0-12/month):**
 - Cal.com (free hosted)
 - Calendly (free tier)
-- SavvyCal (free tier)
-- Morgen (free tier)
-- Reclaim Lite ($8/month)
+- SavvyCal Basic ($12/month, $10 billed yearly)
+- Reclaim Lite (free)
 
 Use this tier if: You're scheduling 3-5 meetings per week and value simplicity.
 
 **Power User ($15-20/month):**
 - Motion ($19/month)
-- Vimcal ($15/month)
-- Calendly Pro ($20/month)
-- Reclaim Full ($14/month)
+- Vimcal ($30/month billed monthly, $24 billed yearly)
+- Morgen ($15/month billed yearly)
+- Calendly Standard ($10/seat/month)
+- Reclaim Business ($15/month billed yearly)
 
 Use this tier if: You're managing your own schedule actively, scheduling 10+ meetings per week, or want AI optimization.
 
 **Team + Enterprise ($20+/month per person):**
-- Clockwise ($7/person)
+- Clockwise (shut down March 27, 2026)
 - Motion Team Plan
 - Cal.com Enterprise
 
@@ -303,7 +303,7 @@ Set it up (15-30 minutes), share one Calendly link or install the Chrome extensi
 Once your anchor tool is comfortable, add one automation:
 - **Reclaim + Motion:** Create time blocks for deep work (choose 4-6 hours per week). Let the tool protect them.
 - **Calendly + Morgen:** Turn off your Calendly link for 2-3 hours daily (mid-deep-work) so external people can't book those slots.
-- **Clockwise:** Enable team meeting consolidation if you have a team.
+- **Clockwise:** Shut down March 27, 2026, so skip this step.
 
 Measure the impact: how many hours of fragmentation were you protecting per week?
 

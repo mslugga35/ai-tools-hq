@@ -9,7 +9,7 @@ faqs:
   - question: "Is AI actually practical for small, independent restaurants?"
     answer: "Yes, but start narrow. The biggest ROI for a single-location restaurant is an AI phone ordering system (Slang.ai, Popmenu) — it eliminates missed calls during rush hours and typically pays for itself in the first month by capturing orders you were losing. A restaurant doing 40% of revenue from takeout and missing 30% of phone calls during dinner rush can recover $3,000-8,000/month in lost orders. After phone ordering, the next practical step is AI-powered inventory forecasting, which reduces food waste by 20-40%."
   - question: "How much does it cost to add AI to a restaurant?"
-    answer: "Entry-level AI phone answering (Slang.ai) starts at $199/month. Inventory management with AI forecasting (MarketMan, BlueCart) runs $150-300/month. AI-powered marketing and online ordering (Popmenu) costs $149-399/month. For a full-service restaurant wanting phone AI + inventory + marketing, budget $400-800/month. That sounds like a lot until you compare it to the labor cost of a host answering phones ($15-20/hr × 6 hours = $90-120/day) or the food waste you're currently throwing away (industry average: 4-10% of food cost)."
+    answer: "Entry-level AI phone answering (Slang.ai) starts at $399/month. Inventory management with AI forecasting (MarketMan, BlueCart) runs $249-449/month. AI-powered marketing and online ordering (Popmenu) costs $179-499/month. For a full-service restaurant wanting phone AI + inventory + marketing, budget $800 or more per month. That sounds like a lot until you compare it to the labor cost of a host answering phones ($15-20/hr × 6 hours = $90-120/day) or the food waste you're currently throwing away (industry average: 4-10% of food cost)."
   - question: "Will AI replace restaurant staff?"
     answer: "No — but it will change what staff spend their time on. AI handles the repetitive, low-judgment tasks: answering routine phone calls, counting inventory, forecasting prep quantities, scheduling based on predicted demand. Your staff then focuses on hospitality, food quality, and the in-person experience that customers actually care about. Restaurants using AI phone systems report that hosts spend 60-70% less time on the phone and more time greeting guests and managing the dining room. The staffing shortage is the actual driver — AI fills gaps that restaurants can't hire for."
   - question: "What's the biggest mistake restaurants make when adopting AI tools?"
@@ -33,14 +33,14 @@ This guide covers 8 AI tools built specifically for restaurant operations. Not g
 
 | Tool | Category | Best For | Starting Price | Setup Time |
 |------|----------|----------|----------------|------------|
-| **Slang.ai** | Phone AI | Answering calls, taking phone orders | $199/mo | 1-2 hours |
-| **Popmenu** | Marketing + Ordering | Online presence, SEO, ordering | $149/mo | 1 week |
-| **MarketMan** | Inventory | Inventory tracking, food cost control | $150/mo | 2-3 days |
-| **xtraCHEF by Toast** | Invoice Processing | AP automation, food cost analytics | $100/mo | 1-2 days |
-| **Lineup.ai** | Labor Forecasting | Staff scheduling, demand prediction | $100/mo | 1 day |
+| **Slang.ai** | Phone AI | Answering calls, taking phone orders | $399/mo | 1-2 hours |
+| **Popmenu** | Marketing + Ordering | Online presence, SEO, ordering | $179/mo | 1 week |
+| **MarketMan** | Inventory | Inventory tracking, food cost control | $249/mo | 2-3 days |
+| **xtraCHEF by Toast** | Invoice Processing | AP automation, food cost analytics | $179/mo | 1-2 days |
+| **Lineup.ai** | Labor Forecasting | Staff scheduling, demand prediction | $79/mo | 1 day |
 | **ClearCOGS** | Demand Forecasting | Prep planning, waste reduction | $200/mo | 1-2 weeks |
 | **Presto** | Drive-Thru AI | Automated drive-thru ordering | Custom | 2-4 weeks |
-| **Sunday** | Payments + Reviews | Tableside pay, review generation | Free + processing | 30 min |
+| **Sunday** | Payments + Reviews | Tableside pay, review generation | $199/mo | 30 min |
 
 ---
 
@@ -52,7 +52,7 @@ Slang.ai answers your restaurant's phone and handles the calls your staff can't 
 
 **Real numbers:** Restaurants report answering 90-95% of calls that previously went to voicemail. A busy pizzeria doing 60% of revenue from phone orders recovered $4,500/month in orders that were previously lost to missed calls and hold-time hangups. The AI handles an average of 300-500 calls per month per location, with 70% resolved without human intervention.
 
-**Price:** Starts at $199/month per location. Enterprise pricing for multi-unit operators. No per-call fees — flat monthly rate regardless of volume.
+**Price:** Starts at $399/month per location ($379/month on annual billing). Enterprise pricing for multi-unit operators. No per-call fees — flat monthly rate regardless of volume.
 
 **Pros:**
 - Natural-sounding voice AI that doesn't feel like a phone tree
@@ -76,7 +76,7 @@ Popmenu combines online ordering, website management, SEO, and AI-powered market
 
 **The marketing angle:** The AI analyzes which dishes get ordered most, which promotions drive return visits, and which customers haven't ordered in 30+ days. It then generates and sends targeted campaigns — "We noticed you haven't tried our new spring menu" — without anyone on your team touching a marketing tool. Restaurants report 15-25% increases in repeat orders from the automated campaigns.
 
-**Price:** Starter at $149/month. Pro at $249/month with advanced marketing. Premium at $399/month with full suite. No per-order fees on direct orders (compare to 15-30% on DoorDash/Uber Eats).
+**Price:** Starter at $179/month billed monthly. Essentials at $299/month with advanced marketing. Premier at $499/month with full suite. Prepaying annually lowers these to $159, $269 and $449. A flat $1.00 fee applies per online order (compare to 15-30% on DoorDash/Uber Eats).
 
 **Pros:**
 - All-in-one platform eliminates 3-4 separate tools
@@ -100,7 +100,7 @@ MarketMan turns the nightmare of restaurant inventory — counting cases of lett
 
 **The food cost story:** A restaurant running 32% food cost discovers through MarketMan's variance reports that actual usage of certain proteins is 15% higher than theoretical (recipes). Investigation reveals inconsistent portioning on the grill station. After retraining, food cost drops to 29%. On $1.5M in annual revenue, that 3% improvement is $45,000 in recovered margin.
 
-**Price:** Essential at $150/month per location. Professional at $250/month with advanced analytics and multi-location management. Enterprise pricing for 10+ locations.
+**Price:** Starter at $249/month. Growth at $299/month with automated ordering. Enterprise from $449/month for chains and franchises.
 
 **Pros:**
 - Automatic PO generation saves 5-10 hours/week of manual ordering
@@ -124,7 +124,7 @@ xtraCHEF solves the most tedious task in restaurant accounting: processing suppl
 
 **The AP workflow:** Beyond invoice capture, xtraCHEF manages the full accounts payable process. Invoices route to managers for approval, batch into payment runs, and integrate with your accounting software (QuickBooks, Sage, Restaurant365). Multi-unit operators can compare food costs across locations to identify which locations are overpaying.
 
-**Price:** Starts at approximately $100/month per location as part of Toast's ecosystem. Standalone pricing varies. Best value when already using Toast POS.
+**Price:** Starts at $179/month per location (Essentials); Pro is $279/month, as part of Toast's ecosystem. Standalone pricing varies. Best value when already using Toast POS.
 
 **Pros:**
 - Invoice processing accuracy above 95% (learns your items over time)
@@ -148,7 +148,7 @@ Lineup.ai predicts how busy your restaurant will be — by hour, by day, by reve
 
 **Real numbers:** Restaurants using AI-driven scheduling report 2-5% reductions in labor cost as a percentage of revenue. On a restaurant doing $2M/year, a 3% labor reduction is $60,000. The improvement comes from two places: not over-scheduling on slow days (Tuesday lunch doesn't need 5 servers), and not under-scheduling on busy days (that unexpected 30% spike on a rainy Wednesday when everyone orders delivery).
 
-**Price:** Starts at approximately $100/month per location. Volume discounts for multi-unit operators.
+**Price:** $79/month per location for forecasts only; $149/month per location with scheduling. Volume discounts for multi-unit operators.
 
 **Pros:**
 - Demand forecasting accuracy improves over time (85-92% within 3 months)
@@ -220,13 +220,13 @@ Sunday replaces the awkward end-of-meal payment dance — flag the server, wait 
 
 **The review engine:** Google reviews are the single most important factor in restaurant local SEO. A restaurant that goes from 200 reviews to 800 reviews (and maintains 4.5+ stars) sees measurable increases in Google Maps visibility and foot traffic. Sunday generates 50-200 new reviews per month per location. The AI helps customers write specific, keyword-rich reviews ("the salmon was perfectly seared" vs. "food was good") which also helps SEO.
 
-**Price:** Free to start — Sunday makes money on payment processing (competitive with standard card processing rates). Premium features for review management and customer insights are add-on.
+**Price:** Standard at $199/month. Premium at $299/month with loyalty integrations and enterprise tools. QR codes are $5 each.
 
 **Pros:**
 - Dramatically increases Google review volume (5-10x)
 - Reduces table turn time by 10-15 minutes (faster payment)
 - No app download required for customers
-- Free tier covers core payment and review functionality
+- Standard plan covers core payment and review functionality
 
 **Cons:**
 - Payment processing fees apply (competitive but not free)

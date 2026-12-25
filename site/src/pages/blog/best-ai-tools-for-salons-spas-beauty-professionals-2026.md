@@ -13,7 +13,7 @@ faqs:
   - question: "Can AI help reduce salon no-shows?"
     answer: "Absolutely. AI-powered reminder systems using SMS, email, and push notifications reduce no-shows by 30-50% for most salons. Advanced systems learn optimal reminder timing per individual client and adjust messaging based on response patterns. Some tools add automated waitlist management that fills cancelled slots within minutes. When combined with deposit requirements and flexible cancellation policies, AI-driven systems bring no-show rates below 5% — a dramatic improvement from the industry average of 15-25% that costs salons millions in lost revenue annually."
   - question: "Which salon AI tool should I start with?"
-    answer: "Start with your booking and management platform — it's the foundation everything else builds on. Solo stylists and independent contractors should begin with GlossGenius for its simplicity and affordability. Growing salons (2-10 chairs) find success with Fresha (zero subscription fee, commission-free) or Mangomint (modern interface, excellent automation). Established multi-location operations should evaluate Boulevard or Zenoti based on their specific needs. Add specialized tools like virtual try-ons (Perfect Corp) only after your core booking and client management systems are optimized and running smoothly."
+    answer: "Start with your booking and management platform — it's the foundation everything else builds on. Solo stylists and independent contractors should begin with GlossGenius for its simplicity and affordability. Growing salons (2-10 chairs) find success with Fresha (from $14.95 per team member per month, no commission on direct bookings) or Mangomint (modern interface, excellent automation). Established multi-location operations should evaluate Boulevard or Zenoti based on their specific needs. Add specialized tools like virtual try-ons (Perfect Corp) only after your core booking and client management systems are optimized and running smoothly."
 ---
 
 ## The Beauty Industry AI Moment: Why Salons Are Adopting Now
@@ -28,14 +28,14 @@ A third force accelerating AI adoption is the creative burnout plaguing salon pr
 
 | Tool | Best For | Price | Free Trial | Integration |
 |------|----------|-------|-----------|-------------|
-| GlossGenius | Solo stylists & micro-salons | $15-45/mo | 14 days | Stripe, PayPal, Instagram |
-| Boulevard | Upscale salons & high-end spas | Custom (typically $300-1,500/mo) | 14 days | CRM, POS, Mailchimp, Zendesk |
-| Fresha | Value-conscious small salons | Free (+ optional premium) | Unlimited free | Marketplace, Zapier, Stripe |
-| Mangomint | Modern salons wanting great UX | $99-499/mo | 14 days | Calendly, Zapier, Stripe, Instagram |
+| GlossGenius | Solo stylists & micro-salons | $28-168/mo billed monthly | 14 days | Stripe, PayPal, Instagram |
+| Boulevard | Upscale salons & high-end spas | $143-410/mo per location billed monthly (Enterprise custom) | 14 days | CRM, POS, Mailchimp, Zendesk |
+| Fresha | Value-conscious small salons | $14.95-19.95/mo billed monthly | 7 days (Independent) | Marketplace, Zapier, Stripe |
+| Mangomint | Modern salons wanting great UX | $120/mo per location + $10 per user | 14 days | Calendly, Zapier, Stripe, Instagram |
 | Zenoti | Multi-location enterprise spas | Custom (typically $1,000-5,000/mo) | 14 days | Salesforce, HubSpot, Xero, Mailchimp |
 | Perfect Corp (YouCam) | Virtual try-on & AR consultation | $300-1,200/mo | 7 days | Most booking platforms via API |
-| Phorest | Salon marketing & retention | $99-499/mo | 14 days | GlossGenius, Zenoti, Mindbody, email |
-| Vagaro | Budget all-in-one platforms | $39-199/mo | 30 days | Stripe, PayPal, email, marketplace |
+| Phorest | Salon marketing & retention | Quote-based | No free trial (demo) | GlossGenius, Zenoti, Mindbody, email |
+| Vagaro | Budget all-in-one platforms | From $30/mo | 30 days | Stripe, PayPal, email, marketplace |
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Editor's Pick</p>
@@ -51,7 +51,7 @@ GlossGenius is the category leader for independent stylists and small salon oper
 The user experience is remarkably intuitive. A new user can be fully operational within 15 minutes. The booking widget is designed to be embedded on any website or Instagram bio link, and it integrates with PayPal and Stripe for instant payment processing. Clients receive automated reminders via SMS or email 24 hours before their appointment, and the platform's AI learns each client's cancellation risk. If someone has a 60% probability of not showing up based on historical patterns, GlossGenius can automatically offer a discount or incentive to drive confirmation. The business intelligence dashboard shows real revenue metrics that matter to stylists: revenue per appointment, total monthly income, client lifetime value, and retention trends. Many solo stylists report that the no-show reduction alone (typically 30-40% improvement) pays for the entire annual subscription within the first two months.
 
 **Pros:**
-- Lowest total cost of ownership for solo stylists ($15-45/mo depending on volume)
+- Lowest total cost of ownership for solo stylists ($28-168/mo billed monthly, $24-148/mo billed annually, depending on plan)
 - Fastest onboarding — fully operational in 15 minutes
 - AI-powered no-show prevention with SMS and email reminders
 - Integrated payment processing with zero commission from GlossGenius (only Stripe/PayPal fees apply)
@@ -87,7 +87,7 @@ Boulevard's power emerges when you're managing multiple stylists, multiple servi
 
 **Cons:**
 - Significant learning curve — requires training and typically 2-3 weeks of optimization
-- Custom pricing (typically $300-1,500/month depending on features and locations) is not transparent upfront
+- Pricing ($143-410/month per location billed monthly; Enterprise quoted individually) varies by plan and number of locations
 - High implementation and support overhead — you'll need dedicated admin time
 - Overkill for salons under 3-4 chairs where basic booking software suffices
 - Integration with some legacy POS systems can be complex
@@ -96,31 +96,29 @@ Boulevard's power emerges when you're managing multiple stylists, multiple servi
 
 ---
 
-## 3. Fresha — Best Free Salon Booking Platform
+## 3. Fresha — Best Low-Cost Salon Booking Platform
 
-Fresha's category innovation is striking: a genuinely free booking and management platform with zero subscription fees and no commission on bookings. The business model is marketplace monetization — Fresha makes money by listing your salon on their discovery platform and taking a commission only on clients who book through Fresha's own app/website rather than your direct booking link. This means that stylists and salon owners who drive their own traffic pay nothing. You get professional booking software, client management, basic reporting, and AI-powered features without any recurring cost. For cost-conscious salon owners or those just starting out, Fresha has disrupted the traditional SaaS pricing model.
+Fresha's category innovation is striking: a low-cost booking and management platform: $19.95/month for one bookable team member or $14.95/month per team member on the Team plan (billed monthly), with no commission on direct bookings. Fresha also earns from marketplace monetization — it lists your salon on its discovery platform and charges a one-time 20% commission (minimum $6) only on new clients who book through the Fresha marketplace rather than your direct booking link. This means that stylists and salon owners who drive their own traffic pay only the subscription. You get professional booking software, client management, basic reporting, and AI-powered features at a modest recurring cost. For cost-conscious salon owners or those just starting out, Fresha has disrupted the traditional SaaS pricing model.
 
-The free tier includes unlimited appointments, unlimited clients, automated reminders via SMS and email, client messaging, and basic reporting. The free version's AI features focus on no-show prevention and optimal reminder timing. Fresha learns when each client is most likely to read a message and adjusts reminder timing accordingly. The platform also offers a paid premium tier ($99/mo) that adds advanced features like staff scheduling, inventory management, and custom branding. What makes Fresha particularly valuable for solo stylists or micro-salons is that you truly don't have to pay anything to get started with a professional booking system. The catch is that clients booking through Fresha's marketplace do incur a commission (typically 10-15%), but direct bookings from your own website or referrals are commission-free.
+The plans include unlimited appointments, unlimited clients, automated reminders via SMS and email, client messaging, and basic reporting. The AI features focus on no-show prevention and optimal reminder timing. Fresha learns when each client is most likely to read a message and adjusts reminder timing accordingly. What makes Fresha particularly valuable for solo stylists or micro-salons is the low monthly cost of a professional booking system. The catch is that new clients booking through Fresha's marketplace incur a 20% one-time commission (minimum $6 per client), but returning clients and direct bookings from your own website or referrals are commission-free.
 
 **Pros:**
-- Completely free for basic booking and management functionality
+- Low monthly cost ($14.95-19.95) for booking and management functionality
 - Zero commission on direct bookings (you only pay commission on Fresha marketplace bookings)
 - Marketplace exposure — being listed on Fresha can drive new client discovery
 - AI-powered reminders that reduce no-shows by 35-50%
 - Beautiful, mobile-friendly booking widget for your website
 - Client messaging and feedback collection built-in
-- Excellent onboarding and customer support (available on free tier)
+- Excellent onboarding and customer support (available on all plans)
 - Integrates with Stripe and PayPal for payment processing
 
 **Cons:**
-- Limited team collaboration features on the free tier
-- Premium features require upgrading ($99+/mo)
+- Pricing is per bookable team member ($14.95/month each on the Team plan)
 - Marketplace listings are not customizable — Fresha controls your salon profile
-- No inventory management on the free tier
 - Limited customization of booking flow and client communication messaging
-- Marketplace commission (10-15%) may be higher than competitors
+- Marketplace commission (20% one-time, minimum $6 per new client) may be higher than competitors
 
-**Bottom Line:** Fresha is the obvious choice if you want to test professional booking software without financial risk. There's literally no downside to trying it — the free version is genuinely useful, not a "missing features" demo. If you drive your own traffic through Instagram, word-of-mouth, or Google, the free version might be all you ever need. If you want to leverage Fresha's marketplace for discovery, test that at low volume first to understand the commission impact before scaling.
+**Bottom Line:** Fresha is the obvious choice if you want low-cost professional booking software. If you drive your own traffic through Instagram, word-of-mouth, or Google, the subscription may be all you ever pay. If you want to leverage Fresha's marketplace for discovery, test that at low volume first to understand the commission impact before scaling.
 
 ---
 
@@ -138,7 +136,7 @@ The platform excels at automation. Mangomint can automate appointment confirmati
 - Real-time reporting with practical business metrics
 - Zapier integration for endless customization possibilities
 - Strong customer support with product team responsiveness
-- Competitive pricing ($99-499/mo depending on features and team size)
+- Competitive pricing ($120/mo per location plus $10 per user; Mira Plus from $300/mo)
 
 **Cons:**
 - Smaller competitor ecosystem compared to Boulevard or Zenoti
@@ -221,7 +219,7 @@ The platform integrates with most major salon booking systems — you don't need
 - Client segmentation based on behavior and lifetime value
 - Referral program management with incentive tracking
 - Comprehensive analytics showing marketing ROI and client lifetime value
-- Affordable pricing ($99-499/mo) relative to value delivered
+- Pricing is quote-based; request a quote from Phorest
 
 **Cons:**
 - Requires clean, accurate data in your source booking system (garbage in, garbage out)
@@ -242,7 +240,7 @@ Vagaro's strength is being genuinely all-in-one. You don't need to cobble togeth
 
 **Pros:**
 - Truly all-in-one platform (booking, payments, POS, payroll, marketing)
-- Lowest price point in the all-in-one category ($39-199/mo)
+- Lowest price point in the all-in-one category (from $30/mo)
 - Built-in marketplace for client discovery and additional bookings
 - AI-powered no-show prevention with optimized reminder timing
 - POS system for product sales and inventory tracking

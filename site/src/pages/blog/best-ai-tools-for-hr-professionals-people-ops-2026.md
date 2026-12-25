@@ -31,9 +31,9 @@ In this guide, we've evaluated 8 best-in-class AI HR tools that modern People Op
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|-----------|----------------|
-| **Lattice** | Employee engagement + performance management | $9-15/employee/month | 14 days | Moderate (2-3 weeks) |
-| **BambooHR** | Small-to-mid HR teams wanting all-in-one HRIS | $6-12/employee/month | 14 days | Easy (1-2 weeks) |
-| **Rippling** | Integrated HR + IT + Finance operations | Custom pricing ($50K+) | 14 days | Complex (4-8 weeks) |
+| **Lattice** | Employee engagement + performance management | $4-10/employee/month (per module) | None (free tour) | Moderate (2-3 weeks) |
+| **BambooHR** | Small-to-mid HR teams wanting all-in-one HRIS | $10-25/employee/month | Yes (length not stated) | Easy (1-2 weeks) |
+| **Rippling** | Integrated HR + IT + Finance operations | From $8/employee/month + base fee | None | Complex (4-8 weeks) |
 | **Leena AI** | AI-powered employee support & Q&A | $5K-15K/month | 14 days | Moderate (2-3 weeks) |
 | **Eightfold AI** | AI-driven talent marketplace & internal mobility | Custom ($75K+) | By request | Complex (6-12 weeks) |
 | **Beamery** | Talent pipeline management & candidate experience | $15K-40K/month | 14 days | Moderate (3-4 weeks) |
@@ -44,7 +44,7 @@ In this guide, we've evaluated 8 best-in-class AI HR tools that modern People Op
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why Lattice is Our Top Pick for Most HR Teams</h3>
-  <p>Lattice combines the most intuitive interface with genuinely useful AI-driven insights. The platform excels at solving the HR team's #1 problem: keeping high performers engaged and identifying flight risk before it's too late. At $9-15 per employee per month, it is built to deliver measurable ROI. The implementation is straightforward, the learning curve is gentle, and the customer support is responsive. For HR teams starting their AI journey, Lattice is the safest, fastest path to measurable impact.</p>
+  <p>Lattice combines the most intuitive interface with genuinely useful AI-driven insights. The platform excels at solving the HR team's #1 problem: keeping high performers engaged and identifying flight risk before it's too late. At $4 to $10 per employee per month per module, it is built to deliver measurable ROI. The implementation is straightforward, the learning curve is gentle, and the customer support is responsive. For HR teams starting their AI journey, Lattice is the safest, fastest path to measurable impact.</p>
 </div>
 
 ---
@@ -70,11 +70,11 @@ The platform works by collecting signals from multiple sources: pulse surveys, m
 ### Pricing
 
 Lattice operates on a per-employee-per-month (PEPM) model:
-- **Engagement Module Only:** $9-12 PEPM
-- **Engagement + Performance Management:** $12-15 PEPM
+- **Engagement Module:** $4 PEPM
+- **Performance Management Module:** $10 PEPM (modules are priced separately)
 - **Enterprise (custom features, dedicated support):** $15-18 PEPM
 
-Typical mid-size company (500 employees): $4,500-7,500/month
+Typical mid-size company (500 employees): $2,000-7,000/month
 
 ### Pros
 
@@ -125,12 +125,12 @@ BambooHR isn't trying to be a specialized talent platform; it's trying to be the
 
 ### Pricing
 
-- **Essential:** $6-8 PEPM (basic HRIS + benefits)
-- **Professional:** $8-11 PEPM (adds advanced reporting, API access)
-- **Ultimate:** $11-15 PEPM (includes employment law updates, custom workflows)
+- **Core:** $10 PEPM (basic HRIS + benefits)
+- **Pro:** $17 PEPM (adds advanced reporting, API access)
+- **Elite:** $25 PEPM (includes employment law updates, custom workflows)
 - **Annual contracts** offer 20% discount
 
-Typical mid-size company (200 employees): $1,200-3,000/month
+Typical mid-size company (200 employees): $2,000-5,000/month
 
 ### Pros
 
@@ -184,7 +184,7 @@ Rippling's AI focuses on automation and anomaly detection: automating access pro
 
 ### Pricing
 
-Rippling operates on a custom pricing model with no public list pricing:
+Rippling starts at $8 per employee per month plus a monthly base fee, and the total depends on the products you choose. Typical totals:
 - **Typical for 100 employees:** $30K-50K annually
 - **Typical for 500 employees:** $80K-150K annually
 - **Typical for 1,000+ employees:** $150K-350K annually

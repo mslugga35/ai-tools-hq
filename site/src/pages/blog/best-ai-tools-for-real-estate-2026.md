@@ -7,7 +7,7 @@ author: "AI Tools HQ"
 tags: ["ai tools", "real estate", "real estate agents", "realtors", "property tech", "listing tools", "2026"]
 faqs:
   - question: "Are AI tools worth the investment for real estate agents?"
-    answer: "Yes — for many agents the savings are easy to see. A single listing video from Synthesia ($22/mo) replaces a $500+ videographer visit. AI-written listing descriptions can save time on every property. Automated email drip campaigns from EmailOctopus (free up to 2,500 contacts) keep leads warm without you lifting a finger."
+    answer: "Yes — for many agents the savings are easy to see. A single listing video from Synthesia ($19/mo billed monthly) replaces a $500+ videographer visit. AI-written listing descriptions can save time on every property. Automated email drip campaigns from EmailOctopus (free up to 2,500 contacts) keep leads warm without you lifting a finger."
   - question: "Will AI replace real estate agents?"
     answer: "No. AI handles the repetitive work — writing descriptions, following up with leads, creating marketing materials, scheduling showings. But real estate is fundamentally a relationship and negotiation business. Buyers want someone who knows the neighborhood, can read a room during a showing, and can negotiate under pressure. AI makes good agents more productive, but it can't replace the trust and local expertise that close deals."
   - question: "What's the best free AI tool for new real estate agents?"
@@ -34,13 +34,13 @@ We researched AI tools through the lens of a working real estate agent's daily w
 | What You Need | Best Pick | Price | What It Replaces |
 |---|---|---|---|
 | **AI Assistant** | [Claude](/tools/claude) | Free – $20/mo | Transaction coordinator tasks |
-| **Listing Descriptions** | [Jasper](/tools/jasper) | From $49/mo | Copywriter |
-| **Property Videos** | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=real-estate) | From $22/mo | Videographer ($500+/shoot) |
+| **Listing Descriptions** | [Jasper](/tools/jasper) | From $59/mo (billed yearly) | Copywriter |
+| **Property Videos** | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=real-estate) | From $19/mo | Videographer ($500+/shoot) |
 | **Listing Voiceovers** | [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) | Free – $22/mo | Voice actor |
-| **Marketing Materials** | [Canva AI](/tools/canva-ai) | Free – $13/mo | Graphic designer |
+| **Marketing Materials** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Graphic designer |
 | **Email Campaigns** | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) | Free – $24/mo | Email marketing service |
-| **Contract Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=real-estate) | Free – $30/mo | DocuSign (at half the price) |
-| **CRM + Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=real-estate) | From $39/mo | Separate CRM + invoicing tools |
+| **Contract Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=real-estate) | Free – $36/mo | DocuSign (at half the price) |
+| **CRM + Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=real-estate) | From $47/mo | Separate CRM + invoicing tools |
 | **Market Research** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Hours of manual research |
 | **Scheduling** | [Motion](/tools/motion) | From $19/mo | Showing coordination headaches |
 
@@ -74,7 +74,7 @@ The Pro plan at $20/month is worth it for any agent doing more than a handful of
 
 ## 2. Jasper — Best for MLS Listing Descriptions
 
-**Price:** From $49/mo (Creator) / $69/mo (Pro)
+**Price:** $69/mo billed monthly (Pro) / $59/mo billed yearly
 **Free Tier:** 7-day trial
 
 Writing listing descriptions is one of those tasks that shouldn't take long but always does. You stare at the MLS notes, try to make "3BR/2BA ranch with updated kitchen" sound compelling, and 45 minutes later you've written something that sounds like every other listing on Zillow.
@@ -90,7 +90,7 @@ Where Jasper earns its price tag is consistency and speed. If you list propertie
 - SEO optimization built into the writing suggestions
 
 **Cons:**
-- $49/month is steep for agents doing fewer than 3 listings/month
+- $69/month is steep for agents doing fewer than 3 listings/month
 - Output may need review, for example to avoid generic luxury language for modest properties
 - No free tier (only a 7-day trial)
 
@@ -98,14 +98,14 @@ Where Jasper earns its price tag is consistency and speed. If you list propertie
 
 ## 3. Synthesia — Best for Property Tour Videos
 
-**Price:** From $22/mo (Starter) / $67/mo (Creator)
-**Free Tier:** 3 free demo videos
+**Price:** From $19/mo billed monthly (Starter) / $89/mo billed monthly (Pro)
+**Free Tier:** Yes — free Basic plan with 500 credits per month, watermarked videos
 
 Video helps sell homes. But hiring a videographer for every listing costs $300-800 per shoot, and doing it yourself with a phone usually looks... like you did it yourself with a phone.
 
 [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=real-estate) lets you create professional property walkthrough videos with AI presenters. Upload your property photos, write a script (or let Claude write it for you), choose an AI avatar, and you have a listing video without a shoot. The AI presenters are designed to look natural and speak clearly, and you can generate videos in 130+ languages — huge if you work with international buyers.
 
-The sweet spot for real estate agents is the Creator plan at $67/month. It gives you enough video minutes for 8-10 listing videos per month, custom avatars, and the ability to add your branding. Compare that to $500+ per professional video shoot and the math is obvious.
+The sweet spot for real estate agents is the Pro plan at $89/month (billed monthly). It gives you enough video minutes for 8-10 listing videos per month, custom avatars, and the ability to add your branding. Compare that to $500+ per professional video shoot and the math is obvious.
 
 **Pros:**
 - Professional listing videos without a video shoot
@@ -122,8 +122,8 @@ The sweet spot for real estate agents is the Creator plan at $67/month. It gives
 
 ## 4. ElevenLabs — Best for Listing Voiceovers and Audio Tours
 
-**Price:** Free / $5/mo (Starter) / $22/mo (Creator)
-**Free Tier:** Yes — 10 minutes of audio per month
+**Price:** Free / $6/mo (Starter) / $22/mo (Creator)
+**Free Tier:** Yes — 10,000 credits per month
 
 Not every property needs a full video, but every listing benefits from a human voice describing its best features. [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) is built to generate natural-sounding voiceovers. You type the script, pick a voice, and get audio in seconds.
 
@@ -135,10 +135,10 @@ The killer feature is voice cloning. Record a short sample of your own voice, an
 - Natural-sounding AI voices
 - Voice cloning lets you scale your personal brand across all content
 - 29 languages for international markets
-- Dirt cheap — $5/month covers most agents' needs
+- Dirt cheap — $6/month covers most agents' needs
 
 **Cons:**
-- Free tier limited to 10 minutes (enough for 2-3 listings to test)
+- Free tier limited to 10,000 credits per month (enough to test a few listings)
 - Voice cloning requires the Creator plan ($22/month)
 - Audio only — pair with Synthesia or Canva for video
 
@@ -146,7 +146,7 @@ The killer feature is voice cloning. Record a short sample of your own voice, an
 
 ## 5. Canva AI — Best for Real Estate Marketing Materials
 
-**Price:** Free / $13/mo (Pro)
+**Price:** Free / $18/mo billed monthly (Pro), $12/mo billed yearly
 **Free Tier:** Yes — generous feature set
 
 Every real estate agent needs flyers, social posts, email headers, just-listed announcements, open house invitations, and market update graphics. Traditionally, you either pay a designer or spend hours wrestling with templates that never quite look right.
@@ -194,12 +194,12 @@ The free tier is exceptionally generous for agents building their database. 2,50
 
 ## 7. SignWell — Best for Digital Real Estate Contracts
 
-**Price:** Free (3 docs/month) / $8/mo (Personal) / $30/mo (Business)
+**Price:** Free (3 docs/month) / $12/mo (Light) / $36/mo (Business), or $10 and $30/mo billed yearly
 **Free Tier:** Yes — 3 documents per month
 
 Real estate runs on signatures. Purchase agreements, disclosures, addendums, lease agreements, inspection waivers — the paperwork never ends. [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=real-estate) handles all of it at a fraction of what DocuSign charges.
 
-The free tier gives you 3 documents per month, which works for newer agents. The Business plan at $30/month includes unlimited documents, templates, and team features — compared to DocuSign's $45/month for similar capabilities. For a profession that sends dozens of documents per transaction, the savings add up fast.
+The free tier gives you 3 documents per month, which works for newer agents. The Business plan at $36/month ($30/month billed yearly) includes unlimited documents, templates, and team features — compared to DocuSign's $45/month for similar capabilities. For a profession that sends dozens of documents per transaction, the savings add up fast.
 
 What makes SignWell particularly useful for real estate is the template system. Build templates for your most-used documents — purchase agreements, listing agreements, buyer's agency agreements — with pre-placed signature fields, initials, dates, and checkboxes. When a new deal starts, load the template, fill in the specifics, and send. Your buyer can sign from their phone at the kitchen table.
 
@@ -218,14 +218,14 @@ What makes SignWell particularly useful for real estate is the template system. 
 
 ## 8. Outseta — Best CRM for Independent Agents and Property Managers
 
-**Price:** From $39/mo (Starter) / $79/mo (Growth)
-**Free Tier:** No — 7-day trial
+**Price:** From $47/mo (Start) / $127/mo (Scale), billed monthly; $37 and $97/mo billed yearly
+**Free Tier:** No — 14-day trial
 
 Most real estate CRMs are bloated enterprise tools built for brokerages with 200 agents. If you're a solo agent or small team, you're paying for features you'll never use while missing the ones you actually need — like integrated invoicing for property management or membership management for investor groups.
 
 [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=real-estate) bundles CRM, email, billing, and subscription management into one platform. For agents who also manage rental properties, this is the only tool on the list that handles both sides of the business: track your sales pipeline and invoice your property management clients from the same dashboard.
 
-The CRM includes deal tracking, email sequences, and lead scoring. The billing module handles recurring invoices for property management fees. The membership feature is perfect for agents who run investor groups or buyer clubs. It's one tool doing the work of three — and at $39/month, it costs less than most standalone CRMs.
+The CRM includes deal tracking, email sequences, and lead scoring. The billing module handles recurring invoices for property management fees. The membership feature is perfect for agents who run investor groups or buyer clubs. It's one tool doing the work of three — and at $47/month, it costs less than most standalone CRMs.
 
 **Pros:**
 - CRM + billing + email in one platform — no integration headaches
@@ -234,15 +234,15 @@ The CRM includes deal tracking, email sequences, and lead scoring. The billing m
 - Membership features work well for investor groups and buyer clubs
 
 **Cons:**
-- No free tier (7-day trial only)
-- $39/month starting price is higher than basic CRMs
+- No free tier (14-day trial only)
+- $47/month starting price is higher than basic CRMs
 - Smaller user community than Salesforce or HubSpot — fewer templates and integrations
 
 ---
 
 ## 9. ChatGPT — Best for Market Research and Client Prep
 
-**Price:** Free / $20/mo (Plus) / $200/mo (Pro)
+**Price:** Free / $20/mo (Plus) / from $100/mo (Pro)
 **Free Tier:** Yes — GPT-4o with usage limits
 
 Claude is the better all-around assistant, but ChatGPT earns its spot for two specific real estate use cases: market research with web browsing and image-based property analysis.
@@ -268,7 +268,7 @@ For agents on the Plus plan, the custom GPTs are worth exploring. Build a GPT tr
 
 ## 10. Motion — Best AI Scheduling for Showings and Client Meetings
 
-**Price:** From $19/mo (Individual) / $12/user/mo (Team)
+**Price:** From $19/mo (Individual) / $29/seat/mo (Business AI)
 **Free Tier:** 7-day trial
 
 Scheduling showings is a logistics nightmare. You're coordinating between buyers, sellers, listing agents, inspectors, and your own packed calendar — often with 30 minutes of drive time between appointments. One cancellation cascades into a reshuffled afternoon.
@@ -298,9 +298,9 @@ Don't subscribe to all 10 tools at once. Start with what solves your biggest dai
 Start free. Claude (free tier) for writing and analysis, EmailOctopus (free) for building your email list, and Canva (free) for marketing materials. Total cost: $0/month.
 
 **If you're an active agent (6-20 deals/year):**
-Add Jasper for listing descriptions, SignWell for contracts, and Motion for scheduling. Total cost: ~$100/month — roughly the cost of one transaction coordinator hour.
+Add Jasper for listing descriptions, SignWell for contracts, and Motion for scheduling. Total cost: ~$125/month (monthly billing) — roughly the cost of one transaction coordinator hour.
 
 **If you're a top producer (20+ deals/year):**
-The full stack pays for itself. Synthesia and ElevenLabs for listing videos, Outseta for CRM and billing, and premium tiers across the board. Total cost: ~$250/month — less than a single professional listing video shoot.
+The full stack pays for itself. Synthesia and ElevenLabs for listing videos, Outseta for CRM and billing, and premium tiers across the board. Total cost: ~$300/month (monthly billing) — less than a single professional listing video shoot.
 
 The agents who will thrive in 2026 aren't the ones who resist AI — they're the ones who use it to handle the 60% of their day that isn't about relationships and negotiations. Every hour an AI tool saves you is an hour you can spend with clients, at showings, or building the referral network that actually grows your business.

@@ -28,13 +28,13 @@ But choosing among 8+ credible platforms is paralyzing. This guide cuts through 
 
 | Tool | Best For | Starting Price | Free Trial | Core Integrations |
 |------|----------|-----------------|-----------|-------------------|
-| **Jane App** | All-in-one practices | $199/mo (1 provider) | 30 days | Stripe, Zapier, native SMS |
+| **Jane App** | All-in-one practices | $59/mo (Balance plan, billed monthly) | No free trial (demo account) | Stripe, Zapier, native SMS |
 | **ChiroTouch** | Chiropractic-specific EHR | $299/mo | 14 days | Insurance portals, marketing tools |
-| **WebPT** | PT-specific EMR | $249/mo | 14 days | Insurance, telehealth, outcomes tracking |
+| **WebPT** | PT-specific EMR | $79-249/provider/mo | 14 days | Insurance, telehealth, outcomes tracking |
 | **Freed AI** | Ambient clinical documentation | $99/provider/mo | 7 days | EHR-agnostic (Epic, Cerner, web-based) |
 | **DrChrono** | Mobile-first EHR | $149/mo (basic) | 30 days | Telemedicine, billing automation |
 | **PatientPop (Tebra)** | Patient acquisition & engagement | $300/mo (minimum) | 14 days | Google, insurance portals, practice management |
-| **Cliniko** | Multi-discipline practices | $119/mo (5 providers) | 14 days | Telehealth, inventory, accounting integrations |
+| **Cliniko** | Multi-discipline practices | $95/mo (2-5 practitioners) | 30 days | Telehealth, inventory, accounting integrations |
 | **AICA** | AI clinical documentation (chiro) | $150/provider/mo | 7 days | ChiroTouch, practice management systems |
 
 ---
@@ -223,7 +223,7 @@ The platform handles scheduling across multiple room types and provider specialt
 - Purpose-built for multi-discipline clinics; clinicians from different specialties can easily reference each other's notes
 - Shared patient record avoids duplicate intake and reduces scheduling conflicts
 - Flexible note templates that adapt per discipline and provider
-- Affordable per-provider pricing ($24/provider/month at 5-provider tier)
+- Affordable per-provider pricing ($19/practitioner/month at the 5-practitioner tier, $95/month)
 - Integrated telehealth and patient communication
 - Inventory management built-in (supplies, products, supplements)
 - Strong mobile app for clinician use
@@ -333,7 +333,7 @@ Let's model actual costs and benefits for a 3-provider chiropractic practice gen
 ## Final Verdict: Which AI Tool for Your Practice?
 
 ### Solo Practitioner (1 Provider)
-**Start with:** Jane App ($199/month) or Freed AI ($99/month) if already using an EHR.
+**Start with:** Jane App ($59/month, Balance plan) or Freed AI ($99/month) if already using an EHR.
 **Rationale:** Minimal setup friction, transparent pricing, no multi-provider coordination overhead. Jane App is all-in-one; Freed AI is documentation-only add-on.
 **Add next:** PatientPop when new patient flow becomes inconsistent.
 
@@ -350,13 +350,13 @@ Let's model actual costs and benefits for a 3-provider chiropractic practice gen
 **Then add:** PatientPop for patient reactivation and marketing automation.
 
 ### PT-Only Multi-Provider Clinic (5+ Providers)
-**Start with:** WebPT ($249/month + per-location licensing).
+**Start with:** WebPT ($79-249/provider/month + per-location licensing).
 **Rationale:** Outcomes tracking and HEP (home exercise program) are critical for PT insurance authorization.
 **Add next:** Freed AI (works alongside WebPT) for faster note generation.
 **Then add:** PatientPop for patient acquisition and review management.
 
 ### Multi-Discipline Clinic (Chiro + PT + Massage + Other)
-**Start with:** Cliniko ($119/month for 5 providers, scales by discipline).
+**Start with:** Cliniko ($95/month for 2-5 practitioners, scales by practitioner count).
 **Rationale:** Unified patient record prevents duplicate intake; discipline-specific templates for each provider type.
 **Add next:** Freed AI for ambient documentation across all disciplines.
 **Then add:** PatientPop for multi-discipline patient engagement.

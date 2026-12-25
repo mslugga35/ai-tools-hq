@@ -36,12 +36,12 @@ These 10 tools cover the full coaching and consulting lifecycle: winning clients
 | **Client Strategy & Prep** | [Claude](/tools/claude) | Free – $20/mo | Hours of pre-session research |
 | **Session Notes & Summaries** | [Otter.ai](/tools/otter-ai) | Free – $17/mo | Scribbling during sessions |
 | **Proposals & Contracts** | [Claude](/tools/claude) | Free – $20/mo | Template proposals that don't convert |
-| **Scheduling** | Calendly | Free – $12/mo | Back-and-forth email chains |
-| **Client Portal & CRM** | [Notion AI](/tools/notion-ai) | Free – $10/mo | Scattered spreadsheets |
+| **Scheduling** | Calendly | Free – $16/mo | Back-and-forth email chains |
+| **Client Portal & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/mo | Scattered spreadsheets |
 | **Content Creation** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | The "I should post more" guilt |
 | **Video Content** | [Descript](/tools/descript) | Free – $24/mo | Expensive video editors |
 | **Visual Branding** | [Canva AI](/tools/canva-ai) | Free – $13/mo | Outsourcing to designers |
-| **Email Marketing** | [EmailOctopus](https://emailoctopus.com/?ref=matt) | Free – $36/mo | Paying $50+/mo for Mailchimp |
+| **Email Marketing** | [EmailOctopus](https://emailoctopus.com/?ref=matt) | Free – $9/mo | Paying $50+/mo for Mailchimp |
 | **Lead Magnets & Courses** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Weeks of content creation |
 
 ---
@@ -79,7 +79,7 @@ For content marketing, Claude writes thought leadership content that sounds like
 ### 2. Perplexity AI — Best for Client and Industry Research
 
 **Price:** Free / $20/mo (Pro)
-**Free Tier:** Yes — 5 Pro searches/day
+**Free Tier:** Yes — 3 Pro searches/day
 
 Consultants sell expertise, and expertise requires knowing more about the client's world than they expect you to. Perplexity is the fastest way to get smart about a prospect's industry, company, and competitive landscape before the conversation starts.
 
@@ -92,7 +92,7 @@ For coaches, Perplexity helps you stay current on your specialization without sp
 **Pros:**
 - Fast industry and company research with cited sources
 - Focus modes target specific types of sources (business, academic, community)
-- 5 free Pro searches/day covers most pre-call research needs
+- 3 free Pro searches/day covers most pre-call research needs
 - Structured output is easy to reference during client conversations
 
 **Cons:**
@@ -106,7 +106,7 @@ For coaches, Perplexity helps you stay current on your specialization without sp
 
 ### 3. Otter.ai — Best for Session Transcription and Follow-Up
 
-**Price:** Free / $17/mo (Pro) / $40/mo (Business)
+**Price:** Free / $17/mo (Pro) / $30/mo (Business)
 **Free Tier:** Yes — 300 minutes/month
 
 The difference between good coaching and great coaching often comes down to what happens after the session. Great coaches send detailed summaries, track commitments, and reference specific things the client said weeks ago. Without transcription, this requires either meticulous note-taking during the session (which kills presence) or relying on memory (which fades).
@@ -134,7 +134,7 @@ The free tier at 300 minutes covers approximately 10 one-hour sessions per month
 
 ### 4. Notion AI — Best for Client CRM and Knowledge Management
 
-**Price:** Free / $10/mo (Plus) / $10/mo add-on for AI
+**Price:** Free / $10/mo (Plus) / $20/mo (Business, AI included)
 **Free Tier:** Yes (limited AI queries)
 
 Most coaches manage client information across email, spreadsheets, note apps, and memory. This works at 5 clients. It breaks at 15. Notion consolidates everything into a client management system that scales with your practice.
@@ -154,7 +154,7 @@ For group coaching programs, Notion databases track participant progress, cohort
 - Scales from 5 clients to 50+ without breaking down
 
 **Cons:**
-- AI features cost $10/month on top of the base plan
+- Full AI access is included in the $20/month Business plan; Plus has only a trial of AI
 - Initial setup takes 2-3 hours to build your client management system
 - Mobile app is functional but less powerful than desktop for complex workflows
 
@@ -162,7 +162,7 @@ For group coaching programs, Notion databases track participant progress, cohort
 
 ### 5. Calendly — Best for Scheduling Without the Back-and-Forth
 
-**Price:** Free / $12/mo (Standard) / $20/mo (Teams)
+**Price:** Free / $10/mo (Standard) / $16/mo (Teams)
 **Free Tier:** Yes — one event type
 
 The average coach wastes 2-3 hours per week on scheduling logistics: proposing times, handling reschedules, sending reminders, and managing time zones. Calendly eliminates all of it.
@@ -216,7 +216,7 @@ Custom GPTs are the power move for consultants who serve a specific niche. Build
 
 ### 7. Descript — Best for Video Content and Course Creation
 
-**Price:** Free / $24/mo (Hobbyist) / $33/mo (Pro)
+**Price:** Free / $24/mo (Hobbyist) / $35/mo (Creator)
 **Free Tier:** Yes — 1 hour of transcription
 
 Video builds trust faster than any other content format. A potential client who watches you explain a concept on LinkedIn or YouTube feels like they know you before the discovery call. For coaches and consultants, this trust advantage compresses the sales cycle dramatically.
@@ -268,7 +268,7 @@ For coaching materials — workbooks, frameworks, worksheets — Canva's templat
 
 ### 9. EmailOctopus — Best Email Marketing for Coaches on a Budget
 
-**Price:** Free (up to 2,500 subscribers) / From $36/mo
+**Price:** Free (up to 2,500 subscribers) / From $9/mo (billed yearly)
 **Free Tier:** Yes — 2,500 subscribers, 10,000 emails/month
 
 Email is still the highest-converting marketing channel for coaches and consultants. Social media algorithms decide who sees your posts; email guarantees your message lands in your audience's inbox. The coaches with six-figure practices all have one thing in common: an email list they nurture consistently.
@@ -296,7 +296,7 @@ For coaches transitioning from Mailchimp, EmailOctopus imports your existing lis
 
 ### 10. SignWell — Best for Professional Contract Signing
 
-**Price:** Free (3 documents/month) / $10/mo (Personal) / $25/mo (Business)
+**Price:** Free (3 documents/month) / $10/mo (Light, billed yearly) / $30/mo (Business, billed yearly)
 **Free Tier:** Yes — 3 documents per month
 
 Sending coaching agreements as email attachments and asking clients to "print, sign, and scan back" is the fastest way to signal that your practice isn't professional. [SignWell](https://www.signwell.com/?via=matt-morales) adds a digital signature workflow that takes your client 30 seconds and makes your onboarding feel premium.
@@ -305,7 +305,7 @@ Upload your coaching agreement, mark the signature fields, and send it to the cl
 
 The template feature is what makes SignWell practical for coaches. Create templates for your standard agreements: coaching engagement, consulting proposal, NDA, scope change, and termination. When you land a new client, pull the template, customize the details, and send for signature in under two minutes. This speed matters — the faster a new client signs, the less likely they are to talk themselves out of the engagement.
 
-The free tier covers 3 documents per month, which handles 3 new client starts. If you're onboarding more than 3 clients monthly, the $10/month Personal plan covers unlimited documents — still cheaper than the FedEx runs you'd be making otherwise.
+The free tier covers 3 documents per month, which handles 3 new client starts. If you're onboarding more than 3 clients monthly, the $10/month (billed yearly) Light plan covers unlimited documents — still cheaper than the FedEx runs you'd be making otherwise.
 
 **Pros:**
 - Professional digital signatures on any device in seconds
@@ -328,9 +328,9 @@ Your stack should match your practice stage. Over-investing in tools before you 
 [Claude](/tools/claude) (free) for proposals, client prep, and content drafts. [Canva AI](/tools/canva-ai) (free) for all visual materials. [EmailOctopus](https://emailoctopus.com/?ref=matt) (free) for email list building. Calendly (free) for scheduling. [Notion AI](/tools/notion-ai) (free) for client tracking. Total: $0/month. Focus on landing your first 5 clients and proving your methodology before investing in tools.
 
 **Growing practice (5-15 clients, $40-60/month):**
-Upgrade Claude to Pro ($20/month) for unlimited client prep and content. Add [Otter.ai](/tools/otter-ai) ($17/month) for session transcription. Add [ChatGPT](/tools/chatgpt) Plus ($20/month) for content creation at scale. Upgrade Calendly to Standard ($12/month) for multiple event types. Total: $49-69/month. Every tool either saves you 5+ hours per week or directly improves client retention.
+Upgrade Claude to Pro ($20/month) for unlimited client prep and content. Add [Otter.ai](/tools/otter-ai) ($17/month) for session transcription. Add [ChatGPT](/tools/chatgpt) Plus ($20/month) for content creation at scale. Upgrade Calendly to Standard ($10/month) for multiple event types. Total: $47-67/month. Every tool either saves you 5+ hours per week or directly improves client retention.
 
 **Scaling to six figures ($80-120/month):**
-Everything above, plus [Descript](/tools/descript) ($24/month) for video content and course creation. Add [Perplexity AI](/tools/perplexity-ai) Pro ($20/month) for deep client and industry research. Consider [SignWell](https://www.signwell.com/?via=matt-morales) ($10/month) for professional contract workflows. Total: $103-123/month. At this stage, the tools aren't a cost — they're what lets you serve 20+ clients at a premium level without burning out or hiring.
+Everything above, plus [Descript](/tools/descript) ($24/month) for video content and course creation. Add [Perplexity AI](/tools/perplexity-ai) Pro ($20/month) for deep client and industry research. Consider [SignWell](https://www.signwell.com/?via=matt-morales) ($10/month) for professional contract workflows. Total: $101-121/month. At this stage, the tools aren't a cost — they're what lets you serve 20+ clients at a premium level without burning out or hiring.
 
 The coaches building sustainable practices in 2026 aren't the ones working the most hours. They're the ones who've automated everything that doesn't require their unique expertise — so every hour they work is an hour of actual coaching. AI tools make that possible without a team, without a big budget, and without sacrificing the quality that got you clients in the first place.

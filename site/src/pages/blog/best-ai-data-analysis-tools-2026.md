@@ -78,25 +78,25 @@ DataRobot is enterprise-priced. Annual contracts typically start at $80K+ depend
 
 ## 3. Dataiku — Best for Collaborative Data Science
 
-**Price:** Free (Community) / Custom (Teams and Enterprise)
-**Free Tier:** Yes, Dataiku Community (single-user, local install)
+**Price:** Free (Free Edition) / Custom (Teams and Enterprise)
+**Free Tier:** Yes, Dataiku Free Edition (up to 3 users, self-installed)
 
 Dataiku bridges the gap between data scientists who write code and business analysts who work with visual interfaces. The platform offers both: a visual pipeline builder for no-code users and full Python/R/SQL notebooks for technical users. Both work on the same datasets, pipelines, and projects. This dual-interface approach means your data team and business team can actually collaborate without one side waiting for the other.
 
 The visual flow designer is where Dataiku shines for mixed teams. You build data pipelines by connecting blocks: data sources, transformations, ML models, and outputs. Non-technical users build flows visually while data scientists drop into Python notebooks within the same flow for complex transformations. This lets mixed teams of analysts and data scientists work on the same pipeline, for example a customer segmentation pipeline.
 
-The Community edition is free for single-user local installation, which is great for learning and personal projects. Teams and Enterprise pricing is custom based on users, compute, and features. Dataiku competes directly with DataRobot but positions itself more as a collaborative platform than a pure AutoML engine. If your bottleneck is coordination between technical and non-technical team members, Dataiku solves that better than anything else on this list.
+The Free Edition is free to install on your own infrastructure for up to 3 users, which is great for learning and personal projects. Teams and Enterprise pricing is custom based on users, compute, and features. Dataiku competes directly with DataRobot but positions itself more as a collaborative platform than a pure AutoML engine. If your bottleneck is coordination between technical and non-technical team members, Dataiku solves that better than anything else on this list.
 
 **Pros:**
 - Visual + code interface lets analysts and data scientists work on the same projects
-- Free Community edition for learning and single-user projects
+- Free Edition for learning and small projects (up to 3 users)
 - Full MLOps pipeline: prep, train, deploy, monitor, and automate retraining
 - 100+ built-in connectors for databases, cloud storage, and enterprise systems
 
 **Cons:**
 - Custom pricing for teams; cost is unclear until you talk to sales
 - Platform complexity means a learning curve even for experienced data professionals
-- Community edition is local-only; team features require paid plans
+- Free Edition runs only on your own infrastructure; deployment, automation and governance require paid plans
 
 **Best for:** Organizations where data scientists and business analysts need to collaborate on ML projects using a single platform with both visual and code-based interfaces.
 
@@ -106,14 +106,14 @@ The Community edition is free for single-user local installation, which is great
 
 ## 4. Obviously AI — Best for Instant Predictions
 
-**Price:** $75/mo (Starter) / $150/mo (Professional) / Custom (Enterprise)
-**Free Tier:** No (demo available)
+**Price:** Obviously AI is now Zams, and its old site is only an archive, so we no longer recommend it.
+**Free Tier:** No longer available
 
 Obviously AI takes the no-code approach to its logical extreme. You upload data, ask a question in plain English ("Which customers will churn next month?"), and the platform builds, trains, and deploys a predictive model automatically. The platform is built to go from data upload to a working prediction API quickly, which can make it much faster for tasks like lead scoring than building a model by hand in Python.
 
 The platform is designed for business people who've never touched a Jupyter notebook. It handles data cleaning, feature engineering, model selection, and hyperparameter tuning behind the scenes. Results include natural language explanations: "Customers with support tickets > 3 and subscription age < 6 months are 4.2x more likely to churn." These explanations are more useful for business teams than SHAP plots or feature importance charts.
 
-At $75/month for Starter (1,000 predictions, 5 datasets), Obviously AI is positioned between Akkio ($49/month) and enterprise tools. The Professional plan at $150/month adds 25,000 predictions and priority support. The tradeoff versus Akkio is less customization and fewer data visualization features, but faster time-to-prediction and more intuitive natural language explanations.
+Obviously AI is now Zams, and its old site is an archive of how it operated through 2025. The tradeoff versus Akkio is less customization and fewer data visualization features, but faster time-to-prediction and more intuitive natural language explanations.
 
 **Pros:**
 - Fast path from data upload to deployed prediction model
@@ -123,7 +123,7 @@ At $75/month for Starter (1,000 predictions, 5 datasets), Obviously AI is positi
 
 **Cons:**
 - Less customization than Akkio; you trade control for speed
-- $75/month Starter plan is more expensive than Akkio's $49/month
+- Obviously AI is now Zams; its old site is an archive
 - Limited to structured/tabular data; no support for images, text, or time-series
 
 **Best for:** Business teams who need quick answers from their data without any technical setup and value speed over customization.
@@ -162,14 +162,14 @@ The pay-as-you-go pricing makes SageMaker affordable for experimentation but exp
 
 ## 6. Google Vertex AI — Best for Google Cloud Data Teams
 
-**Price:** Pay-as-you-go (varies by service; AutoML training from $3.15/hour)
+**Price:** Pay-as-you-go (varies by service; AutoML training from $21.25/hour)
 **Free Tier:** Google Cloud $300 free trial credit
 
 Google Vertex AI is SageMaker's direct competitor on Google Cloud. It combines AutoML (no-code model training) with custom training (Jupyter notebooks and ML frameworks) on a single platform. The standout feature is integration with BigQuery, Google's data warehouse. If your analytics data lives in BigQuery, Vertex AI can train models directly on it without data movement.
 
 AutoML in Vertex AI handles tabular, image, text, and video data types. Vertex AI's AutoML can train models such as demand forecasts directly on tabular sales data stored in BigQuery. The Model Garden provides access to pre-trained models including Gemini, PaLM, and open-source models from Hugging Face, which you can fine-tune on your data.
 
-Vertex AI's pricing is comparable to SageMaker: AutoML training starts at $3.15/hour for tabular data, with prediction costs varying by model type and throughput. The $300 Google Cloud free trial gives meaningful experimentation room. Like SageMaker, the platform is complex and assumes some ML knowledge even when using AutoML features.
+Vertex AI's pricing is comparable to SageMaker: AutoML training starts at about $21.25 per node hour for tabular data, with prediction costs varying by model type and throughput. The $300 Google Cloud free trial gives meaningful experimentation room. Like SageMaker, the platform is complex and assumes some ML knowledge even when using AutoML features.
 
 **Pros:**
 - Direct BigQuery integration trains models on your data warehouse without extraction
@@ -180,7 +180,7 @@ Vertex AI's pricing is comparable to SageMaker: AutoML training starts at $3.15/
 **Cons:**
 - Google Cloud lock-in; tightly coupled with BigQuery and GCS
 - Platform complexity rivals SageMaker; requires ML fundamentals to navigate
-- AutoML training costs ($3.15+/hour) add up for iterative experimentation
+- AutoML training costs ($21.25+/node hour) add up for iterative experimentation
 
 **Best for:** Data teams on Google Cloud who want to build ML models on BigQuery data with a combination of AutoML and custom training capabilities.
 
@@ -250,8 +250,8 @@ The Community edition is free with a 10,000-row data limit, which is fine for le
 |------|-------|-----------|----------|-------------|
 | **Akkio** | $49/mo | 14-day trial | No-code predictive analytics | Models in minutes, no data science needed |
 | **DataRobot** | Custom ($80K+/yr) | Educational tier | Enterprise AutoML | Automated model comparison with governance |
-| **Dataiku** | Free (Community) / Custom | Yes (single-user) | Collaborative data science | Visual + code dual interface |
-| **Obviously AI** | $75/mo | No | Instant predictions | Plain English questions to ML models |
+| **Dataiku** | Free (Free Edition) / Custom | Yes (up to 3 users) | Collaborative data science | Visual + code dual interface |
+| **Obviously AI** | Now Zams (archived) | No longer available | Instant predictions | Plain English questions to ML models |
 | **Amazon SageMaker** | Pay-as-you-go | Yes (Free Tier) | AWS ML pipelines | Full MLOps in AWS ecosystem |
 | **Google Vertex AI** | Pay-as-you-go | $300 trial credit | Google Cloud ML | BigQuery-native model training |
 | **H2O.ai** | Free (open-source) / Custom | Yes | Open-source AutoML | Free, production-grade ML library |

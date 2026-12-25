@@ -23,13 +23,13 @@ Whether you need narration for YouTube videos, audiobooks, e-learning courses, o
 
 1. **ElevenLabs** - Best overall quality and voice cloning
 2. **Murf.ai** - Best for business/professional voiceovers
-3. **Play.ht** - Best for audiobooks and long-form content
+3. **Play.ht** - Was best for audiobooks and long-form content (service now closed)
 
 ---
 
 ## 1. ElevenLabs - Best Overall
 
-**Price:** Free tier (10k chars/mo) | $5/month (Starter) | $22/month (Creator) | $99/month (Pro)
+**Price:** Free tier (10k chars/mo) | $6/month (Starter) | $22/month (Creator) | $99/month (Pro)
 
 ElevenLabs set the new standard for AI voice quality. Its proprietary voice model is built for expressive, emotionally aware speech with natural pacing, and it offers voice cloning.
 
@@ -54,7 +54,7 @@ ElevenLabs set the new standard for AI voice quality. Its proprietary voice mode
 
 ## 2. Murf.ai - Best for Business
 
-**Price:** Free tier | $29/month (Basic) | $39/month (Pro) | $75/month (Enterprise)
+**Price:** Free tier | $19/month (Creator, billed yearly) | $66/month (Business, billed yearly) | Enterprise custom
 
 Murf is the professional's choice for voiceover work. It's built around a studio workflow: record a rough voiceover, Murf cleans it up, or go straight to text-to-speech with precise control over pitch, speed, and emphasis.
 
@@ -79,9 +79,9 @@ Murf is the professional's choice for voiceover work. It's built around a studio
 
 ## 3. Play.ht - Best for Long-Form
 
-**Price:** Free tier | $31.20/month (Creator) | $49/month (Unlimited) | $119/month (Ultra)
+**Price:** Service closed; no plans are sold. Play.ht's own site says "We have shut down the service."
 
-Play.ht is built for audiobook production and long-form narration. Its Unlimited plan removes character limits entirely — making it the go-to for authors, journalists, and anyone converting books or long articles to audio.
+Play.ht has been closed and should no longer be used. It was built for audiobook production and long-form narration. Its Unlimited plan removes character limits entirely — making it the go-to for authors, journalists, and anyone converting books or long articles to audio.
 
 **Pros:**
 - Unlimited word generation on Unlimited plan
@@ -103,7 +103,7 @@ Play.ht is built for audiobook production and long-form narration. Its Unlimited
 
 ## 4. Lovo.ai - Best for Advertising
 
-**Price:** Free tier | $24/month (Basic) | $48/month (Pro) | $149/month (Pro+)
+**Price:** Free tier | $24/month (Basic, billed yearly) | $48/month (Pro) | $75/month (Pro+, billed yearly)
 
 Lovo specializes in advertising and marketing voiceovers. It offers a large set of voice customization options — including 500+ voices with granular control over age, accent, emotion, and style.
 
@@ -176,7 +176,7 @@ Resemble.ai is API-first. It's designed for developers building voice into appli
 
 ## 7. Descript - Best for Podcasters
 
-**Price:** Free | Hobbyist: $24/month | Creator: $40/month | Business: $80/month
+**Price:** Free | Hobbyist: $24/month | Creator: $35/month | Business: $65/month (monthly billing)
 
 Descript is more than a voice generator — it's a full audio and video editor that records, transcribes, and edits your podcast as text. Its Overdub feature creates a voice clone of you, so you can fix mistakes by just retyping.
 
@@ -200,7 +200,7 @@ Descript is more than a voice generator — it's a full audio and video editor t
 
 ## 8. Wellsaid Labs - Best for Enterprise/Compliance
 
-**Price:** Creator: $44/month | Teams: $179/month | Enterprise: custom
+**Price:** Custom quote only; WellSaid no longer lists fixed plan prices
 
 Wellsaid Labs is the choice when brand voice consistency and compliance matter most. It's used heavily by Fortune 500 companies for training content, primarily because of its strict content policies and consistent, professional output.
 
@@ -227,14 +227,14 @@ Wellsaid Labs is the choice when brand voice consistency and compliance matter m
 
 | Tool | Price (Paid) | Voices | Languages | Best For |
 |------|-------------|--------|-----------|----------|
-| ElevenLabs | From $5/mo | 120+ | 29 | Quality + cloning |
-| Murf.ai | From $29/mo | 120+ | 20+ | Business voiceover |
-| Play.ht | From $31/mo | 900+ | 142 | Long-form/audiobooks |
-| Lovo.ai | From $24/mo | 500+ | 100+ | Advertising |
+| ElevenLabs | From $6/mo | 120+ | 29 | Quality + cloning |
+| Murf.ai | From $19/mo (billed yearly) | 120+ | 20+ | Business voiceover |
+| Play.ht | Closed | 900+ | 142 | Long-form/audiobooks |
+| Lovo.ai | From $24/mo (billed yearly) | 500+ | 100+ | Advertising |
 | Speechify | $139/yr | 200+ | 15+ | Personal listening |
 | Resemble.ai | PAYG | Custom | 60+ | Developers |
 | Descript | From $24/mo | AI clone | EN | Podcasters |
-| Wellsaid Labs | From $44/mo | 50+ | EN | Enterprise |
+| Wellsaid Labs | Custom quote | 50+ | EN | Enterprise |
 
 ---
 
@@ -265,7 +265,7 @@ Yes, all tools listed here include commercial licenses. Always check terms for y
 If you're publishing any kind of content — YouTube, podcasts, courses, or ads — it's worth a look. The Creator plan at $22/month covers most content creator needs.
 
 ### Which tool is best for non-English content?
-**Play.ht** (142 languages) and **Lovo.ai** (100+ languages) have the widest coverage. **ElevenLabs** has 29 languages.
+**Lovo.ai** (100+ languages) has the widest coverage of the tools still running (Play.ht is closed). **ElevenLabs** has 29 languages.
 
 ---
 
@@ -276,7 +276,7 @@ AI voice generators are production-ready in 2026. The free tiers alone have surp
 Pick by use case:
 - **Best quality:** ElevenLabs
 - **Professional/business:** Murf.ai
-- **Audiobooks/long-form:** Play.ht
+- **Audiobooks/long-form:** Play.ht (closed)
 - **Advertising/large library:** Lovo.ai
 - **Podcasters:** Descript
 - **Developers:** Resemble.ai

@@ -31,11 +31,11 @@ This guide covers 8 production-ready tools used by thousands of contractors nati
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|-----------|--------------|
 | **ServiceTitan** | Multi-trade, large teams | $99-299/user/mo | 14 days | Moderate (2-3 days) |
-| **Housecall Pro** | Small-to-mid home services | $49-249/mo | 30 days | Very Easy (2-4 hours) |
-| **Jobber** | Small contractors, solopreneurs | $19-99/mo | 14 days | Very Easy (1-2 hours) |
-| **FieldEdge** | HVAC, plumbing specialists | $150-500/mo | 14 days | Moderate (1-2 days) |
+| **Housecall Pro** | Small-to-mid home services | $79-329/mo (billed monthly) | 14 days | Very Easy (2-4 hours) |
+| **Jobber** | Small contractors, solopreneurs | $49-199/mo (billed monthly) | 14 days | Very Easy (1-2 hours) |
+| **FieldEdge** | HVAC, plumbing specialists | $150-500/mo | No free trial (free demo) | Moderate (1-2 days) |
 | **Podium** | Customer communication focus | $99-499/mo | 7 days | Easy (4-6 hours) |
-| **CompanyCam** | Photo documentation + AI | $29-149/mo | 7 days | Very Easy (1 hour) |
+| **CompanyCam** | Photo documentation + AI | $63-199/mo (billed annually) | Yes | Very Easy (1 hour) |
 | **BuildOps** | Commercial contractors | $200-600/mo | 14 days | Moderate (2-3 days) |
 | **Workiz** | Service business management | $39-199/mo | 7 days | Easy (2-3 hours) |
 
@@ -109,7 +109,7 @@ Housecall Pro is built specifically for home services contractors and competes d
 
 ### Pricing
 
-Housecall Pro offers tiered plans: $49/month for Solo (1 technician, limited features), $99/month for Startup (up to 5 technicians, full features), $199/month for Growth (up to 15 technicians), and custom pricing for larger teams. Per-job charges apply if you exceed technician limits. No setup fee. 30-day free trial available.
+Housecall Pro offers tiered plans billed monthly: $79/month for Basic (1 user), $189/month for Essentials (5 users), and $329/month for Max (8 users, then $35/month per additional user). Annual billing lowers these to $59, $149, and $299 per month. No setup fee. 14-day free trial available.
 
 ### Pros
 
@@ -137,7 +137,7 @@ Housecall Pro offers tiered plans: $49/month for Solo (1 technician, limited fea
 
 ### Our Verdict
 
-Housecall Pro is the best value proposition for home services contractors under 10 employees. It eliminates the administrative overhead of scheduling and invoicing, giving technicians more billable hours. The 30-day free trial is generous—use it to test the full system before committing. For most small contractors, this is the platform that drives measurable efficiency gains without overwhelming complexity.
+Housecall Pro is the best value proposition for home services contractors under 10 employees. It eliminates the administrative overhead of scheduling and invoicing, giving technicians more billable hours. The 14-day free trial is generous—use it to test the full system before committing. For most small contractors, this is the platform that drives measurable efficiency gains without overwhelming complexity.
 
 ---
 
@@ -159,7 +159,7 @@ Jobber is the simplest, most affordable field service management platform. It fo
 
 ### Pricing
 
-Jobber's pricing is straightforward: $19/month for basic Solo tier (suitable for absolute beginners), $49/month for Pro (recommended for most contractors), $99/month for Business (multiple users and advanced features). No setup fees. Each tier includes unlimited customers and jobs. 14-day free trial.
+Jobber's pricing is straightforward, billed monthly: $49/month for Core (suitable for absolute beginners), $139/month for Connect (recommended for most contractors), $199/month for Grow (multiple users and advanced features). Annual billing is $29, $99, and $149 per month after the first year. No setup fees. Each tier includes unlimited customers and jobs. 14-day free trial.
 
 ### Pros
 
@@ -210,7 +210,7 @@ FieldEdge is purpose-built for HVAC and plumbing contractors. It combines field 
 
 ### Pricing
 
-FieldEdge operates on a per-user model: approximately $150-$200/user/month for smaller teams, scaling to $300-$500/user/month for enterprise contracts with 20+ users. Minimum 2-user commitment. No setup fee, but implementation typically takes 1-2 days. 14-day free trial available.
+FieldEdge operates on a per-user model: approximately $150-$200/user/month for smaller teams, scaling to $300-$500/user/month for enterprise contracts with 20+ users. Minimum 2-user commitment. No setup fee, but implementation typically takes 1-2 days. No free trial; a free demo is available.
 
 ### Pros
 
@@ -308,7 +308,7 @@ CompanyCam is a specialized platform for job site photo documentation and projec
 
 ### Pricing
 
-CompanyCam pricing is refreshingly simple: $29/month for individual users, $99/month for teams up to 10 people, and $149/month for unlimited users. No per-photo charges, no setup fees. All plans include unlimited storage. 7-day free trial available.
+CompanyCam pricing is refreshingly simple: $63/month for Core (1 user included), $129/month for Crew (3 users included), and $199/month for Scale (3 users included), all billed annually, with extra users at $29 each. No per-photo charges, no setup fees. All plans include unlimited storage. A free trial is available.
 
 ### Pros
 
@@ -447,7 +447,7 @@ Workiz is the balanced choice. It offers more features than Jobber, better prici
 
 **Industry Specialization**: HVAC and plumbing contractors benefit most from FieldEdge's equipment tracking and seasonal scheduling. General home services contractors are well-served by Housecall Pro or Jobber. Commercial contractors should evaluate BuildOps.
 
-**Budget**: If cost is the limiting factor, Jobber ($19-$99/mo) and Workiz ($39-$199/mo) are excellent. Mid-market should budget $150-$500/month. Enterprise operations expect $200-$600/month per user for ServiceTitan.
+**Budget**: If cost is the limiting factor, Jobber ($49-$199/mo) and Workiz ($39-$199/mo) are excellent. Mid-market should budget $150-$500/month. Enterprise operations expect $200-$600/month per user for ServiceTitan.
 
 **Integration Needs**: If you use QuickBooks, Stripe, and Google Workspace, nearly all platforms integrate. If you need custom ERPs or legacy systems, ServiceTitan and BuildOps offer the most flexibility.
 

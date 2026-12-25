@@ -22,14 +22,14 @@ AI marketing tools fall into a few buckets: ad creative generators (AdCreative.a
 
 ## 1. AdCreative.ai — Best AI Ad Creative Generator
 
-**Price:** $29/mo (Starter) / $209/mo (Premium) / Custom (Enterprise)
+**Price:** $39/mo billed monthly (Starter) / $249/mo billed monthly (Professional) / Custom (Enterprise)
 **Free Tier:** 7-day free trial
 
 AdCreative.ai solves one of the most painful bottlenecks in performance marketing: producing enough ad creative variations to test properly. You upload your brand assets, describe your campaign goals, and the AI generates dozens of ad variations across formats (static, video, social). Each creative comes with a performance prediction score based on the platform's training data from billions of ad impressions.
 
 The creative scoring isn't perfect, but it's directionally useful for prioritizing which variations to test first.
 
-The Starter plan at $29/month gives you 10 downloads per month. For serious advertisers running multiple campaigns, the Premium plan at $209/month with 100 downloads and advanced features makes more sense. The creative quality is good enough for testing and iteration but won't replace a skilled designer for brand campaigns where every pixel matters.
+The Starter plan at $39/month (billed monthly) gives you 10 downloads per month. For serious advertisers running multiple campaigns, the Professional plan at $249/month (billed monthly) with 100 downloads and advanced features makes more sense. The creative quality is good enough for testing and iteration but won't replace a skilled designer for brand campaigns where every pixel matters.
 
 **Pros:**
 - Generates dozens of ad variations in minutes across multiple formats
@@ -38,7 +38,7 @@ The Starter plan at $29/month gives you 10 downloads per month. For serious adve
 - Supports Facebook, Google, LinkedIn, and display ad formats
 
 **Cons:**
-- $29/month Starter only includes 10 downloads; serious use requires Premium ($209/month)
+- $39/month Starter only includes 10 downloads; serious use requires Professional ($249/month)
 - Creative quality is good for performance ads but not polished enough for brand campaigns
 - Performance scores are predictive, not guaranteed; still need to A/B test
 
@@ -50,14 +50,14 @@ The Starter plan at $29/month gives you 10 downloads per month. For serious adve
 
 ## 2. Jasper Chat — Best for Marketing Copy
 
-**Price:** $49/mo (Creator) / $69/mo (Pro) / Custom (Business)
+**Price:** $69/seat/mo billed monthly, $59/seat/mo billed yearly (Pro) / Custom (Business)
 **Free Tier:** 7-day free trial
 
 Jasper Chat is the conversational interface to Jasper's marketing AI platform. Unlike generic chatbots, Jasper is specifically trained for marketing workflows. It understands campaign briefs, brand voice documents, and content strategy context. You can upload your brand voice guidelines and style docs, then ask Jasper to write anything from ad copy to landing pages to email sequences, all in your brand's tone.
 
 The real differentiator is Jasper's marketing knowledge. Ask it to write a Facebook ad for a SaaS free trial, and it knows the conventions: hook, benefit, social proof, CTA. Ask it for an email nurture sequence, and it structures the drip correctly with escalating urgency.
 
-The Pro plan at $69/month adds brand voice, SEO mode, and collaboration features. Business pricing is custom but includes admin controls, API access, and dedicated support. The main limitation is that Jasper is purely a content generation tool. It doesn't run campaigns, manage ads, or automate anything. You still need your existing marketing stack for execution.
+The Pro plan at $69/month (billed monthly) adds brand voice, SEO mode, and collaboration features. Business pricing is custom but includes admin controls, API access, and dedicated support. The main limitation is that Jasper is purely a content generation tool. It doesn't run campaigns, manage ads, or automate anything. You still need your existing marketing stack for execution.
 
 **Pros:**
 - Purpose-built for marketing; understands campaign types, conventions, and terminology
@@ -66,7 +66,7 @@ The Pro plan at $69/month adds brand voice, SEO mode, and collaboration features
 - Built for marketing first drafts rather than general-purpose use
 
 **Cons:**
-- $49-69/month is expensive if you only need occasional copy help
+- $59-69/month per seat is expensive if you only need occasional copy help
 - Content generation only; no campaign management, scheduling, or automation
 - Brand voice training requires upfront setup with style guides and examples
 
@@ -162,14 +162,14 @@ Phrasee sits between Jasper (affordable, broad) and Persado (enterprise, compreh
 
 ## 6. Pencil — Best for Social Video Ads
 
-**Price:** $29/mo (Marketer) / $99/mo (Team) / Custom (Enterprise)
-**Free Tier:** Free plan with limited exports
+**Price:** $14/mo billed monthly (Core) / $55/mo billed monthly (Growth) / Custom (Pro)
+**Free Tier:** No free plan; free guided trial of six ads
 
 Pencil generates video ad creatives from your existing brand assets using AI. Upload your logo, product images, and copy, and Pencil produces short-form video ads optimized for TikTok, Instagram Reels, Facebook, and YouTube Shorts. The AI predicts which creative elements (hooks, transitions, CTAs) will perform best based on analysis of billions of ad impressions.
 
 What separates Pencil from generic video editors is its understanding of ad performance. Each generated video comes with a predictive performance score, and the AI suggests specific edits to improve it.
 
-The free plan lets you experiment with limited exports. The Marketer plan at $29/month is accessible for solo advertisers. Team at $99/month adds collaboration, brand management, and priority rendering. For high-volume advertisers, the cost savings on creative production may help Pencil pay for itself.
+There is no ongoing free plan, but you can create six ads free through a guided trial. The Core plan at $14/month (billed monthly, 50 generations) is accessible for solo advertisers. Growth at $55/month (billed monthly) adds 250 generations and unlimited workspaces. For high-volume advertisers, the cost savings on creative production may help Pencil pay for itself.
 
 **Pros:**
 - Generates social video ads from static assets without video editing skills
@@ -246,10 +246,10 @@ This is a serious enterprise commitment. Implementation takes 4-8 weeks, and you
 
 ## 9. EmailOctopus — Best Budget Email Marketing with AI
 
-**Price:** Free / $9/mo (Pro, 500 subscribers) / Scales with list size
+**Price:** Free / $9/mo billed yearly (Pro, 500 subscribers) / Scales with list size
 **Free Tier:** Yes, up to 2,500 subscribers and 10,000 emails/month
 
-EmailOctopus is the budget-friendly choice for email marketing with AI features baked in. The platform handles everything a small business needs: email campaigns, automations, landing pages, and list management. AI assists with subject line generation, content suggestions, and send-time optimization. At $9/month for 500 subscribers (scaling up with list size), it's a fraction of what Mailchimp charges.
+EmailOctopus is the budget-friendly choice for email marketing with AI features baked in. The platform handles everything a small business needs: email campaigns, automations, landing pages, and list management. AI assists with subject line generation, content suggestions, and send-time optimization. At $9/month billed yearly for the Pro plan (scaling up with list size), it's a fraction of what Mailchimp charges.
 
 The free tier is remarkably generous: 2,500 subscribers and 10,000 emails per month. That covers most small businesses and creators who are just building their list. The Pro plan adds automation workflows, priority support, and removes EmailOctopus branding.
 
@@ -274,12 +274,12 @@ The tradeoff is feature depth. EmailOctopus doesn't have the advanced segmentati
 
 ## 10. Zaap — Best for Creator Landing Pages and Sales
 
-**Price:** Free / $29/mo (Pro) / $49/mo (Max)
+**Price:** Free / $9/mo (Pro) / $19/mo (ULTRA), billed monthly
 **Free Tier:** Yes, with basic features
 
 Zaap is built specifically for creators who sell digital products, courses, newsletters, and memberships. Instead of cobbling together a landing page builder, payment processor, email tool, and link-in-bio page, Zaap bundles everything into one platform. AI assists with page copy, product descriptions, and email sequences.
 
-The link-in-bio page converts to a full landing page with product sales, email capture, and social links. Zaap handles payments directly with no transaction fees on the Pro plan ($29/month), which is a significant advantage over Gumroad's 10% cut or Shopify's monthly fees plus transaction costs.
+The link-in-bio page converts to a full landing page with product sales, email capture, and social links. Zaap handles payments directly with no transaction fees on the Pro plan ($9/month billed monthly), which is a significant advantage over Gumroad's 10% cut or Shopify's monthly fees plus transaction costs.
 
 Zaap is purpose-built for creators. If you're running an e-commerce store, SaaS business, or enterprise marketing operation, this isn't the tool. But for individual creators who sell info products, digital downloads, or subscriptions, Zaap eliminates the need for 3-4 separate tools and keeps everything in one dashboard.
 
@@ -303,16 +303,16 @@ Zaap is purpose-built for creators. If you're running an e-commerce store, SaaS 
 
 | Tool | Price | Free Tier | Best For | Key Feature |
 |------|-------|-----------|----------|-------------|
-| **AdCreative.ai** | $29/mo | 7-day trial | Ad creative generation | Performance-predicted ad variations |
-| **Jasper Chat** | $49/mo | 7-day trial | Marketing copy | Brand voice-trained content |
+| **AdCreative.ai** | $39/mo | 7-day trial | Ad creative generation | Performance-predicted ad variations |
+| **Jasper Chat** | $69/mo | 7-day trial | Marketing copy | Brand voice-trained content |
 | **Smartly.io** | Custom ($5K+) | No | Enterprise paid social | Full-stack creative automation |
 | **Persado** | Custom (enterprise) | No | AI messaging optimization | 150B+ impression-trained AI |
 | **Phrasee** | Custom | No | Email subject lines | Brand-specific language models |
-| **Pencil** | $29/mo | Free plan | Social video ads | AI video ad generation |
+| **Pencil** | $14/mo | Free trial (6 ads) | Social video ads | AI video ad generation |
 | **Unbounce Smart Copy** | Included ($99+/mo) | Free standalone | Landing page copy | 1.5B conversion-trained AI |
 | **Albert.ai** | Custom ($3K+) | No | Autonomous campaigns | Cross-channel auto-optimization |
-| **EmailOctopus** | $9/mo | Yes (2,500 subs) | Budget email marketing | Generous free tier |
-| **Zaap** | $29/mo | Yes | Creator sales pages | All-in-one creator platform |
+| **EmailOctopus** | $9/mo (billed yearly) | Yes (2,500 subs) | Budget email marketing | Generous free tier |
+| **Zaap** | $9/mo | Yes | Creator sales pages | All-in-one creator platform |
 
 ## How We Compared
 
@@ -342,7 +342,7 @@ No, but they can make a small team perform like a large one. AI handles the repe
 
 ### Which tool is best for a bootstrapped startup?
 
-Start with [EmailOctopus](/tools/emailoctopus) (free, 2,500 subscribers) for email and [AdCreative.ai](/tools/adcreative-ai) ($29/month) for ad creative. These two cover the highest-impact marketing channels at the lowest cost. Add [Jasper Chat](/tools/jasper-chat) when you need consistent brand copy at scale.
+Start with [EmailOctopus](/tools/emailoctopus) (free, 2,500 subscribers) for email and [AdCreative.ai](/tools/adcreative-ai) ($39/month billed monthly) for ad creative. These two cover the highest-impact marketing channels at the lowest cost. Add [Jasper Chat](/tools/jasper-chat) when you need consistent brand copy at scale.
 
 ---
 

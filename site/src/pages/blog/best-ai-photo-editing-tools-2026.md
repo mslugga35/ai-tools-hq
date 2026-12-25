@@ -27,7 +27,7 @@ The tools that dominate now fall into clear tiers: enterprise-grade solutions fo
 
 **What it's best for:** Professional photographers and designers who need enterprise-grade AI integrated into their existing Creative Cloud workflow.
 
-**Pricing:** Photoshop subscription $22.49/month (single app) or included in Creative Cloud ($59.99/month for all apps). Firefly uses monthly generative credits; free tier gets 100 credits/month.
+**Pricing:** Photoshop subscription $22.99/month (single app, annual plan billed monthly) or included in Creative Cloud Pro ($69.99/month regular price for all apps). Firefly uses monthly generative credits; free tier gets 100 credits/month.
 
 **Free trial:** Yes—7 days of full Photoshop access.
 
@@ -49,7 +49,7 @@ One caveat: the generative credit system caps heavy users. 100 free credits/mont
 **Cons:**
 - Monthly generative credit limits force paid upgrades for heavy use
 - Steep learning curve for non-designers
-- Subscription cost ($22.49-$59.99/month) is barrier to entry
+- Subscription cost ($22.99-$69.99/month) is barrier to entry
 - Requires decent hardware; rendering can be slow on older machines
 
 **Best for:** Professional photographers, designers, and e-commerce teams already in Creative Cloud.
@@ -94,7 +94,7 @@ The interface feels native to photographers. Presets are extensive and customiza
 
 **What it's best for:** Budget-conscious users, content creators, and anyone who needs quick AI edits without a subscription.
 
-**Pricing:** Free tier with ads; Pixlr Premium $4.99/month (annual) or $9.99/month (monthly).
+**Pricing:** Free tier with ads; Pixlr Premium $7.99/month (billed yearly) or $9.99/month (billed monthly).
 
 **Free trial:** Full free tier—no trial needed.
 
@@ -102,14 +102,14 @@ The interface feels native to photographers. Presets are extensive and customiza
 
 Pixlr's strength is accessibility. The cloud-based editor loads instantly, works on any device, and delivers surprising quality for a free tool. The AI Remove Objects feature works via a selection interface—you paint over what you want gone, and AI fills the gap. Quality varies by image complexity.
 
-The Premium tier ($4.99/month, annual) unlocks serious features: unlimited AI generations, batch processing for up to 50 photos, and Remove Objects without watermarks. For the price, it's a steal. Upscale function bumps images 2x or 4x; quality depends on source resolution. The AI Enhance tool auto-adjusts brightness, contrast, and saturation—basic but effective for quick fixes.
+The Premium tier ($7.99/month, billed yearly) unlocks serious features: 1,000 monthly AI credits, batch processing for up to 50 photos, and Remove Objects without watermarks. For the price, it's a steal. Upscale function bumps images 2x or 4x; quality depends on source resolution. The AI Enhance tool auto-adjusts brightness, contrast, and saturation—basic but effective for quick fixes.
 
 Pixlr's limitations are clear: generative fill is basic, portrait retouching is rudimentary compared to Luminar or Adobe, and batch processing maxes out at 50 images. The free tier includes watermarks. But for a creator editing 5-10 photos weekly for Instagram or TikTok, Pixlr Premium at $60/year is hard to beat.
 
 **Pros:**
 - Free tier is genuinely useful for basic edits
 - Cloud-based; works on any device (desktop, tablet, phone)
-- Cheap Premium upgrade ($4.99/month annual)
+- Cheap Premium upgrade ($7.99/month billed yearly)
 - Background removal and object removal work decently
 - Batch processing (50 images) included in Premium
 - Intuitive UI requires zero learning curve
@@ -129,7 +129,7 @@ Pixlr's limitations are clear: generative fill is basic, portrait retouching is 
 
 **What it's best for:** E-commerce sellers, product photographers, and anyone creating consistent product shots for online stores.
 
-**Pricing:** Free tier with limited edits; Pro $9.99/month or $99/year; Business $24.99/month or $249/year.
+**Pricing:** Free tier with limited edits; Pro $12.99/month or $89.99/year; Max $34.99/month or $250/year.
 
 **Free trial:** Full free tier available; $0 forever if light use.
 
@@ -139,7 +139,7 @@ Photoroom exists to solve one problem: making product photos look professional a
 
 The platform's workflow is optimized for speed. Upload, select "remove background," choose a replacement background (solid color, gradient, or AI-generated). The AI generates contextual backgrounds matching product type—white for minimalist, gradient for lifestyle, texture for luxury goods. You can also upload your own background images. Batch processing lets you apply the same background to 50+ products at once—essential for stores running inventory updates.
 
-The Pro tier ($9.99/month) adds unlimited edits, HD export, and mobile app access. Business tier includes team collaboration and API access for seamless store integration. The catch: this tool is purpose-built for product photography. Landscapes, portraits, and generative editing are outside its wheelhouse. But if your business involves selling physical goods online, Photoroom's specialized excellence justifies the subscription.
+The Pro tier ($12.99/month) adds unlimited edits, HD export, and mobile app access. Max tier includes team collaboration and API access for seamless store integration. The catch: this tool is purpose-built for product photography. Landscapes, portraits, and generative editing are outside its wheelhouse. But if your business involves selling physical goods online, Photoroom's specialized excellence justifies the subscription.
 
 **Pros:**
 - Background removal built for product photos
@@ -147,7 +147,7 @@ The Pro tier ($9.99/month) adds unlimited edits, HD export, and mobile app acces
 - AI background generation matches product type
 - Mobile app for on-the-go editing
 - Integrates with Shopify, WooCommerce, and others
-- Affordable Pro tier ($9.99/month)
+- Affordable Pro tier ($12.99/month)
 
 **Cons:**
 - Specialized for product photography only
@@ -164,7 +164,7 @@ The Pro tier ($9.99/month) adds unlimited edits, HD export, and mobile app acces
 
 **What it's best for:** Photographers who need to enlarge low-res images without quality loss, recover detail from compressed photos, or sharpen old/blurry shots.
 
-**Pricing:** One-time purchase $79.99 (perpetual license). New annual updates optional at $39.99/year.
+**Pricing:** Subscription $199/year (billed annually), $25/month with annual commitment, or $39/month (cancel anytime).
 
 **Free trial:** Yes—30-day trial with full features.
 
@@ -174,15 +174,14 @@ Topaz occupies a specialist niche with world-class execution. Gigapixel AI repre
 
 Sharpen AI is equally impressive. Old photos, motion blur, and compression artifacts get cleaned up without introducing the unnatural sharpening halos typical of traditional unsharp masks. The AI is designed to understand subject matter (faces, text, textures) and applies appropriate sharpening amounts.
 
-The full suite includes denoise (removes grain while preserving detail), black-and-white conversion tools, and batch processing. One-time purchase ($79.99) feels increasingly rare in SaaS world—you own the software perpetually, with optional annual updates. The desktop app is fast, running on your machine with GPU acceleration. Topaz is overkill for casual social media editing but essential for archivists, print photographers, and anyone enlarging images for large-format output.
+The full suite includes denoise (removes grain while preserving detail), black-and-white conversion tools, and batch processing. Topaz Photo is sold by subscription: $199/year billed annually, or $25/month with annual commitment. The desktop app is fast, running on your machine with GPU acceleration. Topaz is overkill for casual social media editing but essential for archivists, print photographers, and anyone enlarging images for large-format output.
 
 **Pros:**
 - Gigapixel AI is world-leading for upscaling
 - Sharpen AI removes blur and compression artifacts intelligently
-- One-time purchase ($79.99) with no subscription trap
+- Subscription from $199/year (billed annually)
 - GPU acceleration runs fast on modern hardware
 - Batch processing handles 100+ photos efficiently
-- Perpetual license means no forced obsolescence
 
 **Cons:**
 - Specialized tool; doesn't do background removal, retouching, or fill
@@ -199,15 +198,15 @@ The full suite includes denoise (removes grain while preserving detail), black-a
 
 **What it's best for:** Anyone needing quick, accurate background removal without learning complex software.
 
-**Pricing:** 50 free credits/month (images up to 12MP); Pro plans start $9.99/month for 100 images/month.
+**Pricing:** Remove.bg has closed as a standalone service; its site now redirects to Canva, so we no longer recommend it.
 
-**Free trial:** Full free tier with 50 credits monthly.
+**Free trial:** Not applicable; the standalone service is closed.
 
 **Best AI feature:** Core AI background removal produces transparent backgrounds from an uploaded image.
 
 Remove.bg is the specialist of specialists. It does one thing and does it flawlessly: remove backgrounds. It is built for quick turnaround: upload, then download.
 
-The free tier grants 50 images monthly at full quality (up to 12MP), perfect for small businesses or occasional users. Pro ($9.99/month) includes 100 images, batch processing, API access, and higher resolution. The API option opens integration possibilities: Zapier automation, WordPress plugins, Shopify app—your background removal pipeline becomes hands-free.
+The standalone Remove.bg service is closed and redirects to Canva, so the free tier and Pro plan described in earlier versions are no longer available.
 
 The simplicity is by design. Remove.bg doesn't try to be Photoshop. The AI is trained specifically on background detection and removal, making it more accurate than general-purpose tools. Photoroom is the product-focused alternative, and Adobe Firefly is the general-purpose one.
 
@@ -215,7 +214,7 @@ Limitations are real: no background replacement (you get transparency), no color
 
 **Pros:**
 - Fast processing
-- Free tier is generous (50 images/month)
+- Background removal now lives inside Canva
 - API access enables automation and integration
 - Works on portraits, products, and objects
 - Zero learning curve
@@ -223,8 +222,8 @@ Limitations are real: no background replacement (you get transparency), no color
 **Cons:**
 - Doesn't replace or generate backgrounds
 - No retouching or advanced editing
-- Free tier limited to 50 images/month
-- Paid tier ($9.99/month) required for heavy volume
+- Standalone service is closed
+- Standalone paid plans are no longer available
 - Cloud-only; requires internet connection
 
 **Best for:** Anyone needing reliable, fast background removal. E-commerce sellers, designers, and social media creators.
@@ -383,12 +382,12 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 
 | Tool | Best For | Price |
 |------|----------|-------|
-| Adobe Firefly | Pros | $22.49-$59.99/mo |
+| Adobe Firefly | Pros | $22.99-$69.99/mo |
 | Luminar Neo | Photographers | $99 one-time |
-| Pixlr | Budget | Free-$4.99/mo |
-| Photoroom | E-Commerce | Free-$24.99/mo |
-| Topaz Photo AI | Upscaling | $79.99 one-time |
-| Remove.bg | Background | Free-$9.99/mo |
+| Pixlr | Budget | Free-$7.99/mo |
+| Photoroom | E-Commerce | Free-$34.99/mo |
+| Topaz Photo AI | Upscaling | $199/yr |
+| Remove.bg | Background | Closed (now Canva) |
 | Lensa | Portraits | Free-$3.99/mo |
 | Canva | Non-Designers | Free-$119.99/yr |
 | Fotor | Batch Edits | Free-$99.99/yr |
@@ -402,13 +401,13 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 
 **Choose Luminar Neo** if you're a photographer who shoots RAW and values non-destructive editing. The one-time $99 cost is the best deal in this list, and the AI enhancement features are sophisticated and intuitive.
 
-**Choose Pixlr** if you're editing a few social media photos weekly and don't want a subscription. The free tier is genuinely useful, and Premium at $4.99/month is unbeatable value.
+**Choose Pixlr** if you're editing a few social media photos weekly and don't want a subscription. The free tier is genuinely useful, and Premium at $7.99/month (billed yearly) is unbeatable value.
 
 **Choose Photoroom** if you sell products online. The background removal and replacement workflow for e-commerce is purpose-built and miles ahead of competitors.
 
-**Choose Topaz Photo AI** if enlarging images is your primary need. Gigapixel AI is the gold standard for upscaling, and the one-time purchase means no forced upgrades.
+**Choose Topaz Photo AI** if enlarging images is your primary need. Gigapixel AI is the gold standard for upscaling, and the $199/year subscription covers the full toolset.
 
-**Choose Remove.bg** if you only need background removal and want the fastest, most accurate tool. Use it as your first step, then refine in Photoshop or Canva.
+**Remove.bg** is closed as a standalone service. For background removal, use Canva or Photoroom instead.
 
 **Choose Lensa** if you're enhancing portraits on mobile or desktop and want results in seconds. The $3.99/month subscription is so cheap that even occasional users break even.
 
@@ -422,6 +421,6 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 
 ## The Bottom Line
 
-AI photo editing in 2026 is no longer a gimmick—it's a productivity superpower. Whether you spend $0 (Pixlr free, Remove.bg free tier) or invest in professional tools (Adobe $59.99/month, Topaz $79.99 one-time), the technology is mature and the results are genuinely impressive. The "right" tool depends on your workflow: professionals stick with Adobe, photographers prefer Luminar, e-commerce sellers love Photoroom, and casual creators find Pixlr or Canva sufficient.
+AI photo editing in 2026 is no longer a gimmick—it's a productivity superpower. Whether you spend $0 (Pixlr free) or invest in professional tools (Adobe $69.99/month, Topaz $199/year), the technology is mature and the results are genuinely impressive. The "right" tool depends on your workflow: professionals stick with Adobe, photographers prefer Luminar, e-commerce sellers love Photoroom, and casual creators find Pixlr or Canva sufficient.
 
-The best strategy? Start with a free tier (Pixlr, Remove.bg, Lensa, or Canva), identify your exact pain point, then upgrade to a specialized tool that solves it faster. Most users end up with 2-3 tools in rotation—that's the reality of 2026's AI editing landscape. The all-in-one dream is nice in theory; the specialized efficiency is better in practice.
+The best strategy? Start with a free tier (Pixlr, Lensa, or Canva), identify your exact pain point, then upgrade to a specialized tool that solves it faster. Most users end up with 2-3 tools in rotation—that's the reality of 2026's AI editing landscape. The all-in-one dream is nice in theory; the specialized efficiency is better in practice.

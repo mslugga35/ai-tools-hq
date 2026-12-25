@@ -15,10 +15,10 @@ We researched these agents using vendor documentation and public pricing. We did
 ## Quick Summary: Our Top Picks
 
 1. **[Claude Code](/tools/claude)** — Best for complex, multi-step autonomous workflows in the terminal
-2. **[Cursor Composer](/tools/cursor)** — Best agent mode inside a full IDE with controllable execution
+2. **[Grok Build Composer](/tools/cursor)** — Best agent mode inside a full IDE with controllable execution
 3. **[GitHub Copilot Workspace](/tools/github-copilot)** — Best for teams deeply embedded in GitHub
 4. **[Devin](/tools/devin)** — Most autonomous; best for well-scoped greenfield tasks
-5. **[Windsurf Cascade](/tools/windsurf)** — Best value; strong for solo dev autonomous tasks
+5. **[Devin Desktop Cascade](/tools/windsurf)** — Best value; strong for solo dev autonomous tasks
 
 ---
 
@@ -60,16 +60,16 @@ A typical agent task might be "add rate limiting to all public API endpoints, wr
 
 ---
 
-## 2. Cursor Composer — Best IDE-Native Agent
+## 2. Grok Build Composer — Best IDE-Native Agent
 
-**Price:** Free (limited) / $20/mo (Pro) / $60/mo (Pro+) / $200/mo (Ultra)
+**Price:** Free (limited) / $8/mo (Plus) / $30/mo (Premium) / $100/mo (Super) / $200/mo (Ultra), billed monthly
 **Best for:** Multi-file refactors inside a visual IDE with human-in-the-loop control
 
-Cursor Composer is the agent you use when you want to stay in the driver's seat while the AI does the work. You describe the task, Cursor plans it, shows you the plan, and executes step-by-step. At any point you can jump in, steer, or reject a proposed change.
+Grok Build Composer is the agent you use when you want to stay in the driver's seat while the AI does the work. You describe the task, Grok Build plans it, shows you the plan, and executes step-by-step. At any point you can jump in, steer, or reject a proposed change.
 
-The key differentiator: Cursor's multi-file edits are built to maintain type safety, import paths, and codebase conventions, using full-codebase indexing.
+The key differentiator: Grok Build's multi-file edits are built to maintain type safety, import paths, and codebase conventions, using full-codebase indexing.
 
-Background Agents (Pro and above) let you queue up a task while you keep working. When it's done, you review and merge. That workflow rhythm — delegate, keep working, review — is what makes Cursor feel like a true productivity multiplier rather than a distraction.
+Background Agents (Pro and above) let you queue up a task while you keep working. When it's done, you review and merge. That workflow rhythm — delegate, keep working, review — is what makes Grok Build feel like a true productivity multiplier rather than a distraction.
 
 **What makes it stand out:**
 - Full-codebase indexing via embeddings (understands your entire project)
@@ -78,7 +78,7 @@ Background Agents (Pro and above) let you queue up a task while you keep working
 - Most polished multi-file edit experience on the market
 
 **Limitations:**
-- Pro tier credit system can feel punishing on heavy agent tasks
+- Credit system on lower tiers can feel punishing on heavy agent tasks
 - $200/month Ultra tier is steep for individuals
 - Doesn't run terminal commands as freely as Claude Code
 
@@ -104,8 +104,8 @@ For product-driven engineering teams, this workflow is genuinely powerful. The i
 - PR review automation is maturing fast
 
 **Limitations:**
-- Agent mode is less autonomous than Cursor or Claude Code for complex tasks
-- Multi-file context doesn't go as deep as Cursor's full-codebase indexing
+- Agent mode is less autonomous than Grok Build or Claude Code for complex tasks
+- Multi-file context doesn't go as deep as Grok Build's full-codebase indexing
 - Works best for incremental work, not ground-up greenfield builds
 
 **Best for:** Engineering teams on GitHub who want AI-native workflows without changing their existing toolchain.
@@ -116,7 +116,7 @@ For product-driven engineering teams, this workflow is genuinely powerful. The i
 
 ## 4. Devin — Most Autonomous AI Software Engineer
 
-**Price:** $500/mo (Core) / $1,000/mo (Advanced) / Enterprise
+**Price:** Free / $20/mo (Pro) / $200/mo (Max) / $80/mo (Teams) / Enterprise (custom)
 **Best for:** Fully autonomous execution on well-scoped tasks; teams that want to delegate and walk away
 
 Devin is the most autonomous agent on this list. Give it a task, and it spins up its own environment, writes code, runs tests, debugs failures, and iterates — sometimes for hours — without human intervention. It has a web browser, shell access, and its own scratchpad for planning.
@@ -132,35 +132,35 @@ The catch: Devin performs best on clearly specified, scoped tasks. Vague instruc
 - Built for delegation at scale
 
 **Limitations:**
-- $500/month starting price filters out individuals and small teams
+- Heavy cloud-agent usage can add up beyond the plan's included quota
 - Struggles with vague or complex architectural problems
 - Output quality requires careful spec writing on your end
-- Less transparent mid-execution than Cursor or Claude Code
+- Less transparent mid-execution than Grok Build or Claude Code
 
 **Best for:** Teams with high-volume well-defined tasks; engineering leads who want to delegate tickets and review PRs rather than write code.
 
 ---
 
-## 5. Windsurf Cascade — Best Value Agent Mode
+## 5. Devin Desktop Cascade — Best Value Agent Mode
 
-**Price:** Free (25 credits/day) / $10/mo (Pro) / $15/user/mo (Teams)
-**Best for:** Solo developers who want agent capabilities at half the cost of Cursor
+**Price:** Free (light quota) / $20/mo (Pro) / $200/mo (Max) / $80/mo (Teams)
+**Best for:** Solo developers who want agent capabilities at a lower cost than Grok Build Premium
 
-Windsurf's Cascade is the underdog story on this list. At $10/month, it's half the price of Cursor Pro, and its agent mode is meaningfully capable for most day-to-day autonomous tasks. Cascade executes multi-step tasks, handles file creation and editing, and runs terminal commands — the core of what a coding agent needs to do.
+Devin Desktop's Cascade is the underdog story on this list. At $20/month, it's cheaper than Grok Build Premium ($30/month), and its agent mode is meaningfully capable for most day-to-day autonomous tasks. Cascade executes multi-step tasks, handles file creation and editing, and runs terminal commands — the core of what a coding agent needs to do.
 
-Windsurf is likely to trail Cursor on complex multi-file refactors and subtle edge cases, but it is aimed at single-feature implementations, bug fixes, and well-defined additions.
+Devin Desktop is likely to trail Grok Build on complex multi-file refactors and subtle edge cases, but it is aimed at single-feature implementations, bug fixes, and well-defined additions.
 
 **What makes it stand out:**
-- Best value agent mode at $10/month
+- Best value agent mode at $20/month
 - Aimed at straightforward tasks
-- More generous free tier (25 credits/day, no countdown anxiety)
+- Free tier with a light quota
 
 **Limitations:**
 - Context retention may be weaker on large codebases
-- May lag behind Cursor on multi-file work
-- Less controllable mid-task than Cursor Composer
+- May lag behind Grok Build on multi-file work
+- Less controllable mid-task than Grok Build Composer
 
-**Best for:** Solo developers and cost-conscious teams who want solid agent capabilities without the Cursor price tag.
+**Best for:** Solo developers and cost-conscious teams who want solid agent capabilities without the Grok Build price tag.
 
 ---
 
@@ -180,10 +180,10 @@ Windsurf is likely to trail Cursor on complex multi-file refactors and subtle ed
 | If you... | Use this |
 |-----------|---------|
 | Need autonomous terminal workflows with deep reasoning | **Claude Code** |
-| Want IDE control + multi-file refactors | **Cursor Composer** |
+| Want IDE control + multi-file refactors | **Grok Build Composer** |
 | Live inside GitHub Issues → PRs | **Copilot Workspace** |
 | Have well-scoped tasks and want to fully delegate | **Devin** |
-| Want agent mode on a budget | **Windsurf Cascade** |
+| Want agent mode on a budget | **Devin Desktop Cascade** |
 | Have massive enterprise codebases | **Cody (Sourcegraph)** |
 
 ---
@@ -192,9 +192,9 @@ Windsurf is likely to trail Cursor on complex multi-file refactors and subtle ed
 
 AI coding agents in 2026 are real. The gap between "assistant" and "agent" is meaningful — the best agents on this list can take a problem and return with a working implementation. The worst ones waste your time debugging their work.
 
-Claude Code and Cursor are the agents with the best reasoning quality. Devin is the most autonomous. Windsurf is the best value. All of them are better than they were six months ago.
+Claude Code and Grok Build are the agents with the best reasoning quality. Devin is the most autonomous. Devin Desktop is the best value. All of them are better than they were six months ago.
 
-Pick based on where you work (terminal vs IDE), how much oversight you want (Devin vs Cursor), and what you can budget ($10/mo vs $500/mo).
+Pick based on where you work (terminal vs IDE), how much oversight you want (Devin vs Grok Build), and what you can budget ($8/mo vs $200/mo).
 
 ---
 

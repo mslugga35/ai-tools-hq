@@ -168,7 +168,7 @@ The limitation is clear: Wordtune rewrites, it doesn't check grammar. If your te
 
 **What it's best for:** Rewriting content in different styles without changing the meaning — useful for avoiding repetition, simplifying complex text, or adjusting formality.
 
-**Pricing:** Free (basic, 3 modes, 125-word limit); Premium $8-12/mo (annual) or $20/mo (monthly).
+**Pricing:** Free (basic, 3 modes, 125-word limit); Premium $8.33/mo (billed annually at $99.95) or $19.95/mo (monthly).
 
 **Free trial:** Free tier with limited features.
 
@@ -185,7 +185,7 @@ Premium tiers unlock plagiarism checking, which scans your text against web sour
 **Pros:**
 - Eight distinct paraphrasing modes with meaningfully different output
 - Free tier includes three modes with no account required
-- Affordable annual pricing ($8-12/month)
+- Affordable annual pricing ($8.33/month, billed annually)
 - Built-in plagiarism checker on premium
 - Browser extension plus Google Docs and Word integration
 - Useful for simplifying complex technical content
@@ -193,7 +193,7 @@ Premium tiers unlock plagiarism checking, which scans your text against web sour
 **Cons:**
 - Grammar detection is secondary — weaker than dedicated checkers
 - Free tier limited to 125 words per paste
-- Monthly pricing ($20/mo) is nearly 2x the annual rate
+- Monthly pricing ($19.95/mo) is about 2.4x the annual rate
 - Less effective for non-English languages
 
 ---

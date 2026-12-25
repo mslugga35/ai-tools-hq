@@ -77,7 +77,7 @@ The numbers tell the story: 45 million monthly active users, over a billion mont
 
 ## 2. ChatGPT Search — Best for Deep Research
 
-**Price:** Free (limited, with ads in US) / Go $8/mo / Plus $20/mo (full suite) / Pro $200/mo (GPT-5.4, 250 Deep Research runs)
+**Price:** Free (limited, with ads in US) / Go $8/mo / Plus $20/mo (full suite) / Pro from $100/mo (GPT-5.4, 250 Deep Research runs)
 **Best for:** Power users who want search + writing + coding + analysis in one tool
 **Models:** GPT-5.3 (free), GPT-5.4 (Plus/Pro), with Deep Research and Agent Mode
 
@@ -94,7 +94,7 @@ What separates ChatGPT from Perplexity is depth. Deep Research doesn't just sear
 
 **Limitations:**
 - $20/mo Plus tier is required for serious search use — free tier is heavily limited
-- The $200/mo Pro tier is hard to justify unless you do intensive research daily
+- The Pro tier (from $100/mo) is hard to justify unless you do intensive research daily
 - Built for depth rather than quick factual lookups, where Perplexity may be faster
 - No model selection — you get whatever OpenAI ships, no Claude or Gemini option
 - Conversations can drift off-topic in longer sessions
@@ -107,7 +107,7 @@ What separates ChatGPT from Perplexity is depth. Deep Research doesn't just sear
 
 ## 3. Google AI Overviews — Best Built-In AI Search
 
-**Price:** Free (integrated into Google Search) / Gemini Advanced $20/mo for enhanced features
+**Price:** Free (integrated into Google Search) / Google AI Pro $19.99/mo for enhanced features
 **Best for:** Everyone — it's already in your search bar whether you asked for it or not
 **Models:** Gemini family
 
@@ -137,7 +137,7 @@ The personalization is the differentiator no competitor can match. Google pulls 
 
 ## 4. Kagi — Best for Privacy
 
-**Price:** Starter $5/mo (300 searches) / Professional $10/mo (unlimited) / Premium tiers up to $20/mo
+**Price:** Starter $5/mo (300 searches) / Professional $10/mo (unlimited) / Ultimate $25/mo
 **Best for:** Privacy-conscious users willing to pay for search that doesn't track them
 **Models:** Access to 30+ LLMs via AI Assistant
 
@@ -319,29 +319,29 @@ The interface is clean: ask a question, get a direct conversational answer with 
 
 ## 10. Google Gemini (Standalone) — Best for Google Ecosystem Deep Dives
 
-**Price:** Free (basic) / Gemini Advanced $20/mo (full model access, larger context, Google One AI Premium)
+**Price:** Free (basic) / Google AI Pro $19.99/mo (full model access, larger context, 5 TB storage)
 **Best for:** Users who want AI-powered research deeply tied to Google Workspace
 **Models:** Gemini family (latest models with Advanced subscription)
 
 Gemini is Google's standalone AI assistant — separate from AI Overviews that appear in Search. Where AI Overviews are passive (they show up whether you want them or not), Gemini is active: you go to it with specific questions and get long-form, conversational AI responses.
 
-The Advanced tier ($20/mo, bundled with Google One AI Premium) gives access to the latest Gemini models, larger context windows, and deep integration with Gmail, Docs, Sheets, and Drive. You can ask Gemini to analyze a spreadsheet, draft an email based on a document, or summarize a thread — and it pulls directly from your Google Workspace data.
+The Google AI Pro tier ($19.99/mo, formerly Gemini Advanced) gives access to the latest Gemini models, larger context windows, and deep integration with Gmail, Docs, Sheets, and Drive. You can ask Gemini to analyze a spreadsheet, draft an email based on a document, or summarize a thread — and it pulls directly from your Google Workspace data.
 
 **What makes it stand out:**
 - **Google Workspace integration:** Analyze Sheets, summarize Docs, draft Gmail responses — all from one interface
-- Bundled with Google One AI Premium (2TB storage included)
+- Bundled with Google AI Pro (5 TB storage included)
 - Multimodal: understands images, documents, code, and long conversations
 - Large context windows for processing lengthy documents
 - Free tier is available without a subscription
 
 **Limitations:**
 - Standalone Gemini is not a web search engine — it doesn't crawl the live web as thoroughly as Perplexity
-- $20/mo is the same price as Perplexity Pro, ChatGPT Plus, Kagi Professional, and You.com Pro — crowded price point
+- $19.99/mo is about the same price as Perplexity Pro, ChatGPT Plus, and You.com Pro — crowded price point
 - Response quality can vary with how specific your prompt is
-- Privacy: using Gemini Advanced requires sharing your Google Workspace data
+- Privacy: using Google AI Pro requires sharing your Google Workspace data
 - Less focused on search than Perplexity — it's a general AI assistant that can search, not a search engine with AI
 
-**Who it's for:** Google Workspace power users who want AI assistance that understands their documents, emails, and data. If you're already paying for Google One, the $20/mo Advanced tier adds AI capabilities to storage you already use.
+**Who it's for:** Google Workspace power users who want AI assistance that understands their documents, emails, and data. If you're already paying for Google One, the $19.99/mo Google AI Pro tier adds AI capabilities to storage you already use.
 
 ---
 

@@ -10,7 +10,7 @@ faqs:
   - question: "What is the best AI tool for recruiting?"
     answer: "The best AI recruiting tool depends on your team size and budget. Gem excels at candidate sourcing, Paradox specializes in conversational recruiting, and SeekOut offers advanced analytics. Test multiple tools with your specific workflows before committing."
   - question: "How much do AI recruiting tools cost?"
-    answer: "AI recruiting tools range from $500-3000+ per month depending on features. Entry-level tools like Manatal start at $500/month, while enterprise solutions like SeekOut cost $5000+/month. Most offer 14-30 day free trials."
+    answer: "AI recruiting tools range from under $20 per user per month to custom enterprise quotes, depending on features. Entry-level tools like Manatal start at $19 per user per month billed monthly ($15 billed yearly), and SeekOut self-serve starts at $179/month. Several offer 7-14 day free trials."
   - question: "Can AI recruiting tools reduce time-to-hire?"
     answer: "Possibly. AI recruiting tools aim to reduce time-to-hire through automated screening, candidate sourcing, and chatbot scheduling. The actual savings depend on your current process and tool configuration."
   - question: "Do AI recruiting tools replace recruiters?"
@@ -38,12 +38,12 @@ We compared 8 top AI recruiting platforms across 6 key workflows:
 | Tool | Best For | Starting Price | Free Trial |
 |------|----------|-----------------|-----------|
 | **Gem** | Mid-market sourcing | $750/mo | 14 days |
-| **hireEZ** | Enterprise ATS integration | $1200/mo | 14 days |
+| **hireEZ** | Enterprise ATS integration | $494/mo (solo plan) | 7 days |
 | **Paradox** | Conversational recruiting | $800/mo | 14 days |
-| **Fetcher** | Budget-conscious teams | $500/mo | 7 days |
-| **SeekOut** | Data-driven hiring | $5000+/mo | Custom |
+| **Fetcher** | Budget-conscious teams | Retiring; no longer recommended | n/a |
+| **SeekOut** | Data-driven hiring | $179/mo (self-serve) | 14 days |
 | **Humanly** | Scalable screening | $600/mo | 14 days |
-| **Manatal** | Small teams/agencies | $500/mo | 30 days |
+| **Manatal** | Small teams/agencies | $19/user/mo (billed monthly) | 14 days |
 | **Textio** | Job description optimization | $450/mo | 14 days |
 
 ---
@@ -101,7 +101,7 @@ We compared 8 top AI recruiting platforms across 6 key workflows:
 - Dedicated implementation team
 - White-label option for staffing agencies
 
-**Pricing:** $1200/mo minimum → custom enterprise pricing (often $5000+/mo)
+**Pricing:** Solo recruiters start at $494/mo; enterprise pricing is custom
 
 **Pros:**
 - Best-in-class ATS integration (especially Workday)
@@ -167,10 +167,10 @@ We compared 8 top AI recruiting platforms across 6 key workflows:
 - Monthly saved searches with auto-updates
 - CSV export and Zapier integration
 
-**Pricing:** $500/mo starter → $1500/mo professional
+**Pricing:** Fetcher is retiring its platform and Juicebox is acquiring its assets, so we no longer recommend it.
 
 **Pros:**
-- Lowest price point for sourcing (only $500/mo to start)
+- Was positioned as a low-price sourcing option
 - Quick setup
 - Works with any ATS via CSV or Zapier
 - No long-term contracts (cancel anytime)
@@ -200,7 +200,7 @@ We compared 8 top AI recruiting platforms across 6 key workflows:
 - Talent market analytics (salary ranges, skill scarcity)
 - Custom ML models trained on your hire performance data
 
-**Pricing:** $5000+/mo (enterprise only)
+**Pricing:** Self-Serve $179/month (solo recruiters); Standalone $8,500 per license per year; Integrated is custom
 
 **Pros:**
 - Predictive candidate fit scoring
@@ -210,7 +210,7 @@ We compared 8 top AI recruiting platforms across 6 key workflows:
 - Strongest for tech/engineering/product hiring
 
 **Cons:**
-- Expensive ($60K+/year minimum)
+- Standalone plan is $8,500 per license per year
 - Long implementation
 - Overkill for most SMBs
 - Requires buy-in from entire hiring organization
@@ -266,13 +266,13 @@ We compared 8 top AI recruiting platforms across 6 key workflows:
 - Job posting distribution to 30+ job boards
 - White-label option for recruiting agencies
 
-**Pricing:** $500/mo startup → $1500/mo professional
+**Pricing:** Professional $19/user/month billed monthly ($15 billed yearly) → Enterprise $39/user/month billed monthly ($35 billed yearly)
 
 **Pros:**
 - All-in-one tool (ATS + sourcing + screening in one platform)
 - Built for small teams, so the learning curve should be low
 - Excellent for recruiting agencies (white-label option)
-- 30-day free trial
+- 14-day free trial
 - Transparent pricing with no hidden fees
 
 **Cons:**
@@ -372,7 +372,7 @@ We have not measured ROI for these tools, so we are not publishing ROI figures. 
 
 **Choose SeekOut if:**
 - You're a tech company hiring at scale (50+ engineers/year)
-- You have budget ($60K+/year)
+- You have budget (from $8,500 per license per year)
 - You want predictive hiring and diversity analytics
 
 **Choose Fetcher if:**
