@@ -13,7 +13,7 @@ We compared these platforms by reading each vendor's own product and pricing pag
 
 ## Short answer: which tool fits which need
 
-- **You already have a help desk and want an AI agent on top of it:** Intercom Fin. It works with several help desks, and it is priced per resolved conversation.
+- **You already have a help desk and want an AI agent on top of it:** Intercom Fin. It works with several help desks, and it is priced per outcome.
 - **You run a small online shop and want a free start:** Tidio. It has a free plan and paid plans with a set number of conversations.
 - **You want a website chatbot trained on your own content:** ChatBot.com, which now sits inside the Text platform.
 - **You want to build your own agent and start free:** Botpress, which has a free plan with a conversation cap.
@@ -83,7 +83,7 @@ We compared these platforms by reading each vendor's own product and pricing pag
 
 **Price:** Ada does not publish prices. You book a demo call.
 
-**Limits:** Pricing and limits are only available from sales. The vendor shows badges for SOC 2, HIPAA, GDPR and PCI DSS; these are the vendor's claims. The vendor also claims an 84% automated resolution rate, with no method given.
+**Limits:** Pricing and limits are only available from sales. The vendor shows badges for SOC 2, HIPAA, GDPR and PCI DSS; these are the vendor's claims. The vendor also claims a 77% automated resolution rate, up from 32%, with no method given.
 
 ## Zendesk AI
 
@@ -91,7 +91,7 @@ We compared these platforms by reading each vendor's own product and pricing pag
 
 **Best for:** Teams already on Zendesk, and larger support organizations.
 
-**Price:** Suite Team is $55 per agent per month billed yearly or $69 billed monthly. Suite Professional is $115 per agent per month billed yearly or $149 billed monthly. Enterprise needs a quote. AI agents are charged per automated resolution: $1.50 each with a committed volume or $2.00 each pay-as-you-go. Suite Team includes 5 resolutions per agent per month and Professional 10. A 14-day trial gives all Suite Professional features.
+**Price:** Suite Team is $55 per agent per month billed yearly or $69 billed monthly. Suite Professional is $115 per agent per month billed yearly or $149 billed monthly. Enterprise needs a quote. Automated resolutions beyond the included ones cost $1.50 each with a committed volume or $2.00 each pay-as-you-go. Suite Team includes 5 resolutions per agent per month and Professional 10. A 14-day trial gives all Suite Professional features.
 
 **Limits:** Copilot use is limited to 5 uses per agent per month, shared across the team. Suite Team includes 2 departments and 1 help center; Professional has unlimited departments and up to 5 help centers.
 

@@ -13,7 +13,7 @@ faqs:
   - question: "Can AI document tools replace a data entry team?"
     answer: "The vendors position their products as reducing manual work, not removing people. Docsumo's page says 'Your team only reviews the exceptions.' Plan for a human review step for documents the software is unsure about."
   - question: "Which of these tools is free?"
-    answer: "Paperless-ngx is open source and self-hosted. Docsumo gives 5,000 free credits valid for 30 days with no card needed. Nanonets lists a Starter plan with a free trial of $50 in credits. For the others, ask the vendor for a quote."
+    answer: "Paperless-ngx is open source and self-hosted. Docsumo gives 5,000 free credits valid for 30 days with no card needed. Nanonets lists a Starter plan with $50 in free credits to start. For the others, ask the vendor for a quote."
 ---
 
 Document tools in 2026 cover very different jobs. Some read invoices and forms and pass the data to your accounting system. Some manage contracts. Some route documents for signature and approval. One is a free archive you run yourself. This guide compares 7 of them using what each vendor says on its own product and pricing pages, which we read on 23 December 2026. We compared and researched these tools; we did not run test documents through them, and any accuracy or time-saving figure below is the vendor's own claim.
@@ -149,6 +149,6 @@ It depends on your documents, and we have no independent accuracy figures. Some 
 The vendors position their products as reducing manual work, not removing people. Docsumo's page says "Your team only reviews the exceptions." Plan for a human review step for documents the software is unsure about.
 
 **Which of these tools is free?**
-Paperless-ngx is open source and self-hosted. Docsumo gives 5,000 free credits valid for 30 days with no card needed. Nanonets lists a Starter plan with a free trial of $50 in credits. For the others, ask the vendor for a quote.
+Paperless-ngx is open source and self-hosted. Docsumo gives 5,000 free credits valid for 30 days with no card needed. Nanonets lists a Starter plan with $50 in free credits to start. For the others, ask the vendor for a quote.
 
 *Prices and plan details were read from vendor pages on 23 December 2026 and can change. Check the vendor's site before buying.*

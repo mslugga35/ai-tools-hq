@@ -58,7 +58,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 **Best for:** Marketing teams that already use HubSpot's CRM.
 
-**Price:** Free (for up to 2 users). Starter is listed at $7 and at $20 per seat per month; confirm which applies to you. Professional is listed at $800 and $890 per month, and includes 3 core seats. Enterprise starts at $3,600 per month and includes 5 core seats.
+**Price:** Free (for up to 2 users). Starter is $20 per seat per month at the regular price; HubSpot shows $7 as a limited-time price for new customers only. Professional is listed at $800 and $890 per month, and includes 3 core seats. Enterprise starts at $3,600 per month and includes 5 core seats.
 
 **Limits:** Free allows 2,000 email sends per month with HubSpot branding. Starter includes 1,000 marketing contacts, Professional 2,000 and Enterprise 10,000. Professional and Enterprise carry a required one-time onboarding fee of $3,000 and $7,000. No free trial is listed for Marketing Hub.
 
@@ -78,7 +78,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 **Best for:** Small businesses that want a well-known tool with templates.
 
-**Price:** Free plan. The page lists Essentials at $13 per month, Standard at $20 per month and Premium at $350 per month, each "for 12 months," at the entry contact tier. Prices grow with contacts, and the page does not show the rate after 12 months.
+**Price:** Free plan. Starting prices per month are $13 for Essentials (500 contacts), $20 for Standard and $350 for Premium. The pricing page shows these "for 12 months" beside a 15% offer for 10,000+ contacts, so confirm the rate for your list size. Prices grow with contacts.
 
 **Limits:** Free allows 250 contacts and "Max of 500/mo or 250/day." Essentials has a 14-day trial, up to 4 automation flow steps and no AI. Standard allows 6,000 emails per month and adds generative AI features. Premium allows 150,000 emails per month.
 
@@ -129,7 +129,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 | Klaviyo | 250 profiles, 500 emails a month | $20 per month (500 profiles) | Online stores |
 | beehiiv | Up to 2,500 subscribers | $49 per month annual (Lite, 1,000 subscribers) | Newsletters |
 | EmailOctopus | 2,500 subscribers, 10,000 emails a month | $9 per month billed yearly | Small budgets |
-| HubSpot Marketing Hub | Free for up to 2 users | $7 per seat per month (Starter) | B2B teams with a CRM |
+| HubSpot Marketing Hub | Free for up to 2 users | $20 per seat per month (Starter) | B2B teams with a CRM |
 | ActiveCampaign | Trial on Starter and Plus | See vendor page | Automations |
 | Mailchimp | 250 contacts | $13 per month (Essentials) | First-time senders |
 | Kit | Up to 10,000 subscribers | $33 per month (Creator, 1,000 subscribers) | Creators |

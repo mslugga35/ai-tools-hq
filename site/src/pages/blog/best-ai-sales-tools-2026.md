@@ -178,7 +178,7 @@ Lavender's site says "ZoomInfo has acquired Lavender" and "The email coach retir
 
 **Price (USD, per seat per month).**
 - Free: $0, no credit card required.
-- Starter: "Starts at" $10, shown against $20. HubSpot notes the discount is "for new customers only" and for a limited time.
+- Starter: $20 is the regular price. HubSpot shows a lower price "for new customers only" and for a limited time.
 - Professional: starts at $100.
 - Enterprise: starts at $150.
 
@@ -201,7 +201,7 @@ Lavender's site says "ZoomInfo has acquired Lavender" and "The email coach retir
 | ZoomInfo | Company and contact data | Starter from $3K per year | Free trial |
 | Lavender | Email coaching (closing 31 Dec 2026) | See vendor page | See vendor page |
 | Warmly | Website visitor identification | From $10,000 per year ($4,875 per quarter) | No free plan seen |
-| HubSpot Sales Hub | CRM plus sales tools | Free; from $10 / $100 / $150 per seat per month | Free plan; 14-day trial |
+| HubSpot Sales Hub | CRM plus sales tools | Free; from $20 / $100 / $150 per seat per month | Free plan; 14-day trial |
 
 ## How to choose
 
@@ -214,7 +214,7 @@ Lavender's site says "ZoomInfo has acquired Lavender" and "The email coach retir
 ## FAQ
 
 **Which AI sales tool is cheapest to start with?**
-Apollo, Clay and HubSpot Sales Hub each list a free plan. Paid plans start at $49 per seat per month for Apollo (billed annually), $50 per month for Clay Flex, and from $10 per seat per month for HubSpot Sales Hub Starter (a limited-time offer for new customers).
+Apollo, Clay and HubSpot Sales Hub each list a free plan. Paid plans start at $49 per seat per month for Apollo (billed annually), $50 per month for Clay Flex, and from $20 per seat per month for HubSpot Sales Hub Starter (regular price; new customers are offered less for a limited time).
 
 **Do I need a separate data tool if I use Apollo?**
 Apollo includes its own contact and company data, so many teams will not need a separate provider. Clay and ZoomInfo are alternatives if you need other data sources or larger-scale data. Check the data you need against each vendor's coverage before you commit.

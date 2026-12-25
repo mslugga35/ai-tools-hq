@@ -27,7 +27,7 @@ We compared these tools by reading each vendor's own product page and pricing pa
 
 **Best for:** Teams that want one notetaker for sales, education or media work, and want search across past meetings.
 
-**Price:** Free plan; Pro $16.99 per user per month billed monthly, or $8.33 per user per month billed annually; Business $24 per user per month billed monthly (the page shows $30 crossed out), or $19.99 per user per month billed annually. Enterprise is custom. The page also shows promotional prices and a student discount, so the amount at checkout may differ.
+**Price:** Free plan; Pro $16.99 per user per month billed monthly, or $8.33 per user per month billed annually; Business $30 per user per month billed monthly (the page also shows a discounted $24), or $19.99 per user per month billed annually. Enterprise is custom. The page also shows promotional prices and a student discount, so the amount at checkout may differ.
 
 **Limits:** The free plan has 300 monthly transcription minutes, 30 minutes per conversation and 3 lifetime file imports. Pro has 1,200 in-app recording minutes and up to 90 minutes per meeting. Business allows up to 4 hours per meeting. The vendor's home page mentions a 7-day trial for Business.
 

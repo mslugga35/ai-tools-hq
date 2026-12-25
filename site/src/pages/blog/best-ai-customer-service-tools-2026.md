@@ -13,7 +13,7 @@ We compared these tools by reading each vendor's own product and pricing pages. 
 
 ## Short answer: which tool fits which need
 
-- **You want an AI agent that charges per resolved conversation:** Intercom Fin, at $0.99 per outcome.
+- **You want an AI agent that charges per outcome:** Intercom Fin, at $0.99 per outcome.
 - **You run a larger support team and want a full suite:** Zendesk AI.
 - **You are a small business and want a free start:** Tidio.
 - **You want a help desk with a low seat price:** Freshdesk.
@@ -38,7 +38,7 @@ We compared these tools by reading each vendor's own product and pricing pages. 
 
 **Best for:** Larger or growing support teams and companies already on Zendesk. The vendor's page lists many industries.
 
-**Price:** Suite Team is $55 per agent per month billed yearly or $69 monthly. Suite Professional is $115 yearly or $149 monthly. Enterprise needs a quote. AI agents cost $1.50 per automated resolution with a commitment or $2.00 pay-as-you-go. Team includes 5 resolutions per agent per month and Professional 10. A 14-day trial includes all Professional features.
+**Price:** Suite Team is $55 per agent per month billed yearly or $69 monthly. Suite Professional is $115 yearly or $149 monthly. Enterprise needs a quote. Automated resolutions beyond the included ones cost $1.50 each with a commitment or $2.00 pay-as-you-go. Team includes 5 resolutions per agent per month and Professional 10. A 14-day trial includes all Professional features.
 
 **Limits:** Copilot has 5 uses per agent per month, shared across the team. Team includes 2 departments and 1 help center. The vendor claims it covers "100% of interactions" with AI monitoring; this is the vendor's claim.
 
@@ -114,12 +114,12 @@ API usage is priced separately by each vendor; see their API pages.
 
 | Tool | Best for | Price (vendor page) | Free option |
 |---|---|---|---|
-| Intercom Fin | Pay per resolved conversation | Fin $0.99 per outcome; seats from $19 per month billed annually | 14-day trial |
+| Intercom Fin | Pay per outcome | Fin $0.99 per outcome; seats from $19 per month billed annually | 14-day trial |
 | Zendesk AI | Larger teams | From $55 per agent per month billed yearly | 14-day trial |
 | Tidio | Small businesses | Starter $390 per year billed annually | Free plan, 7-day trial |
 | Freshdesk | Low seat price | From $19 per agent per month billed annually | 14-day trial |
 | HubSpot Service Hub | HubSpot users | Customer Agent from $100 per seat per month | Free for up to 2 users |
-| Help Scout | Simple shared inbox | From $25 per user per month billed annually | Free plan, 15-day trial |
+| Help Scout | Simple shared inbox | From $25 per user per month billed annually | Free plan; 15-day trial on Standard and Plus |
 | Drift / 1mind | B2B sales chat | Not published | None listed |
 | Kustomer | Large-volume CX | Not published | None listed |
 | ChatGPT / Claude | Custom builds | Claude Team Standard $20 per month billed annually | Free plans |
@@ -138,7 +138,7 @@ API usage is priced separately by each vendor; see their API pages.
 Tidio, HubSpot (up to 2 users) and Help Scout list free plans. Freshdesk's page lists no free plan.
 
 **Can I pay only for what the AI resolves?**
-Intercom Fin ($0.99 per outcome), Zendesk ($1.50 or $2.00 per resolution) and Help Scout Envoy ($0.75 per resolution) charge per resolved conversation.
+Intercom Fin ($0.99 per outcome), Zendesk ($1.50 or $2.00 per resolution) and Help Scout Envoy ($0.75 per resolution) charge per outcome or resolution.
 
 **Do these tools replace agents?**
 The vendors describe AI handling routine requests and handing others to people.

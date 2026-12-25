@@ -49,10 +49,10 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 
 **Price (USD).**
 - Free: $0 per month, "Free for up to 2 users. No credit card required."
-- CRM suite Starter: "Starts at" $10 per seat per month, shown against $20. HubSpot notes discounts are for new customers only.
-- CRM suite Professional: starts at $50 per seat per month. It includes an AI customer agent.
-- CRM suite Enterprise: starts at $75 per seat per month. It includes custom objects and single sign-on.
-- Sales Hub (the sales tools): Free; Starter from $10; Professional from $100; Enterprise from $150, per seat per month.
+- CRM suite Starter: $20 per seat per month regular price. HubSpot shows a lower price, for new customers only.
+- CRM suite Professional: starts at $1,300 per month with 6 seats included; extra core seats from $45. It includes an AI customer agent.
+- CRM suite Enterprise: starts at $4,700 per month with 8 seats included; extra core seats from $75. It includes custom objects and single sign-on.
+- Sales Hub (the sales tools): Free; Starter $20 (regular price); Professional from $100; Enterprise from $150, per seat per month.
 
 **Free plan and trial.** Free plan. Sales Hub also offers a 14-day free trial.
 
@@ -71,7 +71,7 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 - Pro Suite: $100, billed annually.
 - Core: $195, billed annually. It includes advanced pipeline management and forecasting, opportunity scoring and conversation intelligence.
 - Advanced: $395, billed annually.
-- Max: contact Salesforce.
+- Max: $550, billed annually.
 - Agentforce for Sales add-on: from $150 per user per month. The page notes AI can be added to Core and above.
 
 **Free plan and trial.** No free plan. Salesforce offers a free 30-day trial of Sales Cloud, and a 30-day trial of Starter Suite for up to 10 users.
@@ -180,9 +180,9 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 - Basic: $12 yearly, $18 monthly.
 - Standard: $17 yearly, $25 monthly.
 - Pro: $28 yearly, $41 monthly.
-- Enterprise: contact monday.com. Ask them for a price.
+- Ultimate (formerly Enterprise): custom price. Ask monday.com for a quote.
 
-**Free plan and trial.** The page says "Start free, no credit card needed."
+**Free plan and trial.** No free plan. The page says "Start free, no credit card needed," which means a 14-day trial.
 
 **Limits to know.** Basic is capped at 1 workspace, 1,000 active contacts and deals, and 20 quotes and invoices a month. Standard allows 10,000 active contacts and deals and 250 custom automations a month. Check which AI tools are on which plan.
 
@@ -229,14 +229,14 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 
 | Tool | Best for | Prices shown on vendor page (USD) | Free plan or trial |
 |------|----------|-----------------------------------|--------------------|
-| HubSpot CRM | Free start | Free; CRM suite from $10 / $50 / $75 per seat per month | Free for up to 2 users |
-| Salesforce Sales Cloud | Larger companies | $25 / $100 / $195 / $395 per user per month; Max by contact | 30-day trial |
+| HubSpot CRM | Free start | Free; CRM suite Starter $20 per seat, Professional from $1,300, Enterprise from $4,700 per month | Free for up to 2 users |
+| Salesforce Sales Cloud | Larger companies | $25 / $100 / $195 / $395 / $550 per user per month | 30-day trial |
 | Freshsales | Mid-priced small teams | $9 / $39 / $59 per user per month, billed annually | 14-day trial |
 | Pipedrive | Simple pipeline | See vendor page | 14-day trial |
 | Zoho CRM | Low cost, free edition | Free; US$14 / $23 / $40 per user per month | Free for 3 users; trial |
 | Clay | Prospect lists (not a CRM) | Free; $50; from $167; from $446; custom | Free plan; free trial |
 | Attio | AI-first CRM | Free; Plus $50, Pro $125 per workspace per month billed monthly ($40 and $100 annual) | Free plan |
-| Monday CRM | Visual boards | $12 / $17 / $28 per seat per month yearly | Start free |
+| Monday CRM | Visual boards | $12 / $17 / $28 per seat per month yearly | 14-day trial |
 | Close | Phone-heavy teams | $35 / $99 / $139 per user per month annual; Solo $9 | 14-day trial |
 | Apollo.io | Prospecting (not a CRM) | Free; $49 / $79 per seat per month billed annually | Free plan; 14-day trial |
 

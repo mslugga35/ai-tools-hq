@@ -14,7 +14,7 @@ AI music tools differ most in two things: what you are allowed to do with the re
 - **Full songs with vocals from a text prompt:** Suno. Free plan available; paid plans add commercial use rights.
 - **Original music you can own, with MIDI export:** AIVA. Its Pro plan states you own the copyright. Its free plan is for non-commercial use only.
 - **Royalty-free tracks for creator and client work:** Soundraw. Plans are split by who you are (creator or artist) and list commercial use.
-- **Background music for videos, apps and games:** Mubert. It states which plan covers monetized content and which covers client and agency work.
+- **Background music for videos, apps and games:** Mubert. It states which plan covers monetized content and which covers client and agency work; apps and games need Ultra.
 - **Music matched to video content:** Beatoven.ai. Its page lists YouTube videos, podcasts, games and short films as uses.
 - **Instrumentals or sung songs, plus stems and mastering:** Loudly.
 
@@ -86,7 +86,7 @@ AI music tools differ most in two things: what you are allowed to do with the re
 It depends on the plan. Suno's free plan has no commercial rights; paid plans include commercial use rights. Mubert's Pro plan covers your own monetized content. AIVA's Standard plan lists limited monetization on YouTube, Twitch, TikTok and Instagram.
 
 **Is there a free option?**
-Yes: Suno, AIVA, Mubert and Loudly say they have a free plan. Each has limits. Suno's, AIVA's and Mubert's free plans do not cover commercial use; check Loudly's terms.
+Yes: Suno, AIVA, Mubert and Loudly say they have a free plan. Each has limits. Suno's, AIVA's and Mubert's free plans do not cover commercial use; Loudly says its paid plans cover the commercial license.
 
 **Who owns the music?**
 It varies. AIVA says Pro users own the copyright. Beatoven.ai says it remains the owner and grants a licence. Read the licence for your plan.

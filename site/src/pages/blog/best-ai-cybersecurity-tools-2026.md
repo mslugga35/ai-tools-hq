@@ -13,7 +13,7 @@ AI is now part of most security products, but the products solve different probl
 
 - **Cloud security (misconfigurations, risk across code, cloud and runtime):** Wiz or Orca. Both are cloud security platforms sold by quote.
 - **Spotting unusual behaviour across network, email, cloud and endpoints:** Darktrace, or Vectra AI if your focus is attacker behaviour on networks, identities and cloud.
-- **Endpoint protection with an AI analyst, and prices you can see:** CrowdStrike (Falcon plans and Charlotte AI).
+- **Endpoint protection with an AI analyst, and Falcon prices you can see:** CrowdStrike (Charlotte AI has no listed price).
 - **Email attacks and impersonation:** Abnormal, or Proofpoint (which now includes Tessian).
 - **Securing code your developers write, including AI-generated code, with a free plan:** Snyk.
 - **Endpoint detection from Cybereason:** now LevelBlue.
@@ -26,7 +26,7 @@ AI is now part of most security products, but the products solve different probl
 
 **Best for.** Organisations that want one vendor across several areas. The page mentions "10,000+ customers" and a Federal section.
 
-**Price.** Not published. The pages offer "Get a demo". The homepage also shows a "Start free trial" button; ask the vendor for the trial terms.
+**Price.** Not published. The pages offer "Get a demo". The homepage also shows a "Start free trial" button, which links to the demo page; ask the vendor for the trial terms.
 
 **Limits.** No public pricing; scope depends on which modules you buy. Vendor claim: it was named a Leader in the 2026 Gartner Magic Quadrant for Email Security and for NDR.
 
@@ -122,7 +122,7 @@ Tessian's website leads to Proofpoint, whose page says Proofpoint and Tessian ha
 
 | Tool | Main area | Best for | Price shown on vendor page | Trial |
 |------|-----------|----------|----------------------------|-------|
-| **Darktrace** | Multi-area behavioural detection | One vendor across cloud, email, network, endpoint | Not published | "Start free trial" button; ask for terms |
+| **Darktrace** | Multi-area behavioural detection | One vendor across cloud, email, network, endpoint | Not published | "Start free trial" button (links to demo page) |
 | **Wiz** | Cloud and AI security | Cloud-heavy security teams | Not published (Wiz One, Wiz Go, À la Carte) | Not stated |
 | **Vectra AI** | Network, identity, cloud detection | SecOps hunting attacker behaviour | Not published | Demo |
 | **CrowdStrike** | Endpoint and AI analyst | Endpoint-centred teams | $7.99 to $19.99 per device (monthly); $59.99 to $184.99 per device (annual) | 15 days, no card |
