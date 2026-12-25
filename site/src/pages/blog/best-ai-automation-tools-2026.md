@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: 10 Best AI Automation Tools in 2026 (Workflows Compared)
-description: We compared 10 AI automation platforms for real business workflows — lead routing, data entry, customer onboarding. Here are the best tools ranked by ease of use, integrations, and value.
+description: We compared nine AI automation platforms, and note that Relay.app has shut down, for real business workflows — lead routing, data entry, customer onboarding. Here are the best tools ranked by ease of use, integrations, and value.
 pubDate: 2026-04-18
 author: AI Tools HQ
 tags: ["AI Automation", "Workflow Automation", "No-Code", "Productivity", "AI Tools"]
@@ -11,7 +11,7 @@ tags: ["AI Automation", "Workflow Automation", "No-Code", "Productivity", "AI To
 
 The AI automation landscape has matured dramatically over the past year. What started as simple if-this-then-that workflows has evolved into intelligent systems that can interpret documents, route leads based on context, handle exceptions without human intervention, and learn from past decisions. The convergence of large language models, computer vision, and traditional workflow automation has created a new category of tools that don't just execute tasks—they understand intent.
 
-In 2026, the biggest shift isn't about new capabilities; it's about accessibility. Mid-market companies that couldn't justify expensive enterprise platforms can now build enterprise-grade automation for a fraction of the cost. A 5-person team can deploy workflows that would have required three dedicated engineers just three years ago. We compared ten leading platforms for real business scenarios: lead qualification, invoice processing, customer onboarding, and data synchronization. This guide is based on public documentation, pricing pages, and vendor information.
+In 2026, the biggest shift isn't about new capabilities; it's about accessibility. Mid-market companies that couldn't justify expensive enterprise platforms can now build enterprise-grade automation for a fraction of the cost. A 5-person team can deploy workflows that would have required three dedicated engineers just three years ago. We compared nine leading platforms, plus Relay.app (now shut down), for real business scenarios: lead qualification, invoice processing, customer onboarding, and data synchronization. This guide is based on public documentation, pricing pages, and vendor information.
 
 ## Quick Summary: Our Top 3 Picks
 
@@ -60,7 +60,7 @@ That said, Zapier's conditional logic gets clunky fast. If your workflow needs m
 
 **What it's best for:** Building anything with parallel processing, nested conditionals, and error recovery.
 
-**Pricing:** Free (1,000 credits/mo), Core ($12/mo), Pro ($21/mo), Teams ($38/mo), Enterprise (custom). Prices shown for monthly billing; yearly billing saves 25%.
+**Pricing:** Free (1,000 credits/mo), Core ($12/mo), Pro ($21/mo), Teams ($38/mo), Enterprise (custom). Yearly billing is advertised as saving 25%.
 
 **Free trial:** No trial listed; the Free plan is the entry option.
 
@@ -160,37 +160,9 @@ The limitation is that Bardeen lives in your browser. You can't run automations 
 
 ---
 
-## 5. Relay.app — Best for Human-in-the-Loop
+## 5. Relay.app — Shut Down
 
-**What it's best for:** Workflows that need human approval, review, or input at specific steps.
-
-**Pricing:** Relay.app shut down in September 2026, so we no longer recommend it and its plans are no longer listed.
-
-**Free trial:** N/A (closed).
-
-**Best AI feature:** Relay's AI-powered summaries and recommendations appear in approval workflows. When a workflow pauses for human review, Relay shows an AI-generated summary of what happened and suggests an action (approve/reject/modify).
-
-Relay was purpose-built for workflows that aren't fully automatable. A sales workflow might auto-qualify hot leads but pause on medium-temperature ones for a salesperson to decide. Relay's interface for these "human steps" is excellent—the person reviewing gets rich context, attachments, related records, and AI suggestions.
-
-The workflow editor is cleaner than Make and more powerful than Zapier. Where Relay really excels is integrating human decision-making. Instead of a workflow either fully automating or dying, it pauses, asks a human, and continues based on their input. Consider a customer onboarding flow: auto-create accounts for verified customers, but pause for manual approval on customers with unusual billing addresses. Relay is designed for this kind of pause and resume.
-
-Relay.app is no longer available, so its former pricing is no longer listed. Teams that need this human-in-the-loop pattern will have to look elsewhere.
-
-**Pros:**
-- Exceptional UX for human approval workflows
-- AI recommendations speed up human decisions
-- Clear audit trail of who approved what and why
-- Integrations are well-maintained
-- Reduces cognitive load on decision-makers
-
-**Cons:**
-- No longer available (shut down September 2026)
-- Overkill for fully-automated workflows
-- Smaller integration library
-- Accounts and workflows were permanently deleted at shutdown
-- Best suited to decision-heavy workflows only
-
-**Best for:** Teams automating workflows that require human judgment (approvals, reviews, escalations).
+Relay.app shut down in September 2026, and accounts and workflows were deleted, so we no longer recommend it. Teams that need human approval steps will have to look elsewhere.
 
 ---
 
@@ -213,7 +185,7 @@ The catch: the free tier is capped at 1,000 credits per month, and runs beyond t
 **Pros:**
 - Completely free to use (cloud or self-hosted)
 - Open-source code (no lock-in risk)
-- AI integration at all pricing tiers
+- AI integration with Anthropic and OpenAI
 - Decent integration library
 - Frequent updates and improvements
 
@@ -338,7 +310,7 @@ The ideal use case: your workflow spends 80% of its time shuffling data between 
 
 **What it's best for:** Complex data transformations, ETL (extract, transform, load), and analytics workflows.
 
-**Pricing:** Free (basic), Growth ($500/mo), Scale ($2,500/mo), Enterprise (custom).
+**Pricing:** Basic (free), Business (custom).
 
 **Free trial:** No standard self-serve trial; the Basic plan is free.
 
@@ -376,7 +348,7 @@ The best automation platform depends on three factors: **complexity** (simple vs
 
 **Move to Make or n8n** once you need advanced features. Make if you want cloud simplicity; n8n if you want ownership and don't mind managing infrastructure.
 
-**Use specialized tools** (Levity for documents, Prowork for data, Relay for approvals, though Relay.app has shut down) when your workflow is dominated by a single pattern that a general platform doesn't handle well.
+**Use specialized tools** (Levity for documents, Prowork for data) when your workflow is dominated by a single pattern that a general platform doesn't handle well.
 
 **Pick Activepieces or n8n** if cost is your primary constraint. Both are legitimately capable and free or nearly-free at entry levels.
 

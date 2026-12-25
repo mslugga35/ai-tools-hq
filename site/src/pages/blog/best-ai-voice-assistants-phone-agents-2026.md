@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Best AI Voice Assistants & Phone Agents in 2026: Handle Calls Without Hiring"
-description: "AI phone agents can now answer calls, book appointments, qualify leads, and handle support — 24/7. We compared 10+ voice AI platforms. Here are the 7 worth your money."
+description: "AI phone agents can now answer calls, book appointments, qualify leads, and handle support — 24/7. We compared 10+ voice AI platforms. Here are 6 worth your money, plus a note on PlayHT, which has shut down."
 pubDate: 2026-06-01
 author: "AI Tools HQ"
 tags: ["ai voice", "phone agents", "voice ai", "customer service", "automation", "2026"]
@@ -11,7 +11,7 @@ Two years ago, AI voice was novelty: robotic intonation, half-second delays, han
 
 The revolution happened quietly. In 2024, real-time latency dropped below 200ms. Voice models got better at hearing interruptions. By late 2025, we started seeing *actual deployments*—fitness studios automating class cancellations, SaaS companies handling first-touch support, outbound prospecting tools that don't sound like robots.
 
-We compared 10+ platforms using public information. Seven are worth serious evaluation. This guide cuts through the hype, shows you exactly what each does, and tells you the real cons nobody else mentions.
+We compared 10+ platforms using public information. Six are worth serious evaluation; a seventh, PlayHT, has shut down. This guide cuts through the hype, shows you exactly what each does, and tells you the real cons nobody else mentions.
 
 ---
 
@@ -34,7 +34,7 @@ Enterprises like ConversationLabs and Retell quietly deployed hundreds of agents
 
 ---
 
-## Quick Comparison: The 7 Best AI Voice Platforms
+## Quick Comparison: The Best AI Voice Platforms
 
 | Platform | Best For | Starting Price | Latency | Training Curve |
 |----------|----------|-----------------|---------|-----------------|
@@ -43,12 +43,12 @@ Enterprises like ConversationLabs and Retell quietly deployed hundreds of agents
 | **Retell AI** | Inbound + outbound hybrid | $0.07–0.44/min | 180ms | Medium |
 | **Air AI** | High-volume support | $0.08/min | 200ms | Low |
 | **Synthflow** | No-code appointment booking | Custom annual contract | 220ms | Very low |
-| **PlayHT** | Premium voice quality | $0.12/min | 190ms | Medium |
+| **PlayHT** | Service shut down | — | — | — |
 | **Vocode** | Open-source, self-hosted | Free (+ infra) | 300ms+ | High |
 
 ---
 
-## The 7 Best AI Voice Assistants & Phone Agents
+## The Best AI Voice Assistants & Phone Agents
 
 ### 1. **Bland AI** — Best for Outbound Calling & Sales
 
@@ -161,7 +161,7 @@ Air AI optimizes for volume and cost. Built by Twilio veterans, it's laser-focus
 
 **Honest Cons:**
 - Less sophisticated conversation logic than Retell (good for simple queries, struggles with complex troubleshooting)
-- Voice quality is fine but not premium (PlayHT is noticeably more natural)
+- Voice quality is fine but not premium
 - Limited customization on outbound behavior
 - Escalation to human still requires manual queue configuration
 
@@ -199,33 +199,9 @@ Synthflow is the most approachable entry point. Drag-and-drop workflow builder, 
 
 ---
 
-### 6. **PlayHT** — Best for Premium Voice Quality
+### 6. **PlayHT** — Service Shut Down
 
-PlayHT is the voice snob's choice. Its speech synthesis is often described as among the most natural-sounding—approaching human-quality in many cases.
-
-**What it is:** Voice platform built on high-quality TTS + LLM orchestration. Focus on conversational naturalness.
-
-**Best for:**
-- Premium customer experiences (luxury brands, high-touch services)
-- Voicemail + message delivery (where voice quality matters most)
-- Podcast/audio production workflows (secondary use)
-- Scenarios where agent voice is *part of the brand*
-
-**Key Features:**
-- 10+ ultra-realistic voices (multiple accents, genders, age ranges)
-- Emotion-aware synthesis (conveying tone, empathy)
-- Word-level control (phonetic pronunciation, emphasis)
-- Sub-200ms latency
-
-**Pricing:** $0.12–0.15/minute. Premium tier $2,000/mo for enterprise.
-
-**Honest Cons:**
-- Pricier than Bland or Air AI
-- Voice quality matters less if your agent is handling support for a budget mattress company (diminishing returns)
-- Integration ecosystem smaller than Retell or Vapi
-- Overkill for high-volume, transactional workflows
-
-**When to Pick PlayHT:** Your brand voice matters. You're handling premium customers. You can afford to pay 20–30% more.
+Play.ht's own site says "We have shut down the service," so we no longer recommend it.
 
 ---
 
@@ -350,8 +326,6 @@ Don't just listen to a demo. Here's what separates mediocre from excellent:
 **Pick Air AI if:** You're handling 1,000+ inbound calls/month and want to minimize cost.
 
 **Pick Synthflow if:** You're small, non-technical, and want a no-code builder.
-
-**Pick PlayHT if:** Premium voice quality is part of your brand differentiation.
 
 **Pick Vocode if:** You have strict data residency or compliance requirements, and you have engineers.
 

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: 10 Best AI Photo Editing Tools in 2026 (Compared)
-description: We compared 10 AI photo editing tools for background removal, retouching, upscaling, and generative fill. Here are the best tools ranked.
+description: We compared 9 AI photo editing tools for background removal, retouching, upscaling, and generative fill, and note that Remove.bg has closed. Here are the best tools ranked.
 pubDate: 2026-04-18
 author: AI Tools HQ
 tags: ["AI Photo Editing", "Image Enhancement", "Design", "Photography", "AI Tools"]
@@ -9,9 +9,9 @@ tags: ["AI Photo Editing", "Image Enhancement", "Design", "Photography", "AI Too
 
 ## The AI Photo Editing Revolution: 2026 Edition
 
-AI photo editing has moved beyond novelty filters into territory that rivals professional software. In early 2026, the gap between "good enough" and "professional-grade" has almost disappeared. What used to require hours in Photoshop—background removal, skin retouching, object removal, upscaling—now happens in seconds with AI. We compared 10 leading tools using public information, looking at quality, speed, and ease of use across multiple categories: background removal, portrait retouching, upscaling, generative fill, and batch processing.
+AI photo editing has moved beyond novelty filters into territory that rivals professional software. In early 2026, the gap between "good enough" and "professional-grade" has almost disappeared. What used to require hours in Photoshop—background removal, skin retouching, object removal, upscaling—now happens in seconds with AI. We compared nine leading tools, plus Remove.bg, which has since closed, using public information, looking at quality, speed, and ease of use across multiple categories: background removal, portrait retouching, upscaling, generative fill, and batch processing.
 
-The tools that dominate now fall into clear tiers: enterprise-grade solutions for professionals (Adobe, Topaz), consumer-friendly alternatives (Pixlr, Canva), and specialists that excel in one area (Remove.bg for backgrounds, Topaz for upscaling). Whether you're a photographer, e-commerce seller, designer, or casual user, there's a winner in this list built for your workflow. Let's break down the best options and help you pick the right one.
+The tools that dominate now fall into clear tiers: enterprise-grade solutions for professionals (Adobe, Topaz), consumer-friendly alternatives (Pixlr, Canva), and specialists that excel in one area (Topaz for upscaling). Whether you're a photographer, e-commerce seller, designer, or casual user, there's a winner in this list built for your workflow. Let's break down the best options and help you pick the right one.
 
 ## Quick Summary: Our Top 3 Picks
 
@@ -60,7 +60,7 @@ One caveat: the generative credit system caps heavy users. 100 free credits/mont
 
 **What it's best for:** Professional and enthusiast photographers who shoot RAW and demand non-destructive editing with AI-powered creativity.
 
-**Pricing:** One-time purchase $99 (Mac), $89 (Windows). Optional Luminar AI+ subscription adds cloud features ($49/year).
+**Pricing:** One-time purchase with no subscription; see Skylum's site for current prices.
 
 **Free trial:** Yes—7-day trial with full feature access.
 
@@ -76,7 +76,7 @@ The interface feels native to photographers. Presets are extensive and customiza
 - Non-destructive editing with unlimited undo history
 - RAW file support across all major camera systems
 - AI Sky Replacement is industry-leading for landscape work
-- One-time $99 purchase (no subscription trap)
+- One-time purchase (no subscription trap)
 - Layer-based workflow appeals to advanced users
 - Fast batch processing for high-volume editing
 
@@ -160,7 +160,7 @@ The Pro tier ($12.99/month) adds unlimited edits, HD export, and mobile app acce
 
 ---
 
-## 5. Topaz Photo AI — Best for Upscaling & Sharpening
+## 5. Topaz Photo (replaces Photo AI) — Best for Upscaling & Sharpening
 
 **What it's best for:** Photographers who need to enlarge low-res images without quality loss, recover detail from compressed photos, or sharpen old/blurry shots.
 
@@ -174,7 +174,7 @@ Topaz occupies a specialist niche with world-class execution. Gigapixel AI repre
 
 Sharpen AI is equally impressive. Old photos, motion blur, and compression artifacts get cleaned up without introducing the unnatural sharpening halos typical of traditional unsharp masks. The AI is designed to understand subject matter (faces, text, textures) and applies appropriate sharpening amounts.
 
-The full suite includes denoise (removes grain while preserving detail), black-and-white conversion tools, and batch processing. Topaz Photo is sold by subscription: $199/year billed annually, or $25/month with annual commitment. The desktop app is fast, running on your machine with GPU acceleration. Topaz is overkill for casual social media editing but essential for archivists, print photographers, and anyone enlarging images for large-format output.
+The full suite includes denoise (removes grain while preserving detail), black-and-white conversion tools, and batch processing. Photo AI has been replaced by Topaz Photo, which is sold by subscription only: $199/year billed annually, or $25/month with annual commitment. The desktop app is fast, running on your machine with GPU acceleration. Topaz is overkill for casual social media editing but essential for archivists, print photographers, and anyone enlarging images for large-format output.
 
 **Pros:**
 - Gigapixel AI is world-leading for upscaling
@@ -194,39 +194,9 @@ The full suite includes denoise (removes grain while preserving detail), black-a
 
 ---
 
-## 6. Remove.bg — Best for Background Removal
+## 6. Remove.bg — Closed
 
-**What it's best for:** Anyone needing quick, accurate background removal without learning complex software.
-
-**Pricing:** Remove.bg has closed as a standalone service; its site now redirects to Canva, so we no longer recommend it.
-
-**Free trial:** Not applicable; the standalone service is closed.
-
-**Best AI feature:** Core AI background removal produces transparent backgrounds from an uploaded image.
-
-Remove.bg is the specialist of specialists. It does one thing and does it flawlessly: remove backgrounds. It is built for quick turnaround: upload, then download.
-
-The standalone Remove.bg service is closed and redirects to Canva, so the free tier and Pro plan described in earlier versions are no longer available.
-
-The simplicity is by design. Remove.bg doesn't try to be Photoshop. The AI is trained specifically on background detection and removal, making it more accurate than general-purpose tools. Photoroom is the product-focused alternative, and Adobe Firefly is the general-purpose one.
-
-Limitations are real: no background replacement (you get transparency), no color correction or retouching, no batch creation of different backgrounds. But if your workflow is "remove background and export PNG," Remove.bg is unbeatable. Most users pair it with Photoshop or Pixlr for the next step.
-
-**Pros:**
-- Fast processing
-- Background removal now lives inside Canva
-- API access enables automation and integration
-- Works on portraits, products, and objects
-- Zero learning curve
-
-**Cons:**
-- Doesn't replace or generate backgrounds
-- No retouching or advanced editing
-- Standalone service is closed
-- Standalone paid plans are no longer available
-- Cloud-only; requires internet connection
-
-**Best for:** Anyone needing reliable, fast background removal. E-commerce sellers, designers, and social media creators.
+Remove.bg has closed as a standalone service; its site now redirects to Canva, so we no longer recommend it. For background removal, look at Canva, Photoroom or Adobe Firefly.
 
 ---
 
@@ -316,7 +286,7 @@ The tradeoff is control. You get smart defaults, not pixel-perfect precision. Pr
 
 Fotor's strength is throughput. The cloud-based editor lets you upload a folder of 100 photos and apply AI Enhance to all of them in parallel. Fotor's batch processing is designed to adjust each photo individually, for example lifting shadows and correcting color.
 
-The AI Background Remove feature works on batches too. Upload 20 product photos, select "remove background," and Fotor processes all of them. A dedicated tool like Remove.bg may be more precise, but batch efficiency can matter more for high-volume e-commerce sellers.
+The AI Background Remove feature works on batches too. Upload 20 product photos, select "remove background," and Fotor processes all of them. A dedicated background-removal tool may be more precise, but batch efficiency can matter more for high-volume e-commerce sellers.
 
 Preset styles are extensive. The AI learns your preferred editing style from one photo and applies it across a batch—useful for consistency. Collage and template creation features round out the platform. It's not a comprehensive design tool like Canva, but for photo-focused workflows, Fotor excels.
 
@@ -383,11 +353,11 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 | Tool | Best For | Price |
 |------|----------|-------|
 | Adobe Firefly | Pros | $22.99-$69.99/mo |
-| Luminar Neo | Photographers | $99 one-time |
+| Luminar Neo | Photographers | One-time purchase |
 | Pixlr | Budget | Free-$7.99/mo |
 | Photoroom | E-Commerce | Free-$34.99/mo |
-| Topaz Photo AI | Upscaling | $199/yr |
-| Remove.bg | Background | Closed (now Canva) |
+| Topaz Photo | Upscaling | $199/yr |
+| Remove.bg | — | Closed (now Canva) |
 | Lensa | Portraits | Free-$3.99/mo |
 | Canva | Non-Designers | Free-$119.99/yr |
 | Fotor | Batch Edits | Free-$99.99/yr |
@@ -399,13 +369,13 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 
 **Choose Adobe Firefly** if you're already in Creative Cloud and want Photoshop's full power plus state-of-the-art generative AI. The generative credit system can get expensive, but nothing matches the integration and control.
 
-**Choose Luminar Neo** if you're a photographer who shoots RAW and values non-destructive editing. The one-time $99 cost is the best deal in this list, and the AI enhancement features are sophisticated and intuitive.
+**Choose Luminar Neo** if you're a photographer who shoots RAW and values non-destructive editing. It is sold as a one-time purchase, and the AI enhancement features are sophisticated and intuitive.
 
 **Choose Pixlr** if you're editing a few social media photos weekly and don't want a subscription. The free tier is genuinely useful, and Premium at $7.99/month (billed yearly) is unbeatable value.
 
 **Choose Photoroom** if you sell products online. The background removal and replacement workflow for e-commerce is purpose-built and miles ahead of competitors.
 
-**Choose Topaz Photo AI** if enlarging images is your primary need. Gigapixel AI is the gold standard for upscaling, and the $199/year subscription covers the full toolset.
+**Choose Topaz Photo** if enlarging images is your primary need. Gigapixel AI is the gold standard for upscaling, and the $199/year subscription covers the full toolset.
 
 **Remove.bg** is closed as a standalone service. For background removal, use Canva or Photoroom instead.
 

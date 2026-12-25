@@ -32,8 +32,8 @@ AI tools solve this by automating the mechanical work: extracting data from docu
 | ICE Mortgage Technology (Encompass) | Enterprise LOS + underwriting | $3,500-7,000/month | 30 days | Moderate (8-12 weeks) |
 | Capacity | Help desk + document automation | $1,200-3,000/month | 14 days | Easy (1-2 weeks) |
 | Optimal Blue | Pricing & lock automation | Custom quote | 30 days | Moderate (3-4 weeks) |
-| Floify | Digital POS + doc collection | $99/user/month; Team plan $299/month | Free tier available | Easy (1 week) |
-| nCino Mortgage (formerly SimpleNexus) | Mobile POS + relationship mgmt | $2,000-5,000/month | Yes | Moderate (4-8 weeks) |
+| Floify | Digital POS + doc collection | $99/user/month; Team plan $299/month | Not listed | Easy (1 week) |
+| nCino Mortgage Suite (formerly SimpleNexus) | Mobile POS + relationship mgmt | $2,000-5,000/month | Yes | Moderate (4-8 weeks) |
 | LoanLogics | QC & compliance audit | Custom quote | Demo available | Moderate (2-3 weeks) |
 | Mortgage Coach | Borrower presentations & analysis | $150/month per user (Individual plan, billed monthly) | 14 days | Very easy (<1 week) |
 
@@ -220,7 +220,7 @@ Floify is a mobile-first Point of Sale (POS) platform that captures borrower inf
 - **Application analytics** — Tracks form completion rates, drop-off points, time-to-completion
 
 ### Pricing
-$99 per user per month, or $299 per month for the Team plan (1 loan officer + 4 support users); free tier available for <10 applications/month.
+$99 per user per month, or $299 per month for the Team plan (1 loan officer + 4 support users).
 
 ### Pros
 - Easiest implementation on this list (1-2 weeks to go live)
@@ -246,10 +246,10 @@ Floify is the fastest way to modernize your borrower experience. If your current
 
 ---
 
-## 6. nCino Mortgage (formerly SimpleNexus): Mobile POS & Relationship Management
+## 6. nCino Mortgage Suite (formerly SimpleNexus): Mobile POS & Relationship Management
 
 ### What It Does
-nCino Mortgage (formerly SimpleNexus) is nCino's mobile-first loan origination and CRM platform. It captures applications on mobile, manages borrower relationships, tracks pipeline, and coordinates with the back office. The platform is particularly strong for loan officers who spend time in the field and need access to borrower data and underwriting status on their phone.
+nCino Mortgage Suite (formerly SimpleNexus) is nCino's mobile-first loan origination and CRM platform. It captures applications on mobile, manages borrower relationships, tracks pipeline, and coordinates with the back office. The platform is particularly strong for loan officers who spend time in the field and need access to borrower data and underwriting status on their phone.
 
 ### Key Features
 - **Mobile loan origination** — Full application capture on iPhone/Android (no WiFi required)

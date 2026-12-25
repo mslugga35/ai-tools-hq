@@ -10,7 +10,7 @@ tags: ["ai productivity", "ai assistants", "note-taking", "meetings", "best of",
 
 We researched over 30 AI productivity tools, comparing their features, pricing, and public documentation across common workflows: managing a marketing team, running a solo consulting practice, and coordinating a remote engineering squad. Most tools promise to save you hours. A handful look like they can. Here are the 10 that stand out.
 
-The productivity AI market splits into a few clear lanes: general assistants (ChatGPT, Claude, Gemini), note-taking and knowledge tools (Notion AI, Mem.ai, NotebookLM), meeting assistants (Otter.ai, Fireflies.ai, Granola), and scheduling/task managers (Motion, Reclaim.ai, Taskade). The right pick depends on where your time actually goes.
+The productivity AI market splits into a few clear lanes: general assistants (ChatGPT, Claude, Gemini), note-taking and knowledge tools (Notion AI, NotebookLM), meeting assistants (Otter.ai, Fireflies.ai, Granola), and scheduling/task managers (Motion, Reclaim.ai, Taskade). The right pick depends on where your time actually goes.
 
 ## Quick Summary: Our Top 3 Picks
 
@@ -50,14 +50,14 @@ The tradeoff is depth. For long-form writing, Claude produces better-structured 
 
 ## 2. Notion AI — Best for Team Knowledge Management
 
-**Price:** Included in the Business plan, $20/member/month (billed monthly); Free plan has a limited trial
+**Price:** Included in the Business plan, $20 per user/month (Business); Free plan has a limited trial
 **Free Tier:** Limited trial only (full Notion AI requires the Business plan)
 
 Notion AI works because it lives where your team already works. Instead of switching to a separate AI tool, you highlight text in a Notion doc and ask the AI to summarize it, rewrite it, or extract action items. It searches across your entire workspace, so when you ask "what did we decide about the Q2 roadmap?", it pulls the answer from meeting notes, project docs, and database entries you've already written.
 
 The Q&A feature is the standout. Notion AI can answer questions about internal processes, project timelines, and past decisions from across your workspace. The AI also auto-fills database properties, generates summaries of long documents, and creates first drafts based on your team's existing content style.
 
-At $20/member/month for the Business plan that includes Notion AI, costs add up for larger teams. A 20-person team pays $400/month on monthly billing. And Notion AI is only as good as your Notion workspace. If your team's docs are scattered or poorly organized, the AI inherits that chaos.
+At $20 per user/month (Business) for the plan that includes Notion AI, costs add up for larger teams. A 20-person team pays $400/month. And Notion AI is only as good as your Notion workspace. If your team's docs are scattered or poorly organized, the AI inherits that chaos.
 
 **Pros:**
 - Searches your entire workspace for context-aware answers
@@ -66,7 +66,7 @@ At $20/member/month for the Business plan that includes Notion AI, costs add up 
 - Maintains your team's writing style and terminology
 
 **Cons:**
-- $20/member/month (Business plan, billed monthly) adds up fast for larger teams
+- $20 per user/month (Business) adds up fast for larger teams
 - Only useful if your team already uses Notion as their primary workspace
 - Quality depends on how well-organized your existing docs are
 
@@ -197,7 +197,7 @@ Motion is the most opinionated tool on this list, and that's its strength. You d
 
 The AI scheduler considers task priority, estimated duration, deadlines, your energy patterns, and meeting gaps when building your day. When a new meeting appears, Motion automatically reshuffles your tasks around it. For teams, it coordinates across members, balancing workloads and avoiding conflicts. Project management features include automated task assignment, progress tracking, and deadline risk alerts.
 
-At $34/month for individuals (no free tier), Motion is the most expensive productivity tool on this list. You need to trust the AI enough to let it plan your day. Some users find this liberating. Others find it anxiety-inducing when the algorithm moves a task they mentally committed to. The 7-day trial is essential before committing.
+Motion has no free tier; see Motion's site for current prices. You need to trust the AI enough to let it plan your day. Some users find this liberating. Others find it anxiety-inducing when the algorithm moves a task they mentally committed to. The 7-day trial is essential before committing.
 
 **Pros:**
 - AI auto-schedules your entire day based on priorities, deadlines, and energy patterns
@@ -305,12 +305,12 @@ The tradeoff is maturity. Taskade does many things but masters none of them indi
 | Tool | Price (Individual) | Free Tier | Best For | Key Feature |
 |------|-------------------|-----------|----------|-------------|
 | **ChatGPT** | $20/mo | Yes | General AI assistant | Broadest capability range |
-| **Notion AI** | $20/member/mo (Business plan, billed monthly) | Limited trial | Team knowledge management | Workspace-aware Q&A |
+| **Notion AI** | $20 per user/month (Business) | Limited trial | Team knowledge management | Workspace-aware Q&A |
 | **Otter.ai** | $16.99/mo | Yes (300 min) | Meeting transcription | Auto-join + action items |
 | **Perplexity AI** | $20/mo | Yes (5/day) | Research | Sourced answers with citations |
 | **Claude** | $20/mo | Yes (limited) | Deep analysis | 200K context + Projects |
 | **Fireflies.ai** | $18/user/mo | Yes (limited) | Meeting analytics | Sentiment + topic tracking |
-| **Motion** | $34/mo | No (7-day trial) | Auto-scheduling | AI builds your daily schedule |
+| **Motion** | See Motion's site | No (7-day trial) | Auto-scheduling | AI builds your daily schedule |
 | **Gemini** | $19.99/mo | Yes | Google Workspace | Native Gmail/Docs/Sheets AI |
 | **Granola** | $14/user/mo (billed monthly) | Yes (30-day history) | Meeting notepad | Invisible bot + hybrid notes |
 | **Taskade** | $10/user/mo (billed annually) | Yes (no monthly AI credits) | All-in-one workspace | Custom AI agents |
@@ -341,7 +341,7 @@ If you're not using any AI tools yet, start with [ChatGPT](/tools/chatgpt) (free
 
 For standard meetings, yes. [Otter.ai](/tools/otter-ai) and [Fireflies.ai](/tools/fireflies-ai) both capture transcripts and generate action items reliably. But for sensitive discussions, strategy sessions, or meetings with complex technical content, we recommend skimming the AI summary and editing rather than trusting it blindly.
 
-### Is Notion AI worth the $20/member/month Business plan?
+### Is Notion AI worth the plan at $20 per user/month (Business)?
 
 If your team already uses Notion daily, yes. The workspace-aware Q&A feature alone saves time hunting through old docs. If your team only uses Notion occasionally, the value drops significantly. The AI needs a well-maintained workspace to give good answers.
 
