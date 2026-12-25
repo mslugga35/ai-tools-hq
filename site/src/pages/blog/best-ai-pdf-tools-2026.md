@@ -257,7 +257,7 @@ UPDF's pitch is simple: pay once, use everywhere. The $79.99 lifetime license co
 
 ## 9. Foxit PDF Editor — Best Budget Desktop Editor
 
-**Price:** PDF Editor $129.99 per user/year / Standard+ $159.99/year / Perpetual License $209.99 (one-time) / Enterprise custom (up to 30% off for 15+ users)
+**Price:** PDF Editor $129.99 per user/year / PDF Editor+ $159.99/year / Perpetual License $209.99 (one-time) / Enterprise custom (up to 30% off for 15+ users)
 **Best for:** Cost-conscious businesses wanting a perpetual license alternative to Adobe
 **Platforms:** Windows, macOS, Web
 
