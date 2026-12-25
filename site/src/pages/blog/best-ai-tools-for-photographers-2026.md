@@ -100,7 +100,7 @@ Narrative Select is the speed demon of photo culling. Where Aftershoot includes 
 
 **Speed benchmarks:** Professional wedding photographers report culling a 5,000-image wedding in 15-25 minutes with Narrative Select, compared to 4-6 hours manually. The AI's duplicate detection is particularly strong — it identifies burst sequences and similar compositions, showing you the sharpest/best-exposed option first.
 
-**Price:** Lite $10/month billed yearly ($15/month billed monthly); Standard $20/month yearly ($29 monthly); Premium $40/month yearly ($59 monthly); Ultra $60/month yearly ($79 monthly). Multi-user plans are included in the higher tiers.
+**Price:** Lite $10/month billed yearly ($15/month billed monthly); see Narrative's site for the Standard, Premium and Ultra prices. Multi-user plans are included in the higher tiers.
 
 **Pros:**
 - Fastest culling workflow available (keyboard-driven, zero lag)
@@ -148,7 +148,7 @@ Luminar Neo is the creative editing tool for photographers who want AI to handle
 
 **Portrait retouching:** The skin retouching is where Luminar Neo separates itself from consumer apps. The AI smooths skin while preserving pores, freckles, and natural texture. You control the amount — subtle enhancement for editorial work, heavier smoothing for commercial beauty. Face-aware lighting adjusts the light on faces independently from the background, which is useful for backlit portraits.
 
-**Price:** One-time purchase with no subscription (price varies with sales). Extensions (HDR merge, upscale, focus stacking) are add-ons at $49-99 each.
+**Price:** One-time purchase with no subscription (price varies with sales). Extensions (HDR merge, upscale, focus stacking) are add-ons sold separately.
 
 **Pros:**
 - Sky replacement is the most realistic available

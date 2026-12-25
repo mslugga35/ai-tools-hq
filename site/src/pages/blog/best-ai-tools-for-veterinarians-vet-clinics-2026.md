@@ -33,7 +33,7 @@ The question isn't whether to adopt AI in 2026. It's which tools to implement fi
 | **SignalPET** | AI radiology & radiograph analysis | $30-60 per study | 14 days | PACS, cloud-based |
 | **Vetology AI** | Multi-modal diagnostic imaging (X-ray, ultrasound, CT) | $200/mo AI + teleradiology bundle | Free trial, no card | API, HIPAA-linked |
 | **Shepherd Veterinary Software** | All-in-one practice management + AI | $349-899/mo per practice (Core to Platinum) | No free trial listed (demo) | Native integration |
-| **Talkatoo** | Voice-to-text medical documentation | From $117/mo (billed annually) | 30-day trial | Via email/webhook |
+| **Talkatoo** | Voice-to-text medical documentation | Price on request | 30-day trial | Via email/webhook |
 | **VetRec** | AI SOAP notes & medical record synthesis | $99/vet/mo (annual) or $150/mo (monthly) | 14-day trial | EHR plugin |
 | **Anipanion** | Telemedicine + AI symptom tracking | $250-450/mo | 30 days | Web/app-based |
 | **Petriage** | AI triage & symptom-driven referrals | $180-350/mo | 30 days | Phone, SMS, web |
@@ -130,7 +130,7 @@ Talkatoo is the simplest tool on this list: veterinary-trained speech-to-text AI
 
 The tool supports voice messages via email or Slack, making it seamless to use. A vet finishes an exam, dictates a quick note while walking to the next room, and Talkatoo drops structured text into their inbox or EHR within 60 seconds. No typing, no handwriting, no waiting. For high-volume clinics, this saves 8-12 minutes per veterinarian per day.
 
-Talkatoo offers a 30-day trial with full access to every feature. Plans start at $117/mo when paid annually.
+Talkatoo offers a 30-day trial with full access to every feature. Talkatoo quotes pricing on request.
 
 **Pros:**
 - Low barrier to entry; 30-day trial with full access
@@ -145,7 +145,7 @@ Talkatoo offers a 30-day trial with full access to every feature. Plans start at
 - Backend audio processing takes 30-120 seconds per note (not real-time)
 - No heatmaps or confidence scores; purely a documentation speed tool
 
-**Bottom Line:** Talkatoo is the fastest ROI tool if documentation burden is your main pain point. A $117/mo subscription saves 10 hours per month in typing time—equivalent to $4-6/hour labor savings. Start with the 30-day trial, measure your usage, then decide whether to subscribe.
+**Bottom Line:** Talkatoo is the fastest ROI tool if documentation burden is your main pain point. Compare the quoted subscription price with the typing time it saves. Start with the 30-day trial, measure your usage, then decide whether to subscribe.
 
 ---
 
@@ -260,7 +260,7 @@ The free tier is sufficient for solo practices to test (50 patient records, basi
 **Step 2: Estimate ROI**
 Calculate your baseline: How many hours per week do staff spend on documentation, phone triage, or diagnostic review? At your average staff cost ($25-40/hour), how much would you save if that time cut in half?
 
-Example: 10 hours of documentation per week at $30/hour = $300/week = $1,200/month baseline. Talkatoo at $117/mo would save $1,083/month after implementation.
+Example: 10 hours of documentation per week at $30/hour = $300/week = $1,200/month baseline. Compare that baseline with the price Talkatoo quotes you.
 
 **Step 3: Pilot Before Committing**
 Most tools offer free trials (14-30 days). Use the trial to:

@@ -351,18 +351,18 @@ A client onboarding template can include a set of questions about the event, and
 
 **Key Details**
 
-- Monthly cost: $10-$20/month (Notion Plus or Business)
+- Monthly cost: $10-$20/month billed yearly (Notion Plus or Business)
 - User satisfaction: 4.8/5 stars (4,200+ reviews)
 
 **Pricing**
 
 - Free: Basic workspace, limited blocks
-- Plus: $10 per user/month (Plus), trial of Notion AI only
-- Business: $20 per user/month (Business) (includes monthly AI credits per seat)
+- Plus: $10 per user/month billed yearly ($12 billed monthly), trial of Notion AI only
+- Business: $20 per user/month billed yearly ($24 billed monthly) (includes monthly AI credits per seat)
 
 **Pros**
 
-- Affordable ($10-20/month, especially for existing Notion users)
+- Affordable ($10-20/month billed yearly, especially for existing Notion users)
 - All-in-one workspace (replaces Asana, spreadsheets, and document tools)
 - Highly customizable (templates, databases, views)
 - AI writing and formula assistance saves time on repetitive work
@@ -392,7 +392,7 @@ A client onboarding template can include a set of questions about the event, and
 | **Flodesk** | Client email automation | $38-79/mo (billed yearly) | Low |
 | **Moxo** | Client portal & collaboration | $99-299/mo | Medium |
 | **Jasper** | Marketing & social copy | From $59/mo (billed yearly) | Medium |
-| **Notion AI** | Project management & databases | $10-20/mo | High |
+| **Notion AI** | Project management & databases | $10-20/mo (billed yearly) | High |
 
 ---
 

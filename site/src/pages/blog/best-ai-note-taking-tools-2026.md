@@ -30,8 +30,8 @@ We compared seven leading AI note-taking platforms, plus Mem, which is shutting 
 
 **Pricing:**
 - Free: $0 (limited trial of AI)
-- Plus: $10 per user/month (Plus); Notion AI is a trial only
-- Business: $20 per user/month (Business) (includes monthly Notion AI credits)
+- Plus: $10 per user/month billed yearly ($12 billed monthly); Notion AI is a trial only
+- Business: $20 per user/month billed yearly ($24 billed monthly) (includes monthly Notion AI credits)
 - Enterprise: Custom
 
 **Free trial:** Limited trial of Notion AI on Free and Plus (length not stated)
@@ -42,7 +42,7 @@ Notion AI is less a note-taking tool and more a superpower injected into the not
 
 The transcription feature doesn't exist natively, but Notion integrates with RecordAI and other third-party recorders that drop auto-transcribed notes into your workspace. The real magic is the database querying: ask Notion AI "What are the main themes from my meetings this month?" and it scans your database, synthesizes across entries, and gives you a coherent summary. For teams using Notion as their backbone, this is a game-changer. Note quality depends entirely on how well you've structured your data—garbage in, garbage out applies harder here than anywhere else.
 
-The main friction is cost. If you have a 5-person team, Notion AI on the Business plan runs $100/month before you've done anything. The UI sometimes buries the AI button (especially on mobile), and the AI can occasionally hallucinate when working with sparse or ambiguous data. But for centralized collaboration where everything lives in Notion anyway, it's the path of least resistance.
+The main friction is cost. If you have a 5-person team, Notion AI on the Business plan runs $100/month billed yearly ($120 billed monthly) before you've done anything. The UI sometimes buries the AI button (especially on mobile), and the AI can occasionally hallucinate when working with sparse or ambiguous data. But for centralized collaboration where everything lives in Notion anyway, it's the path of least resistance.
 
 **Pros:**
 - Deeply integrated with database queries and column fills
@@ -52,7 +52,7 @@ The main friction is cost. If you have a 5-person team, Notion AI on the Busines
 - Excellent for template-based workflows
 
 **Cons:**
-- Full AI access needs the $20/mo per user Business plan (Plus has a trial only)
+- Full AI access needs the Business plan ($20 per user/month billed yearly ($24 billed monthly)) (Plus has a trial only)
 - No native voice transcription (requires third-party integration)
 - Hallucinations increase when data structure is ambiguous
 - Can't customize the AI model or fine-tune on your own data

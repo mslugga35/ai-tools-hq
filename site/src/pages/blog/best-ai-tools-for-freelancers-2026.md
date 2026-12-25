@@ -39,7 +39,7 @@ These 10 tools cover the entire freelance lifecycle: winning clients, managing p
 | **Design & Visuals** | [Canva AI](/tools/canva-ai) | Free – $12/mo billed yearly | Outsourcing to designers |
 | **Premium Creative Assets** | [Midjourney](/tools/midjourney) | From $10/mo | Stock photo subscriptions |
 | **Writing Polish** | [Grammarly](/tools/grammarly) | Free – $12/mo | Manual proofreading |
-| **Project Management** | [Notion AI](/tools/notion-ai) | Free – $10/mo | Spreadsheet chaos |
+| **Project Management** | [Notion AI](/tools/notion-ai) | Free – $10/mo (billed yearly) | Spreadsheet chaos |
 | **Client Calls** | [Otter.ai](/tools/otter-ai) | Free – $17/mo | Manual note-taking |
 | **Video & Audio** | [Descript](/tools/descript) | Free – $24/mo | Expensive editors |
 | **Research** | [Perplexity AI](/tools/perplexity-ai) | Free – $20/mo | Endless Googling |
@@ -210,7 +210,7 @@ For freelance writers and editors specifically, Grammarly Pro's plagiarism check
 
 ### 7. Notion AI — Best for Project Management and Client Portals
 
-**Price:** Free / $10/mo (Plus, AI trial only) / $20/mo (Business, AI credits included)
+**Price:** Free / $10/mo (Plus, AI trial only) / $20/mo (Business, AI credits included), billed yearly ($12 and $24 billed monthly)
 **Free Tier:** Yes (limited AI queries)
 
 Freelancers who manage everything in email, text messages, and mental notes eventually drop a ball. It's not a matter of if — it's when. Notion gives you one place for everything: project timelines, client briefs, deliverable tracking, meeting notes, and asset libraries. Notion AI makes that workspace actively help you instead of just storing information.
@@ -228,7 +228,7 @@ Notion's template gallery includes freelance-specific setups: CRM databases, pro
 - Template gallery includes freelance-specific workflows
 
 **Cons:**
-- Notion AI is only a trial on Plus; AI credits come with the plan at $20 per user/month (Business)
+- Notion AI is only a trial on Plus; AI credits come with the Business plan ($20 per user/month billed yearly ($24 billed monthly))
 - Learning curve — Notion's flexibility means more setup time upfront
 - Can become over-engineered if you build complex systems you don't maintain
 

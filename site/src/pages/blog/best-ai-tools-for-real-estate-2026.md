@@ -42,7 +42,7 @@ We researched AI tools through the lens of a working real estate agent's daily w
 | **Contract Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=real-estate) | Free – $36/mo | DocuSign (at half the price) |
 | **CRM + Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=real-estate) | From $47/mo | Separate CRM + invoicing tools |
 | **Market Research** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Hours of manual research |
-| **Scheduling** | [Motion](/tools/motion) | From $19/mo | Showing coordination headaches |
+| **Scheduling** | [Motion](/tools/motion) | $29/seat/mo (Business AI) | Showing coordination headaches |
 
 ---
 
@@ -268,7 +268,7 @@ For agents on the Plus plan, the custom GPTs are worth exploring. Build a GPT tr
 
 ## 10. Motion — Best AI Scheduling for Showings and Client Meetings
 
-**Price:** From $19/mo (Individual) / $29/seat/mo (Business AI)
+**Price:** $29/seat/mo (Business AI); see Motion's site for other plans
 **Free Tier:** 7-day trial
 
 Scheduling showings is a logistics nightmare. You're coordinating between buyers, sellers, listing agents, inspectors, and your own packed calendar — often with 30 minutes of drive time between appointments. One cancellation cascades into a reshuffled afternoon.
@@ -286,7 +286,7 @@ The task management feature doubles as a transaction tracker. Create tasks for e
 **Cons:**
 - Learning curve — you need to trust the AI's scheduling decisions
 - No free tier (7-day trial only)
-- $19/month adds up if you're already paying for a brokerage-provided calendar
+- The subscription adds up if you're already paying for a brokerage-provided calendar
 
 ---
 
@@ -298,7 +298,7 @@ Don't subscribe to all 10 tools at once. Start with what solves your biggest dai
 Start free. Claude (free tier) for writing and analysis, EmailOctopus (free) for building your email list, and Canva (free) for marketing materials. Total cost: $0/month.
 
 **If you're an active agent (6-20 deals/year):**
-Add Jasper for listing descriptions, SignWell for contracts, and Motion for scheduling. Total cost: ~$125/month (monthly billing) — roughly the cost of one transaction coordinator hour.
+Add Jasper for listing descriptions, SignWell for contracts, and Motion for scheduling. Total cost: ~$135/month (monthly billing) — roughly the cost of one transaction coordinator hour.
 
 **If you're a top producer (20+ deals/year):**
 The full stack pays for itself. Synthesia and ElevenLabs for listing videos, Outseta for CRM and billing, and premium tiers across the board. Total cost: ~$300/month (monthly billing) — less than a single professional listing video shoot.

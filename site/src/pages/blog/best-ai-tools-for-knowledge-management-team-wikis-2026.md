@@ -30,7 +30,7 @@ The best tools don't just store knowledge — they surface the right information
 
 | Tool | Best For | Starting Price | Free Tier | Category |
 |------|----------|-----------------|-----------|----------|
-| Notion | Small-to-mid teams, startups | Free / $10 per user/month (Plus) | Yes | Wiki + Workspace |
+| Notion | Small-to-mid teams, startups | Free / $10 per user/month (Plus, billed yearly) | Yes | Wiki + Workspace |
 | Confluence | Enterprise teams, Jira users | $5.78/user/mo | Free (10 users) | Enterprise Wiki |
 | Guru | Customer-facing teams | Custom pricing (not listed) | Not listed | Knowledge Cards |
 | Slite | Remote-first teams | $10/user/mo (billed yearly) | No (14-day trial) | Team Wiki |
@@ -46,7 +46,7 @@ The best tools don't just store knowledge — they surface the right information
 
 ### 1. Notion — Best All-in-One Wiki + Workspace
 
-**Price:** Free (personal) / $10 per user/month (Plus) / $20 per user/month (Business) / Custom (Enterprise)
+**Price:** Free (personal) / $10 per user/month (Plus) / $20 per user/month (Business), billed yearly ($12 and $24 billed monthly) / Custom (Enterprise)
 **Best for:** Teams that want wiki, project management, and databases in one platform with strong AI features
 
 Notion has evolved from a note-taking app into a genuine knowledge management platform. The wiki features — nested pages, databases, templates, and permissions — are table stakes. What makes Notion a top pick in 2026 is the AI layer: natural language Q&A across your entire workspace, AI writing assistance, automated content summaries, and translation.
@@ -62,7 +62,7 @@ The Q&A feature is the standout. Ask "what's the process for requesting PTO?" an
 - **Integrations** — 100+ integrations including Slack, GitHub, Jira, Google Drive, and Figma
 
 #### Pricing
-Free for personal use. Plus at $10 per user/month (Plus) adds unlimited file uploads and 30-day version history. Business at $20 per user/month (Business) adds advanced permissions, SAML SSO, and bulk export. Enterprise pricing is custom.
+Free for personal use. Plus at $10 per user/month billed yearly ($12 billed monthly) adds unlimited file uploads and 30-day version history. Business at $20 per user/month billed yearly ($24 billed monthly) adds advanced permissions, SAML SSO, and bulk export. Enterprise pricing is custom.
 
 #### Pros
 - One platform replaces wiki + project management + simple databases

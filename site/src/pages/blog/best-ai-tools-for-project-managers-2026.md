@@ -14,7 +14,7 @@ faqs:
   - question: "Can I integrate these with my existing tools?"
     answer: "All 8 integrate with Slack, Google Workspace, and Microsoft 365. ClickUp and Monday.com have the broadest third-party integrations (300+). Notion and Linear have more limited but growing ecosystems."
   - question: "What's the typical cost for a team of 10?"
-    answer: "Budget $85–250/month for a team of 10 depending on tool. Shortcut, ClickUp and Notion AI are cheapest ($8.50–10/user/month). Asana, Wrike and Smartsheet Business plans are most expensive ($19–25/user/month). Most offer 14–30 day free trials."
+    answer: "Budget $85–250/month for a team of 10 depending on tool. Shortcut, ClickUp and Notion AI are cheapest ($8.50–10/user/month, billed yearly). Asana, Wrike and Smartsheet Business plans are most expensive ($19–25/user/month). Most offer 14–30 day free trials."
   - question: "How long does it take to implement?"
     answer: "Setup time depends on team size and how much you customize. Tools with guided setup (Monday.com, ClickUp) tend to be quicker to start. Linear and Shortcut have a stricter structure, which can mean more setup but easier adoption once configured."
 ---
@@ -32,7 +32,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 | **ClickUp** | Mid-market teams, feature depth | $9/user/mo (billed yearly) | 30 days |
 | **Monday.com** | Visual teams, asynchronous work | $9/user/mo (billed yearly) | 14 days |
 | **Asana** | Cross-functional projects, UX polish | $10.99/user/mo (billed yearly) | 30 days |
-| **Notion AI** | Documentation-first teams | $10 per user/month (Plus) | 30 days |
+| **Notion AI** | Documentation-first teams | $10 per user/month billed yearly (Plus) | 30 days |
 | **Linear** | Software engineering teams | $10/user/mo (billed yearly) | 14 days |
 | **Shortcut** | Agile teams, sprints | $8.50/user/mo (billed yearly) | 30 days |
 | **Wrike** | Enterprise, complex workflows | $10/user/mo (billed yearly) | 14 days |
@@ -151,7 +151,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Table Relations Intelligence:** AI suggests database connections and reduces manual linking
 - **Integration Connectors:** Slack, email, forms, Google Drive embeds for unified workspace
 
-**Pricing:** $10 per user/month (Plus), which includes a trial of Notion AI; $20 per user/month (Business), which includes 1,500 Standard AI credits per seat per month). Free plan includes only a trial of Notion AI.
+**Pricing:** $10 per user/month billed yearly ($12 billed monthly) for Plus, which includes a trial of Notion AI; $20 per user/month billed yearly ($24 billed monthly) for Business, which includes 1,500 Standard AI credits per seat per month. Free plan includes only a trial of Notion AI.
 
 **Pros:**
 - Lowest adoption barrier if team already uses Notion (lightweight change)

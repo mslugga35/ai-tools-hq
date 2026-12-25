@@ -19,7 +19,7 @@ faqs:
   - question: "Do I need multiple AI writing tools?"
     answer: "Most copywriters use 2–3 complementary tools. Start with a general writer (Claude or Jasper), add Grammarly for editing, and layer in Surfer SEO or Frase if you focus on blog content. Trying too many at once dilutes ROI."
   - question: "What's the average cost to equip a copywriter with AI tools?"
-    answer: "Budget $50–150/month for a copywriter toolkit: Claude Pro ($20), Grammarly Pro ($12, billed yearly), Jasper ($69 billed monthly), or Copy.ai ($29 billed monthly). Many offer team discounts. Surfer SEO (from $119/mo, billed yearly) and Frase ($69–159/mo billed monthly) cost more but are specialized for content teams."
+    answer: "Budget $50–150/month for a copywriter toolkit: Claude Pro ($20), Grammarly Pro ($12, billed yearly), Jasper ($69 billed monthly), or Copy.ai ($29 billed monthly). Many offer team discounts. Surfer SEO (from $99/mo billed yearly, $119 billed monthly) and Frase ($69–159/mo billed monthly) cost more but are specialized for content teams."
   - question: "How do I maintain brand voice when using AI tools?"
     answer: "Writer and Copy.ai let you train style guides into the model. For others, create a detailed brand voice guide (tone, vocabulary, audience) and refine outputs manually. Hemingway Editor catches voice drift. Test AI outputs against your brand standard—don't ship raw AI copy."
 ---
@@ -47,7 +47,7 @@ This guide reviews the eight tools that today's fastest copywriters rely on. Eac
 | **Claude** | Generalist LLM | Long-form, nuanced content | Free/$20 (Pro) | Yes, limited usage |
 | **Copy.ai** | AI Sales Copy | Conversion and sales writing | $29/mo | Limited free |
 | **Grammarly** | AI Editor | Style, tone, plagiarism checks | $12/mo (billed yearly) | Basic free |
-| **Surfer SEO** | SEO + Content | SEO-optimized drafting | $119/mo (billed yearly) | 7-day trial |
+| **Surfer SEO** | SEO + Content | SEO-optimized drafting | $119/mo (billed monthly) | 7-day trial |
 | **Writer** | Enterprise AI | Brand voice at scale, governance | Custom pricing | 14-day trial |
 | **Hemingway Editor** | Readability | Concise, clear writing | $19.99 one-time | Web version free |
 | **Frase** | Research + Brief | Content research and outlining | $69/mo | 7-day trial |
@@ -149,7 +149,7 @@ Grammarly has matured beyond grammar checking. The 2026 version uses AI to detec
 
 ## 5. Surfer SEO — Best for SEO-Optimized Content Writing
 
-**Price:** $119/month (Standard); $219/month (Pro); both billed yearly
+**Price:** $119/month (Standard) or $219/month (Pro) billed monthly; $99 and $182 billed yearly
 
 Surfer SEO (now at surfer.ai) combines AI content generation with competitive SERP analysis and real-time SEO metrics. Generate an outline, write a first draft, then refine with Surfer's recommendations for keyword density, semantic related terms, content structure, and competitor analysis. The editor shows readability scores, search intent alignment, and word count targets based on top-ranking content.
 

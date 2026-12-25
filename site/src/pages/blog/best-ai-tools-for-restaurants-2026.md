@@ -9,7 +9,7 @@ faqs:
   - question: "Is AI actually practical for small, independent restaurants?"
     answer: "Yes, but start narrow. The biggest ROI for a single-location restaurant is an AI phone ordering system (Slang.ai, Popmenu) — it eliminates missed calls during rush hours and typically pays for itself in the first month by capturing orders you were losing. A restaurant doing 40% of revenue from takeout and missing 30% of phone calls during dinner rush can recover $3,000-8,000/month in lost orders. After phone ordering, the next practical step is AI-powered inventory forecasting, which reduces food waste by 20-40%."
   - question: "How much does it cost to add AI to a restaurant?"
-    answer: "Entry-level AI phone answering (Slang.ai) starts at $399/month. Inventory management with AI forecasting (MarketMan, BlueCart) runs $249-449/month. AI-powered marketing and online ordering (Popmenu) costs $179-499/month. For a full-service restaurant wanting phone AI + inventory + marketing, budget $800 or more per month. That sounds like a lot until you compare it to the labor cost of a host answering phones ($15-20/hr × 6 hours = $90-120/day) or the food waste you're currently throwing away (industry average: 4-10% of food cost)."
+    answer: "Entry-level AI phone answering (Slang.ai) starts at $399/month. Inventory management with AI forecasting (MarketMan, BlueCart) runs $249-449/month. AI-powered marketing and online ordering (Popmenu) starts at $179/month. For a full-service restaurant wanting phone AI + inventory + marketing, budget $800 or more per month. That sounds like a lot until you compare it to the labor cost of a host answering phones ($15-20/hr × 6 hours = $90-120/day) or the food waste you're currently throwing away (industry average: 4-10% of food cost)."
   - question: "Will AI replace restaurant staff?"
     answer: "No — but it will change what staff spend their time on. AI handles the repetitive, low-judgment tasks: answering routine phone calls, counting inventory, forecasting prep quantities, scheduling based on predicted demand. Your staff then focuses on hospitality, food quality, and the in-person experience that customers actually care about. Restaurants using AI phone systems report that hosts spend 60-70% less time on the phone and more time greeting guests and managing the dining room. The staffing shortage is the actual driver — AI fills gaps that restaurants can't hire for."
   - question: "What's the biggest mistake restaurants make when adopting AI tools?"
@@ -36,7 +36,7 @@ This guide covers 8 AI tools built specifically for restaurant operations. Not g
 | **Slang.ai** | Phone AI | Answering calls, taking phone orders | $399/mo | 1-2 hours |
 | **Popmenu** | Marketing + Ordering | Online presence, SEO, ordering | $179/mo | 1 week |
 | **MarketMan** | Inventory | Inventory tracking, food cost control | $249/mo | 2-3 days |
-| **xtraCHEF by Toast** | Invoice Processing | AP automation, food cost analytics | $179/mo | 1-2 days |
+| **xtraCHEF by Toast** | Invoice Processing | AP automation, food cost analytics | Price on request | 1-2 days |
 | **Lineup.ai** | Labor Forecasting | Staff scheduling, demand prediction | $79/mo | 1 day |
 | **ClearCOGS** | Demand Forecasting | Prep planning, waste reduction | $200/mo | 1-2 weeks |
 | **Presto** | Drive-Thru AI | Automated drive-thru ordering | Custom | 2-4 weeks |
@@ -76,7 +76,7 @@ Popmenu combines online ordering, website management, SEO, and AI-powered market
 
 **The marketing angle:** The AI analyzes which dishes get ordered most, which promotions drive return visits, and which customers haven't ordered in 30+ days. It then generates and sends targeted campaigns — "We noticed you haven't tried our new spring menu" — without anyone on your team touching a marketing tool. Restaurants report 15-25% increases in repeat orders from the automated campaigns.
 
-**Price:** Starter at $179/month billed monthly. Essentials at $299/month with advanced marketing. Premier at $499/month with full suite. Prepaying annually lowers these to $159, $269 and $449. A flat $1.00 fee applies per online order (compare to 15-30% on DoorDash/Uber Eats).
+**Price:** Starter at $179/month billed monthly. Essentials adds advanced marketing and Premier is the full suite; see Popmenu's site for their current prices. A flat $1.00 fee applies per online order (compare to 15-30% on DoorDash/Uber Eats).
 
 **Pros:**
 - All-in-one platform eliminates 3-4 separate tools
@@ -124,7 +124,7 @@ xtraCHEF solves the most tedious task in restaurant accounting: processing suppl
 
 **The AP workflow:** Beyond invoice capture, xtraCHEF manages the full accounts payable process. Invoices route to managers for approval, batch into payment runs, and integrate with your accounting software (QuickBooks, Sage, Restaurant365). Multi-unit operators can compare food costs across locations to identify which locations are overpaying.
 
-**Price:** Starts at $179/month per location (Essentials); Pro is $279/month, as part of Toast's ecosystem. Standalone pricing varies. Best value when already using Toast POS.
+**Price:** On request; see Toast for current pricing. Best value when already using Toast POS.
 
 **Pros:**
 - Invoice processing accuracy above 95% (learns your items over time)

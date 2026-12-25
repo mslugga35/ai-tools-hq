@@ -37,7 +37,7 @@ These 10 tools cover the full coaching and consulting lifecycle: winning clients
 | **Session Notes & Summaries** | [Otter.ai](/tools/otter-ai) | Free – $17/mo | Scribbling during sessions |
 | **Proposals & Contracts** | [Claude](/tools/claude) | Free – $20/mo | Template proposals that don't convert |
 | **Scheduling** | Calendly | Free – $16/mo (billed yearly) | Back-and-forth email chains |
-| **Client Portal & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/mo | Scattered spreadsheets |
+| **Client Portal & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/mo (billed yearly) | Scattered spreadsheets |
 | **Content Creation** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | The "I should post more" guilt |
 | **Video Content** | [Descript](/tools/descript) | Free – $24/mo | Expensive video editors |
 | **Visual Branding** | [Canva AI](/tools/canva-ai) | Free – $13/mo | Outsourcing to designers |
@@ -134,7 +134,7 @@ The free tier at 300 minutes covers approximately 10 one-hour sessions per month
 
 ### 4. Notion AI — Best for Client CRM and Knowledge Management
 
-**Price:** Free / $10 per user/month (Plus) / $20 per user/month (Business), AI included
+**Price:** Free / $10 per user/month (Plus) / $20 per user/month (Business, AI included), billed yearly ($12 and $24 billed monthly)
 **Free Tier:** Yes (limited AI queries)
 
 Most coaches manage client information across email, spreadsheets, note apps, and memory. This works at 5 clients. It breaks at 15. Notion consolidates everything into a client management system that scales with your practice.
@@ -154,7 +154,7 @@ For group coaching programs, Notion databases track participant progress, cohort
 - Scales from 5 clients to 50+ without breaking down
 
 **Cons:**
-- Full AI access is included in the $20/month Business plan; Plus has only a trial of AI
+- Full AI access is included in the Business plan ($20 per user/month billed yearly ($24 billed monthly)); Plus has only a trial of AI
 - Initial setup takes 2-3 hours to build your client management system
 - Mobile app is functional but less powerful than desktop for complex workflows
 

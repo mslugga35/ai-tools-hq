@@ -56,7 +56,7 @@ We compared each tool across five criteria:
 
 ## 1. GPTZero — Best Overall AI Detector
 
-**Price:** Free (5,000 words/month) / Premium $12.99/mo billed annually, $23.99 billed monthly (300,000 words) / Custom enterprise plans
+**Price:** Free / Premium $12.99/mo billed annually (300,000 words) / Custom enterprise plans
 **Accuracy:** 95.7% on RAID benchmark, 6% false positive rate, 6% false negative rate
 **Best for:** Educators, editors, and content teams who need detection with a documented false positive rate
 
@@ -72,7 +72,6 @@ What matters for users: GPTZero publishes its false positive rate. Its RAID benc
 - Published methodology and benchmark data — no black-box claims
 
 **Limitations:**
-- Free tier at 5,000 words/month is tight for regular use — roughly 2-3 essays
 - $12.99/mo Premium plan (billed annually) is reasonable but more expensive than some competitors
 - Shorter texts (under 250 words) produce less reliable results — common across all detectors
 - Superhuman acquisition raises questions about long-term product independence
@@ -259,7 +258,7 @@ The caveat is serious. By mid-2026, several major universities — including UC 
 - Cannot be evaluated independently — requires institutional access
 - Accuracy claims are not broken down by model, text type, or demographic group
 
-**Who it's for:** Institutions already using Turnitin that want AI detection added to their existing workflow — and that are willing to accept the false positive risk. If you're an instructor choosing a detector independently, GPTZero offers better accuracy documentation at $14.99/mo.
+**Who it's for:** Institutions already using Turnitin that want AI detection added to their existing workflow — and that are willing to accept the false positive risk. If you're an instructor choosing a detector independently, GPTZero offers better accuracy documentation at $12.99/mo billed annually.
 
 **[Try Turnitin →](/tools/turnitin)**
 
