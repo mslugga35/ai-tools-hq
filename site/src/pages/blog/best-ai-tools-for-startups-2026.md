@@ -152,7 +152,7 @@ On November 30, 2026 the vendor announced that the Cursor desktop app "becomes t
 |---|---|---|---|
 | Claude API | AI inside your product | No free tier; $5 minimum credit | Sonnet 5.5 $2 / $10 per MTok |
 | Notion AI | Docs + AI | Free plan; Plus has AI trial | Plus $10/seat/mo; Business $20/seat/mo |
-| Linear | Issue tracking | Free: 250 issues, 2 teams | Basic $10/user/mo; Business $16 |
+| Linear | Issue tracking | Free: 250 issues, 2 teams | Basic $10/user/mo; Business $16 (billed yearly) |
 | v0 | Prompt-to-app | Free: 7 messages/day | Business $100/user/mo |
 | Stripe | Payments | No setup fee | 2.9% + $0.30 domestic cards |
 | [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=startups) | Subscription analytics | None listed | Launch from $49/mo |

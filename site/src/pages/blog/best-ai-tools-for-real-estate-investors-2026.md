@@ -121,7 +121,7 @@ Prices as read on 2026-12-23. "n/a" means check the vendor's page.
 
 | Tool | Best for | Entry price | Free plan or trial | Main limit to check |
 |------|----------|-------------|--------------------|---------------------|
-| DealMachine | Off-market owner outreach | From $119/mo | None mentioned | Data credits per plan |
+| DealMachine | Off-market owner outreach | From $119/mo (monthly) | None mentioned | Data credits per plan |
 | PropStream | Data, comps and outreach | $99/mo (monthly) | 7-day trial, 50 free leads | Saves and exports do not roll over |
 | Privy | Market and deal analysis | $97/mo for 1 metro | 30-day money-back guarantee | Metro coverage |
 | HouseCanary | Valuation data for agents and lenders | $19/mo (pricing page) | None mentioned | Ask which plan fits investors |

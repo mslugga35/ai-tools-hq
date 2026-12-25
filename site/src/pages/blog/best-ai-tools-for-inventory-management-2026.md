@@ -11,7 +11,7 @@ faqs:
   - question: "Which of these tools publish prices?"
     answer: "Cin7 Core, inFlow and Fishbowl publish plan prices. Inventory Planner, Brightpearl, Blue Yonder and RELEX do not publish prices and ask you to request a quote or demo."
   - question: "Can a small business afford these tools?"
-    answer: "Among the published entry prices here, the lowest are inFlow Stockroom from $69 per month and inFlow Lite at $99 per month (both billed annually), then Fishbowl Essentials at $229 per month (billed annually) and Cin7 Core Standard at $349 per month. Tools that quote on request may cost more or less, so ask for a written quote."
+    answer: "Among the published entry prices here, the lowest are inFlow Stockroom from $69 per month and inFlow Lite at $99 per month, then inFlow Manufacturing Start Up at $169 (all billed annually), then Fishbowl Essentials at $229 per month (billed annually) and Cin7 Core Standard at $349 per month. Tools that quote on request may cost more or less, so ask for a written quote."
   - question: "Do these tools connect to Shopify and Amazon?"
     answer: "Inventory Planner lists Shopify, Shopify Plus, Amazon, WooCommerce, eBay and BigCommerce. Brightpearl names Shopify, Magento, BigCommerce, Amazon, eBay and Walmart. Cin7 and Fishbowl limit the number of included integrations by plan. Confirm the exact connector you need before you buy."
   - question: "Is AI inventory software different from traditional inventory software?"
@@ -142,7 +142,7 @@ Vendors describe it mainly as forecasting and recommendations: predicting demand
 Cin7 Core, inFlow and Fishbowl publish plan prices. Inventory Planner, Brightpearl, Blue Yonder and RELEX do not publish prices and ask you to request a quote or demo.
 
 **Can a small business afford these tools?**
-Among the published entry prices here, the lowest are inFlow Stockroom from $69 per month and inFlow Lite at $99 per month (both billed annually), then Fishbowl Essentials at $229 per month (billed annually) and Cin7 Core Standard at $349 per month. Tools that quote on request may cost more or less, so ask for a written quote.
+Among the published entry prices here, the lowest are inFlow Stockroom from $69 per month and inFlow Lite at $99 per month, then inFlow Manufacturing Start Up at $169 (all billed annually), then Fishbowl Essentials at $229 per month (billed annually) and Cin7 Core Standard at $349 per month. Tools that quote on request may cost more or less, so ask for a written quote.
 
 **Do these tools connect to Shopify and Amazon?**
 Inventory Planner lists Shopify, Shopify Plus, Amazon, WooCommerce, eBay and BigCommerce. Brightpearl names Shopify, Magento, BigCommerce, Amazon, eBay and Walmart. Cin7 and Fishbowl limit the number of included integrations by plan. Confirm the exact connector you need before you buy.

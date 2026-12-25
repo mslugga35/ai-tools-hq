@@ -100,7 +100,7 @@ We compared these tools by reading each vendor's own product and pricing pages o
 
 ## 8. LandingAI: document extraction today
 
-**What it does.** The LandingAI home page now leads with "Agentic Document Extraction", an API that converts documents into structured data. A separate LandingLens page describes "a deep-learning vision software and computer vision platform that lets you create and test AI projects". Ask the vendor about its current status and price.
+**What it does.** The LandingAI home page promotes "Agentic Document Extraction", an API that converts documents into structured data. A separate LandingLens page describes "a deep-learning vision software and computer vision platform that lets you create and test AI projects". Ask the vendor about its current status and price.
 
 **Best for.** Teams extracting data from documents such as forms and tables. For visual inspection, ask LandingAI whether LandingLens is still sold.
 
@@ -108,7 +108,7 @@ We compared these tools by reading each vendor's own product and pricing pages o
 
 ## Comparison table
 
-| Tool | Best for | Published price | Free option | Notes |
+| Tool | Best for | Published price | Free option or demo | Notes |
 |------|----------|-----------------|-------------|-------|
 | Augury | Machine health | Not published | Demo | Sensor-based |
 | Sight Machine | Plant-wide data | Not published | Not stated | Ask for a quote |

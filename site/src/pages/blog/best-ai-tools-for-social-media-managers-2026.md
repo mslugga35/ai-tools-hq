@@ -80,7 +80,7 @@ The AI in these tools mostly handles drafting: captions, post ideas, reply sugge
 
 **Best for.** E-commerce stores, creators, coaches and agencies.
 
-**Price.** Core $230, Rise $474, Enterprise+ $2,540, all billed yearly. The page also shows monthly prices with sale labels, so check the live page. No free plan. Every plan starts with a 3-day trial; a card is taken at sign-up and charged on day 3 unless you cancel.
+**Price.** Regular monthly prices: Core $32, Rise $79, Enterprise+ $249. The page shows them struck through during a Christmas sale on annual plans that ends December 26. No free plan. Every plan starts with a 3-day trial; a card is taken at sign-up and charged on day 3 unless you cancel.
 
 **Limits.** Core: 1,300 credits a month, 1 brand, 10 social accounts, no auto posting. Rise: 3,200 credits, up to 4 brands, 20 accounts, auto posting. Enterprise+: 10,000 credits, unlimited brands, 60 accounts. A 7-day Unlimited Pass costs $99.
 
@@ -104,7 +104,7 @@ Entry paid plan as listed by each vendor. "Yearly" means annual billing.
 | Sprout Social | Enterprise, agencies | $79/month per seat (yearly) | No | 30 days, no card |
 | Hootsuite | Brand teams | $69/month per user (yearly) | No | 14 days |
 | Later | Social plus influencers | $18.75/month (yearly) | No | 14 days |
-| Predis.ai | Ads and product creatives | $230 billed yearly | No | 3 days, card needed |
+| Predis.ai | Ads and product creatives | $32/month (regular price) | No | 3 days, card needed |
 | Ocoya | Brand-voice content | $29/month | No | 7 days, card needed |
 
 ## How to choose

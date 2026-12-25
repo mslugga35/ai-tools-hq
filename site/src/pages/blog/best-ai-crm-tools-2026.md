@@ -230,7 +230,7 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 | Tool | Best for | Prices shown on vendor page (USD) | Free plan or trial |
 |------|----------|-----------------------------------|--------------------|
 | HubSpot CRM | Free start | Free; CRM suite Starter $20 per seat, Professional from $1,300, Enterprise from $4,700 per month | Free for up to 2 users |
-| Salesforce Sales Cloud | Larger companies | $25 / $100 / $195 / $395 / $550 per user per month | 30-day trial |
+| Salesforce Sales Cloud | Larger companies | $25 / $100 / $195 / $395 / $550 per user per month (billed annually above Starter) | 30-day trial |
 | Freshsales | Mid-priced small teams | $9 / $39 / $59 per user per month, billed annually | 14-day trial |
 | Pipedrive | Simple pipeline | See vendor page | 14-day trial |
 | Zoho CRM | Low cost, free edition | Free; US$14 / $23 / $40 per user per month | Free for 3 users; trial |

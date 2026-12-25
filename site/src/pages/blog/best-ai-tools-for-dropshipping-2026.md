@@ -9,7 +9,7 @@ faqs:
   - question: "Which AI tool should a new dropshipper look at first?"
     answer: "Start with the job that costs you the most time. If it is finding products and sending orders to suppliers, compare AutoDS, Sell The Trend and DSers. If it is writing, a general AI assistant such as ChatGPT or Claude has a free plan, so you can try it before paying. If it is customer questions, Tidio has a free plan with a small allowance."
   - question: "Can I start without paying anything?"
-    answer: "Some tools have a free plan: DSers (Basic plan), ChatGPT (Free), Claude (Free) and Tidio (Free plan, with small limits). Several others have a paid trial or a free trial instead, such as AutoDS (a $1 trial), Sell The Trend (a 14-day free trial that needs a payment method), Photoroom (a free trial on Pro and Max), Jasper (a 7-day trial of Pro) and Predis.ai (3 days free, card required). Check the trial terms before you enter a card."
+    answer: "Some tools have a free plan: DSers (Basic plan), ChatGPT (Free), Claude (Free) and Tidio (Free plan, with small limits). Several others have a paid trial or a free trial instead, such as AutoDS (a 3-day trial for $0.99), Sell The Trend (a 14-day free trial that needs a payment method), Photoroom (a free trial on Pro and Max), Jasper (a 7-day trial of Pro) and Predis.ai (3 days free, card required). Check the trial terms before you enter a card."
   - question: "Can AI write product descriptions for me?"
     answer: "Yes. ChatGPT, Claude and Jasper can all draft text, and AutoDS lists an AI title and description generator. Always read the draft and check it against what the supplier actually ships. Treat any claim about how much AI copy changes sales with caution."
   - question: "How much will the tools cost me each month?"
@@ -101,7 +101,7 @@ Confirm the current price at checkout.
 
 **Best for.** Sellers who need regular social content and ad creative without a designer.
 
-**Price.** Core $19 per month (shown as $230 billed yearly): 1,300 credits per month, 1 brand, 10 channels. Rise $40 per month ($474 billed yearly): 3,200 credits, up to 4 brands, 20 channels, auto posting. Enterprise+ $212 per month ($2,540 billed yearly): 10,000 credits, unlimited brands, 60 channels. The monthly figures match yearly billing, so check the live page for month-to-month prices.
+**Price.** Regular monthly prices (struck through during a Christmas sale on annual plans ending December 26). Core $32 per month: 1,300 credits per month, 1 brand, 10 channels. Rise $79 per month: 3,200 credits, up to 4 brands, 20 channels, auto posting. Enterprise+ $249 per month: 10,000 credits, unlimited brands, 60 channels.
 
 **Free plan or trial.** No free plan. Every plan starts with 3 days free, and a card is required.
 
@@ -139,16 +139,16 @@ Confirm the current price at checkout.
 
 | Tool | Best for | Entry price on vendor page | Free plan or trial |
 |------|----------|----------------------------|--------------------|
-| AutoDS | Research, listing and order automation | See vendor page | $1 trial |
-| ChatGPT | Flexible writing help | Go $8/month; Plus $20/month | Free plan |
+| AutoDS | Research, listing and order automation | See vendor page | 3-day trial, $0.99 |
+| ChatGPT | Flexible writing help | Go $8/month; Plus $20/month (billed monthly) | Free plan |
 | Claude | Flexible writing help | Pro $17/month annual, $20 monthly | Free plan |
 | Photoroom | Product photos | See vendor page | Free trial on Pro and Max |
-| Tidio | Support chat | Starter $33/month | Free plan; 7-day trial |
+| Tidio | Support chat | Starter $33/month, billed yearly | Free plan; 7-day trial |
 | Sell The Trend | Product research | Essential $49.97/month, or $32.97/month billed yearly | 14-day free trial |
-| Predis.ai | Social posts and ads | Core $19/month, billed yearly | 3 days free |
+| Predis.ai | Social posts and ads | Core $32/month (regular price) | 3 days free |
 | DSers | Supplier orders | Free; Advanced $19.9/month | Free Basic plan; 14-day trial |
 | Jasper | Marketing copy | Pro $69/month, or $59/month billed yearly | 7-day trial |
-| Minea | Ad research | Starter $49/month | None shown |
+| Minea | Ad research | Starter $49/month, billed monthly | None shown |
 
 ## How to choose
 
@@ -164,7 +164,7 @@ Confirm the current price at checkout.
 Start with the job that costs you the most time. If it is finding products and sending orders to suppliers, compare AutoDS, Sell The Trend and DSers. If it is writing, a general AI assistant such as ChatGPT or Claude has a free plan, so you can try it before paying. If it is customer questions, Tidio has a free plan with a small allowance.
 
 **Can I start without paying anything?**
-Some tools have a free plan: DSers (Basic plan), ChatGPT (Free), Claude (Free) and Tidio (Free plan, with small limits). Several others have a paid trial or a free trial instead, such as AutoDS (a $1 trial), Sell The Trend (a 14-day free trial that needs a payment method), Photoroom (a free trial on Pro and Max), Jasper (a 7-day trial of Pro) and Predis.ai (3 days free, card required). Check the trial terms before you enter a card.
+Some tools have a free plan: DSers (Basic plan), ChatGPT (Free), Claude (Free) and Tidio (Free plan, with small limits). Several others have a paid trial or a free trial instead, such as AutoDS (a 3-day trial for $0.99), Sell The Trend (a 14-day free trial that needs a payment method), Photoroom (a free trial on Pro and Max), Jasper (a 7-day trial of Pro) and Predis.ai (3 days free, card required). Check the trial terms before you enter a card.
 
 **Can AI write product descriptions for me?**
 Yes. ChatGPT, Claude and Jasper can all draft text, and AutoDS lists an AI title and description generator. Always read the draft and check it against what the supplier actually ships. Treat any claim about how much AI copy changes sales with caution.

@@ -48,7 +48,7 @@ AI interior tools split into two groups. Some take a photo of a real room and re
 
 **Free plan or trial:** A free plan lets you design a room in 3D. Professional and Team offer a 7-day free trial that "Includes 50 credits to try." The page says only one free trial is offered per person, and shows reduced first-payment prices, so check the renewal price before you start.
 
-**Limits:** Free has 0 AI credits per month and no renders, though you can buy credit packs without a subscription. Premium includes 100 AI credits per month, unlimited HD renders and a 10K-item premium catalog. Professional includes up to 8,000 AI credits per month, unlimited 4K renders, custom 3D model uploads, 360° panoramas and API access. Credits are shared between its Copilot and AI Studio tools.
+**Limits:** Free has 0 AI credits per month and no renders, though you can buy credit packs without a subscription. Premium includes 100 AI credits per month, unlimited HD renders and a 10K-item premium catalog. Professional includes 1,000 AI credits per month (up to 8,000 per rolling 30 days), unlimited 4K renders, custom 3D model uploads, 360° panoramas and API access. Credits are shared between its Copilot and AI Studio tools.
 
 ## Collov AI
 

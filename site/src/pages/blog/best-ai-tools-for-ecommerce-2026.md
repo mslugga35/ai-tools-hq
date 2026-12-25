@@ -16,11 +16,11 @@ This guide compares 12 AI tools for online stores. We researched each vendor's o
 | Product descriptions for a big catalog | Describely | Pay per product, no subscription, connects to Shopify and WooCommerce |
 | Better product photos | Photoroom | Editor built for product images, background removal and staging |
 | A support chatbot with a free start | Tidio | Free plan with a one-time Lyro AI allowance, 7-day trial of paid plans |
-| A helpdesk for a Shopify brand | Gorgias | Shopify order data sits inside each ticket, AI Agent billed per resolved conversation |
+| A helpdesk for a Shopify brand | Gorgias | Shopify order data sits inside each ticket, AI Agent billed per automated interaction |
 | Email and SMS with a free plan | Klaviyo or Omnisend | Both have a free plan; Omnisend is built for ecommerce, Klaviyo covers more channels |
 | Personalized search and recommendations | Nosto | Modular platform, quoted after a demo |
 | Inventory and reorder planning on Shopify | Prediko | Price scales with your yearly sales, 14-day trial |
-| Product and category page SEO | [Surfer SEO](/tools/surfer-seo) | Content editor and audit tools; now focused on AI search visibility too |
+| Product and category page SEO | [Surfer](/tools/surfer-seo) | Content editor and audit tools; now focused on AI search visibility too |
 | Ad banners and copy | [AdCreative.ai](/tools/adcreative-ai) | Generates banners, copy and videos, 7-day trial |
 | Watching competitor prices | Prisync | Tracks competitor prices, 14-day trial |
 | Product reviews and photos from customers | Yotpo | Free plan for small order volumes |
@@ -73,7 +73,7 @@ If you are starting from zero and want to spend nothing, the free options in thi
 
 **What it does:** Email and SMS marketing for ecommerce brands, with web push, forms and popups, prebuilt automations (welcome, abandoned cart, post-purchase) and AI help with copy and send times.
 **Best for:** Small ecommerce stores that want automations and a free start.
-**Price:** Standard $11.20 per month under a 30% offer for the first three months (the page shows $33.60 for those three months, down from $48.00), then billed monthly. Pro $41.30 per month with the same offer. Custom plan on request. SMS from $0.007.
+**Price:** Standard $16 per month and Pro $59 per month at the regular rate, billed monthly. A 30% offer lowers the first three months to $11.20 and $41.30 per month. Custom plan on request. SMS from $0.007.
 **Free option:** Free plan: up to 500 emails and 250 contacts per month.
 **Limits:** Standard allows up to 6,000 emails and 500 contacts per month; Pro unlimited emails and up to 2,500 contacts. Promotional prices are time-limited.
 
@@ -97,7 +97,7 @@ If you are starting from zero and want to spend nothing, the free options in thi
 
 **What it does:** The surferseo.com address now leads to surfer.ai. The vendor describes Surfer as a platform for AI search optimization and visibility, and it still includes content tools such as Content Editor, Content Audit and Topical Map. Our internal tools page is [Surfer SEO](/tools/surfer-seo).
 **Best for:** Teams optimizing category pages and product content for search.
-**Price (per month, yearly billing shown):** Discovery $49, Standard $119, Pro $219, Peace of Mind $359, AI Search Analytics $95, Enterprise custom.
+**Price (per month, billed yearly):** Discovery $49, Standard $99, Pro $182, Peace of Mind $299, AI Search Analytics $82, Enterprise custom. Month-to-month prices are higher, for example Standard $119 and Pro $219.
 **Free option:** Each plan has a "Start for Free" button; check what it includes.
 **Limits:** Standard includes 360 documents; Discovery 120. Annual plans are charged for the entire year.
 

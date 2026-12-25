@@ -86,7 +86,7 @@ AI tools can help at each stage of making a YouTube video, but no single tool co
 
 **What it does:** A video editor with free templates and basic editing tools, plus AI generation on paid plans.
 **Best for:** Beginners and short-form editing on a budget.
-**Price:** Free $0. Pro is $19.99 a month or $179.99 a year. Ultra is $79 a month or $900 a year. Team is $12.49 a month per seat. A 7-day Pro trial is offered to new users; availability varies by region and platform.
+**Price:** Free $0. Pro is $19.99 a month or $179.99 a year. Ultra is $79 a month or $900 a year. Team is $28 a month per seat on monthly billing, or from $250 a seat per year. A 7-day Pro trial is offered to new users; availability varies by region and platform.
 **Limits:** Pro has 1,200 monthly AI credits and 1 TB storage. The page says prices are "for reference only." More detail: [CapCut on AI Tools HQ](/tools/capcut).
 
 ### Opus Clip
@@ -94,7 +94,7 @@ AI tools can help at each stage of making a YouTube video, but no single tool co
 **What it does:** Turns longer videos into short clips, with captions, reframing, B-roll and scheduling.
 **Best for:** Creators who repurpose long videos into Shorts.
 **Price:** Free $0. Starter $15 a month. Pro $29 a month. Business is custom.
-**Limits:** On Free, media storage expires after 3 days and animated caption templates carry a watermark. The page does not list credit or minute allowances per plan. More detail: [Opus Clip on AI Tools HQ](/tools/opus-clip).
+**Limits:** On Free, media storage expires after 3 days and animated caption templates carry a watermark. OpusClip lists 60 credits a month on Free and 150 on Starter. More detail: [Opus Clip on AI Tools HQ](/tools/opus-clip).
 
 ## Thumbnails and images
 

@@ -9,7 +9,7 @@ faqs:
   - question: "Which tool should a small fleet look at first?"
     answer: "Among these eight, Fleetio and Route4Me publish prices and offer trials, so they are the easiest to evaluate without a sales call. Fleetio is for fleet maintenance and asset management; Route4Me is for route planning. Motive, Samsara, Lytx and Netradyne cover telematics and safety and are quoted through sales."
   - question: "How much do these tools cost?"
-    answer: "Only some publish prices. Fleetio lists $4, $7 and $10 per vehicle per month depending on plan. Route4Me lists $199, $299 and $349 per month for its web plans. Motive, Samsara, Lytx, Netradyne and Optym do not publish prices. For DAT load board prices, see DAT's pricing page. Always get a written quote that includes hardware, contract length and add-ons."
+    answer: "Only some publish prices. Fleetio lists $4, $7 and $10 per vehicle per month depending on plan, billed annually for a 5-asset fleet. Route4Me lists $199, $299 and $349 per month for its web plans. Motive, Samsara, Lytx, Netradyne and Optym do not publish prices. For DAT load board prices, see DAT's pricing page. Always get a written quote that includes hardware, contract length and add-ons."
   - question: "Do these tools include dashcams?"
     answer: "Lytx and Netradyne are built around AI video safety; Netradyne's page lists a camera system and Lytx describes video safety and telematics. Motive and Samsara list driver safety and telematics among their products. Ask each vendor what hardware is required and how it is billed."
   - question: "Is Convoy still an option for load matching?"
@@ -36,7 +36,7 @@ Fleet technology splits into a few jobs: tracking and compliance, in-cab video s
 | Lytx | Video safety and telematics | Quote; contact sales | Limited-time offer: up to 1 month at no cost (footnote, confirm eligibility) |
 | Netradyne | Driver safety and coaching | Not published | Not stated |
 | Optym | Optimization for carriers | Not published | Not stated |
-| Fleetio | Maintenance and asset management | $4, $7 or $10 per vehicle per month by plan | 14 days, no credit card |
+| Fleetio | Maintenance and asset management | $4, $7 or $10 per vehicle per month by plan, billed annually, 5-asset fleet | 14 days, no credit card |
 | DAT | Load board and freight marketplace | Load boards: see vendor page; factoring "as low as 1.0%" | Not stated |
 | Route4Me | Route planning | $199, $299 or $349 per month (web plans) | 7 days, no credit card |
 
@@ -138,7 +138,7 @@ Fleet technology splits into a few jobs: tracking and compliance, in-cab video s
 Among these eight, Fleetio and Route4Me publish prices and offer trials, so they are the easiest to evaluate without a sales call. Fleetio is for fleet maintenance and asset management; Route4Me is for route planning. Motive, Samsara, Lytx and Netradyne cover telematics and safety and are quoted through sales.
 
 **How much do these tools cost?**
-Only some publish prices. Fleetio lists $4, $7 and $10 per vehicle per month depending on plan. Route4Me lists $199, $299 and $349 per month for its web plans. Motive, Samsara, Lytx, Netradyne and Optym do not publish prices. For DAT load board prices, see DAT's pricing page. Always get a written quote that includes hardware, contract length and add-ons.
+Only some publish prices. Fleetio lists $4, $7 and $10 per vehicle per month depending on plan, billed annually for a 5-asset fleet. Route4Me lists $199, $299 and $349 per month for its web plans. Motive, Samsara, Lytx, Netradyne and Optym do not publish prices. For DAT load board prices, see DAT's pricing page. Always get a written quote that includes hardware, contract length and add-ons.
 
 **Do these tools include dashcams?**
 Lytx and Netradyne are built around AI video safety; Netradyne's page lists a camera system and Lytx describes video safety and telematics. Motive and Samsara list driver safety and telematics among their products. Ask each vendor what hardware is required and how it is billed.
