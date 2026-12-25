@@ -45,7 +45,7 @@ This guide covers 10 tools worth a look for affiliate sites. Not every tool in t
 | Frase | Content briefs & SERP analysis | $55/mo (yearly) | SEO Tool | Yes (affiliate template) |
 | Link Whisper | Internal linking automation | $57/mo | WordPress Plugin | No |
 | Lasso | Affiliate link management | Free; paid from $19/mo | Link Manager | Yes |
-| Predis.ai | Social media promotion | $19/mo (yearly) | Social Content | No |
+| Predis.ai | Social media promotion | $32/mo | Social Content | No |
 
 ---
 
@@ -354,23 +354,23 @@ Here's a suggested stack for 2026 affiliate marketers, broken down by budget:
 
 This is a low-cost way to start, with more manual editing.
 
-**Lean Stack ($197/month):**
+**Lean Stack ($210/month):**
 - Surfer SEO ($119/month) for keyword research and content optimization
 - Koala AI ($25/month) for generation
 - Canva Pro ($14.99/month) for graphics
 - Lasso Creator ($19/month) for link management
-- Predis.ai ($19/month, billed yearly) for social repurposing
+- Predis.ai ($32/month list price) for social repurposing
 
 This is the sweet spot. You're researching properly, generating at scale, managing links, and building social presence.
 
-**Growth Stack ($437/month):**
+**Growth Stack ($450/month):**
 - Surfer SEO ($119/month)
 - Jasper ($69/month) for higher-quality generation
 - Ahrefs ($129/month) for competitive research
 - Canva Pro ($14.99/month)
 - Link Whisper ($57/month) for WordPress sites
 - Lasso Pro ($29/month)
-- Predis.ai ($19/month, billed yearly)
+- Predis.ai ($32/month list price)
 
 This stack is built for scaling across multiple niches.
 
