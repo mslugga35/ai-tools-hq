@@ -18,25 +18,25 @@ We researched AI tools specifically through the lens of a small business owner: 
 |---|---|---|
 | **AI Assistant** | ChatGPT / Claude | Free – $20/mo |
 | **Email Marketing** | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=small-business) | Free – $24/mo |
-| **Document Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=small-business) | Free – $30/mo |
-| **Revenue Analytics** | [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=small-business) | From $58/mo |
-| **All-in-One CRM/Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=small-business) | From $39/mo |
-| **Video Creation** | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=small-business) | From $22/mo |
+| **Document Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=small-business) | Free – $36/mo |
+| **Revenue Analytics** | [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=small-business) | From $49/mo |
+| **All-in-One CRM/Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=small-business) | From $47/mo |
+| **Video Creation** | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=small-business) | From $19/mo |
 | **Voice & Audio** | [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) | Free – $22/mo |
 | **Writing & Content** | Jasper / Claude | From $20/mo |
 | **Image Generation** | Midjourney | From $10/mo |
-| **Scheduling & Automation** | Zapier AI | From $19.99/mo |
+| **Scheduling & Automation** | Zapier AI | From $19.99/mo (billed yearly) |
 
 ---
 
 ## 1. ChatGPT — Best All-Purpose AI Assistant
 
 **Price:** Free / $20/mo (Plus) / $25/mo (Team, per user)  
-**Free Tier:** Yes — GPT-4o with usage limits
+**Free Tier:** Yes — unlimited text chats with GPT-6 (abuse limits apply); other features are capped
 
 Every small business owner needs an AI assistant that handles the miscellaneous work that fills your day: drafting emails, writing job postings, summarizing contracts, generating social copy, answering customer questions, and troubleshooting issues. ChatGPT is still the default choice in 2026, and with good reason.
 
-The free tier gives you access to GPT-4o with generous (if throttled) limits. For $20/month, Plus removes those limits and adds image generation, custom GPTs, advanced data analysis, and web browsing. The Team plan at $25/user/month adds a shared workspace, so your whole business can access the same GPTs you've built.
+The free tier gives you unlimited text chats with GPT-6 (abuse limits apply), with caps on uploads, images, voice and deep research. For $20/month, Plus raises those caps and adds image generation, custom GPTs, advanced data analysis, and web browsing. The Team plan at $25/user/month adds a shared workspace, so your whole business can access the same GPTs you've built.
 
 What separates ChatGPT from its competitors for small business use is the GPT Store. You can use pre-built GPTs tuned for specific tasks — customer service, content creation, HR, legal document drafting — or build your own that knows your business inside out. Once you've built a GPT trained on your products, pricing, and tone of voice, it handles customer inquiries with a level of consistency a human assistant struggles to maintain.
 
@@ -83,17 +83,17 @@ For writing, Claude is built for nuanced long-form output, so try it on your own
 
 ## 3. EmailOctopus — Best AI-Enhanced Email Marketing
 
-**Price:** Free (up to 2,500 subscribers / 10,000 emails/mo) / From $9/mo  
-**Free Tier:** Yes — most generous in the category
+**Price:** Free (up to 2,500 subscribers / 10,000 emails/mo) / From $9/mo (billed yearly)  
+**Free Tier:** Yes — up to 2,500 subscribers
 
 [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=small-business) is what happens when you strip email marketing down to what actually matters — deliverability, simplicity, and price — and add AI where it helps rather than where it's just for show. For small businesses that don't need the bloated feature sets of Mailchimp or Klaviyo, EmailOctopus is a rare "pay less, get more done" find.
 
 The AI features are practical: subject line suggestions, content rewrite tools, and an AI assistant that helps you draft full email campaigns from a brief. More importantly, EmailOctopus puts deliverability and simplicity first.
 
-The free tier at 2,500 subscribers is larger than Mailchimp's, which only lets you have 500. For a business just starting its list, you can run real email marketing at zero cost for a significant period. When you do outgrow the free tier, the paid plans start at $9/month and scale reasonably with list size.
+The free tier at 2,500 subscribers is larger than Mailchimp's, which only lets you have 250 contacts. For a business just starting its list, you can run real email marketing at zero cost for a significant period. When you do outgrow the free tier, the paid plans start at $9/month (billed yearly) and scale reasonably with list size.
 
 **Pros:**
-- Most generous free tier in email marketing (2,500 subscribers vs Mailchimp's 500)
+- Generous free tier (2,500 subscribers vs Mailchimp's 250 contacts)
 - Clean, fast interface that doesn't slow you down with unnecessary options
 - Focus on deliverability
 - AI writing assistance for subject lines and body copy
@@ -112,10 +112,10 @@ The free tier at 2,500 subscribers is larger than Mailchimp's, which only lets y
 
 ## 4. SignWell — Best AI-Powered Document Signing
 
-**Price:** Free (3 documents/mo) / $15/mo (Personal) / $30/mo (Business)  
+**Price:** Free (3 documents/mo) / $12/mo (Light) / $36/mo (Business), billed monthly; $10 / $30 billed yearly  
 **Free Tier:** Yes — 3 documents per month
 
-[SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=small-business) is the small business alternative to DocuSign's corporate pricing. At $30/month for the Business plan, you get unlimited documents, up to 3 team members, custom branding, and the AI features that save real time: auto-field detection, smart template suggestions, and a document assistant that identifies missing signatures or data before you send.
+[SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=small-business) is the small business alternative to DocuSign's corporate pricing. At $36/month billed monthly ($30 billed yearly) for the Business plan, you get unlimited documents, up to 3 senders, custom branding, and the AI features that save real time: auto-field detection, smart template suggestions, and a document assistant that identifies missing signatures or data before you send.
 
 The auto-field detection is where SignWell earns its keep. Upload any contract — even a scanned PDF — and the AI identifies where signatures, dates, and initials should go. You get a suggested template quickly rather than dragging fields onto a document manually.
 
@@ -141,7 +141,7 @@ SignWell aims for a simpler interface than DocuSign and HelloSign, with less fri
 
 ## 5. Baremetrics — Best AI Revenue Analytics
 
-**Price:** From $58/mo (Metrics) / From $113/mo (Control) / From $288/mo (Recover)  
+**Price:** From $49/mo (Launch, up to $360K annual recurring revenue) / Higher Growth and Scale tiers for larger businesses  
 **Free Tier:** 14-day trial
 
 If you have any subscription or recurring revenue in your business — SaaS, membership, retainers, anything billed monthly — [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=small-business) is the tool that makes you actually understand your numbers. The AI-powered forecasting and anomaly detection turns what used to be a spreadsheet exercise into an automatic, always-on revenue health check.
@@ -158,7 +158,7 @@ The Recover add-on is particularly useful for small businesses with limited time
 - Cohort analysis shows exactly which customer segments churn most
 
 **Cons:**
-- Pricing starts at $58/mo — not a fit for very early-stage businesses
+- Pricing starts at $49/mo — not a fit for very early-stage businesses
 - Primarily built for Stripe; other payment processors have less functionality
 - No built-in invoicing or billing (it analyzes, it doesn't create)
 
@@ -170,14 +170,14 @@ The Recover add-on is particularly useful for small businesses with limited time
 
 ## 6. Outseta — Best All-in-One Platform for Early-Stage SaaS
 
-**Price:** From $39/mo (Founder) / From $79/mo (Startup) / From $199/mo (Growth)  
-**Free Tier:** 7-day trial
+**Price:** From $47/mo (Start) / $127/mo (Scale) / $247/mo (Pro), billed monthly; $37 / $97 / $197 billed yearly  
+**Free Tier:** 14-day trial
 
 [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=small-business) solves the "too many tools" problem that kills early-stage startups. It combines CRM, subscription billing, email marketing, live chat, and help desk into one platform. Instead of paying for Stripe + Mailchimp + Intercom + HubSpot + a spreadsheet that stitches them together, you pay Outseta one price and all your customer data lives in one place.
 
 The AI features are built into the communication layer. When a customer sends a support message, the AI surfaces their subscription status, billing history, and previous conversations automatically. Response drafts get suggested based on your knowledge base. Churn risk signals (late payments, declining engagement, support volume) get flagged before you lose the customer.
 
-For a bootstrapped SaaS with under 500 customers, Outseta at $39/month represents a genuinely good deal. Stitching together equivalent functionality with separate tools would typically cost more — and you'd still have integration headaches. The tradeoff is depth: none of Outseta's individual modules are as powerful as best-in-class standalone tools. If you need advanced email sequences, Klaviyo beats it. If you need enterprise CRM, HubSpot beats it. But for the early stages, Outseta's breadth wins.
+For a bootstrapped SaaS with under 500 customers, Outseta at $47/month (billed monthly) represents a genuinely good deal. Stitching together equivalent functionality with separate tools would typically cost more — and you'd still have integration headaches. The tradeoff is depth: none of Outseta's individual modules are as powerful as best-in-class standalone tools. If you need advanced email sequences, Klaviyo beats it. If you need enterprise CRM, HubSpot beats it. But for the early stages, Outseta's breadth wins.
 
 **Pros:**
 - Replaces 4-5 separate tools with one platform
@@ -199,8 +199,8 @@ For a bootstrapped SaaS with under 500 customers, Outseta at $39/month represent
 
 ## 7. Synthesia — Best AI Video Creation
 
-**Price:** From $22/mo (Starter) / $67/mo (Creator) / Custom (Enterprise)  
-**Free Tier:** Free plan with 3 minutes/mo
+**Price:** Starter $19/mo / Pro $89/mo, billed monthly ($14 / $59 billed yearly) / Custom (Enterprise)  
+**Free Tier:** Free plan with 10 minutes/mo
 
 [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=small-business) is how small businesses create professional-looking video content without hiring a videographer, renting studio space, or spending hours editing footage. You type a script, choose an AI avatar, pick a background, and Synthesia generates a polished video in minutes.
 
@@ -211,13 +211,13 @@ Synthesia's AI avatars are designed to look natural, with gesture matching, eye 
 **Pros:**
 - No camera, studio, or editing skills required
 - 140+ diverse AI avatars in 120+ languages
-- Can upload your own avatar (Creator plan and above)
+- Personal avatars of yourself on paid plans
 - Update scripts and re-render without re-shooting
 - Integrates with PowerPoint slides for training and presentation content
 
 **Cons:**
-- Starter plan limits you to 10 minutes of video per month
-- Custom avatar creation requires Creator plan and a 2-minute reference clip
+- Starter plan includes only about 12 minutes of video per month on monthly billing
+- Custom avatar creation requires a paid plan and a reference clip
 - Not ideal for unscripted or highly dynamic content
 
 **Best for:** Small businesses needing product demos, onboarding videos, training content, and social media clips without the cost or complexity of traditional video production.
@@ -228,8 +228,8 @@ Synthesia's AI avatars are designed to look natural, with gesture matching, eye 
 
 ## 8. ElevenLabs — Best AI Voice and Audio
 
-**Price:** Free (10,000 chars/mo) / $22/mo (Starter) / $99/mo (Creator)  
-**Free Tier:** Yes — 10 minutes of audio per month
+**Price:** Free (10,000 credits/mo) / $6/mo (Starter) / $22/mo (Creator) / $99/mo (Pro), billed monthly  
+**Free Tier:** Yes — 10,000 credits per month
 
 [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) converts text to speech designed to sound like a human being rather than older robotic text-to-speech. For small businesses, this unlocks professional audio content at a fraction of traditional production costs.
 
@@ -245,7 +245,7 @@ The voice cloning feature on paid plans lets you create a digital twin of your o
 - Speech-to-speech for real-time voice transformation
 
 **Cons:**
-- Free tier is limited to 10,000 characters (~7 minutes of audio)
+- Free tier is limited to 10,000 credits a month
 - Voice quality may vary between the 3,000+ voices
 - Emotional range may be inconsistent for highly expressive content
 
@@ -257,10 +257,10 @@ The voice cloning feature on paid plans lets you create a digital twin of your o
 
 ## 9. Notion AI — Best AI Workspace for Small Teams
 
-**Price:** Free (Notion) / $10/mo (Plus) / $15/mo (Business) — AI add-on is $10/user/mo  
+**Price:** Free (Notion) / $10/mo (Plus) / $20/mo (Business, per seat) — full Notion AI comes with Business; Free and Plus only get a trial  
 **Free Tier:** Yes — limited blocks
 
-Notion AI turns your existing workspace into an AI-powered knowledge base. If your business already lives in Notion (or you're willing to migrate), the AI add-on transforms it from a document storage tool into an active participant in your work. It can summarize meeting notes, draft project plans from bullet points, answer questions by searching across your entire workspace, and generate first drafts of anything from SOPs to client proposals.
+Notion AI turns your existing workspace into an AI-powered knowledge base. If your business already lives in Notion (or you're willing to migrate), Notion AI transforms it from a document storage tool into an active participant in your work. It can summarize meeting notes, draft project plans from bullet points, answer questions by searching across your entire workspace, and generate first drafts of anything from SOPs to client proposals.
 
 What makes Notion AI particularly valuable for small businesses is the institutional knowledge angle. Every team member's notes, every client document, every process — all of it becomes queryable. Instead of asking "where did we document that refund policy?" you ask Notion AI, and it finds and summarizes it in seconds.
 
@@ -271,7 +271,7 @@ What makes Notion AI particularly valuable for small businesses is the instituti
 - Drafting SOPs and process documents from scratch
 
 **Cons:**
-- $10/user/month add-on on top of Notion's already-paid plans
+- Ongoing AI use needs the Business plan ($20 per seat per month)
 - Requires buy-in from the whole team to get full value
 - AI quality may be inconsistent for highly specialized or technical content
 
@@ -281,7 +281,7 @@ What makes Notion AI particularly valuable for small businesses is the instituti
 
 ## 10. Jasper — Best AI Writing for Marketing Teams
 
-**Price:** From $49/mo (Creator) / From $69/mo (Pro) / Custom (Business)  
+**Price:** $69/mo billed monthly or $59 billed yearly (Pro) / Custom (Business)  
 **Free Tier:** 7-day free trial
 
 Jasper is built specifically for marketing content — and it shows. Where ChatGPT is a generalist, Jasper is a specialist. It ships with 50+ templates built for marketing tasks: blog posts, Facebook ads, Google ads, email sequences, product descriptions, landing pages, and more. More importantly, it supports Brand Voice — you upload your style guide, key messages, and tone preferences, and every piece of output adheres to them automatically.
@@ -295,7 +295,7 @@ For a small marketing-forward business (e-commerce, agency, content brand), Jasp
 - Strong Google Docs integration for teams that draft in Docs
 
 **Cons:**
-- Starts at $49/month — more expensive than general-purpose AI for solo users
+- Starts at $59/month billed yearly ($69 monthly) — more expensive than general-purpose AI for solo users
 - Brand Voice setup takes time to configure properly
 - Not worth the cost if you only write content occasionally
 
@@ -305,14 +305,14 @@ For a small marketing-forward business (e-commerce, agency, content brand), Jasp
 
 ## 11. Zapier — Best AI-Powered Automation
 
-**Price:** Free (100 tasks/mo) / $19.99/mo (Professional) / $69/mo (Team)  
+**Price:** Free (100 tasks/mo) / $19.99/mo (Professional) / $69/mo (Team), billed yearly; $29.99 / $103.50 billed monthly  
 **Free Tier:** Yes — 100 tasks per month
 
 Zapier connects your other tools and automates the repetitive work that falls between them. In 2026, Zapier's AI features have made it significantly more useful: AI-powered Zap builder generates automation workflows from plain English descriptions, and the AI actions let you insert Claude or ChatGPT directly into your workflows to process, summarize, or transform data as it moves between apps.
 
 For a small business, the most valuable automations tend to be: new lead → CRM + email sequence, new client signed → project setup + welcome email, form submission → Slack notification + spreadsheet row, and payment received → receipt email + accounting entry. Zapier handles all of these without code.
 
-The free tier's 100 tasks per month is enough to test your most important workflows. Once you're running multiple automations, the $19.99/month Professional plan is worth it — 2,000 tasks per month covers most small business needs.
+The free tier's 100 tasks per month is enough to test your most important workflows. Once you're running multiple automations, the Professional plan is worth it — $19.99/month billed yearly ($29.99 monthly) for 750 tasks a month, with bigger tiers if you need them.
 
 **Pros:**
 - 6,000+ app integrations — connects virtually everything
@@ -356,18 +356,18 @@ Midjourney is commonly compared with other image generators (DALL-E, Stable Diff
 
 ## 13. Grammarly — Best AI Writing Assistant for Polish
 
-**Price:** Free / $12/mo (Pro) / $15/user/mo (Business)  
+**Price:** Free / $12/mo (Pro, billed annually; $30 billed monthly) / Enterprise (custom)  
 **Free Tier:** Yes — basic grammar and spelling
 
 Grammarly in 2026 is significantly more than a spell checker. The AI layer suggests structural improvements, rewrites sentences for clarity, adjusts tone to match your audience (professional, casual, persuasive), and even catches factual inconsistencies in long documents. For small businesses where every external communication represents your brand, it's the easiest ROI-positive tool on this list.
 
-The business case is simple: one poorly written email that costs you a client is worth more than a year of Grammarly Business subscriptions. The tone detection feature alone is worth the Pro upgrade — it flags when your writing comes across as passive-aggressive, overly formal, or dismissive before you accidentally send it.
+The business case is simple: one poorly written email that costs you a client is worth more than a year of Grammarly Pro subscriptions. The tone detection feature alone is worth the Pro upgrade — it flags when your writing comes across as passive-aggressive, overly formal, or dismissive before you accidentally send it.
 
 **Pros:**
 - Works everywhere text is typed (browser, apps, Microsoft Office, Google Docs)
 - Tone detection prevents accidental communication mistakes
 - Full rewrites for complex sentences
-- Team style guide feature on Business plan
+- Team style guide feature on paid plans
 
 **Cons:**
 - Can be overly prescriptive about style (easy to ignore)
@@ -449,13 +449,13 @@ The trap to avoid: adding 10 AI subscriptions at once, using none of them deeply
 **Solopreneur / Freelancer:** Claude Pro ($20) + Grammarly Pro ($12) + SignWell Free + Canva Free  
 *Total: $32/mo — covers writing, communication, contracts, and design*
 
-**E-commerce / Product Business:** ChatGPT Plus ($20) + Synthesia Starter ($22) + ElevenLabs Starter ($22) + Canva Pro ($15) + EmailOctopus ($9)  
-*Total: $88/mo — covers content creation, video, audio, design, and email*
+**E-commerce / Product Business:** ChatGPT Plus ($20) + Synthesia Starter ($19) + ElevenLabs Starter ($6) + Canva Pro ($15) + EmailOctopus ($9)  
+*Total: $69/mo — covers content creation, video, audio, design, and email*
 
-**SaaS / Subscription Business:** Claude Pro ($20) + Baremetrics ($58) + Outseta ($39) + EmailOctopus ($24) + Zapier Professional ($20)  
-*Total: $161/mo — covers analytics, CRM/billing, email, and automation*
+**SaaS / Subscription Business:** Claude Pro ($20) + Baremetrics ($49) + Outseta ($47) + EmailOctopus ($24) + Zapier Professional ($20)  
+*Total: $160/mo — covers analytics, CRM/billing, email, and automation*
 
-**Agency / Consulting:** Jasper Pro ($69) + Notion AI ($25) + Otter.ai Pro ($17) + SignWell Business ($30) + Zapier Professional ($20)  
-*Total: $161/mo — covers content, knowledge management, meetings, contracts, and automation*
+**Agency / Consulting:** Jasper Pro ($69) + Notion AI ($20) + Otter.ai Pro ($17) + SignWell Business ($36) + Zapier Professional ($20)  
+*Total: $162/mo — covers content, knowledge management, meetings, contracts, and automation*
 
 The AI tools market is moving fast. New tools are launching every week, and the tools on this list are actively improving. We update this post every quarter. If you find something better, reach out — we research everything.
