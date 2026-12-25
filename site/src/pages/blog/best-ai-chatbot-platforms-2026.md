@@ -83,7 +83,7 @@ We compared these platforms by reading each vendor's own product and pricing pag
 
 **Price:** Ada does not publish prices. You book a demo call.
 
-**Limits:** Pricing and limits are only available from sales. The vendor shows badges for SOC 2, HIPAA, GDPR and PCI DSS; these are the vendor's claims. The vendor also claims a 77% automated resolution rate, up from 32%, with no method given.
+**Limits:** Pricing and limits are only available from sales. The vendor shows badges for SOC 2, HIPAA, GDPR and PCI DSS; these are the vendor's claims. The vendor also claims a 77% automated resolution rate for one customer, up from 32%, with no method given.
 
 ## Zendesk AI
 

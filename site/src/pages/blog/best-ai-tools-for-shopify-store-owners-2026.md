@@ -99,7 +99,7 @@ This guide compares 9 AI tools for Shopify stores. We researched each vendor's o
 
 **What it does:** Makes ads, videos and UGC-style content and can schedule and publish posts.
 **Best for:** Small teams that need regular social content.
-**Price:** Regular monthly prices: Core $32, Rise $79, Enterprise+ $249. The page shows them struck through during a Christmas sale on annual plans that ends December 26.
+**Price:** Regular monthly prices: Core $32, Rise $79, Enterprise+ $249.
 **Free option:** "Every plan starts with 3 days free"; a card is required and is charged when the trial ends. No free plan is listed.
 **Limits:** Core has 1,300 credits per month, 1 brand and no auto posting. Rise has 3,200 credits, up to 4 brands and auto posting.
 

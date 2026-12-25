@@ -101,7 +101,7 @@ Confirm the current price at checkout.
 
 **Best for.** Sellers who need regular social content and ad creative without a designer.
 
-**Price.** Regular monthly prices (struck through during a Christmas sale on annual plans ending December 26). Core $32 per month: 1,300 credits per month, 1 brand, 10 channels. Rise $79 per month: 3,200 credits, up to 4 brands, 20 channels, auto posting. Enterprise+ $249 per month: 10,000 credits, unlimited brands, 60 channels.
+**Price.** Regular monthly prices: Core $32 per month: 1,300 credits per month, 1 brand, 10 channels. Rise $79 per month: 3,200 credits, up to 4 brands, 20 channels, auto posting. Enterprise+ $249 per month: 10,000 credits, unlimited brands, 60 channels.
 
 **Free plan or trial.** No free plan. Every plan starts with 3 days free, and a card is required.
 

@@ -75,7 +75,7 @@ This guide helps you pick a social media management tool that has AI features. W
 
 **Best for.** E-commerce stores, creators, coaches and agencies that need many ad and post creatives quickly.
 
-**Price.** Regular monthly prices: Core $32, Rise $79, Enterprise+ $249. The page shows them struck through during a Christmas sale on annual plans that ends December 26. There is no free plan. Every plan starts with a 3-day trial, a card is taken at sign-up and charged on day 3 unless you cancel.
+**Price.** Regular monthly prices: Core $32, Rise $79, Enterprise+ $249. There is no free plan. Every plan starts with a 3-day trial, a card is taken at sign-up and charged on day 3 unless you cancel.
 
 **Limits.** Core: 1,300 credits a month, 1 brand, 10 social accounts, no auto posting. Rise: 3,200 credits, up to 4 brands, 20 accounts, auto posting. Enterprise+: 10,000 credits, unlimited brands, 60 accounts. A 7-day Unlimited Pass add-on costs $99.
 
