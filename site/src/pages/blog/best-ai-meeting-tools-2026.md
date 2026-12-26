@@ -1,397 +1,162 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: 10 Best AI Meeting and Note-Taking Tools in 2026 (Compared)
-description: We compared leading AI meeting assistants using public information. Here are the top 10 tools for cutting meeting overhead, with features, pricing, and detailed pros/cons.
+title: "10 AI Meeting and Note-Taking Tools in 2026: Which One Fits Which Need"
+description: "10 AI meeting assistants compared for free use, sales, privacy, noisy audio and revenue teams, with plans and limits from vendor pages."
 pubDate: 2026-04-15
 author: AI Tools HQ
 tags: ["AI Meeting Tools", "Note-Taking", "Productivity", "AI Assistants", "Meeting Software"]
 ---
 
-Meetings are where 37% of knowledge workers' time vanishes into the void. Your team spends Tuesday at 2 PM discussing what was already decided Friday, then spends Wednesday writing up notes that half the room never reads. By the time someone asks "wait, were we supposed to do that?" it's Thursday and you've wasted 14 hours.
+An AI meeting assistant records or listens to a meeting, writes a transcript, and produces a summary and action items. The ten tools below do that job in different ways and at very different prices. Some join the call as a bot, some run quietly on your computer, and some are really sales-analysis platforms.
 
-AI meeting assistants exist to solve exactly this problem. Instead of hiring a human transcriber or asking one exhausted employee to play secretary while everyone talks at once, you get a digital brain that captures every word, pulls out the decisions that matter, assigns action items, and updates your CRM without anyone lifting a finger. The best ones integrate with your entire workflow stack, and cost less than a coffee subscription.
+We compared these tools by reading each vendor's own product page and pricing page on 23 December 2026. We did not run the tools ourselves, and we make no accuracy or time-saved claims. Prices change often, so check the vendor's page before you buy. Where the billing period is unclear, confirm it on the vendor's page.
 
-We researched 10 different AI meeting assistants using their public product pages, pricing, and documentation. We compared integration depth, privacy controls, and the post-meeting work each one is designed to remove. Here's what we found.
+## Short answer: which tool fits which need
 
----
+- **You want to start for free:** Fathom. Its free plan lists unlimited recordings and transcriptions. Otter and Tactiq also have free plans, but with monthly caps.
+- **Your sales team needs notes in the CRM:** Fireflies, tl;dv, Otter or Fathom's Business plan. All four say they sync with CRMs. Fireflies and tl;dv name Salesforce and HubSpot.
+- **Privacy and regulated work come first:** Granola (bot-free, SOC 2 Type II), Fellow (HIPAA with BAAs available, configurable retention) or Tactiq (says it does not store meeting audio). Always confirm with the vendor that its terms meet your own rules.
+- **Your audio is noisy:** Krisp. Its main product is noise removal, with an AI note taker added.
+- **You lead a revenue team and want call coaching and forecasting:** Avoma.
+- **You want a shared workspace for people and AI agents:** Supernormal, which has changed a lot (see its section).
+- **You want one tool for notes and follow-ups across a team, on a low per-seat price:** Fellow.
 
-## Quick Summary: Our Top 3 Picks
+## Otter.ai
 
-**1. Otter.ai** — Best Overall AI Meeting Assistant
-Deepest integrations and powerful custom vocabulary. Perfect if you need bulletproof transcripts for compliance or deal records.
+**What it does:** Otter calls itself an AI notetaker that "transcribes every meeting, turning it into searchable knowledge." It offers live transcription, summaries with action items, and recording from a Mac or Windows desktop "without bots joining the call." It connects to tools such as Slack, Zoom, Salesforce, HubSpot and Google Drive.
 
-**2. Fireflies.ai** — Best for CRM Integration
-Automatic CRM ingestion, smart speaker identification, and Slack integration that actually works. Your sales team will wonder how they survived without it.
+**Best for:** Teams that want one notetaker for sales, education or media work, and want search across past meetings.
 
-**3. Fathom** — Best Free AI Notetaker
-Free unlimited transcription with 97 minutes per month of AI-powered summaries. Chrome extension for quick setup. No credit card, no catch.
+**Price:** Free plan; Pro $16.99 per user per month billed monthly, or $8.33 per user per month billed annually; Business $30 per user per month billed monthly (the page also shows a discounted $24), or $19.99 per user per month billed annually. Enterprise is custom. The page also shows promotional prices and a student discount, so the amount at checkout may differ.
 
----
+**Limits:** The free plan has 300 monthly transcription minutes, 30 minutes per conversation and 3 lifetime file imports. Pro has 1,200 in-app recording minutes and up to 90 minutes per meeting. Business allows up to 4 hours per meeting. The vendor's home page mentions a 7-day trial for Business.
 
-## 1. Otter.ai — Best Overall AI Meeting Assistant
+## Fireflies.ai
 
-**Price:** Free (limited); $12.99/month Professional; $30/month Business
+**What it does:** Fireflies' home page says its assistant "records, transcribes, & summarizes meetings with notes, decisions, & action items." The page says it syncs sales calls and deal updates "to HubSpot, Salesforce, and 25+ CRMs," and lets you tag it in Slack. The page names the assistant "Fred" in places; the product is still sold as Fireflies.
 
-**Free Trial:** Yes, 1,200 minutes/month included
+**Best for:** Sales, recruiting, marketing and leadership teams that want call notes to flow into a CRM or Slack.
 
-**Best AI Feature:** Custom vocabulary training for industry jargon; automated meeting notes with searchable transcript
+**Price:** Free plan. Pro $10 per seat per month billed annually, or $18 billed monthly. Business $19 per seat per month billed annually, or $29 billed monthly. Enterprise $39 per seat per month, billed annually.
 
-Otter.ai feels like the canonical AI meeting assistant—because it's been doing this longer than most competitors and it shows. Handling specialized terminology correctly is the difference between a useful note and a useless one, and Otter's custom vocabulary feature is aimed at exactly that.
+**Limits:** The page does not state numbers for free-plan limits. Paid plans are charged per seat. Business adds "higher, team-pooled API limits, analytics, private channels, video recording," according to the FAQ.
 
-The real power is in the custom vocabulary feature. You train Otter on 20-30 company-specific terms, product names, and industry jargon once, and from that point forward every transcript gets those right. Human transcribers would charge extra for that; Otter is built to learn it automatically.
+## Fathom
 
-Meeting notes auto-generate with highlights, key moments flagged, and speaker changes clearly marked. The interface is dense but logical—everything you'd want is one click away. Slack integration syncs summaries to a dedicated channel. Zapier integration reaches 500+ downstream apps. For teams dealing with contracts or compliance, this is your baseline.
+**What it does:** Fathom "summarizes your meetings so you can focus on the conversation." It supports Zoom, Google Meet and Microsoft Teams, with a choice of bot-free (in beta) or bot capture. The fathom.video address now leads to fathom.ai.
 
-The one friction point: you need to actively create meeting notes; they don't auto-summarize like some competitors. You'll spend 2-3 minutes clicking "generate summary" and reviewing the highlights. It's minimal work but it's work.
+**Best for:** Individuals and small teams who want a free notetaker. Larger sales teams can look at the Business plan, which lists CRM field sync and Deal View.
 
-**Pros:**
-- Custom vocabulary for technical/medical/legal terminology
-- Custom vocabulary learns your industry jargon
-- Deepest integrations (Zoom, Teams, Slack, CRM connectors)
-- Powerful search across all historical transcripts
-- Industry standard—every stakeholder trusts the output
+**Price:** Free ("Free forever"). Premium is $16 per user per month billed yearly ($20 billed monthly). Team is $15 billed yearly ($19 monthly) and Business $25 billed yearly ($34 monthly), per user per month with a 2-user minimum. Enterprise is by meeting request. Paid plans show a "90 day guarantee."
 
-**Cons:**
-- Notes don't auto-generate; requires manual trigger
-- Interface feels dense and slightly dated
-- Higher price point for large teams ($30/month grows fast at 100 people)
+**Limits:** The free plan lists "Unlimited recordings + transcriptions" and "Instant AI call summaries." Advanced summaries and action items are listed under Premium and above. Fathom's own page says it saves "38-minutes per meeting on average"; that is the vendor's claim.
 
-**Best for:** Legal teams, healthcare practices, regulated industries, and companies that need bulletproof transcripts for audit trails.
+## tl;dv
 
----
+**What it does:** tl;dv describes itself as an AI note taker that turns every conversation into follow-up work. It supports "bot or no bot," provides transcripts in "100+ languages," and says it "syncs notes, next steps and deal fields to HubSpot, Salesforce and Pipedrive." It states that meetings are "never used to train AI models."
 
-## 2. Fireflies.ai — Best for CRM Integration
+**Best for:** Sales and customer-success teams. The site has pages by role, including sales managers and CS leaders.
 
-**Price:** Free (limited); $10/month Starter; $19/month Pro; custom enterprise pricing
+**Price (in euros, as the page lists them):** Free; Pro €18 per seat per month billed annually or €29 billed monthly; Business €29 per seat per month billed annually or €39 billed monthly.
 
-**Free Trial:** Yes, 800 minutes/month included
+**Limits:** Check the vendor's page for the free plan's limits and any trial.
 
-**Best AI Feature:** Automatic CRM syncing with speaker identification; Slack/email auto-distribution; custom action item extraction
+## Granola
 
-Fireflies is built to handle a client call end to end. Without manual intervention, it is designed to transcribe the call, identify which speaker was the prospect and which was the rep, create a summary, extract action items, and send the summary to Slack. Your CRM gets updated. Your team gets a message. Zero additional work.
+**What it does:** Granola is an AI notepad. You type rough notes during a meeting and it "enhances them with context from the transcript." It is bot-free: it "uses your computer audio, so doesn't invite a bot." It runs on macOS, Windows, iOS and Android, and says it is "SOC 2 Type II certified and committed to GDPR compliance."
 
-The speaker identification is genuinely useful. Most transcription tools just say "Speaker 1" and make you guess. Fireflies learns your team's voices and names them automatically after the first call, then applies those names to all future calls. After five calls with a sales rep, Fireflies knows "that's Marcus" and stops labeling him as "Unknown Speaker 3."
+**Best for:** People in back-to-back meetings who want notes without a bot in the call.
 
-We researched the CRM integration with Salesforce, HubSpot, and Pipedrive. Fireflies doesn't just store the transcript—it syncs metadata (date, participants, duration) directly to your deal record, and you can configure it to pull out specific fields like deal size, next steps, or competitor names.
+**Price:** Basic $0 per user per month. Business $14 per user per month, billed monthly. Enterprise from $35 per user per month, with annual billing available on contracts. Startups and students are offered 12 months of Business free; nonprofits get 50% off Business.
 
-Slack integration is similarly thoughtful. You get a thread in your sales channel with the summary, key moments, and action items. Click one button and the full transcript is there. No looping back to Fireflies' web app to find something.
+**Limits:** The free plan shows 30 days of meeting history. Business has unlimited history. The page says SSO is for Enterprise workspaces with 50 or more seats.
 
-**Pros:**
-- Automatic CRM sync with smart speaker identification
-- Slack integration with one-click full transcript access
-- Extracts custom action items (configure fields like "competitor," "deal size," "next steps")
-- Affordable for individual sales reps ($10/month)
-- Voice-to-email summaries for non-Slack teams
+## Krisp
 
-**Cons:**
-- CRM sync requires manual field mapping setup
-- Speaker identification works best if you call with same team repeatedly
+**What it does:** Krisp started with noise cancellation and now sells Krisp Work, an AI note taker with built-in voice features. The page says café noise and other voices are "removed from both sides," and that notes work without bots: "Krisp records without joining the call." It lists Zoom, Google Meet, Microsoft Teams and Slack.
 
-**Best for:** Sales teams, client-facing teams, and anywhere your CRM is your source of truth.
+**Best for:** People who take calls in noisy places or on poor audio and also want transcripts.
 
----
+**Price:** A 7-day trial with no card ("Free for 7 days"); there is no permanent free plan for Krisp Work. Core shows $16 and $8 per user per month, with a "Save 50%" annual option, so $8 is the annual rate. Advanced shows $30 and $15 per user per month. Enterprise is custom.
 
-## 3. Fathom — Best Free AI Notetaker
+**Limits:** Core lists 10 GB storage and 1 hour a day of accent conversion. Advanced lists 60 GB storage.
 
-**Price:** Free tier (unlimited transcription, 97 min/month AI summaries); Premium $19/month
+## Fellow
 
-**Free Trial:** No trial needed—the free tier is genuinely free
+**What it does:** Fellow now presents itself as "the secure AI meeting note taker." It works with Zoom, Teams and Google Meet, in person, with a bot or without. It cites SOC 2 Type II, HIPAA (BAAs available), GDPR and CCPA, and "Zero-Day Retention" as an option. It integrates with Salesforce, HubSpot, Jira, Asana and others.
 
-**Best AI Feature:** Chrome extension for quick setup; one-click recording; AI summaries of free tier included
+**Best for:** Teams with strict data rules that still want notes and action items.
 
-Fathom looks like the fastest tool to get started with. Install the Chrome extension, open Google Meet, find the record button, click it, and Fathom handles the rest. No logging into a separate app. No forwarding calendar invites. No account linking. That frictionlessness is the entire product, and it's genius.
+**Price:** Free $0. Team $7 per user per month billed annually, or $11 billed monthly. Business $15 annually, or $23 monthly. Enterprise $25 per user per month billed annually, starting at 10 users.
 
-The free tier gives you unlimited transcription (store every meeting) plus 97 minutes/month of AI-powered summaries and action item extraction. That's roughly 3-4 corporate meetings per month covered by AI features, with unlimited backup transcription for the rest. Most teams would never hit that ceiling unless they're doing heavy daily meeting volume.
+**Limits:** Free allows 5 AI notes and 5 AI recordings per user for life. Team allows 10 of each per user per month. Business and Enterprise are unlimited. The pricing page says "No credit card required" for trials but does not give a trial length. Older descriptions of Fellow as mainly an agenda tool are out of date; the current pages lead with the notetaker.
 
-Where Fathom aims to stand out is speed, with summaries delivered soon after the meeting ends. Summaries are short and scannable: "Discussed Q2 roadmap. Decided to delay mobile launch to June. John owns design spec, Maria owns engineering timeline. Sync next Friday."
+## Avoma
 
-Integration is lighter than Otter or Fireflies—you're not syncing to your CRM or Slack automatically with the free tier. But you get a link you can forward to anyone, and the Fathom interface loads fast and searches well. For teams that just need "did we decide that?" resolution, Fathom wins.
+**What it does:** Avoma is "an all-in-one AI Meeting Assistant, Conversation and Revenue Intelligence platform." It covers notes, scheduling and lead routing, call scoring and coaching, and deal risk and forecasting.
 
-Fathom looks especially well suited to recurring standups and internal team meetings where you just need a human-readable record, not a compliance artifact.
+**Best for:** Sales and revenue-operations teams. It is more than a note taker.
 
-**Pros:**
-- Free tier is actually unlimited transcription (97 min/month of summaries is generous)
-- Chrome extension—frictionless recording
-- Fast summary turnaround
-- Lightweight, fast interface that doesn't feel bloated
-- Export transcripts to Google Docs, Notion, or email
+**Price (per recorder seat per month):** Startup $19 billed annually or $29 billed monthly. Organization $29 annually or $39 monthly. Enterprise $39, annual billing only, minimum 10 seats. Viewers are free. Add-ons such as Conversation Intelligence cost $29 per seat billed annually or $35 monthly. Optional onboarding with an Avoma expert is $1000 one-time.
 
-**Cons:**
-- Limited integrations (no native CRM sync, no Slack bot on free tier)
-- Doesn't identify speakers by default (paid tier adds this)
-- AI summaries capped at 97 min/month on free plan (limits high-meeting-volume teams)
+**Limits:** There is no permanent free plan. There is a 14-day trial of the Organization plan with no card. After it ends the account becomes view-only. Startup is capped at 25 paid seats and Organization at 100.
 
-**Best for:** Startups, remote teams on a budget, and anyone with 4-8 meetings per week who just needs searchable records.
+## Tactiq
 
----
+**What it does:** Tactiq transcribes meetings in real time "with no bot" through a Chrome extension, and also has a desktop app for Mac and Windows. It supports Google Meet, Zoom and Microsoft Teams and offers summaries, action items and "Ask AI." It states that it does not record or store meeting audio.
 
-## 4. tl;dv — Best for Sales Teams
+**Best for:** Individuals who want a light tool inside the browser.
 
-**Price:** Free (limited); $25/month Professional; $75/month Enterprise
+**Price:** Free $0, "no credit card and no time limit." Pro $8 per user per month, annual billing. Team $16.67 per user per month, annual billing. Business $29.17 per user per month, annual billing. Enterprise is custom.
 
-**Free Trial:** Yes, 150 minutes/month included
+**Limits:** Free is for 1 user with 5 AI credits and 10 transcripts a month. Pro has 10 AI credits and unlimited transcripts. When credits run out, AI features pause until the next month while transcription continues.
 
-**Best AI Feature:** Sales-focused workflow: call recording, transcription, highlight reels, auto-sent summaries to prospects
+## Supernormal
 
-tl;dv is purpose-built for sales conversations, and it shows. The interface defaults to "How can we help our prospect remember what we discussed?" instead of "How do we document this internally?"
+**What it does:** Supernormal has changed direction. Its home page now describes "a shared room" where people and AI agents work together, with chat, files and tasks. Its meeting notetaker "takes notes in the background," and "nothing joins the call." If you remember it as a tool for formatting summaries into Notion or Google Docs, check the current product before you buy.
 
-Your prospect gets an auto-generated highlight reel after the call—a short video of the key moments you flagged, with your talking points and screen shares. You never have to email someone "hey, quick recap" because tl;dv already sent a polished highlight reel that makes your team look buttoned-up and professional.
+**Best for:** Teams that want a shared workspace with an AI agent and a notetaker in it, rather than a notetaker alone.
 
-Transcription accuracy matters less when the output is "here's the meeting in your prospect's hands, formatted professionally" rather than "here's the verbatim notes for compliance."
+**Price:** Free $0 with 5 daily and 15 monthly credits. Team $20 per month for 50 credits, up to 500 credits a month, with unlimited seats. Business $40 per month for 50 credits, adding SSO, audit logs and data retention. Pricing is by credits, not by seat.
 
-Sales-specific action item extraction works well: "Follow up with pricing," "Send case study," "Schedule a demo." tl;dv understands sales language and pulls out next steps that matter. Zapier integration lets you create deals in Pipedrive or HubSpot automatically. The two-way sync is designed to work like this: create the deal in tl;dv, it appears in your CRM, and the transcript syncs back.
+**Limits:** Credits are shared across the organization. On Team, unused credits roll over to the next month.
 
-One drawback: tl;dv is explicitly sales-focused. If your team does internal meetings or engineering calls, the interface feels odd. The product wants everything to be a sales conversation, and if it isn't, you're using the wrong tool.
+## Comparison table
 
-**Pros:**
-- Auto-generated highlight reels for prospects (massive credibility boost)
-- Sales-focused action item extraction
-- Clean Zapier integration with CRM creation
-- Accurate speaker identification out of the box
-- Prospect-ready summaries sent after the call
+| Tool | Free option | Paid plans start at (as listed) | Bot-free option | Notable fit |
+|---|---|---|---|---|
+| Otter.ai | Free plan, 300 monthly minutes | $8.33 per user per month annual (Pro) | Yes, desktop | Searchable notes, sales/education/media |
+| Fireflies | Free plan | $10 per seat per month annual (Pro) | See vendor page | CRM and Slack sync |
+| Fathom | Free, unlimited recordings | $16 per user per month billed yearly (Premium) | Yes (beta) | Free start, sales on Business |
+| tl;dv | Free plan | €18 per seat per month annual (Pro) | Yes | Sales and CS teams |
+| Granola | Free, 30 days of history | $14 per user per month (Business) | Yes | Bot-free notepad |
+| Krisp | 7-day trial only | $8 per user per month annual (Core) | Yes | Noise removal plus notes |
+| Fellow | Free, 5 lifetime notes | $7 per user per month annual (Team) | Yes | Secure notes, compliance |
+| Avoma | 14-day trial only | $19 per seat per month annual (Startup) | See vendor page | Revenue teams |
+| Tactiq | Free, 10 transcripts a month | $8 per user per month annual (Pro) | Yes | Browser-based, light use |
+| Supernormal | Free, 15 monthly credits | $20 per month (Team, 50 credits) | Yes | Shared workspace |
 
-**Cons:**
-- Better suited to sales than to compliance/legal use
-- Highlight reel features add cost if you're just using transcription
-- Not designed for internal/non-sales meetings
-- Interface assumes everything is a sales call
+## How to choose
 
-**Best for:** Sales teams, business development teams, and anyone running client-facing calls where the prospect needs to see the summary too.
+1. **Decide whether a bot in the call is acceptable.** If clients object, shortlist Granola, Krisp, Tactiq, Fellow, Fathom (beta) or Otter's desktop recording.
+2. **Check where the notes must go.** If they must reach Salesforce or HubSpot, start with Fireflies, tl;dv, Fathom Business or Otter, and confirm your CRM is on the vendor's list.
+3. **Count your meetings.** Free plans cap minutes, credits or lifetime notes, so a busy person can hit the cap quickly.
+4. **Check compliance in writing.** Vendor pages mention SOC 2, GDPR and HIPAA. Ask for the paperwork before you rely on them.
+5. **Work out the real price.** Several pages show both monthly and annual prices, and some show promotions. Multiply by your seat count.
 
----
+## FAQ
 
-## 5. Granola — Best for Privacy-First Teams
+**Which AI meeting tool is free?**
+Fathom's free plan lists unlimited recordings and transcriptions. Otter, Fireflies, tl;dv, Granola, Fellow, Tactiq and Supernormal also have free plans with limits. Krisp and Avoma offer trials only.
 
-**Price:** Free (limited); $15/month Starter; $35/month Plus
+**Do I need a bot in the meeting?**
+Not always. Otter (desktop), Fathom (beta), tl;dv, Granola, Krisp, Fellow, Tactiq and Supernormal describe bot-free capture.
 
-**Free Trial:** Yes, 5 recordings/month included
+**Which tools are for sales teams?**
+Fireflies, tl;dv and Fathom's Business plan mention CRM sync. Avoma adds call scoring and forecasting.
 
-**Best AI Feature:** Zero-knowledge architecture; all processing happens locally; optional cloud backup (you control encryption); GDPR/HIPAA-compliant
+**Which tool has the most privacy controls?**
+Granola, Fellow and Tactiq each describe privacy or compliance features on their pages. We did not audit any of them. Ask each vendor for its security documents.
 
-Granola exists because some teams can't send their meeting audio to Amazon's servers (healthcare, finance, legal). Granola processes everything locally on your machine, then optionally syncs encrypted data to their servers. You control whether anything leaves your network.
-
-Granola is aimed at healthcare compliance scenarios where sharing call audio with third-party servers isn't an option. Nothing touches the cloud unless you explicitly enable backup.
-
-The privacy model is transparent: you can see exactly what data gets synced and when. Encryption is end-to-end. If you decide you don't want backup, Granola stores everything locally forever with zero cloud sync. That's rare and valuable for regulated industries.
-
-Summaries and AI features are optional—you can have Granola record and transcribe without any AI processing, which removes even the risk of third-party data handling on the AI side. Some teams turn on Granola's cloud processing for specific calls and leave it off for sensitive ones.
-
-The tradeoff is integrations. Granola doesn't sync natively to Slack or your CRM because doing so would require cloud processing. You get a downloadable transcript, searchable on your machine. Most privacy-first teams see that as a feature, not a bug.
-
-**Pros:**
-- Local processing; zero data leaves your network unless you enable backup
-- Transparent encryption; GDPR/HIPAA compliant
-- On-device transcription
-- End-to-end encrypted backup (optional)
-- Works for sensitive compliance calls where data residency matters
-
-**Cons:**
-- No native CRM or Slack integration (you need manual export)
-- Fewer AI features (no custom vocabulary, limited action item extraction)
-- Smaller ecosystem of third-party apps
-- Privacy features add slight friction to quick sharing
-
-**Best for:** Healthcare practices, financial advisors, legal teams, and any regulated business where call audio can't touch third-party servers.
-
----
-
-## 6. Krisp — Best for Audio Quality + Notes
-
-**Price:** Free (limited); $8.25/month Professional; $14.99/month Business
-
-**Free Trial:** Yes, 200 minutes/month included
-
-**Best AI Feature:** Real-time noise cancellation + transcription; removes background sound during recording; maintains note accuracy
-
-Krisp has a philosophy: bad audio = bad transcription. So instead of transcription-first, Krisp goes audio-first. The tool strips background noise in real time before it ever hits the transcription engine. Barking dogs, coffee shop chatter, keyboard clicks—gone. Then it transcribes what's left.
-
-Krisp is built for chaotic environments (open office, construction outside). Cleaner audio going into the transcription engine means better input for downstream AI features that rely on accuracy.
-
-The interface is lightweight. Krisp sits in your system tray, activates on-demand for Zoom/Teams/Google Meet, and handles noise cancellation transparently. You don't think about it; it just works. Transcription happens post-call and syncs to Krisp's web dashboard.
-
-Summaries are functional but basic compared to Otter or Fireflies. Krisp's pitch is "we do audio better than anyone else, and then we handle the basics of transcription and summaries." If you're in a noisy environment or dealing with poor microphones, Krisp wins. If you need CRM integration or advanced AI features, other tools are stronger.
-
-The other Krisp benefit: the noise cancellation works live on your calls too. So you sound better to your audience while the transcription is also getting cleaner audio. Win-win for meeting quality.
-
-**Pros:**
-- Real-time noise cancellation before transcription
-- Lightweight, sits in system tray
-- You sound better on the call while it's also cleaning up your transcript
-- Affordable for individual contributors ($8.25/month)
-- Works on any platform (Zoom, Teams, Google Meet, even traditional phone calls)
-
-**Cons:**
-- AI summaries and action items are basic
-- No CRM integration
-- Smaller ecosystem of third-party apps than Otter/Fireflies
-- Noise cancellation is the main feature; everything else is commodity
-
-**Best for:** Anyone in a noisy environment, open offices, field teams, and situations where call quality matters (poor internet, background noise, multiple speakers).
-
----
-
-## 7. Fellow — Best for Meeting Management
-
-**Price:** Free tier (limited); $4/user/month Team; $8/user/month Company
-
-**Free Trial:** Yes, all features included for 14 days
-
-**Best AI Feature:** Integrated meeting prep and notes; action item assignment with deadline tracking; recurring meeting templates with AI summaries
-
-Fellow treats meetings as projects with beginnings, middles, and ends. You create a meeting agenda in Fellow's template (takes 60 seconds), pull in relevant docs, set talking points, and Fellow automatically takes notes during the call. After the meeting, it extracts action items, assigns owners, sets deadlines, and integrates with your project management system.
-
-This is meeting hygiene automation. Most teams skip the "plan the meeting" step and the "track action items" step because they're friction-heavy. Fellow removes the friction. Prep a meeting in 60 seconds using a template. AI captures notes. AI extracts action items. Follow-up goes to Asana/Jira automatically.
-
-Where Fellow shines is workflow integration. You're not managing meetings in one tool and projects in another; they're connected. If you say "James owns the API docs by Friday," Fellow creates a task, assigns it to James, and surfaces it in his Asana workspace.
-
-The free tier is limited but genuinely useful (3 templates, basic AI). Paid tiers are per-user but cheap ($4-8/month). For teams already using Asana, Jira, or Notion, Fellow is the logical meeting tool because it's built to integrate with your existing system, not replace it.
-
-**Pros:**
-- Integrated workflow: prep → record → extract → assign in one tool
-- Action item assignment with deadline tracking
-- Templates reduce prep time to 60 seconds
-- Deep integrations with Asana, Jira, Notion, Slack
-- Affordable ($4/user/month)
-
-**Cons:**
-- Summaries are functional but not exceptional
-- Requires your team to adopt templates (needs cultural buy-in)
-- CRM integration is lighter than Fireflies or Otter
-
-**Best for:** Product teams, engineering teams, and any group already using Asana/Jira that wants one unified meeting-to-task system.
-
----
-
-## 8. Avoma — Best for Revenue Teams
-
-**Price:** $60/month minimum for teams; custom enterprise pricing
-
-**Free Trial:** Yes, 14-day full feature trial
-
-**Best AI Feature:** Revenue intelligence: competitive intel extraction, pricing discussion flagging, deal sentiment analysis across customer calls
-
-Avoma is expensive, but it's expensive because it does a thing that no other tool on this list does: it listens to your entire revenue organization's calls and builds intelligence reports that go to leadership.
-
-Avoma is designed to analyze a quarter's worth of sales and customer success calls. It is built to flag emerging competitor mentions, identify pricing objections, and score deal sentiment (this prospect is leaning toward "no," this prospect is leaning toward "yes").
-
-That's not transcription or note-taking anymore—that's business intelligence. Your VP of Sales gets a weekly report: "Competitor X is gaining mindshare on price elasticity. Your reps aren't mentioning ROI, which is our strongest differentiator. Deal X is 72% likely to close based on call sentiment. Deal Y is cooling."
-
-Revenue teams obsess over quarterly numbers and pipeline. Avoma lets leadership see the signals weeks before the numbers materialize. That's why it's expensive. It's not cheaper because it's not a note-taker; it's a revenue intelligence system that happens to transcribe calls.
-
-Accuracy matters less when you're looking for patterns across 100 calls than when you need a bulletproof legal transcript.
-
-**Pros:**
-- Revenue intelligence: competitive mention tracking, pricing objection flagging, deal sentiment analysis
-- Aggregate insights for leadership (not just individual call notes)
-- Smart speaker identification and call tagging
-- Integrates with CRM and handles deal field extraction
-- Forecasting signals weeks before quarter closes
-
-**Cons:**
-- High price ($60/month minimum) for most organizations
-- Complex setup; requires defining what you want to track
-- Overkill for individual contributors (built for teams with revenue accountability)
-
-**Best for:** Sales leaders, revenue operations, and companies where improving pipeline visibility and deal forecasting is worth the investment.
-
----
-
-## 9. Tactiq — Best Chrome Extension
-
-**Price:** Free (limited); $9.99/month Professional; $20/month Business
-
-**Free Trial:** Yes, full access to free tier
-
-**Best AI Feature:** Fast summaries; Chrome extension works on any video platform; AI-powered Q&A (ask the transcript questions)
-
-Tactiq is the lightest-weight tool on this list. Install a Chrome extension, open any video meeting (Google Meet, Zoom, Teams, WebEx), and a floating button appears: "Tactiq: Record and Summarize." Click it.
-
-The magic: Tactiq is built to give you a quick summary right after the meeting ends.
-
-The AI-powered Q&A feature is useful. After the meeting, you can ask the transcript questions: "What did we decide about the timeline?" "Who owns the design spec?" "Did anyone mention AWS?" Tactiq searches the transcript and answers. It's like having a research assistant who listened to your entire meeting.
-
-The free tier is genuinely useful: unlimited recordings, basic summaries, up to 10 API calls/month for Q&A. Most individual contributors would be happy with just the free tier. Paid tiers add features like Slack integration and custom summaries.
-
-Tactiq is explicitly browser-based, so it works anywhere a video meeting lives. You don't need to add Zoom integrations or Teams integrations—if your browser can access the meeting, Tactiq can record it.
-
-**Pros:**
-- Chrome extension for quick setup
-- Quick summaries right after the call
-- Works on any video platform (Google Meet, Zoom, Teams, WebEx)
-- AI-powered Q&A ("ask the transcript questions")
-- Free tier is genuinely useful
-
-**Cons:**
-- No CRM or Slack integration on free tier
-- Platform-specific (browser-only; doesn't work on phone calls)
-- Limited team collaboration features on free tier
-
-**Best for:** Individual contributors, contractors, and anyone who wants instant summaries without friction.
-
----
-
-## 10. Supernormal — Best for Quick Summaries
-
-**Price:** Free (limited); $15/month Pro; $29/month Business
-
-**Free Trial:** Yes, up to 30 minutes/month included
-
-**Best AI Feature:** One-click meeting summary; auto-formats into your favorite doc template; integrates with Notion, Coda, Google Docs in seconds
-
-Supernormal is the tool you use when you just want the summary formatted and dropped into your document system immediately. Click "summarize," choose a template (executive summary, meeting notes, action items), and it formats the output and sends it to Notion/Coda/Google Docs in 30 seconds.
-
-Supernormal doesn't try to be everything—it's explicitly "we transcribe, we summarize, we format, we ship it to your doc tool." That focus is refreshing.
-
-Template system is powerful. You can define custom formats: "Give me a 2-sentence overview, three key decisions, five action items, and a link to the full transcript." Supernormal learns your template and applies it to every future meeting. This is meant to save time on manual formatting.
-
-Notion integration is seamless. Meetings become pages in your Notion workspace. CRM integration is lighter than Otter or Fireflies, but if your source of truth is Notion, Supernormal is your meeting tool.
-
-The one limitation: this is transcription + summary + formatting. It's not a revenue intelligence system (like Avoma), not a CRM sync engine (like Fireflies), not a sales call platform (like tl;dv). If you need those things, look elsewhere. If you just want "record → summarize → drop into our docs," Supernormal is perfect.
-
-**Pros:**
-- One-click summary formatting
-- Custom templates (define your format once, apply to every meeting)
-- Seamless Notion integration
-- Lightweight interface; fast summaries
-
-**Cons:**
-- Limited CRM integration (no native Salesforce/HubSpot sync)
-- No speaker identification on lower tiers
-- Fewer integrations than Otter or Fireflies
-- Not designed for compliance/legal (summaries prioritize brevity over detail)
-
-**Best for:** Teams using Notion as their system of record, and anyone who just wants "record → summarize → send to our docs" without extra features.
-
----
-
-## How We Compared
-
-We compared 10 tools using public information: vendor websites, pricing pages, and product documentation. We looked at:
-- **Setup:** How each tool connects to meeting platforms.
-- **Transcription features:** Whether the vendor offers things like custom vocabulary and speaker identification.
-- **Post-call turnaround:** What each vendor says about when summaries are ready.
-- **Integration depth:** Native integrations with Slack, CRM, email, project management tools.
-- **Privacy/compliance:** Data residency, encryption, compliance certifications (GDPR, HIPAA, SOC 2).
-- **Time saved:** Which manual work each tool is designed to remove, such as CRM note entry.
-
-We did not run our own accuracy or time-saved measurements. Treat any accuracy or time-saved figure as something to check with the vendor.
-
----
-
-## Final Verdict
-
-If you're starting from zero: **use Fathom**. It's free, it works, and you can upgrade later if you need advanced features.
-
-If you're a sales team: **Fireflies.ai** (CRM sync) or **tl;dv** (prospect-ready summaries). Both are built to cut deal pipeline admin.
-
-If you need bulletproof transcripts: **Otter.ai**. Custom vocabulary and the deepest integrations on this list.
-
-If privacy is non-negotiable: **Granola**. Local processing, zero cloud sync (unless you enable it).
-
-If you're already in Notion: **Supernormal**. One-click formatting into your system of record.
-
-If you're a revenue org with budget: **Avoma**. The intelligence signals are worth the cost.
-
-The common thread: good AI meeting tools should be invisible. You click record, the tool disappears, and post-meeting summaries appear in your workflow automatically. The best ones cut manual work, reduce meeting-related emails, and eliminate the "what did we decide?" conversations that plague remote teams.
-
-Meeting overhead is solved. You just have to pick a tool and set it up. 12 weeks from now, you'll wonder how you survived without it.
+**Did AI Tools HQ run these tools?**
+No. We compared vendor pages only. Accuracy, speed and time saved are not measured here.
