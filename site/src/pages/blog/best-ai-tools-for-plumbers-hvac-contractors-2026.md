@@ -26,14 +26,14 @@ The skilled trades are under unprecedented pressure. Labor shortages mean you're
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|------------|---------------|
-| ServiceTitan | Full-suite plumbing/HVAC ops | $149/user/mo | 14 days | Moderate |
-| Housecall Pro | Solo and small team shops | $99/mo | 14 days | Easy |
-| FieldEdge | Existing Comtech users | $199/user/mo | 14 days | Moderate |
-| Jobber | All trades + field service | $149/mo (base) | 7 days | Easy |
-| XOi Technologies | Diagnostics and documentation | $500+/mo | On request | Moderate |
-| CompanyCam | Photo/video job documentation | $50/mo | 7 days | Easy |
-| Successware | Successware HVAC-specific | $250+/mo | 14 days | Moderate |
-| BuildOps | Job costing and profitability | $199/mo | 14 days | Moderate |
+| ServiceTitan | Full-suite plumbing/HVAC ops | Quote-based (not published) | Demo only | Moderate |
+| Housecall Pro | Solo and small team shops | $79/mo billed monthly (1 user) | 14 days | Easy |
+| FieldEdge | Existing Comtech users | Quote-based (not published) | None | Moderate |
+| Jobber | All trades + field service | $49/mo billed monthly or $29 billed yearly (Core, 1 user) | 14 days | Easy |
+| XOi Technologies | Diagnostics and documentation | Quote-based (not published) | Demo only | Moderate |
+| CompanyCam | Photo/video job documentation | $63/mo billed yearly (Core, 1 user) | Yes (length not stated) | Easy |
+| Successware | Successware HVAC-specific | Quote-based (not published) | Demo only | Moderate |
+| BuildOps | Job costing and profitability | Quote-based (not published) | Demo only | Moderate |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why ServiceTitan is Our Top Pick</h3>
@@ -54,7 +54,7 @@ ServiceTitan is an enterprise-grade field service management platform designed s
 - **Integrated Payments** — Accept credit, ACH, and digital wallet payments directly through invoices
 
 #### Pricing
-ServiceTitan starts at $149 per technician per month for the base platform, with additional fees for advanced modules (Financials, Marketing Automation). Most shops with 15 technicians pay $3,500-4,500 per month.
+ServiceTitan does not publish its prices; pricing is quoted through a "Get Pricing" request and a demo.
 
 #### Pros
 - Most powerful dispatch engine in the industry; proven to reduce drive time 8-12%
@@ -64,7 +64,7 @@ ServiceTitan starts at $149 per technician per month for the base platform, with
 - Advanced reporting and business intelligence built in
 
 #### Cons
-- Higher price point; can cost $50k+ annually for growing teams
+- Higher price point for growing teams (ask for a quote)
 - Steeper learning curve; typically requires 2-4 weeks of full setup and training
 - Overkill for solo contractors or small teams under 5 technicians
 - Customization sometimes requires consulting fees
@@ -95,7 +95,7 @@ Housecall Pro is a mobile-first field service platform built for contractors who
 - **Job Costing Reports** — Track labor, materials, and profitability per job and per technician
 
 #### Pricing
-Housecall Pro starts at $99 per month for the base platform, plus per-technician fees ($29-39/month). A team of 5 technicians typically pays $200-250/month total.
+Housecall Pro's Basic plan (1 user) is $79 per month billed monthly or $59 per month billed yearly. Essentials (5 users) is $189 per month billed monthly or $149 per month billed yearly. Max (8 users) is $329 per month billed monthly or $299 per month billed yearly, plus $35 per month for each additional user.
 
 #### Pros
 - Easiest onboarding of any platform; most contractors are productive within 1 week
@@ -120,7 +120,7 @@ Housecall Pro starts at $99 per month for the base platform, plus per-technician
 - Shops wanting a fast MVP before committing to a larger platform
 
 #### Our Verdict
-Housecall Pro is the best choice for contractors who need 80% of ServiceTitan's features at 30% of the cost. The mobile experience is genuinely excellent, and onboarding is fast. You give up some advanced dispatch logic and financial reporting, but for most small plumbing shops, that trade-off is worthwhile. After 2-3 years of scaling, you'll likely outgrow it—but that's success, not a weakness.
+Housecall Pro is a strong choice for contractors who want most core features with published prices. The mobile experience is genuinely excellent, and onboarding is fast. You give up some advanced dispatch logic and financial reporting, but for most small plumbing shops, that trade-off is worthwhile. After 2-3 years of scaling, you'll likely outgrow it—but that's success, not a weakness.
 
 ---
 
@@ -138,7 +138,7 @@ FieldEdge is the cloud-based successor to Comtech, offering end-to-end field ser
 - **Customer Portal** — Clients track job progress and pay invoices online
 
 #### Pricing
-FieldEdge starts at $199 per technician per month, with setup and implementation fees. Mid-sized teams (10-15 technicians) typically pay $2,500-4,000 per month total.
+FieldEdge does not publish its prices; pricing is quoted on request and varies with team size and add-ons. FieldEdge does not offer a free trial.
 
 #### Pros
 - Excellent for Comtech legacy users with existing workflows and data
@@ -180,7 +180,7 @@ Jobber is a modern field service platform serving all trades—plumbing, HVAC, e
 - **Team Messaging** — Built-in chat for dispatchers and field teams to coordinate throughout the day
 
 #### Pricing
-Jobber starts at $149 per month for the base platform (up to 2 technicians), with per-technician fees ($29/month) above that. A 5-technician shop typically pays $295-350/month.
+Jobber's Core plan (1 user) is $49 per month billed monthly or $29 per month billed yearly (lower in the first year), and its Grow plan is $199 billed monthly or $149 billed yearly. Each additional user costs $29 per month. Jobber offers a 14-day free trial.
 
 #### Pros
 - Modern, intuitive interface; no steep learning curve
@@ -223,7 +223,7 @@ XOi is a specialist platform focused on visual job documentation and technician 
 - **Video Inspection Support** — Integrates with borescope cameras for HVAC and plumbing diagnostics
 
 #### Pricing
-XOi Technologies starts at $500-800 per month depending on team size and feature selection. Typically used alongside a primary field service platform, not as a replacement.
+XOi Technologies does not publish its prices; pricing is available through a demo or sales. Typically used alongside a primary field service platform, not as a replacement.
 
 #### Pros
 - Genuinely innovative AI that saves significant documentation time
@@ -265,7 +265,7 @@ CompanyCam is a mobile-first photo and video documentation platform designed for
 - **Job Documentation Export** — Download photo sets for invoices, insurance claims, or portfolio building
 
 #### Pricing
-CompanyCam starts at $50 per month for up to 5 technicians, with additional tiers at $150/mo (15 technicians) and $400+/mo (unlimited). Most small HVAC teams pay $50-150/month.
+CompanyCam's Core plan is $63 per month billed yearly (1 user), Crew is $129 per month billed yearly (3 users), and Scale is $199 per month billed yearly (3 users). Each additional user costs $29.
 
 #### Pros
 - Extremely simple to use; technicians start capturing on day one with minimal training
@@ -308,7 +308,7 @@ Successware is an HVAC-specific field service and accounting platform that integ
 - **Integrated Accounting** — Fully integrated accounting with QuickBooks; automates invoicing and revenue recognition
 
 #### Pricing
-Successware starts at $250 per month plus per-user licensing fees ($50-75/user/month). Typical HVAC shop with 8-10 technicians pays $600-1,200 per month.
+Successware does not publish its prices; pricing is available through a demo.
 
 #### Pros
 - Purpose-built for HVAC; deep understanding of service agreements and seasonal demand patterns
@@ -351,7 +351,7 @@ BuildOps is a job costing and financial management platform built on top of your
 - **Dashboard & Reporting** — Visual profitability dashboards; customizable reports by service type, technician, or customer
 
 #### Pricing
-BuildOps starts at $199 per month for integration with your existing field service platform. Most contractors pay $199-400/month depending on team size and customization.
+BuildOps does not publish its prices; pricing is available through a demo.
 
 #### Pros
 - Integrates seamlessly with ServiceTitan, Jobber, Housecall Pro, and others
