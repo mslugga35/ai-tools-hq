@@ -30,7 +30,7 @@ This guide covers 8 production-ready tools used by thousands of contractors nati
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|-----------|--------------|
-| **ServiceTitan** | Multi-trade, large teams | $99-299/user/mo | 14 days | Moderate (2-3 days) |
+| **ServiceTitan** | Multi-trade, large teams | Price on request | 14 days | Moderate (2-3 days) |
 | **Housecall Pro** | Small-to-mid home services | $79-329/mo (billed monthly) | 14 days | Very Easy (2-4 hours) |
 | **Jobber** | Small contractors, solopreneurs | $49-199/mo (billed monthly) | 14 days | Very Easy (1-2 hours) |
 | **FieldEdge** | HVAC, plumbing specialists | $150-500/mo | No free trial (free demo) | Moderate (1-2 days) |
@@ -61,7 +61,7 @@ ServiceTitan is the most comprehensive field service management platform availab
 
 ### Pricing
 
-ServiceTitan operates on a per-user model: $99/user/month for the base Essential tier, $199/user/month for Professional, and $299/user/month for Premium (which includes advanced AI features). Minimum 3-user commitment typically required. Total cost for a 10-person team ranges $1,200-$3,600/month depending on tier. Setup fee: $1,000-$2,000.
+ServiceTitan does not publish prices; it quotes each business individually. Ask for a written quote that covers the per-user rate, any minimum commitment and setup fees.
 
 ### Pros
 
@@ -447,7 +447,7 @@ Workiz is the balanced choice. It offers more features than Jobber, better prici
 
 **Industry Specialization**: HVAC and plumbing contractors benefit most from FieldEdge's equipment tracking and seasonal scheduling. General home services contractors are well-served by Housecall Pro or Jobber. Commercial contractors should evaluate BuildOps.
 
-**Budget**: If cost is the limiting factor, Jobber ($49-$199/mo) and Workiz ($39-$199/mo) are excellent. Mid-market should budget $150-$500/month. Enterprise operations expect $200-$600/month per user for ServiceTitan.
+**Budget**: If cost is the limiting factor, Jobber ($49-$199/mo) and Workiz ($39-$199/mo) are excellent. Mid-market should budget $150-$500/month. Enterprise operations should ask ServiceTitan for a quote, since it publishes no price.
 
 **Integration Needs**: If you use QuickBooks, Stripe, and Google Workspace, nearly all platforms integrate. If you need custom ERPs or legacy systems, ServiceTitan and BuildOps offer the most flexibility.
 

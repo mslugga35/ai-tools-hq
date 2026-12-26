@@ -43,12 +43,12 @@ Here are the 11 tools that actually move the needle.
 | Daily writing tasks | ChatGPT | $20/mo (or free) | Staff hours + freelance writers |
 | All visual design | Canva AI | Free (Pro for Nonprofits) | Designer ($50-150/hr) |
 | Donor email campaigns | Mailchimp | Free (up to 250 contacts; 15% nonprofit discount on paid plans) | Constant Contact/HubSpot ($100+/mo) |
-| Polishing communications | Grammarly | $12/mo (50% nonprofit discount) | Copyeditor ($50-100/hr) |
+| Polishing communications | Grammarly | $12/mo billed yearly (50% nonprofit discount) | Copyeditor ($50-100/hr) |
 | Meeting transcription | Fireflies AI | Free (up to 800 min/mo) | Manual note-taking + assistant |
 | Operations & docs | Notion AI | $20 per user/month billed yearly (Business), includes AI; free base Notion | Shared drives + tribal knowledge |
 | Impact video creation | Lumen5 | Free tier available | Video editor ($100-500/project) |
 | Audio transcription | Otter AI | Free (300 min/mo) | Temi ($25+) or manual transcription |
-| Podcast/video editing | Descript | $24/mo | Video editor ($2K-5K per project) |
+| Podcast/video editing | Descript | $24/mo billed yearly | Video editor ($2K-5K per project) |
 | Research & competitive analysis | Perplexity AI | Free | Hours of manual research |
 
 ---
@@ -120,7 +120,7 @@ Real workflow example: An animal rescue needed to promote their adoption event. 
 **Price:** 
 - Canva for Nonprofits: Completely free
 - Verify your nonprofit status through TechSoup or direct Canva application
-- Commercial Canva Pro: $13/month, but you don't need it if you qualify for the nonprofit version
+- Commercial Canva Pro: $18/month, but you don't need it if you qualify for the nonprofit version
 
 **Free Tier:**
 - Canva for Nonprofits includes all Pro features
@@ -181,7 +181,7 @@ Grammarly offers nonprofits a 50% discount through TechSoup. A development direc
 Real workflow example: A nonprofit's board update went through Grammarly before sending to donors. It caught three instances of repeated phrases, suggested a stronger opening sentence, and flagged two passive constructions that made the organization sound weak. The version Grammarly suggested was 8% shorter and 40% more persuasive by tone. Same facts, better writing.
 
 **Price:** 
-- Pro: $12/month (50% nonprofit discount through TechSoup = $6/month)
+- Pro: $12/month billed yearly, $30 monthly (50% nonprofit discount through TechSoup = $6/month)
 - Enterprise: contact sales
 
 **Free Tier:**
@@ -397,12 +397,12 @@ You don't need all 11 tools. Here's how to build based on your capacity and budg
 
 Add to Tier 1:
 - ChatGPT Plus ($20) — faster responses, better for daily use
-- Grammarly ($6 with nonprofit discount) — for all written communications
+- Grammarly ($6 with nonprofit discount, billed yearly) — for all written communications
 - Notion Business with AI ($20 billed yearly) — for internal documentation and templates
-- Descript ($24) — if you're producing any video/podcast content
+- Descript ($24 billed yearly) — if you're producing any video/podcast content
 - Otter AI (free is enough, but Pro = $16.99) — for heavy transcription needs
 
-**Total cost: about $87/month**
+**Total cost: about $87/month** (Grammarly, Notion and Descript billed yearly)
 **Coverage: 95% of nonprofit operations**
 **Best for: Organizations with 3-10 staff, active content production**
 
@@ -411,7 +411,7 @@ Add to Tier 1:
 Add to Tier 2:
 - Perplexity Pro ($20)
 - Lumen5 upgrade for faster rendering ($19-149, billed yearly)
-- Descript Creator if making lots of video ($35)
+- Descript Creator if making lots of video ($35 billed monthly, $24 billed yearly)
 - Additional Mailchimp features or integration if you've scaled past 250 contacts
 
 **Total cost: $200-350/month**

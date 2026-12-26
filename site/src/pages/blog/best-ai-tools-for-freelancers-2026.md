@@ -36,12 +36,12 @@ These 10 tools cover the entire freelance lifecycle: winning clients, managing p
 | **Proposals & Pitching** | [Claude](/tools/claude) | Free – $20/mo | Hours of client research |
 | **Writing & Content** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | First-draft grind |
 | **Copywriting at Scale** | [Jasper](/tools/jasper) | From $69/mo | Junior copywriter |
-| **Design & Visuals** | [Canva AI](/tools/canva-ai) | Free – $12/mo billed yearly | Outsourcing to designers |
+| **Design & Visuals** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Outsourcing to designers |
 | **Premium Creative Assets** | [Midjourney](/tools/midjourney) | From $10/mo | Stock photo subscriptions |
-| **Writing Polish** | [Grammarly](/tools/grammarly) | Free – $12/mo | Manual proofreading |
+| **Writing Polish** | [Grammarly](/tools/grammarly) | Free – $12/mo billed yearly | Manual proofreading |
 | **Project Management** | [Notion AI](/tools/notion-ai) | Free – $10/mo (billed yearly) | Spreadsheet chaos |
 | **Client Calls** | [Otter.ai](/tools/otter-ai) | Free – $17/mo | Manual note-taking |
-| **Video & Audio** | [Descript](/tools/descript) | Free – $24/mo | Expensive editors |
+| **Video & Audio** | [Descript](/tools/descript) | Free – $24/mo billed yearly | Expensive editors |
 | **Research** | [Perplexity AI](/tools/perplexity-ai) | Free – $20/mo | Endless Googling |
 
 ---
@@ -182,7 +182,7 @@ The workflow for freelancers: generate 4-8 options in Midjourney, select and ups
 
 ### 6. Grammarly — Best for Polishing Everything Client-Facing
 
-**Price:** Free / $12/mo (Pro)
+**Price:** Free / $12/mo billed yearly, $30 monthly (Pro)
 **Free Tier:** Yes — basic grammar and spelling
 
 Every email, proposal, deliverable, and Slack message you send shapes how clients perceive your professionalism. One typo in a proposal won't lose the deal. A pattern of sloppy writing will.
@@ -200,7 +200,7 @@ For freelance writers and editors specifically, Grammarly Pro's plagiarism check
 - Free tier handles the basics well enough for most freelancers
 
 **Cons:**
-- Pro at $12/month is pricey for what it does — evaluate whether the free tier is sufficient
+- Pro at $12/month billed yearly ($30 monthly) is pricey for what it does — evaluate whether the free tier is sufficient
 - Can be overly aggressive with suggestions — not every recommendation improves the writing
 - Sometimes conflicts with intentional style choices (informal copy, creative writing)
 
@@ -282,7 +282,7 @@ Freelance podcasters and course creators benefit from Descript's publishing tool
 **Cons:**
 - Complex edits (color grading, motion graphics, multi-cam) still need traditional editors
 - AI features work best with clear, single-speaker audio
-- $24/month minimum for useful tier — free tier is very limited
+- $24/month (billed yearly) minimum for useful tier — free tier is very limited
 
 ---
 

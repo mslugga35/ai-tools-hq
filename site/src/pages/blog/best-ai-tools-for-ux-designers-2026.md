@@ -37,7 +37,7 @@ But not all AI design tools are created equal. Some are feature-bloat hype (with
 
 | Tool | Category | Best For | Starting Price | Free Tier |
 |------|----------|----------|-----------------|-----------|
-| **Figma AI** | Design & Prototyping | Collaborative design, layout generation | Free (paid from $16/seat/mo) | Yes |
+| **Figma AI** | Design & Prototyping | Collaborative design, layout generation | Free (paid from $16/seat/mo billed yearly, $20 monthly) | Yes |
 | **Maze** | Testing & Analytics | AI-powered usability testing | Free (paid plans custom priced) | Yes |
 | **Attention Insight** | Eye-Tracking Prediction | Heatmap predictions without eye-tracking hardware | €29-299/mo | 14-day trial |
 | **Uizard** | Wireframing & Prototyping | Text-to-design, sketch-to-wireframe | Free (paid $12-39/mo billed yearly) | Yes |
@@ -48,7 +48,7 @@ But not all AI design tools are created equal. Some are feature-bloat hype (with
 
 ## 1. Figma AI — Best for Collaborative Design & Layout Generation
 
-**Price:** Free tier available; paid plans start at $16/month per full seat (Professional).
+**Price:** Free tier available; paid plans start at $16/month per full seat billed yearly, $20 monthly (Professional).
 
 **Best for:** Teams building design systems, rapid iteration, and cross-functional handoff.
 

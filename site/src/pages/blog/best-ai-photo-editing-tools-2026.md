@@ -204,7 +204,7 @@ Remove.bg has closed as a standalone service; its site now redirects to Canva, s
 
 **What it's best for:** Anyone wanting to enhance portrait photos, touch skin, improve eyes, and apply professional-level retouching without Photoshop skills.
 
-**Pricing:** Free tier with limited edits; Premium $3.99/month or $39.99/year.
+**Pricing:** Free tier with limited edits; paid Premium plan (check Lensa for the current price).
 
 **Free trial:** Full free tier available.
 
@@ -214,7 +214,7 @@ Lensa specializes in making people look good. The Portrait Enhance feature uses 
 
 The Eye Enhance tool sharpens eyes, increases catchlights (reflections), and deepens iris color. Lip enhancement adds saturation and definition. The Smile effect detects mouth position and widens smiles naturally.
 
-The free tier includes basic edits with watermarks. Premium ($3.99/month) removes watermarks and unlocks Lensa's full suite: Advanced Portrait Enhance (multiple intensity levels), Face Swap (fun but not for serious work), and Reenact (animate still photos). The mobile app is polished, making it ideal for influencers and content creators editing on phones.
+The free tier includes basic edits with watermarks. Premium removes watermarks and unlocks Lensa's full suite: Advanced Portrait Enhance (multiple intensity levels), Face Swap (fun but not for serious work), and Reenact (animate still photos). The mobile app is polished, making it ideal for influencers and content creators editing on phones.
 
 Lensa is lighter-weight than Photoshop but heavier than a basic filter app. It's purpose-built for the "portrait selfie editing" niche where Instagram influencers, LinkedIn professionals, and dating app users congregate. For landscape photography or product editing, look elsewhere. For making people photogenic, it's a killer $3.99/month.
 
@@ -222,7 +222,7 @@ Lensa is lighter-weight than Photoshop but heavier than a basic filter app. It's
 - Portrait retouching preserves natural likeness
 - Eye and lip enhancement is subtle and professional
 - Mobile app is polished and fast
-- Premium tier is super affordable ($3.99/month)
+- Premium tier is a low-cost add-on (check Lensa for the current price)
 - Great for selfies, headshots, and Instagram photos
 - AI adjusts to skin tone, age, and face shape
 
@@ -241,7 +241,7 @@ Lensa is lighter-weight than Photoshop but heavier than a basic filter app. It's
 
 **What it's best for:** Non-designers, small business owners, and marketing teams creating social media graphics, flyers, and branded content.
 
-**Pricing:** Free tier with basic AI; Pro $12.99/month or $119.99/year; Teams $180/month for 5 users.
+**Pricing:** Free tier with basic AI; Pro $18/month or $144 billed yearly; Business $25 per person per month.
 
 **Free trial:** Full free tier; 7-day free trial for Pro features.
 
@@ -251,7 +251,7 @@ Canva's genius is accessibility. Most users aren't photographers; they're market
 
 The AI features integrate seamlessly into templates. Start with a Canva-designed social media post, upload a background image, and Magic Edit removes logo watermarks or unwanted people. Magic Expand lets you resize a 1200x630 Facebook image to 1200x900 for Pinterest, and AI fills the extra space intelligently. This isn't Photoshop-grade control, but it is much quicker for simple edits.
 
-The Pro tier ($12.99/month) includes unlimited AI edit requests, higher resolution exports, and brand kit tools. For small teams, it's the efficiency tool that pays for itself through time savings. Templates, Magic Edit, and Magic Expand keep simple social graphics quick, which is a big part of Canva's appeal.
+The Pro tier ($18/month) includes unlimited AI edit requests, higher resolution exports, and brand kit tools. For small teams, it's the efficiency tool that pays for itself through time savings. Templates, Magic Edit, and Magic Expand keep simple social graphics quick, which is a big part of Canva's appeal.
 
 The tradeoff is control. You get smart defaults, not pixel-perfect precision. Professional designers might find Canva's AI simplistic. For brand consistency and team collaboration, though, Canva beats Figma and Adobe's team offerings.
 
@@ -259,7 +259,7 @@ The tradeoff is control. You get smart defaults, not pixel-perfect precision. Pr
 - Integrated design + AI editing in one platform
 - Templates accelerate project start
 - Magic Edit and Magic Expand are intuitive
-- Pro tier affordable at $12.99/month
+- Pro tier affordable at $18/month
 - Excellent for team collaboration
 - Mobile app works well for quick edits
 
@@ -315,7 +315,7 @@ The free tier is limited but functional. Premium ($9.99/month) unlocks unlimited
 
 **What it's best for:** Creative professionals and designers wanting AI-powered generative fill, style transfer, and experimental editing without Photoshop's learning curve.
 
-**Pricing:** Free tier with limited generations; Pro $9.99/month; Teams $399/month.
+**Pricing:** Free tier with limited generations; paid Pro plan (see Clipdrop's site for the current price).
 
 **Free trial:** Full free tier with 15 generations/month.
 
@@ -325,7 +325,7 @@ Clipdrop is built on Stability AI's models, giving it powerful generative capabi
 
 Uncrop extends your image—useful for social media where you need specific aspect ratios. A 1000x1000 portrait becomes 1200x800 for Instagram Stories, with AI generating context on the sides. Relight adjusts lighting direction and intensity without affecting composition. These tools work in Clipdrop's web editor, which is fast and responsive.
 
-The Pro tier ($9.99/month) removes generation limits and unlocks the API for automation. The free tier grants 15 generations monthly—enough for casual experimentation but tight for production work. For freelancers and agencies, Pro is essential.
+The Pro tier removes generation limits and unlocks the API for automation. The free tier grants 15 generations monthly—enough for casual experimentation but tight for production work. For freelancers and agencies, Pro is essential.
 
 Clipdrop feels experimental in the best way. It's where designers go to try wild ideas before finalizing in Photoshop. The upside is creative flexibility; the downside is less control than Adobe's tools. If you want to paint with AI rather than precisely mask and fill, Clipdrop wins.
 
@@ -333,7 +333,7 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 - Generative Fill quality rivals Adobe Firefly
 - Uncrop (extend canvas) works excellently
 - Web-based; no installation needed
-- Pro tier is affordable ($9.99/month)
+- Pro tier is a simple upgrade (see Clipdrop's site for the price)
 - Fast generation speeds
 - Great for experimental, creative work
 
@@ -354,14 +354,14 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 |------|----------|-------|
 | Adobe Firefly | Pros | $22.99-$69.99/mo |
 | Luminar Neo | Photographers | One-time purchase |
-| Pixlr | Budget | Free-$7.99/mo |
+| Pixlr | Budget | Free-$9.99/mo |
 | Photoroom | E-Commerce | Free-$34.99/mo |
 | Topaz Photo | Upscaling | $199/yr |
 | Remove.bg | — | Closed (now Canva) |
-| Lensa | Portraits | Free-$3.99/mo |
-| Canva | Non-Designers | Free-$119.99/yr |
+| Lensa | Portraits | Free; paid (see Lensa) |
+| Canva | Non-Designers | Free-$144/yr |
 | Fotor | Batch Edits | Free-$99.99/yr |
-| Clipdrop | Generative | Free-$9.99/mo |
+| Clipdrop | Generative | Free; paid Pro |
 
 ---
 
@@ -379,7 +379,7 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 
 **Remove.bg** is closed as a standalone service. For background removal, use Canva or Photoroom instead.
 
-**Choose Lensa** if you're enhancing portraits on mobile or desktop and want results in seconds. The $3.99/month subscription is so cheap that even occasional users break even.
+**Choose Lensa** if you're enhancing portraits on mobile or desktop and want results in seconds. Check the current subscription price in the app before you pay.
 
 **Choose Canva** if you're a non-designer creating social media or marketing materials. The integrated design + AI editing platform saves hours compared to using separate tools.
 

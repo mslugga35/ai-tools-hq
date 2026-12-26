@@ -33,7 +33,7 @@ This guide covers 8 AI tools that solve the real workflow problems photographers
 
 | Tool | Category | Best For | Starting Price | Key Feature |
 |------|----------|----------|----------------|-------------|
-| **Aftershoot** | Culling + Editing | Wedding/event photographers | From $10/mo (culling) | Style-trained AI editing |
+| **Aftershoot** | Culling + Editing | Wedding/event photographers | From $10/mo billed yearly (culling) | Style-trained AI editing |
 | **Imagen AI** | AI Editing | High-volume portrait/wedding | $0.05/photo + $7/mo minimum | Personal AI profile |
 | **Narrative Select** | Culling | Fast photo selection | From $10/mo (billed yearly) | Speed-focused culling |
 | **Topaz Photo** | Enhancement | Noise reduction, upscaling | $199/yr | Best-in-class denoising |
@@ -238,7 +238,7 @@ Pixieset handles what happens after editing: client galleries, proofing, print f
 
 ## Which AI Photography Tool Should You Start With?
 
-**Spending too many hours culling photos?** Start with **Aftershoot** (culling from $10/month, 30-day free trial) or **Narrative Select** (fastest workflow).
+**Spending too many hours culling photos?** Start with **Aftershoot** (culling from $10/month billed yearly, $15 monthly, 30-day free trial) or **Narrative Select** (fastest workflow).
 
 **Editing is your bottleneck?** **Imagen AI** or **Aftershoot's editing** with personal style profiles.
 

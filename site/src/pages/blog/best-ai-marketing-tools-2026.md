@@ -257,7 +257,7 @@ The tradeoff is feature depth. EmailOctopus doesn't have the advanced segmentati
 
 **Pros:**
 - Generous free tier: 2,500 subscribers and 10,000 emails/month
-- Pro pricing starts at $9/month, significantly cheaper than Mailchimp
+- Pro pricing starts at $9/month billed yearly, significantly cheaper than Mailchimp
 - Simple interface with a short learning curve
 - AI subject line generation and send-time optimization included
 

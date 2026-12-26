@@ -38,11 +38,11 @@ We researched AI tools through the lens of a working real estate agent's daily w
 | **Property Videos** | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=real-estate) | From $19/mo | Videographer ($500+/shoot) |
 | **Listing Voiceovers** | [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) | Free – $22/mo | Voice actor |
 | **Marketing Materials** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Graphic designer |
-| **Email Campaigns** | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) | Free – $24/mo | Email marketing service |
+| **Email Campaigns** | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) | Free – from $9/mo billed yearly | Email marketing service |
 | **Contract Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=real-estate) | Free – $36/mo | DocuSign (at half the price) |
 | **CRM + Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=real-estate) | From $47/mo | Separate CRM + invoicing tools |
 | **Market Research** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Hours of manual research |
-| **Scheduling** | [Motion](/tools/motion) | $29/seat/mo (Business AI) | Showing coordination headaches |
+| **Scheduling** | [Motion](/tools/motion) | $29/seat/mo billed yearly, $49 monthly (Business AI) | Showing coordination headaches |
 
 ---
 
@@ -170,14 +170,14 @@ The real estate-specific templates are where Canva shines. Hundreds of pre-built
 
 ## 6. EmailOctopus — Best Email Marketing for Real Estate Agents
 
-**Price:** Free (up to 2,500 subscribers) / $24/mo (10K subscribers)
+**Price:** Free (up to 2,500 subscribers) / Pro from $9/mo billed yearly ($10 monthly)
 **Free Tier:** Yes — 2,500 subscribers, 10,000 emails/month
 
 The money in real estate is in the follow-up. Studies show it takes 8-12 touchpoints before a lead converts to a client, and most agents give up after 2-3. [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) automates the follow-up so you never drop a lead again.
 
 Set up drip campaigns for every stage of the buyer journey: "just browsing" leads get monthly market updates and neighborhood guides. Active buyers get new listing alerts and mortgage rate changes. Past clients get anniversary check-ins and home value updates. Each sequence runs automatically — you set it up once and it nurtures leads for months.
 
-The free tier is exceptionally generous for agents building their database. 2,500 contacts and 10,000 emails per month covers most solo agents for their first 1-2 years. By the time you outgrow it, the ROI from converted leads will more than cover the $24/month upgrade.
+The free tier is exceptionally generous for agents building their database. 2,500 contacts and 10,000 emails per month covers most solo agents for their first 1-2 years. By the time you outgrow it, the ROI from converted leads will more than cover the cost of a paid plan.
 
 **Pros:**
 - Free tier covers 2,500 contacts — most agents won't outgrow this for a year
@@ -268,7 +268,7 @@ For agents on the Plus plan, the custom GPTs are worth exploring. Build a GPT tr
 
 ## 10. Motion — Best AI Scheduling for Showings and Client Meetings
 
-**Price:** $29/seat/mo (Business AI); see Motion's site for other plans
+**Price:** $29/seat/mo billed yearly, $49 monthly (Business AI); see Motion's site for other plans
 **Free Tier:** 7-day trial
 
 Scheduling showings is a logistics nightmare. You're coordinating between buyers, sellers, listing agents, inspectors, and your own packed calendar — often with 30 minutes of drive time between appointments. One cancellation cascades into a reshuffled afternoon.
@@ -298,7 +298,7 @@ Don't subscribe to all 10 tools at once. Start with what solves your biggest dai
 Start free. Claude (free tier) for writing and analysis, EmailOctopus (free) for building your email list, and Canva (free) for marketing materials. Total cost: $0/month.
 
 **If you're an active agent (6-20 deals/year):**
-Add Jasper for listing descriptions, SignWell for contracts, and Motion for scheduling. Total cost: ~$135/month (monthly billing) — roughly the cost of one transaction coordinator hour.
+Add Jasper for listing descriptions, SignWell for contracts, and Motion for scheduling. Total cost: ~$155/month (monthly billing) — roughly the cost of one transaction coordinator hour.
 
 **If you're a top producer (20+ deals/year):**
 The full stack pays for itself. Synthesia and ElevenLabs for listing videos, Outseta for CRM and billing, and premium tiers across the board. Total cost: ~$300/month (monthly billing) — less than a single professional listing video shoot.

@@ -419,7 +419,7 @@ Speaker identification is available via the API but requires additional processi
 ## Frequently Asked Questions
 
 **What is the most accurate AI transcription tool in 2026?**
-Rev's human-review option is aimed at the highest accuracy, but costs more. We did not measure accuracy, so try a sample of your own audio before choosing. For cost-conscious teams, Deepgram at $0.26/hour is worth a look.
+Rev's human-review option is aimed at the highest accuracy, but costs more. We did not measure accuracy, so try a sample of your own audio before choosing. For cost-conscious teams, AssemblyAI at $0.15/hour is worth a look (Deepgram is $0.26/hour).
 
 **Can I use these tools for live meeting transcription?**
 Yes. Otter.ai, Deepgram, and AssemblyAI support real-time meeting transcription with integrations for Zoom, Google Meet, and Teams. Otter and Notta have the most seamless real-time experiences.
@@ -431,7 +431,7 @@ Descript is purpose-built for podcasters. The transcript-to-video editing loop, 
 Yes, most support video. Descript and Sonix excel at video transcription. Trint is optimized for video content extraction. Others handle video but focus on audio.
 
 **What's the cheapest option for heavy transcription users?**
-Deepgram at $0.26/hour for 100+ hours monthly. For human-interaction preferences, AssemblyAI's pricing at $0.15/hour. Both offer free tiers to test before committing.
+Of the two API services, AssemblyAI at $0.15/hour costs less than Deepgram at $0.26/hour, which adds up at 100+ hours a month. Both offer free tiers to test before committing.
 
 **Can I host transcription tools on-premises?**
 Whisper is open-source and can run locally. Other tools are cloud-only but offer API-first architecture allowing integration into private systems.

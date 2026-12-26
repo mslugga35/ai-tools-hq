@@ -21,13 +21,13 @@ We researched over 20 AI Chrome extensions across writing, research, automation,
 |----------|----------|-------|-------------|
 | **All-in-One Assistant** | Monica AI | Free / $9.90/mo | Multi-model sidebar that reads any page — GPT-4o, Claude, Gemini |
 | **Research & Search** | Perplexity | Free / $20/mo (Pro) | Context-aware search with real citations, not hallucinated links |
-| **Writing** | Grammarly | Free / $12/mo | Still the most reliable real-time grammar + AI rewriting |
-| **Multi-Model Comparison** | Sider | Free / $8.99/mo | Query multiple models simultaneously, compare answers side-by-side |
+| **Writing** | Grammarly | Free / $12/mo billed yearly ($30 monthly) | Still the most reliable real-time grammar + AI rewriting |
+| **Multi-Model Comparison** | Sider | Free / from $10/mo | Query multiple models simultaneously, compare answers side-by-side |
 | **Browser Automation** | HARPA AI | Free (BYOK) / $14/mo | Page-aware commands, web scraping, price monitoring |
-| **Web Research + Docs** | Merlin AI | Free / $14.25/mo | Live web search, document analysis, YouTube summaries |
+| **Web Research + Docs** | Merlin AI | Free / paid (see vendor) | Live web search, document analysis, YouTube summaries |
 | **No-Code Workflows** | Bardeen | Free (100 credits) / Paid | Natural-language playbooks that connect browser actions to apps |
-| **Meeting Transcription** | Fireflies.ai | Free / $10/user/mo | Real-time transcription, AI summaries, searchable meeting archive |
-| **Academic Papers** | SciSpace | Free / $12/mo | Explains equations, interprets tables, finds related papers |
+| **Meeting Transcription** | Fireflies.ai | Free / $10/user/mo billed yearly | Real-time transcription, AI summaries, searchable meeting archive |
+| **Academic Papers** | SciSpace | Free / $12/mo billed yearly ($20 monthly) | Explains equations, interprets tables, finds related papers |
 | **Research Highlighting** | Glasp | Free | Social highlighting + AI summaries on any webpage or PDF |
 
 ---
@@ -120,7 +120,7 @@ What separates Grammarly from AI writing tools like Monica or Merlin: it's purpo
 
 **Limitations:**
 - AI writing suggestions on Pro sometimes feel generic — it rewrites for "clarity" at the expense of personality
-- $12/mo Pro is competitive, but Business at $25/user/mo adds up for teams
+- Pro at $12/mo billed yearly ($30 monthly) is competitive, but per-member pricing adds up for teams
 - Occasionally flags correct but uncommon grammatical constructions as errors
 - The generative AI feature overlaps with tools you might already have (ChatGPT, Claude)
 
@@ -130,7 +130,7 @@ What separates Grammarly from AI writing tools like Monica or Merlin: it's purpo
 
 ## 4. Sider — Best for Multi-Model Comparison
 
-**Price:** Free (limited) / Basic $8.99/mo / Pro $12.99/mo / Unlimited $24.99/mo
+**Price:** Free (limited) / paid plans from $10/mo billed monthly, or $7.50/mo billed yearly
 **Category:** AI Assistant / Model Comparison
 **Best for:** Power users who want to query GPT-4o, Claude, and Gemini simultaneously and compare answers
 
@@ -149,7 +149,7 @@ Beyond group chat, Sider functions as a capable AI sidebar for reading assistanc
 - Free tier is very limited — you'll hit the cap quickly
 - Group chat burns through credits faster (each model counts as a separate query)
 - UI can feel crowded when comparing 3+ model responses on a small screen
-- Basic tier at $8.99/mo doesn't include all models — Pro needed for full access
+- The entry paid tier doesn't include all models — a higher plan is needed for full access
 
 **Who it's for:** AI power users who already know the difference between models and want to pick the best answer for each task. Developers comparing code solutions, writers testing different creative approaches, analysts who want multiple perspectives before committing to an answer.
 
@@ -189,7 +189,7 @@ What makes HARPA different from general AI assistants: it's page-aware *and* act
 
 ## 6. Merlin AI — Best for Web Search + Document Analysis
 
-**Price:** Free (limited daily queries) / Pro $14.25/mo / Team $12/user/mo
+**Price:** Free (limited daily queries) / Pro and Team (see Merlin's site for current prices)
 **Category:** AI Assistant / Research
 **Best for:** People who need live web search answers and document analysis inside their browser
 
@@ -207,7 +207,7 @@ Document analysis is the other standout feature. Upload PDFs, paste URLs, or hig
 
 **Limitations:**
 - Free tier daily query limit is restrictive — serious users will hit it fast
-- Pro at $14.25/mo is above average for an AI sidebar extension
+- Compare Pro's current price with other AI sidebar extensions before paying
 - Web search results occasionally include outdated or low-quality sources
 - Extension can feel sluggish when processing long documents
 
@@ -267,7 +267,7 @@ The transcript quality is strong across English and 100+ languages, with speaker
 - Free tier limits storage to 400 minutes per team and omits some AI features
 - Transcription accuracy drops noticeably with heavy accents or background noise
 - The bot joining your call is visible to all participants — some find this awkward
-- $10/user/mo adds up for teams — 10-person team is $100/mo
+- $10/user/mo (billed yearly) adds up for teams — 10-person team is $100/mo
 
 **Who it's for:** Anyone in more than 3 meetings per week who wastes time writing notes or searching Slack for "what did we agree on?" Freelancers use it for client call records; managers use it for accountability. If your meetings already have clear written agendas and minutes, you won't need it.
 
@@ -297,7 +297,7 @@ The standout feature: equation and table interpretation. Highlight a complex equ
 - Only useful if you regularly read academic or scientific papers
 - Explanation quality varies by field — STEM papers get better results than humanities
 - Free tier limits daily AI explanations
-- Premium at $12/mo is reasonable but niche — most people won't need it
+- Premium at $12/mo billed yearly ($20 monthly) is reasonable but niche — most people won't need it
 
 **Who it's for:** Graduate students, research assistants, and professionals who read scientific papers as part of their job. If you regularly encounter papers with unfamiliar statistical methods, complex equations, or dense methodology sections, SciSpace can make those papers much easier to get through.
 
@@ -341,14 +341,14 @@ Install at most 2-3 AI extensions at once. More than that and you'll face:
 
 Our recommended combos by role:
 
-| Your Role | Extension 1 | Extension 2 | Monthly Cost |
+| Your Role | Extension 1 | Extension 2 | Cost (billed monthly) |
 |-----------|-------------|-------------|--------------|
-| **Writer** | Grammarly (free or Pro) | Monica AI | $0 – $22/mo |
+| **Writer** | Grammarly (free or Pro) | Monica AI | $0 – $40/mo |
 | **Researcher** | Perplexity | Glasp | $0 – $20/mo |
-| **Developer** | Sider (model comparison) | HARPA AI (automation) | $0 – $23/mo |
-| **Sales / Marketing** | Bardeen | Merlin AI | $10 – $24/mo |
-| **Student** | SciSpace | Perplexity | $0 – $32/mo |
-| **Manager** | Fireflies.ai | Grammarly | $0 – $22/mo |
+| **Developer** | Sider (model comparison) | HARPA AI (automation) | $0 – $24/mo |
+| **Sales / Marketing** | Bardeen | Merlin AI | $10/mo plus Merlin's price |
+| **Student** | SciSpace | Perplexity | $0 – $40/mo |
+| **Manager** | Fireflies.ai | Grammarly | $0 – $48/mo |
 
 ---
 

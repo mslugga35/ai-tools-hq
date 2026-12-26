@@ -11,7 +11,7 @@ faqs:
   - question: "Will AI replace book authors?"
     answer: "No. AI-generated books are immediately recognizable by their lack of authentic voice, lived experience, and narrative surprise. What AI does well is eliminate friction in the writing process: brainstorming plot alternatives when you're stuck, suggesting prose variations for a flat paragraph, catching structural issues across 80,000 words, and handling the business side of publishing. The best-selling indie authors in 2026 use AI as a creative collaborator and business tool — they write faster and market smarter, but the stories remain fundamentally human."
   - question: "How much do writing AI tools cost?"
-    answer: "Basic writing assistants (Sudowrite Hobby plan) start at $10/month. Full-featured writing platforms (NovelCrafter, Sudowrite Pro) run $20-22/month. Professional editing tools (ProWritingAid Premium) cost $30/month or $120/year. Publishing market research (Publisher Rocket) is a one-time $100 purchase. AI editing services (Marlowe) offer per-report pricing at $29.95. Most authors spend $50-100/month total on their AI tool stack."
+    answer: "Basic writing assistants (Sudowrite Hobby plan) start at $10/month billed yearly ($19 billed monthly). Among fuller writing platforms, NovelCrafter runs $20/month and Sudowrite Professional $22/month billed yearly ($29 monthly). Professional editing tools (ProWritingAid Premium) cost $30/month or $120/year. Publishing market research (Publisher Rocket) is a one-time $100 purchase. AI editing services (Marlowe) offer per-report pricing at $29.95. Most authors spend $50-100/month total on their AI tool stack."
   - question: "Which AI writing tool should I start with?"
     answer: "Start with your biggest bottleneck. If you struggle with first drafts or writer's block, Sudowrite's brainstorming and prose generation gets you moving. If your drafts are complete but need polish, ProWritingAid catches style, structure, and readability issues that self-editing misses. If you're ready to publish but don't know your market, Publisher Rocket shows exactly what readers search for and what sells. Most authors implement 2-3 tools — one for drafting, one for editing, one for publishing."
 ---
@@ -35,7 +35,7 @@ But this is also 2026, and the tooling has fundamentally changed. AI isn't here 
 
 | Tool | Best For | Starting Price | Category |
 |------|----------|-----------------|----------|
-| **Sudowrite** | AI-assisted drafting & editing | $10/month | Writing Assistant |
+| **Sudowrite** | AI-assisted drafting & editing | $10/month billed yearly | Writing Assistant |
 | **NovelCrafter** | Novel planning & worldbuilding | $20/month | Writing Platform |
 | **ProWritingAid** | Deep structural editing | $30/month | AI Editor |
 | **Marlowe by Authors AI** | Manuscript analysis & feedback | $29.95/report | Editorial Service |
@@ -48,7 +48,7 @@ But this is also 2026, and the tooling has fundamentally changed. AI isn't here 
 
 ## 1. Sudowrite — Best AI Writing Assistant for Authors
 
-**Price:** $10/month (Hobby) | $22/month (Pro) | Free trial available
+**Price:** $10/month (Hobby) | $22/month (Professional), billed yearly ($19 and $29 billed monthly) | Free trial available
 
 **Best for:** Fiction writers who struggle with first drafts, writer's block, and real-time prose revision.
 
@@ -56,7 +56,7 @@ Sudowrite has become the de facto standard for fiction authors in 2026. It sits 
 
 Here's what authors actually use it for: You're writing a tense scene between two characters and the dialogue feels flat. Highlight the lines, click "Rewrite," and Sudowrite generates five variations of that exchange, each with a different emotional temperature. You pick the one that lands, or you use it as a spark for your own version. Or you're three chapters deep and realize your protagonist's motivation is muddled. Use the "Describe" feature to lay out what should happen, and it generates coherent prose you can riff on. The writing stays yours. The friction disappears.
 
-The Pro tier ($22/month) adds "Story Engine"—a structured brainstorming mode that maps character arcs, plot turns, and theme across your entire manuscript. You feed it your premise and midpoint, and it suggests cascading consequences. It is meant to keep you from constantly stopping to figure out what happens next.
+The Pro tier ($22/month billed yearly) adds "Story Engine"—a structured brainstorming mode that maps character arcs, plot turns, and theme across your entire manuscript. You feed it your premise and midpoint, and it suggests cascading consequences. It is meant to keep you from constantly stopping to figure out what happens next.
 
 **Pros:**
 - Works inside your native writing environment (browser, or integrated with Scrivener)

@@ -149,7 +149,7 @@ Colossyan is purpose-built for learning and development teams. It includes featu
 
 ## 6. InVideo AI - Best Free Option
 
-**Price:** Free tier | $25/month (Plus) | $60/month (Max)
+**Price:** Free tier | $20/month (Starter) | $60/month (Plus), billed monthly; less if billed yearly
 
 InVideo AI is the most accessible entry point into AI video creation. The free tier allows 10 videos/week with watermark — enough to evaluate if AI video fits your workflow before committing to a paid plan.
 

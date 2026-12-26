@@ -31,7 +31,7 @@ In this guide, we've evaluated 8 best-in-class AI HR tools that modern People Op
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|-----------|----------------|
-| **Lattice** | Employee engagement + performance management | $4-10/employee/month (per module) | None (free tour) | Moderate (2-3 weeks) |
+| **Lattice** | Employee engagement + performance management | $4-10/employee/month, billed yearly (per module) | None (free tour) | Moderate (2-3 weeks) |
 | **BambooHR** | Small-to-mid HR teams wanting all-in-one HRIS | $10-25/employee/month | Yes (length not stated) | Easy (1-2 weeks) |
 | **Rippling** | Integrated HR + IT + Finance operations | From $8/employee/month + base fee | None | Complex (4-8 weeks) |
 | **Leena AI** | AI-powered employee support & Q&A | $5K-15K/month | 14 days | Moderate (2-3 weeks) |

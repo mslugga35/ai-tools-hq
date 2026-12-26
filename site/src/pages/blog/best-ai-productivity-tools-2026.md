@@ -162,7 +162,7 @@ The free tier is limited but usable for light tasks. Pro at $20/month unlocks hi
 
 ## 6. Fireflies.ai — Best for Meeting Analytics
 
-**Price:** Free / $18/user/mo (Pro) / $29/user/mo (Business) / $39/user/mo (Enterprise)
+**Price:** Free / $18/user/mo (Pro) / $29/user/mo (Business), billed monthly ($10 and $19 billed yearly) / $39/user/mo billed yearly (Enterprise)
 **Free Tier:** Yes, limited transcription credits
 
 Fireflies.ai goes beyond transcription into meeting intelligence. It joins your calls, transcribes them, then analyzes sentiment, tracks talk-time ratios, identifies questions asked, and flags topics discussed. For sales teams, this is gold: you can review whether reps are asking the right questions, how much time they spend listening versus talking, and which topics correlate with closed deals.
@@ -179,7 +179,7 @@ Where Fireflies edges past Otter.ai is analytics and integrations. It connects n
 
 **Cons:**
 - More expensive than Otter.ai at every tier
-- Analytics features require Business plan ($29/user/month) for full access
+- Analytics features require Business plan ($29/user/month billed monthly) for full access
 - Free tier is quite limited in transcription minutes
 
 **Best for:** Sales teams, managers, and customer success teams who want meeting analytics, not just transcription, to improve performance and track trends.
@@ -274,19 +274,19 @@ The limitation is platform support. Granola currently runs on Mac and Windows de
 
 ## 10. Taskade — Best for AI-Powered Project Management
 
-**Price:** Free / $10/user/mo billed annually, $20 monthly (Pro) / Custom (Enterprise)
+**Price:** Free / Pro $10/mo billed yearly, $20 monthly, a flat plan price that includes 10 users / Custom (Enterprise)
 **Free Tier:** Yes, with no monthly AI credits
 
 Taskade combines project management, note-taking, and AI agents into a single workspace. You can create tasks, mind maps, org charts, and documents, then use AI agents to automate workflows across them. The agents can research topics, generate content, organize information, and even execute multi-step workflows you define.
 
-What makes Taskade interesting is the AI agent builder. You create custom agents with specific roles (researcher, writer, project manager), give them access to your workspace data, and let them run. For example, you could build a "standup bot" agent that pulls incomplete tasks from your project boards and generates a daily standup summary every morning. The $10/user/month Pro plan (billed annually) is competitively priced for what you get.
+What makes Taskade interesting is the AI agent builder. You create custom agents with specific roles (researcher, writer, project manager), give them access to your workspace data, and let them run. For example, you could build a "standup bot" agent that pulls incomplete tasks from your project boards and generates a daily standup summary every morning. The $10/month Pro plan (billed yearly, a flat price for up to 10 users) is competitively priced for what you get.
 
 The tradeoff is maturity. Taskade does many things but masters none of them individually. The project management features are simpler than Asana or Linear. The note-taking is less refined than Notion. The AI agents are less powerful than building custom GPTs. But if you want an affordable all-in-one workspace with AI built in, Taskade covers more ground than any single competitor at its price point.
 
 **Pros:**
 - All-in-one workspace: tasks, docs, mind maps, and AI agents in one tool
 - Custom AI agent builder for automated workflows without code
-- $10/user/month Pro plan (billed annually) is significantly cheaper than comparable tools
+- $10/month Pro plan (billed yearly, 10 users included) is significantly cheaper than comparable tools
 - Multiple views: list, board, calendar, mind map, and org chart
 
 **Cons:**
@@ -309,11 +309,11 @@ The tradeoff is maturity. Taskade does many things but masters none of them indi
 | **Otter.ai** | $16.99/mo | Yes (300 min) | Meeting transcription | Auto-join + action items |
 | **Perplexity AI** | $20/mo | Yes (5/day) | Research | Sourced answers with citations |
 | **Claude** | $20/mo | Yes (limited) | Deep analysis | 200K context + Projects |
-| **Fireflies.ai** | $18/user/mo | Yes (limited) | Meeting analytics | Sentiment + topic tracking |
+| **Fireflies.ai** | $18/user/mo billed monthly | Yes (limited) | Meeting analytics | Sentiment + topic tracking |
 | **Motion** | See Motion's site | No (7-day trial) | Auto-scheduling | AI builds your daily schedule |
 | **Gemini** | $19.99/mo | Yes | Google Workspace | Native Gmail/Docs/Sheets AI |
 | **Granola** | $14/user/mo (billed monthly) | Yes (30-day history) | Meeting notepad | Invisible bot + hybrid notes |
-| **Taskade** | $10/user/mo (billed annually) | Yes (no monthly AI credits) | All-in-one workspace | Custom AI agents |
+| **Taskade** | $10/mo for 10 users (billed yearly) | Yes (no monthly AI credits) | All-in-one workspace | Custom AI agents |
 
 ## How We Compared
 

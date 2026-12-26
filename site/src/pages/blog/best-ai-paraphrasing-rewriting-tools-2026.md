@@ -109,7 +109,7 @@ Grammarly added full-sentence rewriting to its Pro plan, and if you already use 
 
 **Limitations:**
 - Free tier caps paraphrasing at 500 characters — about two sentences
-- Paraphrasing is one feature in a $12-30/mo grammar suite. If you only need rewriting, it's overpriced
+- Paraphrasing is one feature in a grammar suite ($12/mo billed yearly, $30 monthly). If you only need rewriting, it's overpriced
 - Fewer rewriting modes than QuillBot — you can't fine-tune how aggressively the text gets changed
 - The 2,000 AI prompts/month cap can run out quickly if you use AI features across grammar, rewriting, and generation
 

@@ -64,7 +64,7 @@ The Enterprise plan adds knowledge bases (train Copilot on your internal codebas
 
 Grok Build Teams costs more than Copilot but delivers the most capable agentic AI coding experience on the market. The key differentiator: Grok Build indexes your entire codebase and keeps that context alive across every interaction. When a developer asks Grok Build to "refactor the auth middleware to use the new token validation service," it understands the entire dependency chain — not just the file that's open.
 
-The Business plan includes:
+The Teams plan includes:
 - **Centralized admin dashboard** for usage monitoring and seat management
 - **Enforced privacy mode** — code is never stored or used for training
 - **SCIM provisioning** for team onboarding/offboarding
@@ -72,7 +72,7 @@ The Business plan includes:
 - **SSO via SAML/OIDC**
 - **BYOK (Bring Your Own Key)** — use your own Anthropic or OpenAI API keys
 
-Background Agents — where you assign a task and Grok Build executes it asynchronously while developers work on something else — are available to all Business seats. At $30/user/month, a 10-person team is paying $300/month. That's steep, but for teams doing heavy refactoring, architecture migrations, or large codebase changes, the productivity return is measurable.
+Background Agents — where you assign a task and Grok Build executes it asynchronously while developers work on something else — are available to all Teams seats. At $30/user/month, a 10-person team is paying $300/month. That's steep, but for teams doing heavy refactoring, architecture migrations, or large codebase changes, the productivity return is measurable.
 
 **The honest limitation:** $30/user/month adds up fast for large orgs. A 100-person team is $3,000/month vs $1,900/month for Copilot Business. If your developers primarily need fast inline completions (not agentic features), Copilot delivers better value.
 

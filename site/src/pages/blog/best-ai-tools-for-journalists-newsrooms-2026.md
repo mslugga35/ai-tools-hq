@@ -41,9 +41,9 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 
 | Tool | Best For | Starting Price | Free Tier? | Ease of Setup |
 |------|----------|-----------------|-----------|----------------|
-| **Otter.ai** | Interview transcription | $8.33/mo | Yes (300 min/mo) | ★★★★★ |
+| **Otter.ai** | Interview transcription | $8.33/mo billed yearly | Yes (300 min/mo) | ★★★★★ |
 | **Descript** | Audio/video editing | $16/mo (billed yearly) | Yes (1 hour/mo) | ★★★★☆ |
-| **Grammarly** | Writing polish & accuracy | $12/mo | Yes (basic) | ★★★★★ |
+| **Grammarly** | Writing polish & accuracy | $12/mo billed yearly | Yes (basic) | ★★★★★ |
 | **Nota** | Interview analysis | $30/mo | Yes (limited) | ★★★★☆ |
 | **Google Pinpoint** | Research & fact-checking | Free | Yes (fully) | ★★★☆☆ |
 | **Dataminr** | Real-time news alerts | Contact sales | No | ★★★☆☆ |
@@ -137,7 +137,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 - Browser extension works in Gmail, Google Docs, CMS editors
 - Style guide enforcement for publication consistency
 
-**Pricing:** Free (basic grammar) → Premium $12/mo (tone, plagiarism, clarity) → Business $15/user/mo (style guides, dashboard)
+**Pricing:** Free (basic grammar) → Pro $12/mo billed yearly, $30 monthly (tone, plagiarism, clarity) → Enterprise custom (style guides, dashboard)
 
 **Pros:**
 - Catches grammar, spelling, and tone issues under deadline pressure
@@ -154,7 +154,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 
 **Best For:** Any journalist who publishes online — essential for teams with multiple writers
 
-**Our Verdict:** A useful accuracy check. On deadline, it can catch typos and tone issues. The $12/mo Premium tier adds plagiarism checks.
+**Our Verdict:** A useful accuracy check. On deadline, it can catch typos and tone issues. The Pro tier ($12/mo billed yearly) adds plagiarism checks.
 
 ---
 

@@ -60,7 +60,7 @@ That said, Zapier's conditional logic gets clunky fast. If your workflow needs m
 
 **What it's best for:** Building anything with parallel processing, nested conditionals, and error recovery.
 
-**Pricing:** Free (1,000 credits/mo), Core ($12/mo), Pro ($21/mo), Teams ($38/mo), Enterprise (custom). Yearly billing is advertised as saving 25%.
+**Pricing:** Free (1,000 credits/mo), Core ($12/mo), Pro ($21/mo), Teams ($38/mo) billed yearly ($16, $28 and $51 billed monthly), Enterprise (custom).
 
 **Free trial:** No trial listed; the Free plan is the entry option.
 

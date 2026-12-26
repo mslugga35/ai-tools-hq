@@ -23,7 +23,7 @@ We researched 15 AI grammar and proofreading tools using public information such
 
 **Best Overall:** Grammarly offers the widest platform integration — it works everywhere you write without changing your workflow.
 
-**Best Value:** LanguageTool offers the most generous free tier (no registration, 10K characters per check) and premium at $4.99/month — less than half of Grammarly's price.
+**Best Value:** LanguageTool offers the most generous free tier (no registration, 10K characters per check) and premium at $5.83/month billed yearly — less than half of Grammarly's price.
 
 **Best for Long-Form Writers:** ProWritingAid's 20+ analysis reports catch problems that grammar checkers miss entirely — pacing issues, overused words, passive voice density, and sentence variety.
 
@@ -66,13 +66,13 @@ The pricing structure is the main complaint. Monthly billing at $30/month is exp
 
 **What it's best for:** Budget-conscious writers and multilingual teams who need grammar checking across 30+ languages at a fraction of Grammarly's price.
 
-**Pricing:** Free (10K characters per check, no registration); Premium $4.99/mo (annual) or $19.90/mo (monthly).
+**Pricing:** Free (10K characters per check, no registration); Premium $5.83/mo billed yearly ($69.90) or $24.90/mo billed monthly.
 
 **Free trial:** Free tier with no account required.
 
 **Best AI feature:** Multilingual grammar detection covers 30+ languages natively — not through translation, but with language-specific grammar rules, making it the only serious option for non-English writing.
 
-LanguageTool is the best-kept secret in grammar checking. The free tier requires no registration, handles 10,000 characters per check, and catches the majority of grammar errors. Premium at $4.99/month (annual) costs less than half of Grammarly — and for many users, delivers comparable results.
+LanguageTool is the best-kept secret in grammar checking. The free tier requires no registration, handles 10,000 characters per check, and catches the majority of grammar errors. Premium at $5.83/month (billed yearly) costs less than half of Grammarly — and for many users, delivers comparable results.
 
 LanguageTool is a capable grammar checker for English. Where LanguageTool pulls ahead is multilingual support. It handles German, French, Spanish, Portuguese, Dutch, and 25+ other languages with native grammar rules, not translated English rules applied to another language. For teams writing in multiple languages, it's the only practical option short of buying separate tools for each language.
 
@@ -84,7 +84,7 @@ The limitation is rewriting sophistication. LanguageTool suggests fixes but does
 
 **Pros:**
 - Most generous free tier — no registration, 10K characters per check
-- Premium at $4.99/mo is less than half of Grammarly's price
+- Premium at $5.83/mo billed yearly is less than half of Grammarly's price
 - 30+ languages with native grammar rules
 - Privacy-focused with European hosting
 - Picky Mode for professional writing
@@ -270,7 +270,7 @@ The limitation is scope. DeepL Write currently supports English, German, French,
 
 **What it's best for:** Researchers, PhD students, and technical writers who need grammar checking tuned to academic conventions — formal tone, citation style, and discipline-specific terminology.
 
-**Pricing:** Free (5,000 words/month); Premium from $5/mo.
+**Pricing:** Free (5,000 words/month); Premium $80 per year (about $6.67/mo, billed yearly).
 
 **Free trial:** Free tier with monthly word limit.
 
@@ -282,14 +282,14 @@ Trinka understands academic conventions. It knows that passive voice is standard
 
 We compared Trinka's approach with Grammarly's using public information. Trinka is built around academic conventions, while general-purpose tools can apply casual-writing rules to academic text, such as flagging passive voice in methods, suggesting informal alternatives to technical terms, and recommending contractions.
 
-At $5/month for Premium, Trinka is the most affordable dedicated grammar tool. The free tier at 5,000 words/month covers a typical conference paper or journal submission.
+At $80 a year for Premium, Trinka is one of the cheaper dedicated grammar tools. The free tier at 5,000 words/month covers a typical conference paper or journal submission.
 
 **Pros:**
 - Trained specifically on academic and scientific writing
 - Understands when passive voice is appropriate
 - Respects discipline-specific terminology
 - Free tier covers most individual paper submissions
-- Affordable premium at $5/month
+- Affordable premium at $80 a year
 - Consistency checks for citations and references
 
 **Cons:**
@@ -374,8 +374,8 @@ The limitation that keeps dedicated tools relevant is integration. ChatGPT and C
 **You write emails, Slack messages, and social media posts all day:**
 Grammarly. The browser extension means grammar checking happens automatically without changing your workflow. The free tier covers basics; Pro is worth it if you write professionally.
 
-**You need grammar checking but don't want to pay $12/month:**
-LanguageTool. The free tier requires no account and handles 10K characters per check. Premium at $4.99/month is the best value in the category.
+**You need grammar checking but don't want to pay $12/month billed yearly:**
+LanguageTool. The free tier requires no account and handles 10K characters per check. Premium at $5.83/month billed yearly is the best value in the category.
 
 **You write novels, research papers, or long-form content:**
 ProWritingAid. The 20+ analysis reports catch structural issues that grammar checkers miss. The lifetime license at $399 pays for itself within three years.

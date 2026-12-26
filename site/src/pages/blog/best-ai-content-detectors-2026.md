@@ -21,7 +21,7 @@ We researched 12 AI detection tools using vendor pages, published benchmarks, an
 |----------|----------|-------|-------------|
 | **Best Overall** | GPTZero | Free / $12.99/mo billed annually | 95.7% RAID benchmark, publishes false positive data, now backed by Superhuman |
 | **SEO & Content Teams** | Originality.ai | $0.01/100 words (min $30) | Site-wide scanning, paraphrase resistance, built for publishers |
-| **Enterprise & Multilingual** | Copyleaks | ~$11/mo individual | 30+ language AI detection, ISO 27001/SOC 2, text + image + video |
+| **Enterprise & Multilingual** | Copyleaks | $13.99/mo billed yearly individual | 30+ language AI detection, ISO 27001/SOC 2, text + image + video |
 | **Highest Claimed Accuracy** | Winston AI | $10/mo billed annually, $18 monthly (300K words) | 99.98% claimed, HUMN-1 certified, deepfake image detection |
 | **Best Free Option** | Scribbr | Free (no account) | Unlimited free scans, no sign-up required, student-friendly |
 | **Developer API** | Sapling AI | Free / $25/mo | Best API docs, enterprise security, named-model retraining |
@@ -114,7 +114,7 @@ The lack of a free tier is intentional. Originality.ai positions itself as a pro
 
 ## 3. Copyleaks — Best for Enterprise & Multilingual Teams
 
-**Price:** ~$11/mo individual / Enterprise volume pricing
+**Price:** $13.99/mo billed yearly, $16.99 monthly (individual) / Enterprise volume pricing
 **Accuracy:** Not independently verified by us; check Copyleaks' published methodology
 **Best for:** Global organizations that need AI detection across 30+ languages with enterprise compliance
 
@@ -131,7 +131,7 @@ The enterprise positioning shows in its compliance certifications (ISO 27001, SO
 - Plagiarism detection bundled
 
 **Limitations:**
-- Individual pricing at ~$11/mo is competitive, but enterprise pricing requires a sales conversation
+- Individual pricing at $13.99/mo billed yearly is competitive, but enterprise pricing requires a sales conversation
 - No independent accuracy benchmark that we could point to; compare its published data with GPTZero's before relying on it for English-only work
 - Interface is enterprise-grade (read: complex) — steeper learning curve than simpler tools
 - Free tier is minimal — limited to a few scans for evaluation
@@ -175,11 +175,11 @@ The 99.98% claim deserves scrutiny. Vendor-claimed accuracy and independently me
 
 ## 5. Scribbr — Best Free AI Detector
 
-**Price:** Free (unlimited scans, no account required) / Premium $8.33/mo via QuillBot
+**Price:** Free (unlimited scans, no account required) / Premium $8.33/mo billed yearly via QuillBot
 **Accuracy:** Not independently benchmarked at the same rigor as GPTZero/Originality.ai
 **Best for:** Students, casual users, and anyone who wants a quick check without creating an account
 
-[Scribbr](/tools/scribbr)'s AI detector is the most accessible tool on this list. No account, no credit card, no word limits on the free tier — paste your text, click detect, get a result. It's powered by the same detection engine as QuillBot (they share a parent company), and the premium tier at $8.33/mo adds more detailed analysis.
+[Scribbr](/tools/scribbr)'s AI detector is the most accessible tool on this list. No account, no credit card, no word limits on the free tier — paste your text, click detect, get a result. It's powered by the same detection engine as QuillBot (they share a parent company), and the premium tier at $8.33/mo billed yearly adds more detailed analysis.
 
 The trade-off for that accessibility: Scribbr doesn't publish independent benchmark data or detailed accuracy breakdowns. For quick triage — "is this essay likely AI-generated?" — it is a convenient option. For high-stakes decisions (academic integrity hearings, content team terminations), pair it with a more rigorously tested tool.
 
@@ -188,7 +188,7 @@ The trade-off for that accessibility: Scribbr doesn't publish independent benchm
 - No word limits on free scans
 - Clean, student-friendly interface
 - Part of the Scribbr academic tools ecosystem (citation generators, plagiarism checker)
-- Premium tier at $8.33/mo is the cheapest paid option on this list
+- Premium tier at $8.33/mo billed yearly is the cheapest paid option on this list
 
 **Limitations:**
 - No published independent accuracy benchmarks

@@ -39,9 +39,9 @@ These 10 tools cover the full coaching and consulting lifecycle: winning clients
 | **Scheduling** | Calendly | Free – $16/mo (billed yearly) | Back-and-forth email chains |
 | **Client Portal & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/mo (billed yearly) | Scattered spreadsheets |
 | **Content Creation** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | The "I should post more" guilt |
-| **Video Content** | [Descript](/tools/descript) | Free – $24/mo | Expensive video editors |
-| **Visual Branding** | [Canva AI](/tools/canva-ai) | Free – $13/mo | Outsourcing to designers |
-| **Email Marketing** | [EmailOctopus](https://emailoctopus.com/?ref=matt) | Free – $9/mo | Paying $50+/mo for Mailchimp |
+| **Video Content** | [Descript](/tools/descript) | Free – $24/mo billed yearly | Expensive video editors |
+| **Visual Branding** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Outsourcing to designers |
+| **Email Marketing** | [EmailOctopus](https://emailoctopus.com/?ref=matt) | Free – $9/mo billed yearly | Paying $50+/mo for Mailchimp |
 | **Lead Magnets & Courses** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Weeks of content creation |
 
 ---
@@ -216,7 +216,7 @@ Custom GPTs are the power move for consultants who serve a specific niche. Build
 
 ### 7. Descript — Best for Video Content and Course Creation
 
-**Price:** Free / $24/mo (Hobbyist) / $35/mo (Creator)
+**Price:** Free / $16/mo (Hobbyist) / $24/mo (Creator), billed yearly ($24 and $35 billed monthly)
 **Free Tier:** Yes — 1 hour of transcription
 
 Video builds trust faster than any other content format. A potential client who watches you explain a concept on LinkedIn or YouTube feels like they know you before the discovery call. For coaches and consultants, this trust advantage compresses the sales cycle dramatically.
@@ -235,7 +235,7 @@ For course creation, Descript handles the entire workflow: record lessons, edit 
 
 **Cons:**
 - Complex edits (animations, multi-camera) still need traditional editing tools
-- $24/month minimum for useful features — free tier is very limited
+- $24/month (billed yearly) minimum for useful features — free tier is very limited
 - Learning the text-based editing model takes an hour of practice
 
 ---
@@ -314,7 +314,7 @@ The free tier covers 3 documents per month, which handles 3 new client starts. I
 - Free tier covers 3 documents/month — sufficient for steady client intake
 
 **Cons:**
-- Free tier limited to 3 documents — growing practices need the $10/month plan
+- Free tier limited to 3 documents — growing practices need the $10/month plan billed yearly ($12 monthly)
 - Fewer integrations than DocuSign — but most coaches don't need enterprise features
 - No built-in contract drafting — use Claude for that, then sign with SignWell
 
@@ -330,7 +330,7 @@ Your stack should match your practice stage. Over-investing in tools before you 
 **Growing practice (5-15 clients, $40-60/month):**
 Upgrade Claude to Pro ($20/month) for unlimited client prep and content. Add [Otter.ai](/tools/otter-ai) ($17/month) for session transcription. Add [ChatGPT](/tools/chatgpt) Plus ($20/month) for content creation at scale. Upgrade Calendly to Standard ($10/month billed yearly) for multiple event types. Total: $47-67/month. Every tool either saves you 5+ hours per week or directly improves client retention.
 
-**Scaling to six figures ($80-120/month):**
-Everything above, plus [Descript](/tools/descript) ($24/month) for video content and course creation. Add [Perplexity AI](/tools/perplexity-ai) Pro ($20/month) for deep client and industry research. Consider [SignWell](https://www.signwell.com/?via=matt-morales) ($10/month) for professional contract workflows. Total: $101-121/month. At this stage, the tools aren't a cost — they're what lets you serve 20+ clients at a premium level without burning out or hiring.
+**Scaling to six figures ($100-120/month):**
+Everything above, plus [Descript](/tools/descript) ($24/month billed yearly) for video content and course creation. Add [Perplexity AI](/tools/perplexity-ai) Pro ($20/month) for deep client and industry research. Consider [SignWell](https://www.signwell.com/?via=matt-morales) ($10/month billed yearly) for professional contract workflows. Total: $101-121/month. At this stage, the tools aren't a cost — they're what lets you serve 20+ clients at a premium level without burning out or hiring.
 
 The coaches building sustainable practices in 2026 aren't the ones working the most hours. They're the ones who've automated everything that doesn't require their unique expertise — so every hour they work is an hour of actual coaching. AI tools make that possible without a team, without a big budget, and without sacrificing the quality that got you clients in the first place.

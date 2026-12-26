@@ -130,13 +130,13 @@ A planner can describe the wedding aesthetic to Canva's AI ("elegant garden wedd
 
 **Key Details**
 
-- Canva Pro subscription cost: $13/month
+- Canva Pro subscription cost: $18/month
 
 **Pricing**
 
 - Free: Limited templates, 5GB storage
-- Pro: $13/month (unlimited templates, 1TB storage, AI design generator, magic eraser, brand kit)
-- Teams: $30/month per user (for larger planning firms)
+- Pro: $18/month (unlimited templates, 1TB storage, AI design generator, magic eraser, brand kit)
+- Business: $25/month per person (for larger planning firms)
 
 **Pros**
 
@@ -387,7 +387,7 @@ A client onboarding template can include a set of questions about the event, and
 |------|----------|------|----------------|
 | **Aisle Planner** | Weddings specialists | $54.99-244.99/mo | Low |
 | **HoneyBook** | Full business automation | $36-129/mo (list price) | Medium |
-| **Canva** | Visual design (invites, mood boards) | $13/mo | Low |
+| **Canva** | Visual design (invites, mood boards) | $18/mo | Low |
 | **ChatGPT** | Timelines, copy, brainstorming | $20/mo | Low |
 | **Flodesk** | Client email automation | $38-79/mo (billed yearly) | Low |
 | **Moxo** | Client portal & collaboration | $99-299/mo | Medium |
@@ -400,20 +400,20 @@ A client onboarding template can include a set of questions about the event, and
 
 **Phase 1: Start Small (Month 1)**
 - Pick one tool addressing your biggest pain point (usually ChatGPT for timelines + Canva for design)
-- Cost: $20 + $13 = $33/month
+- Cost: $20 + $18 = $38/month
 
 **Phase 2: Scale Communication (Months 2-3)**
 - Add Flodesk for automated client emails
-- Cost: $33 + $38 = $71/month
+- Cost: $38 + $38 = $76/month
 
 **Phase 3: Full Automation (Months 4-6)**
 - Add HoneyBook or Moxo for client management
-- Cost: $71 + $59 = $130/month (using HoneyBook Essentials at list price)
+- Cost: $76 + $59 = $135/month (using HoneyBook Essentials at list price)
 
 **For agencies or high-volume planners:**
 - Consider Notion AI for vendor/client databases
 - Keep Jasper for content marketing
-- Full stack: ChatGPT + Canva + Flodesk + HoneyBook + Notion = ~$140/month
+- Full stack: ChatGPT + Canva + Flodesk + HoneyBook + Notion = ~$145/month
 
 ---
 
@@ -425,12 +425,12 @@ Without AI tools:
 - 25 hours admin/planning work per event × 18 events = 450 hours/year
 - At $50/hour value = $22,500 in labor
 
-With AI tools ($140/month stack):
+With AI tools ($145/month stack):
 - 12 hours admin/planning work per event × 18 events = 216 hours/year
 - Savings: 234 hours/year
 - At $50/hour = $11,700 saved in labor
-- Tool costs: $140 × 12 = $1,680/year
-- **Net ROI: $10,020/year** (or +596% return on investment)
+- Tool costs: $145 × 12 = $1,740/year
+- **Net ROI: $9,960/year** (or +572% return on investment)
 
 Plus indirect benefits: higher client satisfaction, capacity to take more events, reduced burnout.
 

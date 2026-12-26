@@ -214,7 +214,7 @@ Wellsaid Labs is the choice when brand voice consistency and compliance matter m
 | Lovo.ai | From $24/mo (billed yearly) | 500+ | 100+ | Advertising |
 | Speechify | $139/yr | 200+ | 15+ | Personal listening |
 | Resemble.ai | PAYG | Custom | 60+ | Developers |
-| Descript | From $24/mo | AI clone | EN | Podcasters |
+| Descript | $24/mo billed yearly | AI clone | EN | Podcasters |
 | Wellsaid Labs | Custom quote | 50+ | EN | Enterprise |
 
 ---
