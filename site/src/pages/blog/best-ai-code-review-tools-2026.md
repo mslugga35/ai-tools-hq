@@ -21,15 +21,15 @@ Below are the 9 AI code review tools worth using in 2026 — ranked by how well 
 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
-| **Best Overall** | CodeRabbit | $24/user/mo | All 4 Git platforms, generous free tier, inline fixes |
-| **Best for GitHub Teams** | GitHub Copilot | $10–$39/mo | Native PR integration, no setup required |
-| **Highest Bug Catch Rate** | Qodo Merge | $0.012/credit | 60.1% F1 score, multi-agent architecture, self-hosting option |
-| **Best Full-Codebase Understanding** | Greptile | $30/seat/mo | Indexes entire repo — reviews with architectural context |
-| **Best for Python Teams** | Sourcery | $15/user/mo | Python-first, real-time IDE refactoring |
-| **Best for Enterprise Security** | SonarQube | $32/mo (SaaS) | 30+ languages, ISO compliance, AI CodeFix |
-| **Best Value** | DeepSource | $12/user/mo | Cheapest paid tier, AI autofix, good coverage |
+| **Best Overall** | CodeRabbit | $1/review (pay-per-review) | All 4 Git platforms, free for public repos, inline fixes |
+| **Best for GitHub Teams** | GitHub Copilot | $10–$100/mo | Native PR integration, no setup required |
+| **Highest Bug Catch Rate** | Qodo Merge | $0.015/credit | 60.1% F1 score, multi-agent architecture, self-hosting option |
+| **Best Full-Codebase Understanding** | Greptile | $1/credit (Pro) or $100/mo (Core) | Indexes entire repo — reviews with architectural context |
+| **Best for Python Teams** | Sourcery | $24/user/mo (annual) | Python-first, real-time IDE refactoring |
+| **Best for Enterprise Security** | SonarQube | $34/mo (SaaS, billed monthly) | 30+ languages, ISO compliance, AI CodeFix |
+| **Best Value** | DeepSource | $24/user/mo (annual) | AI autofix, $50 trial credits, good coverage |
 | **Best for Compliance Teams** | Codacy | $21/user/mo | Quality gates, SSO, data retention controls |
-| **Best for Small Teams** | Ellipsis | $20/user/mo | 10-minute setup, SOC 2, mergeable fix PRs |
+| **Best for Small Teams** | Ellipsis | Usage-based, no per-seat fees | 10-minute setup, SOC 2, mergeable fix PRs |
 
 ---
 
@@ -47,7 +47,7 @@ Before the reviews, five things separate the useful tools from the noise:
 
 ## 1. CodeRabbit — Best Overall AI Code Review Tool
 
-**Price:** Free (unlimited repos) / Pro $24/user/mo (annual) or $30/mo (monthly) / Pro Plus $48/user/mo (annual) / Enterprise custom
+**Price:** Free (public repos, limited CLI reviews) / Essentials $1 per review / Advanced $3 per review / Enterprise custom (older seat plans: Essentials $24/dev/mo billed annually or $30 monthly; Advanced $72 annually or $90 monthly)
 **Best for:** Teams on any Git platform who want comprehensive AI review with zero vendor lock-in
 **Platforms:** GitHub, GitLab, Azure DevOps, Bitbucket
 
@@ -61,7 +61,7 @@ Before the reviews, five things separate the useful tools from the noise:
 - **Issue Planner** (launched February 2026) — auto-generates coding plans from issue descriptions in Linear, Jira, GitHub Issues, and GitLab
 
 **Limitations:**
-- Pro Plus at $48/user/month gets expensive for large teams
+- Advanced at $3 per review gets expensive for large teams
 - AI suggestions occasionally miss project-specific conventions that aren't in the codebase yet
 - Sequence diagram generation adds latency on large PRs
 
@@ -89,7 +89,7 @@ GitHub's built-in AI code review is the path of least resistance for teams alrea
 - **June 2026 pricing shock:** Reviews now consume both AI Credits AND GitHub Actions minutes on private repos — a dual-billing model that caught many teams off guard. A team doing 20 PRs/day can burn through Business plan credits in under two weeks
 - **GitHub only** — if you're on GitLab, Bitbucket, or Azure DevOps, this doesn't exist for you
 - **Credit-based model makes costs unpredictable** — hard to budget when review costs vary by PR size
-- **Business plan credit reduction coming September 1, 2026** — dropping from 3,000 to 1,900 monthly AI credits
+- **Business plan credit reduction on September 1, 2026** — dropped from 3,000 to 1,900 monthly AI credits
 
 **Who it's for:** Small teams or solo developers already on GitHub Copilot Pro who want AI review at no extra cost. Larger teams should calculate their actual credit consumption before committing — the Business plan math changed significantly in June 2026.
 
@@ -99,7 +99,7 @@ GitHub's built-in AI code review is the path of least resistance for teams alrea
 
 ## 3. Qodo Merge — Highest Bug Detection Rate
 
-**Price:** Free (30 reviews + 250 IDE credits/mo) / Pro credit-based at $0.012/credit (packs of 2,500–20,000) / Enterprise custom
+**Price:** No permanent free tier (14-day free trial) / Pro Team $30/mo for 2,000 credits ($0.015/credit) / Enterprise custom
 **Best for:** Teams that prioritize catching real bugs over stylistic nitpicks
 **Platforms:** All major Git providers, all programming languages
 
@@ -125,7 +125,7 @@ GitHub's built-in AI code review is the path of least resistance for teams alrea
 
 ## 4. Greptile — Best Full-Codebase Understanding
 
-**Price:** Free (50 reviews/mo, unlimited authors) / Pro $30/seat/mo (50 reviews, $1/additional) / Enterprise custom / Free for open-source
+**Price:** 100 free credits (valid 2 weeks) / Pro $1/credit, pay as you go / Core $100/mo for one developer (unlimited Lite reviews) / Enterprise custom / Free for qualified open-source
 **Best for:** Technical leads and CTOs who want architectural-level review, not just line-level nitpicks
 **Platforms:** All major Git providers
 
@@ -136,10 +136,10 @@ Most AI code review tools only see the diff. [Greptile](/tools/greptile) indexes
 - **Cross-repository dependency tracking** — catches when a change in repo A breaks repo B
 - **82% raw bug catch rate** (per independent testing) — highest among tools that claim this metric
 - **Strategic insights** — flags architectural anti-patterns, not just syntax issues
-- **Free tier launched June 2026** — 50 reviews/month with unlimited team members
+- **Free start** — 100 free credits, valid for 2 weeks, on Pro and Core
 
 **Limitations:**
-- $30/seat/month is the highest price point among standalone tools
+- The $100/month Core plan is the highest entry price among standalone tools
 - Initial codebase indexing takes time on large repos (1M+ LOC)
 - Overkill for small projects where the full codebase fits in a developer's head
 
@@ -151,7 +151,7 @@ Most AI code review tools only see the diff. [Greptile](/tools/greptile) indexes
 
 ## 5. Sourcery — Best for Python Teams
 
-**Price:** Free (public/open-source repos) / Pro $15/user/mo ($12 annual) / Team $30/user/mo
+**Price:** Free (open-source public repos) / Team $24/user/mo (annual) or $30/mo (monthly) / Scale $48/user/mo (annual) or $60/mo (monthly)
 **Best for:** Python-heavy teams who want real-time code quality feedback in their IDE and PRs
 **Platforms:** GitHub, GitLab
 
@@ -166,7 +166,7 @@ Most AI code review tools only see the diff. [Greptile](/tools/greptile) indexes
 **Limitations:**
 - Python bias is a strength and a weakness — other language support exists but isn't as deep
 - GitHub and GitLab only — no Azure DevOps or Bitbucket support
-- Team tier at $30/user/month doesn't add enough over Pro to justify the price for most teams
+- Scale tier at $48/user/month (annual) doesn't add enough over Team to justify the price for most teams
 
 **Who it's for:** Python shops. If Python is your primary language, Sourcery will catch things CodeRabbit and Qodo won't. If Python is 20% of your stack, a general-purpose tool is a better investment.
 
@@ -176,7 +176,7 @@ Most AI code review tools only see the diff. [Greptile](/tools/greptile) indexes
 
 ## 6. SonarQube / SonarCloud — Best for Enterprise Security & Compliance
 
-**Price:** Free (50K LOC, 5 users) / Team SaaS $32/mo (100K LOC) / Enterprise SaaS and self-managed from $20,000+/yr
+**Price:** Free (50K LOC, 5 users) / Team SaaS from $34/mo billed monthly (100K LOC) / Enterprise SaaS and self-managed from $20,000+/yr
 **Best for:** Enterprise teams that need ISO/SOC compliance documentation alongside code quality
 **Platforms:** All major Git providers
 
@@ -203,14 +203,14 @@ SonarQube has been the industry standard for static analysis for over a decade. 
 
 ## 7. DeepSource — Best Value
 
-**Price:** Free (public repos) / Pro $12/user/mo / Team $24/user/mo (annual, includes AI credits) / 14-day free trial
+**Price:** Free (open-source public repos) / Team $24/user/mo (annual, includes AI credits) / Enterprise custom / 14-day free trial
 **Best for:** Budget-conscious teams that want AI-powered review without enterprise pricing
 **Platforms:** GitHub, GitLab, Bitbucket
 
-[DeepSource](/tools/deepsource) positions itself as the affordable alternative — roughly 37% cheaper than the category average — while still delivering AI autofix capabilities, security scanning, and static analysis.
+[DeepSource](/tools/deepsource) positions itself as the affordable alternative, while still delivering AI autofix capabilities, security scanning, and static analysis.
 
 **What makes it stand out:**
-- **Lowest paid tier** at $12/user/month — undercutting CodeRabbit ($24), Greptile ($30), and Codacy ($21)
+- **Team tier** at $24/user/month billed annually, with a $100 yearly AI Review credit per user
 - **AI autofix** — generates and applies fixes automatically, not just comments
 - **Security vulnerability detection** with Software Composition Analysis (SCA) add-on
 - **14-day free trial** with $50 in bundled AI review credits, no credit card required
@@ -221,7 +221,7 @@ SonarQube has been the industry standard for static analysis for over a decade. 
 - Smaller community and fewer integrations than established players
 - No Azure DevOps support
 
-**Who it's for:** Startups and small teams that need automated code review but can't justify $24-30/user/month. The 14-day trial with bundled credits is one of the more generous tryouts in the category.
+**Who it's for:** Startups and small teams that need automated code review but need to keep costs down. The 14-day trial with bundled credits is one of the more generous tryouts in the category.
 
 **[Try DeepSource →](/tools/deepsource)**
 
@@ -229,7 +229,7 @@ SonarQube has been the industry standard for static analysis for over a decade. 
 
 ## 8. Codacy — Best for Compliance-Focused Teams
 
-**Price:** Free (public repos) / Pro $21/user/mo ($18 annual) / Business custom with SSO, compliance, self-hosting
+**Price:** Free (public repos) / Team $21/user/mo monthly ($18 yearly) / Business custom with SSO, compliance, self-hosting
 **Best for:** Teams that need quality gates, audit trails, and governance controls alongside AI review
 **Platforms:** GitHub, GitLab, Bitbucket, Azure DevOps
 
@@ -244,7 +244,7 @@ SonarQube has been the industry standard for static analysis for over a decade. 
 
 **Limitations:**
 - AI review features are less sophisticated than purpose-built AI tools like CodeRabbit or Qodo
-- $21/user/month is mid-range pricing without best-in-class AI capabilities
+- $21/user/month (monthly billing) is mid-range pricing without best-in-class AI capabilities
 - Business tier (custom pricing) needed for most compliance features
 - Historical reputation as a "glorified linter" persists, though the AI additions have improved substance
 
@@ -256,7 +256,7 @@ SonarQube has been the industry standard for static analysis for over a decade. 
 
 ## 9. Ellipsis — Best for Small Teams
 
-**Price:** Free (public repos) / Developer $20/user/mo
+**Price:** Free tier (limits not listed) / usage-based, no per-seat fees (tokens at cost, plus compute)
 **Best for:** Small teams that want AI code review running in 10 minutes without enterprise complexity
 **Platforms:** GitHub only
 
@@ -270,7 +270,7 @@ SonarQube has been the industry standard for static analysis for over a decade. 
 
 **Limitations:**
 - **GitHub only** — no GitLab, Bitbucket, or Azure DevOps support
-- Single pricing tier at $20/user/month with no volume discounts
+- Usage-based pricing (tokens at cost, plus compute) rather than a flat per-seat price, so costs vary
 - Less configurable than CodeRabbit or Qodo — you get what the defaults give you
 - Smaller team and community compared to VC-funded competitors like Greptile ($30M raised)
 
@@ -295,7 +295,7 @@ Amazon CodeGuru Reviewer entered maintenance mode in November 2025. No new repos
 | Catch the most bugs | Qodo Merge | Highest F1 score in independent benchmarks |
 | Simplest setup | Ellipsis | 10 minutes, no config |
 | Full codebase context | Greptile | Indexes entire repo, not just the diff |
-| Lowest cost | DeepSource | $12/user/month |
+| Lowest cost | Codacy | $18/dev/month (billed yearly) |
 | Python-specific quality | Sourcery | Deepest Python analysis |
 | Enterprise compliance | SonarQube or Codacy | Quality gates, audit trails, SSO |
 | Multi-platform support | CodeRabbit | GitHub + GitLab + Azure DevOps + Bitbucket |
@@ -303,7 +303,7 @@ Amazon CodeGuru Reviewer entered maintenance mode in November 2025. No new repos
 
 **Watch out for hidden costs.** GitHub Copilot's June 2026 pricing change added dual billing (AI Credits + Actions minutes). SonarQube's LOC-based pricing can spike when your codebase grows. Credit-based models (Qodo, GitHub) make budgeting harder than flat per-seat pricing.
 
-**Our recommendation for most teams:** Start with CodeRabbit's free tier. It covers the widest set of platforms, includes integrated static analysis, and the free plan is generous enough to evaluate properly before committing to a paid tier. If you're all-in on GitHub and already paying for Copilot, try its built-in review first — but monitor your credit consumption closely after the June 2026 changes.
+**Our recommendation for most teams:** Start with CodeRabbit. It covers the widest set of platforms, includes integrated static analysis, and pay-per-review pricing at $1 per review lets you evaluate it on a few PRs before committing. If you're all-in on GitHub and already paying for Copilot, try its built-in review first — but monitor your credit consumption closely after the June 2026 changes.
 
 ---
 
@@ -315,11 +315,11 @@ No. AI catches pattern-based issues — security vulnerabilities, null pointer r
 
 ### How much do AI code review tools cost per developer?
 
-Most tools fall in the $12-30/user/month range for paid tiers. DeepSource is the cheapest at $12/user/month, Greptile the most expensive at $30/seat/month. Every tool on this list offers a free tier for public repos, and most offer free trials for private repos. Credit-based models (Qodo at $0.012/credit, GitHub Copilot at $0.01/credit) make costs variable based on PR volume.
+Per-seat tools fall in the $18-34/month range. Codacy is the cheapest at $18/dev/month billed yearly ($21 monthly), and SonarQube Team starts at $34/month. CodeRabbit ($1 per review), Greptile ($1/credit), Ellipsis (usage-based) and Qodo ($0.015/credit) are metered rather than per-seat. Most tools offer free access for public repos, and most offer free trials for private repos. Credit-based models (Qodo at $0.015/credit, GitHub Copilot at $0.01/credit) make costs variable based on PR volume.
 
 ### Which AI code review tool has the best free tier?
 
-CodeRabbit's free tier is the most generous — unlimited public and private repos with no credit card required. Greptile offers 50 reviews/month with unlimited team members. Qodo provides 30 reviews/month plus 250 IDE credits. GitHub Copilot's free plan exists but is limited. Most other tools restrict free plans to public/open-source repositories only.
+Codacy's Developer plan is free forever for individuals, and SonarQube's free plan covers private projects up to 50K lines of code. CodeRabbit is free for public repos plus limited CLI reviews. Greptile gives 100 free credits valid for 2 weeks. Qodo has no permanent free tier, only a 14-day trial. GitHub Copilot's free plan exists but is limited to 2,000 completions a month. Most other tools restrict free plans to public/open-source repositories only.
 
 ### Do AI code review tools work with monorepos?
 

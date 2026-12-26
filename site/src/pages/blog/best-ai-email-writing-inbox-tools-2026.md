@@ -23,13 +23,13 @@ Below are the 9 AI email tools worth using in 2026 — compared on AI writing fe
 |----------|----------|-------|-------------|
 | **Best Overall** | Superhuman | $25/mo (annual) | Speed-focused email client + AI drafts, split inbox, read receipts, calendar — the full package |
 | **Best AI-Native** | Shortwave | $30/user/mo | Built by ex-Google Inbox team, Ghostwriter learns your tone, Tasklet AI agents automate workflows |
-| **Best Budget** | Spark Mail | $5/mo | AI compose, summarize, translate at a fraction of Superhuman's price — works across Gmail, Outlook, iCloud |
+| **Best Budget** | Spark Mail | $10/mo ($99/yr) | AI compose, summarize, translate at a fraction of Superhuman's price — works across Gmail, Outlook, iCloud |
 | **Best for Filtering** | SaneBox | $7/mo | AI email triage without changing your email client — works with any provider, sorts automatically |
 | **Best Free** | Gemini for Gmail | Free (Workspace) | Built into Gmail, Help Me Write, thread summaries, smart replies — no extra app needed |
 | **Best for Sales** | Lavender | $29/mo | Real-time email scoring, coaching on subject lines and reading level, 27% higher reply rates on A-graded emails |
 | **Best for Teams** | Missive | $14/user/mo | Shared inboxes, internal comments, team assignments — BYO AI model (Claude, GPT, Gemini) |
 | **Best for Privacy** | Canary Mail | $3/mo | End-to-end PGP encryption + AI writing, phishing detection, works across Gmail/Outlook/iCloud |
-| **Best for Outlook** | Mailbutler | $15/user/mo | AI Smart Assistant for Outlook and Apple Mail — the only strong AI option for non-Gmail users |
+| **Best for Outlook** | Mailbutler | $14/user/mo | AI Smart Assistant for Outlook and Apple Mail — the only strong AI option for non-Gmail users |
 
 ---
 
@@ -97,11 +97,11 @@ Before the reviews, five things separate AI email tools that actually save time 
 
 ## 3. Spark Mail — Best Budget AI Email App
 
-**Price:** Free / Premium: $5/mo / Plus: $8.25/mo (annual) / Pro: $16.58/mo (annual)
+**Price:** Free / Plus: $10/mo billed monthly or $8.25/mo billed yearly / Pro: $20/mo monthly or $16.58/mo yearly
 **Best for:** People who want capable AI email features without a $30/month commitment
 **Platforms:** Web, Mac, Windows, iOS, Android (Gmail, Outlook, iCloud, Yahoo, IMAP)
 
-Spark proves that AI email features don't require a premium price tag. The free tier includes basic inbox management, and the $5/month Premium plan unlocks AI Compose (draft emails from prompts), AI Rephrase (adjust tone — professional, friendly, concise), AI Summarize (condense threads), and AI Translate (reply in different languages). It costs a fraction of Superhuman's price.
+Spark proves that AI email features don't require a premium price tag. The free tier includes basic inbox management, and the Plus plan ($10/month billed monthly, or $99 a year) unlocks AI Compose (draft emails from prompts), AI Rephrase (adjust tone — professional, friendly, concise), AI Summarize (condense threads), and AI Translate (reply in different languages). It costs a fraction of Superhuman's price.
 
 **What makes it stand out:**
 - **Multi-account, multi-provider** — Connect Gmail, Outlook, iCloud, Yahoo, and any IMAP account in one app. No other AI email client supports this many providers at this price point
@@ -202,7 +202,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 
 ## 7. Missive — Best for Team Email Collaboration
 
-**Price:** Free (up to 3 users) · Starter: $14/user/mo · Productive: $24/user/mo · Business: $36/user/mo
+**Price:** 30-day free trial, no free plan · Starter: $14/user/mo · Productive: $24/user/mo · Business: $36/user/mo (billed yearly)
 **Best for:** Teams that manage shared inboxes (support@, sales@, info@) and need internal collaboration on email threads
 **Platforms:** Web, Mac, Windows, iOS, Android (Gmail, Outlook, IMAP)
 
@@ -217,7 +217,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 
 **What could be better:**
 - AI features require bringing your own API key on the Productive plan — Missive doesn't include AI credits or a built-in AI model. If you don't have an OpenAI or Anthropic API key, the AI features are inaccessible
-- The free plan is limited to 3 users, which is too small for most teams
+- There is no permanent free plan, only a 30-day trial
 - The interface may feel overwhelming at first — combining email, messaging, task management, and internal comments in one view creates a learning curve
 - Individual users without a team don't benefit from Missive's core value proposition — the collaboration features are what justify the price
 
@@ -255,7 +255,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 
 ## 9. Mailbutler — Best AI Email for Outlook & Apple Mail Users
 
-**Price:** Tracking: $5/user/mo · Professional: $9/user/mo · Smart: $15/user/mo · Business: $33/user/mo
+**Price:** Starter: $5/user/mo · Professional: $9/user/mo · Smart: $14/user/mo · Business: $32/user/mo, billed monthly ($4, $7, $11 and $24 billed yearly) · 14-day free trial, no free plan
 **Best for:** Outlook and Apple Mail users who want AI email assistance (not just Gmail users)
 **Platforms:** Outlook (Mac/Windows), Apple Mail, Gmail (browser extension)
 
@@ -269,7 +269,7 @@ The AI email market is overwhelmingly focused on Gmail. If you use Outlook or Ap
 - **Signature management** — Create, manage, and A/B test email signatures across your team. A small feature that most AI email tools ignore entirely
 
 **What could be better:**
-- AI features require the $15/month Smart plan — the cheaper tiers are tracking and scheduling only
+- AI features require the $14/month Smart plan — the cheaper tiers are tracking and scheduling only
 - Drafts should be reviewed and edited before sending, as with any AI writing tool
 - The web/Gmail extension is secondary to the Outlook/Apple Mail plugins
 - Limited AI customization — you can't bring your own model or fine-tune the AI's writing style
@@ -284,13 +284,13 @@ The AI email market is overwhelmingly focused on Gmail. If you use Outlook or Ap
 |------|-----------|---------------|------------|-----------|------------|-------------|
 | Superhuman | No | $25/mo | Yes (Auto Drafts) | Yes (Split Inbox) | Gmail, Outlook | Speed + AI drafts |
 | Shortwave | No (14-day trial) | $24/user/mo | Yes (Ghostwriter) | Yes | Gmail only | Tone-matched writing |
-| Spark Mail | Yes | $5/mo | Yes | Yes (Smart Inbox) | Gmail, Outlook, iCloud, IMAP | Multi-provider + cheap AI |
+| Spark Mail | Yes | $10/mo ($8.25 yearly) | Yes | Yes (Smart Inbox) | Gmail, Outlook, iCloud, IMAP | Multi-provider + cheap AI |
 | SaneBox | No (14-day trial) | $7/mo | No | Yes | Any email client | Zero-friction filtering |
 | Gemini for Gmail | Yes (Workspace) | $0 (with Workspace) | Yes (Help Me Write) | Yes | Gmail only | Already included |
 | Lavender | Yes (5/mo) | $29/mo | Yes (coaching) | No | Gmail, Outlook, CRMs | Reply rate optimization |
-| Missive | Yes (3 users) | $14/user/mo | BYO API key | Yes | Gmail, Outlook, IMAP | Team collaboration |
+| Missive | No (30-day trial) | $14/user/mo | BYO API key | Yes | Gmail, Outlook, IMAP | Team collaboration |
 | Canary Mail | Yes | $3/mo | Yes | Yes | Gmail, Outlook, iCloud, IMAP | PGP encryption + AI |
-| Mailbutler | Yes (limited) | $5/user/mo | Yes ($15 plan) | No | Outlook, Apple Mail, Gmail | Outlook/Apple Mail support |
+| Mailbutler | No (14-day trial) | $5/user/mo | Yes ($14 plan) | No | Outlook, Apple Mail, Gmail | Outlook/Apple Mail support |
 
 ---
 
@@ -300,7 +300,7 @@ The "best" AI email tool depends entirely on your situation. Here's the decision
 
 **If you send 30+ emails daily and email is your job:** Superhuman ($25/mo) or Shortwave ($24/mo). The speed and AI writing features can justify the price when email is your primary work tool.
 
-**If you want AI email on a budget:** Spark Mail ($5/mo) gives you AI compose, rephrase, summarize, and translate at a fraction of the price. Canary Mail ($3/mo) if privacy is also a concern.
+**If you want AI email on a budget:** Spark Mail Plus ($10/mo, or $99 a year) gives you AI compose, rephrase, summarize, and translate at a fraction of the price. Canary Mail ($3/mo) if privacy is also a concern.
 
 **If you're already on Gmail and don't want another app:** Gemini for Gmail. It's free with Workspace and a reasonable starting point for most people.
 
@@ -308,9 +308,9 @@ The "best" AI email tool depends entirely on your situation. Here's the decision
 
 **If you're in sales:** Lavender ($29/mo) is the only tool here designed specifically to improve outbound email performance with data-backed coaching.
 
-**If your team shares inboxes:** Missive ($14/user/mo) is purpose-built for collaborative email management.
+**If your team shares inboxes:** Missive ($14/user/mo, billed yearly) is purpose-built for collaborative email management.
 
-**If you use Outlook or Apple Mail:** Mailbutler ($15/user/mo) is your best — and nearly only — option for native AI integration.
+**If you use Outlook or Apple Mail:** Mailbutler ($14/user/mo) is your best — and nearly only — option for native AI integration.
 
 ---
 
@@ -330,7 +330,7 @@ If you're willing to switch email apps entirely, standalone clients like Superhu
 
 ### What's the ROI on a $25-30/month AI email tool?
 
-At the average US salary, email consumes 2.6 hours per day — roughly $21,000/year in time cost. We haven't measured how much time these tools save, so check it against your own usage: estimate the time you would realistically save per day, multiply by your hourly cost, and compare that with a $300-360/year subscription cost. For people who send fewer than 5, the free tier of Gemini for Gmail or the $5/month Spark plan is sufficient.
+At the average US salary, email consumes 2.6 hours per day — roughly $21,000/year in time cost. We haven't measured how much time these tools save, so check it against your own usage: estimate the time you would realistically save per day, multiply by your hourly cost, and compare that with a $300-360/year subscription cost. For people who send fewer than 5, the free tier of Gemini for Gmail or the $10/month Spark Plus plan is sufficient.
 
 ### Do AI email tools work with multiple email accounts?
 

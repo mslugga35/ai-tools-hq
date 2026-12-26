@@ -28,14 +28,14 @@ In 2026, AI isn't a luxury—it's what separates thriving cleaning companies fro
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|-----------|---------------|
-| Jobber | All-in-one field service | $49/mo | 7 days | Moderate |
-| ZenMaid | Maid service scheduling | $99/mo | 14 days | Easy |
-| Swept | Quality inspections & ops | Custom | Yes | Moderate |
-| ServiceTitan | Enterprise scaling | Custom | 30 days | Complex |
-| Maidily | Booking & CRM automation | $89/mo | 14 days | Very Easy |
-| Booking Koala | White-label bookings | $99/mo | 7 days | Easy |
-| CleanGuru | Bidding & estimation | $69/mo | 14 days | Easy |
-| Connecteam | Workforce & training | $65/mo | 7 days | Moderate |
+| Jobber | All-in-one field service | $49/mo | 14 days | Moderate |
+| ZenMaid | Maid service scheduling | $19/mo | 14 days | Easy |
+| Swept | Quality inspections & ops | From $150/mo | Demo only | Moderate |
+| ServiceTitan | Enterprise scaling | Custom | Demo only | Complex |
+| Maidily | Booking & CRM automation | Free / $29/mo | Yes (length not stated) | Very Easy |
+| Booking Koala | White-label bookings | $27/mo | 14 days | Easy |
+| CleanGuru | Bidding & estimation | $79/mo | 14 days | Easy |
+| Connecteam | Workforce & training | Free / $29/mo billed yearly | 14 days | Moderate |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why Jobber is Our Top Pick</h3>
@@ -57,9 +57,9 @@ Jobber is a cloud-based field service management platform that uses AI to schedu
 - **Calendar Sync**: Integrates with Google Calendar and Outlook to prevent scheduling conflicts.
 
 ### Pricing
-- **Starter**: $49/month (up to 2 team members)
-- **Professional**: $99/month (up to 10 team members)
-- **Business**: $199/month (unlimited team members)
+- **Core**: $49/month, billed monthly (1 user)
+- **Connect**: $139/month, billed monthly
+- **Grow**: $199/month, billed monthly
 All plans include unlimited jobs and client accounts.
 
 ### Pros
@@ -68,7 +68,7 @@ All plans include unlimited jobs and client accounts.
 - Transparent pricing with no per-job fees.
 - Integrates with QuickBooks, Stripe, and Google Workspace.
 - 24/7 support and active user community.
-- 7-day free trial requires no credit card.
+- 14-day free trial requires no credit card.
 
 ### Cons
 - Setup requires 2-4 hours to map your service offerings and team structure.
@@ -101,16 +101,16 @@ ZenMaid is built specifically for residential maid and house cleaning services. 
 - **Crew Communication**: In-app messaging prevents text message sprawl.
 
 ### Pricing
-- **Standard**: $99/month (up to 5 team members)
-- **Pro**: $199/month (up to 15 team members)
-- **Enterprise**: Custom pricing (unlimited team members)
+- **Starter**: $19/month, billed monthly (up to 40 appointments per month)
+- **Pro**: $39/month, billed monthly (unlimited appointments)
+- **Pro Max**: $49/month, billed monthly (listed as coming soon)
 All plans include unlimited clients and jobs.
 
 ### Pros
 - Purpose-built for maid services—workflow matches your business model.
 - Route optimization saves 15-25% in fuel costs (per user reports).
 - Client self-service reduces admin overhead significantly.
-- Affordable for small maid services (starting at $99/mo).
+- Affordable for small maid services (starting at $19/mo, billed monthly).
 - 14-day free trial with full feature access.
 
 ### Cons
@@ -142,8 +142,8 @@ Swept combines task management, quality inspections, and communication tools for
 - **Integration with Scheduling**: Syncs with existing scheduling systems (Jobber, ZenMaid, even Google Calendar).
 
 ### Pricing
-- Custom pricing (typically $150-500/mo depending on team size and features)
-- 14-day free trial available for all features
+- Optimize from $150/mo and Scale from $225/mo (up to 15 locations); Accelerate is custom. Annual billing saves 20%.
+- No free trial is listed; Swept offers a demo
 
 ### Pros
 - Excellent quality control and audit trail—essential for commercial contracts.
@@ -154,7 +154,7 @@ Swept combines task management, quality inspections, and communication tools for
 
 ### Cons
 - Requires deliberate setup of checklists and workflows (not plug-and-play).
-- Pricing not transparent; requires sales conversation for quote.
+- Larger and custom setups require a sales conversation.
 - Doesn't handle scheduling itself (requires integration with another tool).
 
 ### Best For
@@ -183,8 +183,8 @@ ServiceTitan is an enterprise-grade field service platform used by HVAC, plumbin
 - **Mobile App with Offline Mode**: Crew works without connectivity; syncs when back online.
 
 ### Pricing
-- Custom pricing (typically $500-3,000+/month depending on team size, users, and modules)
-- 30-day free trial available
+- Custom pricing, quoted by sales
+- No free trial is listed; ServiceTitan offers a demo
 
 ### Pros
 - Scales to 500+ team members and 5,000+ monthly jobs without slowdown.
@@ -225,16 +225,17 @@ Maidily is a lightweight, client-focused platform for residential cleaning servi
 - **Review & Reputation Management**: Automated request for Google and Yelp reviews; aggregates feedback.
 
 ### Pricing
-- **Starter**: $89/month (up to 5 team members)
-- **Professional**: $189/month (up to 15 team members)
-- **Business**: $289/month (up to 30 team members)
+- **Free**: $0 (up to 10 jobs per month)
+- **Start**: $29/month, billed monthly (50 jobs per month)
+- **Grow**: $49/month, billed monthly (150 jobs per month)
+- **Scale**: $99/month, billed monthly (250 jobs per month)
 
 ### Pros
 - Very easy to set up and use—literally 1-2 hour onboarding.
 - Online booking reduces phone calls and scheduling conflicts.
 - Automated client communication frees up admin time.
 - Affordable for small cleaning teams.
-- 14-day free trial.
+- Free plan, plus a free trial on paid plans.
 
 ### Cons
 - Limited reporting and profitability analysis.
@@ -268,16 +269,17 @@ Booking Koala is a white-label booking platform that lets cleaning companies off
 - **Analytics Dashboard**: Tracks bookings, revenue, and no-show rates by service type.
 
 ### Pricing
-- **Basic**: $99/month (1 service type, 1 team member)
-- **Professional**: $199/month (5 service types, 10 team members)
-- **Enterprise**: Custom pricing (unlimited services and team members)
+- **Starter**: $27/month, billed monthly (5 providers or 5 GB)
+- **Growing**: $57/month, billed monthly (15 providers or 15 GB)
+- **Premium**: $197/month, billed monthly (50 providers or 50 GB)
+- **Larger plans**: built on Premium, price rises with providers, storage or contacts
 
 ### Pros
 - Branded booking page maintains your brand identity (no "Powered by" text).
 - Automation reduces client back-and-forth and no-shows.
 - Easy calendar sync prevents double-bookings.
 - Affordable and straightforward pricing.
-- 7-day free trial.
+- 14-day free trial.
 
 ### Cons
 - Less powerful than Jobber for job costing, team accountability, or profitability analysis.
@@ -309,9 +311,9 @@ CleanGuru focuses on the front-end of cleaning operations: generating accurate, 
 - **Client Comparison**: Shows clients side-by-side estimates for different service levels (standard, premium, deluxe).
 
 ### Pricing
-- **Starter**: $69/month (up to 20 estimates/month)
-- **Professional**: $129/month (unlimited estimates)
-- **Enterprise**: Custom pricing (advanced analytics and integrations)
+- **Starter**: $79/month, billed monthly (1 bid template, 5 cleaners)
+- **Guru**: $129/month, billed monthly (all 8 bid templates, 10 cleaners)
+- **Guru Plus**: $159/month, billed monthly (all 8 bid templates, 15 cleaners)
 
 ### Pros
 - AI-powered estimates reduce time spent on proposals from 30 minutes to 5 minutes.
@@ -351,9 +353,10 @@ Connecteam is a workforce management platform that combines employee scheduling,
 - **Integration Hub**: Syncs with payroll, accounting, and other field service tools.
 
 ### Pricing
-- **Basic**: $65/month (up to 10 team members)
-- **Professional**: $150/month (up to 50 team members)
-- **Enterprise**: Custom pricing (500+ team members)
+- **Small Business Plan**: free for up to 10 users
+- **Basic**: $29 per hub per month billed yearly, $35 billed monthly (first 30 users)
+- **Advanced**: $49 per hub per month billed yearly, $59 billed monthly (first 30 users)
+- **Enterprise**: Custom pricing
 
 ### Pros
 - Excellent for geographically distributed teams—real-time visibility and accountability.
@@ -361,7 +364,7 @@ Connecteam is a workforce management platform that combines employee scheduling,
 - Training and certification management is built-in (not bolted on).
 - Strong mobile app—even non-tech-savvy crew members adopt it easily.
 - Integrations with payroll systems save HR time.
-- 7-day free trial.
+- 14-day free trial.
 
 ### Cons
 - Overlaps with Jobber/ServiceTitan on scheduling—using both creates redundancy.
@@ -396,7 +399,7 @@ Add **CleanGuru** to your workflow. It doesn't replace your scheduling platform�
 Layer **Swept** on top of your existing scheduling system. It adds inspection checklists, photo documentation, and accountability without forcing a platform migration.
 
 **If you're a large operation (50+ people across multiple regions) and need deep insights:**
-Invest in **ServiceTitan** or **Jobber Professional**. ServiceTitan is more powerful for enterprises; Jobber is faster to implement and more affordable for mid-market.
+Invest in **ServiceTitan** or one of **Jobber's** higher plans. ServiceTitan is more powerful for enterprises; Jobber is faster to implement and more affordable for mid-market.
 
 **If you have distributed crews and communication/accountability is the bottleneck:**
 Use **Connecteam** for workforce management and training, paired with your existing scheduling tool (or as a Jobber alternative if you don't need client-facing booking).
@@ -411,7 +414,7 @@ For most growing cleaning companies, **Jobber** is the right starting point: it'
 
 Whichever platform you choose, the key is implementation discipline: set it up properly, train your team, and commit to using it daily. The 20-30% operational efficiency gains come from your team actually using the system, not from the software alone.
 
-Start with a 7-14 day free trial, invite your team into a test account, and see how they respond. The right tool should feel like an assistant, not a burden.
+Start with a free trial or demo, invite your team into a test account, and see how they respond. The right tool should feel like an assistant, not a burden.
 
 ---
 

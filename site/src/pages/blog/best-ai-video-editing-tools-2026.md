@@ -17,22 +17,22 @@ Here are the 10 AI video editing tools worth considering in 2026.
 
 | Tool | Best For | Starting Price | Core Strength |
 |------|----------|-----------------|----------------|
-| DaVinci Resolve | Professional color & VFX | Free / $295 one-time | AI-powered color grading + node editor |
-| Adobe Premiere Pro | Broadcast & enterprise teams | $55/mo | Seamless Adobe ecosystem + Firefly AI |
-| Opus Clip | Short-form repurposing | Free / $29/mo | Auto-clips long videos into viral shorts |
-| Descript | Podcast & long-form video | Free / $24/mo | Edit video like a document + AI cleanup |
-| CapCut | TikTok creators & teams | Free / $80/mo | Effect library + AI bg removal + templates |
-| Captions | Auto-caption generation | Free / $49/mo | Speed & accuracy + multi-language support |
-| Zubtitle | AI subtitles & branding | Free / $30/mo | Styled captions + speaker identification |
-| Vidyo.ai | LinkedIn repurposing | Free / $20/mo | Extract talking-head clips from long videos |
-| Topaz Video AI | Quality upscaling & denoising | $99 one-time | Upscale 1080p→4K + remove compression artifacts |
-| Adobe Podcast | Audio cleanup | Free | Remove background noise + room tone |
+| DaVinci Resolve | Professional color & VFX | Free / $295 one-time (Studio) | AI-powered color grading + node editor |
+| Adobe Premiere Pro | Broadcast & enterprise teams | $22.99/mo (annual plan, billed monthly) | Seamless Adobe ecosystem + Firefly AI |
+| Opus Clip | Short-form repurposing | Free / $15/mo | Auto-clips long videos into viral shorts |
+| Descript | Podcast & long-form video | Free / $24/mo billed yearly | Edit video like a document + AI cleanup |
+| CapCut | TikTok creators & teams | Free / $19.99/mo billed monthly | Effect library + AI bg removal + templates |
+| Captions | Auto-caption generation | Free / $29.99/mo | Speed & accuracy + multi-language support |
+| Zubtitle | AI subtitles & branding | Free / $19/mo billed monthly | Styled captions + speaker identification |
+| Vidyo.ai | LinkedIn repurposing | Free / $29/mo | Extract talking-head clips from long videos |
+| Topaz Video AI | Quality upscaling & denoising | $59/mo billed monthly | Upscale 1080p→4K + remove compression artifacts |
+| Adobe Podcast | Audio cleanup | Free (limited) | Remove background noise + room tone |
 
 ---
 
 ## 1. DaVinci Resolve — Best for Professional Color Grading & VFX
 
-**Free version | Pro version $295 (one-time purchase) | Studio version $2,295 (team collaboration)**
+**Free version | Studio version $295 (one-time purchase)**
 
 DaVinci Resolve is not a new tool, but its AI capabilities in 2026 have matured into something genuinely impressive. The platform now includes AI-powered color grading, which is designed to cut down repetitive grade work.
 
@@ -48,9 +48,9 @@ For editors working in Resolve's node-based compositing, the Fusion AI assistant
 
 ## 2. Adobe Premiere Pro — Best for Broadcast & Enterprise Workflows
 
-**$55/month (subscription) | Part of Creative Cloud ($85/mo)**
+**$22.99/month (annual plan, billed monthly) | Part of Creative Cloud Pro ($69.99/mo, annual plan billed monthly)**
 
-Premiere Pro's AI tooling hinges on Adobe's Firefly integration, which handles three tasks that previously ate edit time: scene cut detection, background removal, and generative fill (extending frames without unwanted elements). The scene cut detection alone is worth $55/month if you're cutting interviews or documentary footage—it identifies natural breaks and suggests edits.
+Premiere Pro's AI tooling hinges on Adobe's Firefly integration, which handles three tasks that previously ate edit time: scene cut detection, background removal, and generative fill (extending frames without unwanted elements). The scene cut detection alone is worth $22.99/month if you're cutting interviews or documentary footage—it identifies natural breaks and suggests edits.
 
 What makes Premiere Pro relevant in this list is ecosystem lock-in that actually benefits workflows. If you're already using After Effects, Audition, or Dynamic Link, Premiere is the hub. The AI tools integrate seamlessly, and Adobe's emphasis on collaboration (multiple editors on one timeline via Frame.io integration) matters for agencies and broadcast teams.
 
@@ -64,7 +64,7 @@ Adobe markets the generative fill feature heavily. It's aimed at removing logos 
 
 ## 3. Opus Clip — Best for Repurposing Long Videos into Viral Shorts
 
-**Free / $29/month | $49/month for team features**
+**Free (one clip a day) / $15/month (Starter) / $29/month (Pro)**
 
 Opus Clip solves a specific problem that creators face constantly: you record a 45-minute podcast, live stream, or long-form video, and you need 15-20 short clips for TikTok, Shorts, and Instagram Reels. Manual clipping is slow. Opus Clip automates it.
 
@@ -80,7 +80,7 @@ The tool integrates with YouTube, Spotify, and Apple Podcasts, so you can drop a
 
 ## 4. Descript — Best for Podcast & Long-Form Video Editing
 
-**Free / $24/month (Creator) / $50/month (Pro)**
+**Free / $24/month (Creator) / $50/month (Business), billed yearly; $35 and $65 billed monthly**
 
 Descript flips the editing paradigm entirely: you edit video by editing the transcript. Delete a sentence from the transcript, and the video deletes that soundbite—including automatic jump cuts. It's genuinely revolutionary once you realize how much faster it is to find and remove filler ("um," "uh," long pauses) by searching the transcript rather than scrubbing through video.
 
@@ -96,7 +96,7 @@ Descript's transcript-based workflow is designed to speed up editing of podcast 
 
 ## 5. CapCut — Best for TikTok Creators & Mobile-First Teams
 
-**Free / $80/month (team features & watermark removal)**
+**Free / $19.99/month (Pro, billed monthly) / $28/month per seat (Team, billed monthly)**
 
 CapCut dominates short-form video because it's purpose-built for TikTok's workflow: fast turnaround, massive effect library, and collaborative features that let entire teams work on the same project. In 2026, the AI features have expanded beyond what most users realize: AI background removal, AI voice generation (read text aloud with natural intonation), and AI-powered auto-captions.
 
@@ -112,23 +112,23 @@ CapCut's team collaboration lets multiple users edit the same project simultaneo
 
 ## 6. Captions — Best for Fast & Accurate Auto-Subtitles
 
-**Free / $49/month (10 hours/month) | Pay-as-you-go available**
+**Free / $29.99/month (Max, 500 credits/month)**
 
 Captions.app is laser-focused on one job: automatic subtitle generation, with accuracy as its main selling point.
 
 It uses Whisper (OpenAI) under the hood. You upload a video or audio file, pick your language, and it generates styled captions. You can then edit the transcript, adjust timing, and export in a dozen formats (SRT, VTT, PNG, etc.).
 
-Pricing is straightforward: 10 hours per month on the $49 plan, or pay ~$0.70 per hour as you go. For creators doing 2-3 videos per week, the monthly plan makes sense. The free version allows 5 minutes per upload, which is enough to test but not for production use.
+Pricing is credit-based: the Max plan is $29.99 per month with 500 credits, and extra credits cost 7 cents each. The free plan gives 200 starter credits and you need a subscription to export, so it is only for testing.
 
 **Best for:** Creators wanting accurate captions, multi-language content, accessibility-first projects.
 
-**Limitation:** Transcription-only (no editing, effects, or export to video format); requires manual video embedding if you need on-screen captions; can be expensive if you exceed monthly hours.
+**Limitation:** Transcription-only (no editing, effects, or export to video format); requires manual video embedding if you need on-screen captions; can be expensive if you run out of monthly credits.
 
 ---
 
 ## 7. Zubtitle — Best for Branded & Styled Captions
 
-**Free / $30/month**
+**Free / $19/month (Guru, billed monthly) / $49/month (Agency, billed monthly)**
 
 While Captions.app focuses on accuracy, Zubtitle focuses on presentation. It generates accurate transcripts (also using Whisper) but adds a layer of AI-powered caption styling: automatically detecting speaker changes, color-coding dialogue, applying brand fonts/colors, and adding animated transitions.
 
@@ -136,7 +136,7 @@ The speaker identification is particularly useful for interviews or multi-person
 
 Zubtitle also handles "filler removal" (removing "um," "uh," "like"), which cleans up transcripts and timestamps simultaneously. Export options include a styled MP4 (ready to upload) or SRT files for use in other tools.
 
-The free version is feature-limited but functional. The $30/month plan includes priority processing, multi-brand workspace, and batch processing, which makes it worthwhile for agencies.
+The free version is feature-limited but functional. The $19/month Guru plan removes the watermark and allows 10 videos per month, and the $49/month Agency plan allows 30 videos per month with custom fonts, which makes it worthwhile for agencies.
 
 **Best for:** Agencies, branded content, multi-speaker interviews, creators wanting polished captions.
 
@@ -146,7 +146,7 @@ The free version is feature-limited but functional. The $30/month plan includes 
 
 ## 8. Vidyo.ai — Best for LinkedIn & Long-Form Repurposing
 
-**Free / $20/month**
+**Free / $29/month (Lite) — Vidyo.ai is now quso.ai**
 
 Vidyo.ai is narrowly focused: extract talking-head clips from long videos automatically. You upload a webinar, conference talk, or interview, and the AI identifies the moments where the speaker is on camera, cuts out the slides or b-roll, and creates short clips suitable for LinkedIn or Twitter.
 
@@ -162,7 +162,7 @@ The primary use case is LinkedIn content (where talking-head videos perform best
 
 ## 9. Topaz Video AI — Best for Upscaling & Quality Enhancement
 
-**$99 one-time purchase | $199 with lifetime updates**
+**$59/month billed monthly | $39/month with an annual commitment | $299/year billed annually**
 
 Topaz Video AI is the only tool on this list that focuses on video quality enhancement rather than editing. But if you're working with lower-resolution footage (1080p interviews, older camera footage, compressed streams), Topaz becomes essential.
 
@@ -170,29 +170,29 @@ The core feature is AI upscaling: convert 1080p to clean 4K, or reduce compressi
 
 The tool also includes video deinterlacing (converting interlaced video to progressive), motion interpolation (smooth out jerky 24fps footage to 60fps), and artifact removal. Processing is CPU-heavy but can use GPU acceleration on NVIDIA cards, which speeds up processing.
 
-It's not free, and it's slow, but if you're dealing with low-quality source footage, it's the best option available.
+It's a subscription, not free, and it's slow, but if you're dealing with low-quality source footage, it's the best option available.
 
 **Best for:** Upgrading archive footage, archival content, compressed streaming footage, creators shooting on older equipment.
 
-**Limitation:** One-time cost is steep; processing is slow (plan for overnight processing); works best on human faces (less effective on complex scenes with motion).
+**Limitation:** Subscription cost is steep; processing is slow (plan for overnight processing); works best on human faces (less effective on complex scenes with motion).
 
 ---
 
 ## 10. Adobe Podcast — Best for Audio Cleanup
 
-**Free (limited to 10 minutes/upload) | Included with Creative Cloud subscription**
+**Free (30 minutes per file, 1 hour a day) | Paid plan for longer files and more (check Adobe)**
 
 Adobe Podcast is a single-purpose tool: remove background noise, room tone, and echo from audio. It's powered by the same AI that cleans up Zoom calls, and it's built for speech cleanup.
 
 The interface is dead simple: upload audio, click "Enhance," and download the result.
 
-The limitation is the 10-minute upload cap on the free version, and the lack of deeper controls (no ability to target specific frequencies or boost certain ranges). For hardcore audio engineers, this is too simplistic. For content creators who just need "less bad," it's perfect.
+The limitation is the cap on file length and daily processing on the free version, and the lack of deeper controls (no ability to target specific frequencies or boost certain ranges). For hardcore audio engineers, this is too simplistic. For content creators who just need "less bad," it's perfect.
 
-If you're already subscribed to Creative Cloud, this is included and requires zero setup.
+If you already pay Adobe, check whether your plan includes the paid features.
 
 **Best for:** Podcast cleanup, remote recording cleanup, quick audio enhancement before uploading.
 
-**Limitation:** No granular controls; 10-minute limit on free version; designed for speech, not music mixing.
+**Limitation:** No granular controls; 30-minute file limit on free version; designed for speech, not music mixing.
 
 ---
 

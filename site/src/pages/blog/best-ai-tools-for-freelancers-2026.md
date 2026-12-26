@@ -35,13 +35,13 @@ These 10 tools cover the entire freelance lifecycle: winning clients, managing p
 |---|---|---|---|
 | **Proposals & Pitching** | [Claude](/tools/claude) | Free – $20/mo | Hours of client research |
 | **Writing & Content** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | First-draft grind |
-| **Copywriting at Scale** | [Jasper](/tools/jasper) | From $49/mo | Junior copywriter |
-| **Design & Visuals** | [Canva AI](/tools/canva-ai) | Free – $13/mo | Outsourcing to designers |
+| **Copywriting at Scale** | [Jasper](/tools/jasper) | From $69/mo | Junior copywriter |
+| **Design & Visuals** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Outsourcing to designers |
 | **Premium Creative Assets** | [Midjourney](/tools/midjourney) | From $10/mo | Stock photo subscriptions |
-| **Writing Polish** | [Grammarly](/tools/grammarly) | Free – $30/mo | Manual proofreading |
-| **Project Management** | [Notion AI](/tools/notion-ai) | Free – $10/mo | Spreadsheet chaos |
+| **Writing Polish** | [Grammarly](/tools/grammarly) | Free – $12/mo billed yearly | Manual proofreading |
+| **Project Management** | [Notion AI](/tools/notion-ai) | Free – $10/mo (billed yearly) | Spreadsheet chaos |
 | **Client Calls** | [Otter.ai](/tools/otter-ai) | Free – $17/mo | Manual note-taking |
-| **Video & Audio** | [Descript](/tools/descript) | Free – $24/mo | Expensive editors |
+| **Video & Audio** | [Descript](/tools/descript) | Free – $24/mo billed yearly | Expensive editors |
 | **Research** | [Perplexity AI](/tools/perplexity-ai) | Free – $20/mo | Endless Googling |
 
 ---
@@ -76,7 +76,7 @@ Beyond proposals, Claude handles scope documents, contracts, and the client comm
 
 ### 2. ChatGPT — Best All-Around Writing Assistant for Client Deliverables
 
-**Price:** Free / $20/mo (Plus) / $200/mo (Pro)
+**Price:** Free / $20/mo (Plus) / from $100/mo (Pro)
 **Free Tier:** Yes
 
 If Claude is your strategist, ChatGPT is your workhorse. It handles the volume of writing that freelance work demands: blog posts, email sequences, social media copy, product descriptions, landing pages, reports. The conversational style produces drafts that need light editing rather than complete rewrites.
@@ -104,7 +104,7 @@ Voice mode turns commute time into productive time. Dictate briefs, brainstorm a
 
 ### 3. Jasper — Best for High-Volume Copywriting Projects
 
-**Price:** $49/mo (Creator) / $69/mo (Pro)
+**Price:** $69/mo billed monthly (Pro)
 **Free Tier:** 7-day trial
 
 Most freelancers can handle writing with ChatGPT alone. Jasper earns its spot when you're doing copywriting at volume — managing multiple clients who each need blog posts, ad copy, email sequences, and landing pages on a weekly cadence.
@@ -122,7 +122,7 @@ Campaign-level workflows let you generate an entire launch's worth of content �
 - SEO mode optimizes blog content for search (useful for content marketing clients)
 
 **Cons:**
-- $49/month minimum is steep — only worth it at 3+ regular copywriting clients
+- $69/month minimum is steep — only worth it at 3+ regular copywriting clients
 - Not as strong as Claude for strategic thinking or ChatGPT for conversational content
 - Templates can produce formulaic copy if you don't customize heavily
 
@@ -130,7 +130,7 @@ Campaign-level workflows let you generate an entire launch's worth of content �
 
 ### 4. Canva AI — Best for Design Deliverables Without a Design Degree
 
-**Price:** Free / $13/mo (Pro)
+**Price:** Free / $12/mo billed yearly (Pro)
 **Free Tier:** Yes — surprisingly capable
 
 If you're a freelance writer, marketer, or consultant who occasionally needs to deliver visual assets, Canva AI is the reason you don't need to outsource to a designer or learn Figma.
@@ -150,7 +150,7 @@ For freelance graphic designers, Canva AI is a different proposition — it's a 
 **Cons:**
 - Not a replacement for professional design tools (Figma, Illustrator) for complex work
 - Templates can look template-y — customize beyond the defaults
-- Some AI features require Pro plan ($13/mo)
+- Some AI features require Pro plan ($12/mo billed yearly)
 
 ---
 
@@ -182,16 +182,16 @@ The workflow for freelancers: generate 4-8 options in Midjourney, select and ups
 
 ### 6. Grammarly — Best for Polishing Everything Client-Facing
 
-**Price:** Free / $30/mo (Premium) / $25/user/mo (Business)
+**Price:** Free / $12/mo billed yearly, $30 monthly (Pro)
 **Free Tier:** Yes — basic grammar and spelling
 
 Every email, proposal, deliverable, and Slack message you send shapes how clients perceive your professionalism. One typo in a proposal won't lose the deal. A pattern of sloppy writing will.
 
-Grammarly sits between you and embarrassment. The free tier catches grammar, spelling, and punctuation errors — the basics that spellcheck misses. Premium adds tone detection, clarity suggestions, and rewriting tools that transform decent writing into polished writing. For freelancers, the tone detector is quietly the most valuable feature: it tells you when your client email sounds "accusatory" instead of "direct," or "demanding" instead of "confident."
+Grammarly sits between you and embarrassment. The free tier catches grammar, spelling, and punctuation errors — the basics that spellcheck misses. Pro adds tone detection, clarity suggestions, and rewriting tools that transform decent writing into polished writing. For freelancers, the tone detector is quietly the most valuable feature: it tells you when your client email sounds "accusatory" instead of "direct," or "demanding" instead of "confident."
 
 The browser extension and desktop app mean Grammarly works everywhere you write: Gmail, Google Docs, Notion, LinkedIn, Slack. No copy-pasting into a separate tool — it catches errors in real time, in context. This matters for freelancers because client communication happens across a dozen platforms, and you can't afford a typo in the one you forgot to check.
 
-For freelance writers and editors specifically, Grammarly Premium's plagiarism checker provides a safety net. Run every deliverable through it before sending — clients who use AI detection tools will appreciate the peace of mind, and you'll catch any accidental close paraphrasing from research sources.
+For freelance writers and editors specifically, Grammarly Pro's plagiarism checker provides a safety net. Run every deliverable through it before sending — clients who use AI detection tools will appreciate the peace of mind, and you'll catch any accidental close paraphrasing from research sources.
 
 **Pros:**
 - Works everywhere via browser extension — no workflow disruption
@@ -200,7 +200,7 @@ For freelance writers and editors specifically, Grammarly Premium's plagiarism c
 - Free tier handles the basics well enough for most freelancers
 
 **Cons:**
-- Premium at $30/month is pricey for what it does — evaluate whether the free tier is sufficient
+- Pro at $12/month billed yearly ($30 monthly) is pricey for what it does — evaluate whether the free tier is sufficient
 - Can be overly aggressive with suggestions — not every recommendation improves the writing
 - Sometimes conflicts with intentional style choices (informal copy, creative writing)
 
@@ -210,7 +210,7 @@ For freelance writers and editors specifically, Grammarly Premium's plagiarism c
 
 ### 7. Notion AI — Best for Project Management and Client Portals
 
-**Price:** Free / $10/mo (Plus) / $10/mo add-on for AI
+**Price:** Free / $10/mo (Plus, AI trial only) / $20/mo (Business, AI credits included), billed yearly ($12 and $24 billed monthly)
 **Free Tier:** Yes (limited AI queries)
 
 Freelancers who manage everything in email, text messages, and mental notes eventually drop a ball. It's not a matter of if — it's when. Notion gives you one place for everything: project timelines, client briefs, deliverable tracking, meeting notes, and asset libraries. Notion AI makes that workspace actively help you instead of just storing information.
@@ -228,7 +228,7 @@ Notion's template gallery includes freelance-specific setups: CRM databases, pro
 - Template gallery includes freelance-specific workflows
 
 **Cons:**
-- AI features cost an additional $10/month on top of the base plan
+- Notion AI is only a trial on Plus; AI credits come with the Business plan ($20 per user/month billed yearly ($24 billed monthly))
 - Learning curve — Notion's flexibility means more setup time upfront
 - Can become over-engineered if you build complex systems you don't maintain
 
@@ -236,7 +236,7 @@ Notion's template gallery includes freelance-specific setups: CRM databases, pro
 
 ### 8. Otter.ai — Best for Client Call Transcription and Action Items
 
-**Price:** Free / $17/mo (Pro) / $40/mo (Business)
+**Price:** Free / $17/mo billed monthly (Pro) / $30/mo billed monthly (Business)
 **Free Tier:** Yes — 300 minutes/month
 
 Client calls are where projects get defined, revised, and derailed. The freelancer who remembers "the client mentioned wanting a different CTA style" three revisions in is the one who avoids the "I already told you this" conversation.
@@ -262,7 +262,7 @@ The free tier at 300 minutes per month covers roughly 10 one-hour client calls �
 
 ### 9. Descript — Best for Video and Audio Editing
 
-**Price:** Free / $24/mo (Hobbyist) / $33/mo (Pro)
+**Price:** Free / $24/mo (Hobbyist) / $35/mo (Creator), billed monthly
 **Free Tier:** Yes — 1 hour of transcription
 
 Video is eating the freelance world. Clients want video testimonials, product demos, course content, social clips, and podcast episodes. The problem: traditional video editing (Premiere, Final Cut, DaVinci) requires months of learning and hours of editing time per video.
@@ -282,7 +282,7 @@ Freelance podcasters and course creators benefit from Descript's publishing tool
 **Cons:**
 - Complex edits (color grading, motion graphics, multi-cam) still need traditional editors
 - AI features work best with clear, single-speaker audio
-- $24/month minimum for useful tier — free tier is very limited
+- $24/month (billed yearly) minimum for useful tier — free tier is very limited
 
 ---
 

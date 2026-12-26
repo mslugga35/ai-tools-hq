@@ -11,7 +11,7 @@ faqs:
   - question: "Can AI-written content rank in Google for affiliate keywords?"
     answer: "Yes, if you do it right. Google doesn't penalize AI content — it penalizes low-quality content regardless of how it was made. The affiliates ranking with AI content in 2026 are using AI for first drafts, then adding genuine expertise, personal testing results, and unique comparisons. Surfer SEO helps ensure your AI content hits the right topical depth and keyword coverage. The key is treating AI as a speed multiplier on YOUR expertise, not a replacement for it."
   - question: "How much should I invest in AI tools as an affiliate marketer?"
-    answer: "Start with $60-100/month: Surfer SEO ($89/mo) for content optimization and Jasper ($39/mo) or Koala AI ($9/mo) for content generation. That combination covers the two highest-impact activities — finding what to write about and writing it faster. Free tools cover the rest initially: ChatGPT free for research, Canva free for graphics, Google Search Console for tracking. Scale up to $200-300/month as revenue grows, adding Ahrefs for competitive research and Link Whisper for internal linking."
+    answer: "Start with about $145-180/month: Surfer SEO ($119/mo Standard) for content optimization and Koala AI ($25/mo) or Jasper ($59/mo billed yearly) for content generation. That combination covers the two highest-impact activities — finding what to write about and writing it faster. Free tools cover the rest initially: ChatGPT free for research, Canva free for graphics, Google Search Console for tracking. Scale up to $350-450/month as revenue grows, adding Ahrefs for competitive research and Link Whisper for internal linking."
   - question: "What's the fastest way to scale affiliate content with AI?"
     answer: "A suggested workflow is: Ahrefs or Surfer SEO to find low-competition affiliate keywords, Koala AI or Jasper to generate first drafts, manual editing to add expertise and E-E-A-T signals, then Surfer SEO to optimize before publishing. The bottleneck shifts from writing to editing and adding genuine value — which is exactly where humans should be spending time."
   - question: "Do I need different AI tools for different affiliate niches?"
@@ -28,7 +28,7 @@ This guide covers 10 tools worth a look for affiliate sites. Not every tool in t
 
 **For total ROI: Surfer SEO + Jasper**. Surfer identifies what to write (low-competition affiliate keywords with intent data), and Jasper generates first drafts that already match the topical depth and keyword density Google expects. This combo covers much of the affiliate content workflow.
 
-**For budget-conscious start: ChatGPT Free + Koala AI + Canva Free**. You can launch a competitive affiliate site on $9-15/month if you're willing to do more manual editing. Koala AI is built specifically for affiliate marketers; it understands comparison posts and product reviews natively.
+**For budget-conscious start: ChatGPT Free + Koala AI + Canva Free**. You can launch a competitive affiliate site on about $25/month if you're willing to do more manual editing. Koala AI is built specifically for affiliate marketers; it understands comparison posts and product reviews natively.
 
 **For link management and scale: Lasso + Link Whisper**. If you're managing affiliate links across dozens of posts and want to avoid "link bloat" (broken links, outdated recommendations), these tools automate the mechanical work and let you focus on what actually converts.
 
@@ -36,16 +36,16 @@ This guide covers 10 tools worth a look for affiliate sites. Not every tool in t
 
 | Tool | Best For | Starting Price | Type | Affiliate-Specific |
 |------|----------|-----------------|------|-------------------|
-| Jasper | Content generation at scale | $39/mo | AI Writer | Yes |
-| Surfer SEO | Content optimization & keywords | $89/mo | SEO Platform | Yes (affiliate templates) |
+| Jasper | Content generation at scale | $59/mo (yearly) | AI Writer | Yes |
+| Surfer SEO | Content optimization & keywords | $49/mo (yearly) | SEO Platform | Yes (affiliate templates) |
 | ChatGPT / Claude | Research & free drafts | Free | AI Chat | No |
-| Koala AI | Budget affiliate content | $9/mo | AI Writer | Yes |
-| Ahrefs | Competitive research & backlinks | $99/mo | SEO Platform | No |
+| Koala AI | Budget affiliate content | $25/mo | AI Writer | Yes |
+| Ahrefs | Competitive research & backlinks | $129/mo | SEO Platform | No |
 | Canva AI | Affiliate graphics & banners | $14.99/mo | Design | No |
-| Frase | Content briefs & SERP analysis | $14.99/mo | SEO Tool | Yes (affiliate template) |
+| Frase | Content briefs & SERP analysis | $55/mo (yearly) | SEO Tool | Yes (affiliate template) |
 | Link Whisper | Internal linking automation | $57/mo | WordPress Plugin | No |
-| Lasso | Affiliate link management | $25/mo | Link Manager | Yes |
-| Predis.ai | Social media promotion | $12/mo | Social Content | No |
+| Lasso | Affiliate link management | Free; paid from $19/mo | Link Manager | Yes |
+| Predis.ai | Social media promotion | $32/mo | Social Content | No |
 
 ---
 
@@ -53,7 +53,7 @@ This guide covers 10 tools worth a look for affiliate sites. Not every tool in t
 
 **What it's best for:** Writing product reviews, comparison posts, and roundup articles that convert. Jasper has dedicated templates for affiliate content, brand voice training, and a long-form mode for generating long drafts.
 
-**Pricing:** $39-125/month (Starter plan starts at $39, includes 50K words/month).
+**Pricing:** Pro is $69/month billed monthly or $59/month billed yearly (one seat); Business is custom.
 
 **Best AI feature:** Brand voice training. You feed Jasper samples of your writing, and it learns your tone across every piece. This is critical for affiliates managing multiple niches — you can maintain a consistent voice across 100+ posts.
 
@@ -69,10 +69,10 @@ The workflow differs from general-purpose AI writing. Jasper's affiliate mode un
 - Integrates with Surfer SEO for on-page optimization
 
 **Cons:**
-- Cost adds up quickly if you're running multiple sites ($39/month is the bare minimum)
+- Cost adds up quickly if you're running multiple sites ($59/month billed yearly is the bare minimum)
 - Generated content still needs manual editing for E-E-A-T signals
 - Templates can feel formulaic if you don't customize them heavily
-- Word count limits cap content volume for monthly spend
+- The Pro plan covers one seat, so teams need the custom Business plan
 
 ---
 
@@ -80,7 +80,7 @@ The workflow differs from general-purpose AI writing. Jasper's affiliate mode un
 
 **What it's best for:** Finding low-competition affiliate keywords, building detailed content briefs that match Google's top results, and ensuring your AI-generated content hits SEO targets before publishing.
 
-**Pricing:** $89/month (includes unlimited projects and keywords).
+**Pricing:** Discovery $49/month (billed yearly); Standard $119, Pro $219 and Peace of Mind $359 billed monthly (less when billed yearly).
 
 **Best AI feature:** Content editor with live SERP correlation. Paste your draft, and Surfer shows word count, keyword density, LSI keywords, and heading structure compared to the top 10 ranking pages. Adjust in real time and watch your score climb.
 
@@ -139,25 +139,25 @@ Many affiliates use this as a starting point: ChatGPT free for research and outl
 
 **What it's best for:** Affiliate marketers on tight budgets who want a purpose-built tool. Koala is cheaper than Jasper and has strong affiliate templates, but smaller word counts per month.
 
-**Pricing:** $9/month (Starter, 30K words/month) or $25/month (Pro, 100K words/month).
+**Pricing:** $25/month (Starter, 45K words/month) or $49/month (Professional, 100K words/month), billed monthly; annual billing saves 20%.
 
 **Best AI feature:** Affiliate post templates (reviews, comparisons, pros/cons lists) that are purpose-built for conversion-focused writing, not general blog content.
 
 Koala AI launched specifically to compete in the "affiliate marketer on a budget" space, and it's successful because it does one thing well: affiliate content. The product review template is nearly identical to Jasper's but with lighter framing — it focuses more on honest comparisons and less on conversion psychology.
 
-The 30K words/month plan ($9/month) covers 10-15 affiliate posts if you're averaging 2,000-2,500 words per post. At $9/month for 30K words, you're looking at $0.30 per 1,000 words, making Koala the cheapest AI writing tool on this list. The tradeoff is less sophisticated customization — you get fewer tone options and no brand voice training. But for new affiliate marketers testing their chops, this is the entry point.
+The 45K words/month plan ($25/month) covers about 18-22 affiliate posts if you're averaging 2,000-2,500 words per post. That is about $0.56 per 1,000 words; larger AI models use the allowance two to three times faster. The tradeoff is less sophisticated customization — you get fewer tone options and no brand voice training. But for new affiliate marketers testing their chops, this is the entry point.
 
 The primary difference from Jasper is brand voice training, which Koala doesn't offer — if you're running a single niche, that gap may matter less.
 
 **Pros:**
-- Cheap ($9/month for 30K words)
+- Affordable ($25/month for 45K words)
 - Built specifically for affiliate marketers (not generic AI writing)
 - Strong product review and comparison templates
 - Generates drafts from templates
 - No setup required — pick a template and go
 
 **Cons:**
-- 30K words/month is tight if you're scaling (forces prioritization)
+- 45K words/month may be tight if you're scaling (forces prioritization)
 - No brand voice training (consistency is manual)
 - Smaller company (less likely to have enterprise features)
 - Less sophisticated tone customization than Jasper
@@ -169,7 +169,7 @@ The primary difference from Jasper is brand voice training, which Koala doesn't 
 
 **What it's best for:** Analyzing competitor backlinks, finding keyword gaps, and understanding the competitive landscape of your niche. Essential if you're trying to break into established affiliate markets.
 
-**Pricing:** $99/month (Lite plan, most affiliates start here) or $399/month (Standard).
+**Pricing:** $129/month (Lite plan, most affiliates start here) or $249/month (Standard), billed monthly; paying yearly saves up to 17%.
 
 **Best AI feature:** Site Explorer's backlink analysis and "top backlinks" report. See exactly which pages are driving most of your competitors' traffic and which sites are linking to them.
 
@@ -183,7 +183,7 @@ Most affiliates use Ahrefs for competitive research once per month (finding keyw
 - Deepest backlink database (covers billions of URLs)
 - Competitor backlink analysis is unmatched
 - Keyword gap analysis finds underexploited niches
-- $99/month Lite plan is accessible for solo affiliates
+- $129/month Lite plan is within reach for solo affiliates
 
 **Cons:**
 - Not affiliate-specific (manual intent filtering required)
@@ -227,18 +227,18 @@ Canva's AI isn't as "intelligent" as Jasper's (it's more about automating templa
 
 **What it's best for:** Generating detailed content briefs from SERP analysis and understanding the exact structure Google rewards for your target keywords. Lighter than Surfer for pure brief-building.
 
-**Pricing:** $14.99/month (Solo plan) or $99/month (Team plan).
+**Pricing:** $69/month (Starter) or $159/month (Professional), billed monthly; $55 and $127 billed yearly.
 
 **Best AI feature:** AI-generated content briefs that scrape the top 10 results and build an outline automatically. The outline includes what questions to answer, what structure works, and what's missing from current content.
 
 Frase is simpler than Surfer SEO but faster for the specific task of brief-building. Generate a brief quickly, and you have a structured outline ready to hand to ChatGPT or Jasper. The focus is tighter — Frase does one thing (content briefs) exceptionally well rather than spreading across keyword research, SEO editing, and competitive analysis.
 
-The affiliate-specific template is lighter than Jasper's but good for comparison posts and roundups. Frase's SERP analysis shows you the exact questions being asked in the top 10 results, which is useful for adding FAQ sections that match search intent. For $14.99/month, you get lightweight SERP intelligence without the full Surfer platform.
+The affiliate-specific template is lighter than Jasper's but good for comparison posts and roundups. Frase's SERP analysis shows you the exact questions being asked in the top 10 results, which is useful for adding FAQ sections that match search intent. From $55/month billed yearly, you get lightweight SERP intelligence without the full Surfer platform.
 
-Many affiliates run a hybrid stack: Frase for briefs ($14.99/month), Jasper or Koala for generation ($9-39/month), and Surfer SEO once per quarter for full optimization ($89/month split across projects). This reduces monthly overhead while covering the core workflow.
+Many affiliates run a hybrid stack: Frase for briefs ($55/month billed yearly), Jasper or Koala for generation ($25-69/month), and Surfer SEO for full optimization ($119/month on Standard). Check whether you need both Frase and Surfer before paying for both.
 
 **Pros:**
-- Cheapest content brief tool ($14.99/month)
+- Focused content brief tool (from $55/month billed yearly)
 - Fast brief generation
 - Strong FAQ detection from SERP
 - Clean, minimal interface (less overwhelming than Surfer)
@@ -286,7 +286,7 @@ The workflow is simple: finish drafting a post in WordPress, run Link Whisper, r
 
 **What it's best for:** Managing dozens of affiliate links, keeping track of which programs are still active, handling link rotations, and preventing broken affiliate links from tanking your site's credibility.
 
-**Pricing:** $25/month (Essentials) or $80/month (Pro).
+**Pricing:** Free plan (one site); $19/month (Creator), $29/month (Pro) or $59/month (Studio); $190, $289 or $549 billed yearly.
 
 **Best AI feature:** Automatic link health checks and broken link alerts. If an affiliate program shuts down or changes domain, Lasso flags it before your readers hit a broken link.
 
@@ -294,9 +294,9 @@ Affiliate marketers with 50+ posts across multiple programs face a management ni
 
 The real value is link health monitoring. Lasso periodically checks if affiliate links are still valid. If a program changes its domain or shuts down, you're notified immediately instead of discovering it months later when Google flags too many broken links. This is critical for affiliate SEO — broken affiliate links trigger "outdated content" penalties.
 
-For $25/month, you also get click tracking (know which affiliate links drive most clicks) and conversion analytics (if the program provides feed data). This is valuable for deciding which products to recommend more heavily.
+The $29/month Pro plan adds per-link and per-page click tracking, so you know which affiliate links drive most clicks. This is valuable for deciding which products to recommend more heavily.
 
-Most solo affiliates start on the $25/month plan and upgrade to Pro ($80/month) once managing 100+ links across 3+ affiliate programs.
+Solo affiliates can start on the Free plan, step up to Creator ($19/month) and move to Pro ($29/month) when they want click tracking or up to 3 sites.
 
 **Pros:**
 - Centralized affiliate link management (no scattered bookmarks)
@@ -306,7 +306,7 @@ Most solo affiliates start on the $25/month plan and upgrade to Pro ($80/month) 
 - Prevents revenue loss from outdated links
 
 **Cons:**
-- $25/month adds up if managing multiple thin-niche sites
+- The Creator plan covers one site, so more sites need Pro or Studio
 - Click tracking doesn't include conversion data from all programs
 - Can feel over-engineered for small affiliates (1-2 programs)
 - Requires setup time mapping existing links
@@ -317,7 +317,7 @@ Most solo affiliates start on the $25/month plan and upgrade to Pro ($80/month) 
 
 **What it's best for:** Generating social media content, scheduling posts, and repurposing blog posts into TikTok, Instagram, and YouTube Shorts.
 
-**Pricing:** $12/month (Starter) or $99/month (Professional).
+**Pricing:** $19/month (Core) or $40/month (Rise), billed yearly ($230 and $474 a year).
 
 **Best AI feature:** Auto-repurposing blog posts into short-form video scripts. Paste a blog URL, and Predis generates 3-5 TikTok or YouTube Shorts scripts ready to film.
 
@@ -331,7 +331,7 @@ Predis is designed to cut the time it takes to convert one blog post into 3-5 so
 - Auto-repurposing blog posts to short-form video scripts
 - Built-in design templates (basic but functional)
 - Scheduling to TikTok, Instagram, YouTube (requires account connection)
-- $12/month Starter is affordable
+- Core is $19/month billed yearly
 - Helps you build a social presence
 
 **Cons:**
@@ -347,30 +347,30 @@ Predis is designed to cut the time it takes to convert one blog post into 3-5 so
 
 Here's a suggested stack for 2026 affiliate marketers, broken down by budget:
 
-**Minimal Budget ($25/month):**
-- Koala AI ($9/month) for content generation
+**Minimal Budget ($45/month):**
+- Koala AI ($25/month) for content generation
 - Canva free for graphics
 - ChatGPT Plus ($20/month) for research and outlining
 
 This is a low-cost way to start, with more manual editing.
 
-**Lean Stack ($155/month):**
-- Surfer SEO ($89/month) for keyword research and content optimization
-- Koala AI ($9/month) for generation
+**Lean Stack ($210/month):**
+- Surfer SEO ($119/month) for keyword research and content optimization
+- Koala AI ($25/month) for generation
 - Canva Pro ($14.99/month) for graphics
-- Lasso ($25/month) for link management
-- Predis.ai ($12/month) for social repurposing
+- Lasso Creator ($19/month) for link management
+- Predis.ai ($32/month list price) for social repurposing
 
 This is the sweet spot. You're researching properly, generating at scale, managing links, and building social presence.
 
-**Growth Stack ($300/month):**
-- Surfer SEO ($89/month)
-- Jasper ($39/month) for higher-quality generation
-- Ahrefs ($99/month) for competitive research
+**Growth Stack ($450/month):**
+- Surfer SEO ($119/month)
+- Jasper ($69/month) for higher-quality generation
+- Ahrefs ($129/month) for competitive research
 - Canva Pro ($14.99/month)
 - Link Whisper ($57/month) for WordPress sites
-- Lasso ($25/month)
-- Predis.ai ($12/month)
+- Lasso Pro ($29/month)
+- Predis.ai ($32/month list price)
 
 This stack is built for scaling across multiple niches.
 

@@ -7,7 +7,7 @@ author: AI Tools HQ
 tags: [amazon-selling, fba, ai-tools, ecommerce, seller-tools, product-research, ppc-automation]
 faqs:
   - question: "What's the best all-in-one AI tool for Amazon sellers?"
-    answer: "Helium 10 is the most comprehensive suite, covering keyword research, listing optimization, competitor analysis, and PPC management in one platform. However, it's pricier (~$99-199/month). For budget sellers, Jungle Scout ($29+) or SellerApp ($49+) offer better value."
+    answer: "Helium 10 is the most comprehensive suite, covering keyword research, listing optimization, competitor analysis, and PPC management in one platform. However, it's pricier (~$129-359/month billed monthly; $99-279/month billed yearly). For budget sellers, Jungle Scout ($29+) or SellerApp (free Freemium plan, paid from $99) offer better value."
   - question: "Can AI tools really improve Amazon sales velocity?"
     answer: "They can help. AI-powered listing optimization tools (SellerApp, Helium 10) are designed to improve conversion rates, and PPC automation tools like Perpetua and Quartile are designed to improve ACOS (Advertising Cost of Sale) through real-time bid optimization. We have not verified specific results, which vary by seller and category."
   - question: "Which AI tool is best for inventory forecasting?"
@@ -37,20 +37,20 @@ This guide reviews eight established platforms that address these problems with 
 
 | Tool | Category | Best For | Starting Price | Free Trial |
 |------|----------|----------|-----------------|-----------|
-| Helium 10 | All-in-One | Serious sellers needing everything | $99/mo | 14 days free |
-| Jungle Scout | Product Research | Finding winning products | $29/mo | 7 days free |
-| Perpetua | PPC Automation | Amazon advertising optimization | $99/mo | 30 days free |
-| SellerApp | Listing Optimization | Data-driven product listings | $49/mo | 7 days free |
+| Helium 10 | All-in-One | Serious sellers needing everything | $129/mo ($99/mo billed yearly) | 14 days free |
+| Jungle Scout | Product Research | Finding winning products | $29/mo | No free trial (7-day money-back guarantee) |
+| Perpetua | PPC Automation | Amazon advertising optimization | $695/mo | 30 days free |
+| SellerApp | Listing Optimization | Data-driven product listings | $99/mo (Freemium $0) | 14 days free |
 | Keepa | Price Intelligence | Price tracking and repricing | $30/mo | 20 days free |
 | Quartile | Enterprise Advertising | Large-scale PPC management | Custom | 30 days free |
-| SoStocked | Inventory Forecasting | Predictive restocking | $199/mo | 14 days free |
+| SoStocked | Inventory Forecasting | Predictive restocking | $175/mo | 14 days free |
 | SmartScout | Competitor Intelligence | Market trends and gaps | $39/mo | 7 days free |
 
 ---
 
 ## 1. Helium 10 — Best All-in-One Amazon Seller Suite
 
-**Price:** $99/month (Starter), $199/month (Elite), $899/month (Enterprise)  
+**Price:** $129/month billed monthly or $99/month billed yearly (Platinum), $359/month or $279/month billed yearly (Diamond), Enterprise from $1,499/month billed annually  
 **Best for:** Sellers managing multiple SKUs who need unified keyword research, competitor analysis, and listing optimization in one dashboard.
 
 Helium 10 is the Mercedes of Amazon seller platforms. Its 40+ tools span the entire seller journey: keyword research via Magnet and Cerebro, listing optimization, PPC analysis, supply chain tracking, and competitor benchmarking. The platform integrates directly with Seller Central and pulls real-time sales velocity, review velocity, and pricing data.
@@ -63,7 +63,7 @@ Helium 10 is the Mercedes of Amazon seller platforms. Its 40+ tools span the ent
 - Excellent onboarding and video tutorials
 
 **Cons:**
-- Pricing is steep for side hustlers ($99/mo minimum)
+- Pricing is steep for side hustlers ($129/mo minimum billed monthly)
 - Steep learning curve; expect to spend time mastering all modules
 - Some legacy UI that feels dated compared to newer competitors
 - Search volume estimates are relative, not absolute (Magnet shows blue bars, not exact numbers)
@@ -84,7 +84,7 @@ Jungle Scout built its reputation on product research. Its web app pulls estimat
 - Opportunity Finder runs automated searches for untapped niches
 - Mobile app for scouting while traveling
 - Chrome extension adds lookup buttons directly on Amazon listings
-- Strong free tier ($0, limited lookups)
+- No free plan or free trial (7-day money-back guarantee)
 
 **Cons:**
 - Sales volume estimates are educated guesses (Amazon doesn't publish official numbers)
@@ -98,7 +98,7 @@ Jungle Scout built its reputation on product research. Its web app pulls estimat
 
 ## 3. Perpetua — Best for AI-Powered PPC and Advertising Automation
 
-**Price:** $99/month (Growth), $349/month (Scale), Custom (Enterprise)  
+**Price:** $695/month (Essentials, up to $10K monthly ad spend), $695/month plus a percentage of ad spend (Growth, over $10K), Custom (Premium, over $500K)  
 **Best for:** Sellers managing $50K+/year in Amazon advertising spend who want AI to handle bid optimization and budget allocation.
 
 Perpetua specializes in Amazon PPC automation. Its ML engine learns your brand's profitable keywords, customer acquisition costs (CAC), and seasonality patterns—then automatically adjusts bids, pauses underperforming keywords, and reallocates budget to winners. 
@@ -122,7 +122,7 @@ Perpetua specializes in Amazon PPC automation. Its ML engine learns your brand's
 
 ## 4. SellerApp — Best for Data-Driven Listing Optimization
 
-**Price:** $49/month (Starter), $99/month (Professional), $249/month (Enterprise)  
+**Price:** Freemium $0, Pro from $99/month, Smart Plan with Automation $250/month ($149/month for the first 3 months), Custom on request  
 **Best for:** Sellers focused on conversion rate optimization and improving organic ranking through smarter listing copy.
 
 SellerApp analyzes top-ranking competitors' titles, bullet points, and descriptions, then scores your listing against them. Its AI engine identifies missing keywords, suboptimal formatting, and weak positioning statements. The tool also tracks keyword ranking positions weekly and shows you exactly which listing changes moved the needle.
@@ -194,7 +194,7 @@ Quartile (formerly Skai) is enterprise-grade AI for Amazon DSP (Demand-Side Plat
 
 ## 7. SoStocked — Best for AI Inventory Forecasting
 
-**Price:** $199/month (Startup), $499/month (Growth), $999/month (Pro)  
+**Price:** From $175/month (Inventory + Profit)  
 **Best for:** FBA sellers managing stockouts and overstock risk through predictive restocking.
 
 SoStocked uses machine learning to forecast demand based on historical sales velocity, seasonality, supplier lead times, and Amazon FBA restock windows. It integrates with Seller Central to pull real-time sales and inventory data, then calculates optimal reorder quantities. The tool can even auto-submit restock orders to your supplier or directly to Amazon FBA.
@@ -207,7 +207,7 @@ SoStocked uses machine learning to forecast demand based on historical sales vel
 - Detailed forecasting charts show confidence intervals
 
 **Cons:**
-- Pricey for startups ($199/mo is 4-5x Jungle Scout)
+- Pricey for startups ($175/mo is 4-5x Jungle Scout)
 - Requires several months of sales history to train accurately
 - Limited to FBA sellers (doesn't optimize MFN)
 - Setup requires linking supplier databases
@@ -242,11 +242,11 @@ SmartScout combines product research, competitor tracking, and market analysis. 
 
 ## How to Choose the Right Tool(s) for Your Business
 
-**For sellers doing $5K-20K/month:** Start with Jungle Scout ($29) for product research and Keepa ($30) for pricing. Add SellerApp ($49) once you have 3+ SKUs.
+**For sellers doing $5K-20K/month:** Start with Jungle Scout ($29) for product research and Keepa ($30) for pricing. Add SellerApp ($99) once you have 3+ SKUs.
 
-**For sellers doing $20K-100K/month:** Layer Helium 10 ($99) or Perpetua ($99) with Keepa and SoStocked. This combo handles keywords, PPC, and inventory.
+**For sellers doing $20K-100K/month:** Layer Helium 10 ($129) or Perpetua ($695) with Keepa and SoStocked. This combo handles keywords, PPC, and inventory.
 
-**For sellers doing $100K+/month or brands:** Invest in Quartile (custom) + SoStocked ($499) + a full Helium 10 Elite subscription ($199). At this scale, the tools can pay for themselves if used well.
+**For sellers doing $100K+/month or brands:** Invest in Quartile (custom) + SoStocked (from $175) + a full Helium 10 Diamond subscription ($359). At this scale, the tools can pay for themselves if used well.
 
 **Single-tool pick:** Helium 10 covers many seller needs in one dashboard.
 

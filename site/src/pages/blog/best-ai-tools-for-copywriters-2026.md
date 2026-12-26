@@ -19,7 +19,7 @@ faqs:
   - question: "Do I need multiple AI writing tools?"
     answer: "Most copywriters use 2–3 complementary tools. Start with a general writer (Claude or Jasper), add Grammarly for editing, and layer in Surfer SEO or Frase if you focus on blog content. Trying too many at once dilutes ROI."
   - question: "What's the average cost to equip a copywriter with AI tools?"
-    answer: "Budget $50–150/month for a copywriter toolkit: Claude Pro ($20), Grammarly Premium ($12), Jasper ($99–125), or Copy.ai ($55). Many offer team discounts. Surfer SEO and Frase cost more ($99–199/mo) but are specialized for content teams."
+    answer: "Budget $50–150/month for a copywriter toolkit: Claude Pro ($20), Grammarly Pro ($12, billed yearly), Jasper ($69 billed monthly), or Copy.ai ($29 billed monthly). Many offer team discounts. Surfer SEO (from $99/mo billed yearly, $119 billed monthly) and Frase ($69–159/mo billed monthly) cost more but are specialized for content teams."
   - question: "How do I maintain brand voice when using AI tools?"
     answer: "Writer and Copy.ai let you train style guides into the model. For others, create a detailed brand voice guide (tone, vocabulary, audience) and refine outputs manually. Hemingway Editor catches voice drift. Test AI outputs against your brand standard—don't ship raw AI copy."
 ---
@@ -43,20 +43,20 @@ This guide reviews the eight tools that today's fastest copywriters rely on. Eac
 
 | Tool | Category | Best For | Starting Price | Free Tier |
 |------|----------|----------|-----------------|-----------|
-| **Jasper** | AI Copywriting | Marketing copy at scale | $99/mo | 7-day trial |
-| **Claude** | Generalist LLM | Long-form, nuanced content | Free/$20 (Pro) | Yes, 100k tokens/mo |
-| **Copy.ai** | AI Sales Copy | Conversion and sales writing | $55/mo | Limited free |
-| **Grammarly** | AI Editor | Style, tone, plagiarism checks | $12/mo | Basic free |
-| **Surfer SEO** | SEO + Content | SEO-optimized drafting | $99/mo | 7-day trial |
+| **Jasper** | AI Copywriting | Marketing copy at scale | $69/mo | 7-day trial |
+| **Claude** | Generalist LLM | Long-form, nuanced content | Free/$20 (Pro) | Yes, limited usage |
+| **Copy.ai** | AI Sales Copy | Conversion and sales writing | $29/mo | Limited free |
+| **Grammarly** | AI Editor | Style, tone, plagiarism checks | $12/mo (billed yearly) | Basic free |
+| **Surfer SEO** | SEO + Content | SEO-optimized drafting | $119/mo (billed monthly) | 7-day trial |
 | **Writer** | Enterprise AI | Brand voice at scale, governance | Custom pricing | 14-day trial |
 | **Hemingway Editor** | Readability | Concise, clear writing | $19.99 one-time | Web version free |
-| **Frase** | Research + Brief | Content research and outlining | $99/mo | 7-day trial |
+| **Frase** | Research + Brief | Content research and outlining | $69/mo | 7-day trial |
 
 ---
 
 ## 1. Jasper — Best for Marketing Copy at Scale
 
-**Price:** $99–125/month (Pro–Business tiers)
+**Price:** $69/month per seat (Pro, billed monthly) or $59/month billed yearly; Business is custom
 
 Jasper remains the category leader for high-volume marketing copy generation. It integrates deeply with your brand voice through uploaded documents, past campaign analysis, and custom templates. Teams use it to generate email sequences, landing page headlines, ad copy variations, and social media posts in minutes. The platform includes a Chrome extension for in-browser writing and built-in competitor research integration.
 
@@ -68,7 +68,7 @@ Jasper remains the category leader for high-volume marketing copy generation. It
 - API access for custom integrations
 
 **Cons:**
-- Higher price point ($99+) for solo copywriters
+- Higher price point ($69+) for solo copywriters
 - Can produce formulaic output if templates aren't customized
 - Learning curve for power users; basic mode feels limited
 - Monthly credit limits on higher-volume campaigns
@@ -103,7 +103,7 @@ Claude has emerged as the preferred choice for copywriters who need sophisticate
 
 ## 3. Copy.ai — Best for Sales and Conversion Copy
 
-**Price:** $55/month (Starter); $185/month (Enterprise)
+**Price:** $29/month billed monthly (Chat, 5 seats) or $24/month billed yearly; Growth $1,000/month billed yearly
 
 Copy.ai focuses on conversion-first copywriting for landing pages, email campaigns, sales pages, and ads. The platform uses audience and product context to generate persuasive copy with tested formulas (AIDA, PAS, storytelling). Built-in A/B testing and performance tracking help teams refine messaging. Real-time collaboration and simple UI make it accessible for non-writers.
 
@@ -111,7 +111,7 @@ Copy.ai focuses on conversion-first copywriting for landing pages, email campaig
 - Specialized in high-intent sales copy; strong conversion formula support
 - Bulk generation mode for 50+ variations quickly
 - Real-time collaboration and stakeholder feedback
-- Affordable entry price ($55)
+- Affordable entry price ($29)
 - Integrates with Zapier for workflow automation
 
 **Cons:**
@@ -126,7 +126,7 @@ Copy.ai focuses on conversion-first copywriting for landing pages, email campaig
 
 ## 4. Grammarly — Best for AI Editing and Style Consistency
 
-**Price:** $12/month (Premium); $15/month (Business)
+**Price:** $12/month billed yearly, $30 billed monthly (Pro, replaces Premium); $15/month (Business)
 
 Grammarly has matured beyond grammar checking. The 2026 version uses AI to detect tone, voice consistency, plagiarism, and audience alignment. It surfaces suggestions for clarity, formality, engagement, and brand voice—then lets you accept/reject individually. Chrome extension, web editor, and API integration mean it fits seamlessly into existing workflows. Business tier adds team settings and style guides.
 
@@ -135,7 +135,7 @@ Grammarly has matured beyond grammar checking. The 2026 version uses AI to detec
 - Works in any browser, email, Google Docs, Slack, Word
 - Tone detection aligns copy with audience intent
 - Business tier allows custom brand guides and team management
-- One of the cheapest premium tools ($12/mo)
+- One of the cheapest premium tools ($12/mo billed yearly)
 
 **Cons:**
 - Not a copy-generation tool; editing-only
@@ -149,9 +149,9 @@ Grammarly has matured beyond grammar checking. The 2026 version uses AI to detec
 
 ## 5. Surfer SEO — Best for SEO-Optimized Content Writing
 
-**Price:** $99/month (Basic); $199/month (Professional)
+**Price:** $119/month (Standard) or $219/month (Pro) billed monthly; $99 and $182 billed yearly
 
-Surfer SEO combines AI content generation with competitive SERP analysis and real-time SEO metrics. Generate an outline, write a first draft, then refine with Surfer's recommendations for keyword density, semantic related terms, content structure, and competitor analysis. The editor shows readability scores, search intent alignment, and word count targets based on top-ranking content.
+Surfer SEO (now at surfer.ai) combines AI content generation with competitive SERP analysis and real-time SEO metrics. Generate an outline, write a first draft, then refine with Surfer's recommendations for keyword density, semantic related terms, content structure, and competitor analysis. The editor shows readability scores, search intent alignment, and word count targets based on top-ranking content.
 
 **Pros:**
 - Real-time SERP analysis and competitor benchmarking
@@ -161,7 +161,7 @@ Surfer SEO combines AI content generation with competitive SERP analysis and rea
 - Keyword research built-in (no separate tool needed)
 
 **Cons:**
-- Expensive ($99+) for content-only tool
+- Expensive for a content-only tool (Standard is $99/mo billed yearly, $119 billed monthly)
 - AI writing quality not as strong as Claude or Jasper
 - Requires SEO knowledge to use effectively
 - Heavy feature set can overwhelm beginners
@@ -218,7 +218,7 @@ Hemingway Editor uses AI to flag complex sentences, passive voice, adverbs, and 
 
 ## 8. Frase — Best for Content Research and Brief Generation
 
-**Price:** $99/month (Basic); $199/month (Team)
+**Price:** $69/month (Starter) or $159/month (Professional), billed monthly; $55 and $127 billed yearly
 
 Frase is the research powerhouse. Input a topic and Frase crawls the top 30 Google results, extracts the most important questions and sections, and generates a content outline and brief. The AI identifies gaps in existing content, suggests word counts and structure, and flags evergreen vs. trending topics. Use it to plan content calendars and brief junior writers before they touch a keyboard.
 
@@ -230,7 +230,7 @@ Frase is the research powerhouse. Input a topic and Frase crawls the top 30 Goog
 - Team collaboration and content calendar features
 
 **Cons:**
-- Expensive ($99+) if you don't do frequent research
+- Expensive ($69+) if you don't do frequent research
 - Research-only; no generation or editing features
 - Requires SEO knowledge to prioritize recommendations
 - Better suited to content teams than solo copywriters

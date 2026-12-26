@@ -14,7 +14,7 @@ faqs:
     answer: "Start with Notion AI or ChatGPT for foundational planning and communication templates, then add Canva for design work. Once your business scales, invest in HoneyBook or Moxo for full client management. This phased approach lets you test workflows before committing to premium platforms."
   
   - question: "How much can I save using AI tools instead of hiring staff?"
-    answer: "Administrative work takes up a large share of a planner's time on each event, and AI tools can reduce some of it. Premium tools like HoneyBook ($99-249/month) can pay for themselves if the time you save is worth more than the subscription."
+    answer: "Administrative work takes up a large share of a planner's time on each event, and AI tools can reduce some of it. Premium tools like HoneyBook ($36-129/month at list price) can pay for themselves if the time you save is worth more than the subscription."
   
   - question: "Are AI-generated wedding copy and content original enough?"
     answer: "AI tools generate solid first drafts but require personalization. Jasper and ChatGPT excel at creating email templates, social media copy, and timeline descriptions—but successful planners edit them to match their brand voice. The AI handles the first draft; you refine the rest."
@@ -48,9 +48,12 @@ Instead of manually creating a 12-month timeline, a planner can enter the weddin
 
 **Pricing**
 
-- Free tier: Single wedding planning
-- Pro: $9.99/month (unlimited weddings, advanced features)
-- Team: $24.99/month (up to 5 team members, client portal)
+- No free plan; free 30-day trial (credit card required)
+- Sales Essentials: $54.99/month (billed monthly)
+- Up to 15 projects: $74.99/month
+- 16-25 projects: $119.99/month
+- 26-50 projects: $174.99/month
+- 51-100 projects: $244.99/month
 
 **Pros**
 
@@ -90,9 +93,9 @@ Client questionnaire analysis is a useful feature. When a bride submits her ques
 
 **Pricing**
 
-- Starter: $99/month (up to 5 active projects, email automation)
-- Professional: $199/month (unlimited projects, advanced client portal, AI features)
-- Premium: $249/month (team members, advanced analytics, priority support)
+- Starter: $36/month (list price)
+- Essentials: $59/month (list price)
+- Premium: $129/month (list price)
 
 **Pros**
 
@@ -105,7 +108,7 @@ Client questionnaire analysis is a useful feature. When a bride submits her ques
 
 **Cons**
 
-- Pricing is steep for solo planners starting out ($99/month minimum)
+- Pricing adds up for solo planners starting out ($36/month minimum at list price)
 - Steep learning curve for setting up automation workflows
 - Limited social media integration (you manage Instagram/Pinterest separately)
 - AI questionnaire analysis sometimes misses context (requires human review)
@@ -127,13 +130,13 @@ A planner can describe the wedding aesthetic to Canva's AI ("elegant garden wedd
 
 **Key Details**
 
-- Canva Pro subscription cost: $13/month
+- Canva Pro subscription cost: $18/month
 
 **Pricing**
 
 - Free: Limited templates, 5GB storage
-- Pro: $13/month (unlimited templates, 1TB storage, AI design generator, magic eraser, brand kit)
-- Teams: $30/month per user (for larger planning firms)
+- Pro: $18/month (unlimited templates, 1TB storage, AI design generator, magic eraser, brand kit)
+- Business: $25/month per person (for larger planning firms)
 
 **Pros**
 
@@ -176,7 +179,7 @@ ChatGPT can also draft vendor emails. Instead of staring at a blank screen, desc
 
 - Free: Basic ChatGPT, limited usage
 - ChatGPT Plus: $20/month (unlimited usage, faster responses, access to advanced models)
-- ChatGPT Pro: $200/month (more advanced reasoning, vision analysis)
+- ChatGPT Pro: from $100/month (more advanced reasoning, vision analysis)
 
 **Pros**
 
@@ -215,14 +218,14 @@ Flodesk also offers send-time optimization, which aims to send emails when each 
 
 **Key Details**
 
-- Monthly cost: $38-$99/month depending on subscriber count
+- Monthly cost: free, or $38-$79/month billed yearly (unlimited subscribers)
 - User satisfaction: 4.7/5 stars (950+ reviews)
 
 **Pricing**
 
-- Free: Up to 500 subscribers
-- Plus: $38/month (1,500 subscribers, SMS, advanced automation)
-- Pro: $99/month (5,000 subscribers, advanced features, priority support)
+- Free: $0 (unlimited subscribers, 1 seat)
+- Email: $38/month billed yearly (workflow automations, A/B testing)
+- Everything: $79/month billed yearly (e-commerce tools, 3 seats)
 
 **Pros**
 
@@ -304,13 +307,12 @@ For Instagram, Jasper's "Captions" template can generate caption options from an
 
 **Key Details**
 
-- Cost: $40-$125/month
+- Cost: from $59/month billed yearly
 
 **Pricing**
 
-- Creator: $40/month (20,000 words/month, core features)
-- Pro: $99/month (100,000 words/month, advanced templates, brand voice)
-- Business: $125/month (Unlimited words, team members, API access)
+- Pro: $59/month billed yearly or $69/month billed monthly (7-day free trial)
+- Business: custom pricing
 
 **Pros**
 
@@ -325,7 +327,7 @@ For Instagram, Jasper's "Captions" template can generate caption options from an
 **Cons**
 
 - Requires brand voice training (takes 30-60 minutes upfront)
-- Expensive for solo planners ($40/month is significant)
+- Expensive for solo planners ($59/month billed yearly is significant)
 - Output quality varies depending on prompts (requires skill to get great results)
 - Limited customization of templates
 - No built-in publishing (you copy-paste into WordPress, Instagram, email platform)
@@ -349,19 +351,18 @@ A client onboarding template can include a set of questions about the event, and
 
 **Key Details**
 
-- Monthly cost: $10-$20/month (Notion Plus or Pro with AI add-on)
+- Monthly cost: $10-$20/month billed yearly (Notion Plus or Business)
 - User satisfaction: 4.8/5 stars (4,200+ reviews)
 
 **Pricing**
 
 - Free: Basic workspace, limited blocks
-- Plus: $10/month (unlimited pages, databases, synced blocks, AI add-on available)
-- Pro: $20/month (file storage, guest access, version history, AI included)
-- Business: $25/month (unlimited team members, admin features, AI)
+- Plus: $10 per user/month billed yearly ($12 billed monthly), trial of Notion AI only
+- Business: $20 per user/month billed yearly ($24 billed monthly) (includes monthly AI credits per seat)
 
 **Pros**
 
-- Affordable ($10-20/month, especially for existing Notion users)
+- Affordable ($10-20/month billed yearly, especially for existing Notion users)
 - All-in-one workspace (replaces Asana, spreadsheets, and document tools)
 - Highly customizable (templates, databases, views)
 - AI writing and formula assistance saves time on repetitive work
@@ -384,14 +385,14 @@ A client onboarding template can include a set of questions about the event, and
 
 | Tool | Best For | Cost | Learning Curve |
 |------|----------|------|----------------|
-| **Aisle Planner** | Weddings specialists | $9.99/mo | Low |
-| **HoneyBook** | Full business automation | $99-249/mo | Medium |
-| **Canva** | Visual design (invites, mood boards) | $13/mo | Low |
+| **Aisle Planner** | Weddings specialists | $54.99-244.99/mo | Low |
+| **HoneyBook** | Full business automation | $36-129/mo (list price) | Medium |
+| **Canva** | Visual design (invites, mood boards) | $18/mo | Low |
 | **ChatGPT** | Timelines, copy, brainstorming | $20/mo | Low |
-| **Flodesk** | Client email automation | $38-99/mo | Low |
+| **Flodesk** | Client email automation | $38-79/mo (billed yearly) | Low |
 | **Moxo** | Client portal & collaboration | $99-299/mo | Medium |
-| **Jasper** | Marketing & social copy | $40-125/mo | Medium |
-| **Notion AI** | Project management & databases | $10-20/mo | High |
+| **Jasper** | Marketing & social copy | From $59/mo (billed yearly) | Medium |
+| **Notion AI** | Project management & databases | $10-20/mo (billed yearly) | High |
 
 ---
 
@@ -399,20 +400,20 @@ A client onboarding template can include a set of questions about the event, and
 
 **Phase 1: Start Small (Month 1)**
 - Pick one tool addressing your biggest pain point (usually ChatGPT for timelines + Canva for design)
-- Cost: $20 + $13 = $33/month
+- Cost: $20 + $18 = $38/month
 
 **Phase 2: Scale Communication (Months 2-3)**
 - Add Flodesk for automated client emails
-- Cost: $33 + $38 = $71/month
+- Cost: $38 + $38 = $76/month
 
 **Phase 3: Full Automation (Months 4-6)**
 - Add HoneyBook or Moxo for client management
-- Cost: $71 + $199 = $270/month (using HoneyBook Professional)
+- Cost: $76 + $59 = $135/month (using HoneyBook Essentials at list price)
 
 **For agencies or high-volume planners:**
 - Consider Notion AI for vendor/client databases
 - Keep Jasper for content marketing
-- Full stack: ChatGPT + Canva + Flodesk + HoneyBook + Notion = ~$180-200/month
+- Full stack: ChatGPT + Canva + Flodesk + HoneyBook + Notion = ~$145/month
 
 ---
 
@@ -424,12 +425,12 @@ Without AI tools:
 - 25 hours admin/planning work per event × 18 events = 450 hours/year
 - At $50/hour value = $22,500 in labor
 
-With AI tools ($180/month stack):
+With AI tools ($145/month stack):
 - 12 hours admin/planning work per event × 18 events = 216 hours/year
 - Savings: 234 hours/year
 - At $50/hour = $11,700 saved in labor
-- Tool costs: $180 × 12 = $2,160/year
-- **Net ROI: $9,540/year** (or +450% return on investment)
+- Tool costs: $145 × 12 = $1,740/year
+- **Net ROI: $9,960/year** (or +572% return on investment)
 
 Plus indirect benefits: higher client satisfaction, capacity to take more events, reduced burnout.
 

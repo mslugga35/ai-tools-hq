@@ -9,7 +9,7 @@ faqs:
   - question: "Is AI actually being used on construction sites in 2026?"
     answer: "Yes, but adoption is uneven. Large general contractors (ENR Top 400) are using AI for estimating, scheduling, and safety monitoring on 60-70% of projects. Mid-size firms are adopting estimating tools first because the ROI is immediate — a 40% reduction in takeoff time saves real money on every bid. Smaller subcontractors are mostly using AI through their GC's platform requirements rather than choosing it independently. The tipping point is happening now."
   - question: "How much do AI construction tools typically cost?"
-    answer: "Entry-level tools like Togal.AI start around $200-500/month per seat. Enterprise platforms like Autodesk Construction Cloud with AI features run $500-2,000+/month depending on modules. Safety monitoring cameras (Smartvid.io, Newmetrix) are typically $50-100/camera/month plus installation. Most vendors offer project-based pricing for smaller firms. Budget $3,000-10,000/year for a mid-size GC to get meaningful AI coverage across estimating, scheduling, and safety."
+    answer: "Entry-level tools like Togal.AI start around $299/month per seat (billed yearly). Enterprise platforms like Autodesk Construction Cloud with AI features run $500-2,000+/month depending on modules. Safety monitoring cameras (Smartvid.io, Newmetrix) are typically $50-100/camera/month plus installation. Most vendors offer project-based pricing for smaller firms. Budget $3,000-10,000/year for a mid-size GC to get meaningful AI coverage across estimating, scheduling, and safety."
   - question: "Will AI replace construction project managers?"
     answer: "No. AI handles the data processing that PMs hate — comparing schedule versions, flagging RFI patterns, predicting delay risk from weather and supply chain data. But construction management is fundamentally about relationships, judgment calls on-site, and navigating the chaos of a live jobsite. AI makes PMs more effective by giving them better data faster. The PMs who adopt AI tools will outperform those who don't — that's the real competitive dynamic."
   - question: "What's the fastest way to see ROI from AI in construction?"
@@ -24,15 +24,15 @@ This guide covers 8 AI tools that are past the demo phase. They're deployed on r
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Editor's Pick</p>
   <p style="color:#e2e8f0;font-weight:700;font-size:1.1rem;margin:0 0 1rem;">Togal.AI — Best AI Estimating Tool for Construction Teams</p>
   <a href="/tools" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Browse All AI Tools →</a>
-  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Free trial available</p>
+  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Demo available (no free trial listed)</p>
 </div>
 
 ## Quick Comparison Table
 
 | Tool | Category | Best For | Starting Price | Learning Curve |
 |------|----------|----------|-----------------|-----------------|
-| **Togal.AI** | Estimating | Small-to-mid GCs, quick takeoffs | $200/mo | 1 day |
-| **PlanSwift** | Estimating | Detailed takeoffs, material lists | $150/mo | 2-3 days |
+| **Togal.AI** | Estimating | Small-to-mid GCs, quick takeoffs | $299/mo (billed yearly) | 1 day |
+| **PlanSwift** | Estimating | Detailed takeoffs, material lists | $167/mo (Essential, $2,000/year) | 2-3 days |
 | **Smartvid.io** | Safety | Real-time jobsite hazard detection | $50-100/camera/mo | Day 1 |
 | **Buildots** | Safety/Progress | Visual progress tracking, defect documentation | $400-600/mo | 2-3 days |
 | **ALICE Technologies** | Scheduling | Schedule optimization, delay prediction | $500-2,000/mo | 1 week |
@@ -50,7 +50,7 @@ Togal.AI does one thing and does it well: it takes a PDF set of plans, extracts 
 
 **Real numbers:** Preconstruction teams report 40-50% faster takeoff times. More importantly, the junior estimator who used to spend two days on one estimate can now handle 5-6 per week. That's 200+ additional bids per year from the same team. On a 15% win rate, that's substantial new revenue.
 
-**Price:** $200-500/month per seat, with project-based pricing available for smaller firms. Free trial covers 2-3 test projects.
+**Price:** $299/user/month, billed yearly (Growth plan), with custom pricing for teams of 4+ users. No free trial is listed; you book a demo first.
 
 **Pros:**
 - Integrates with existing estimating software
@@ -73,7 +73,7 @@ Where Togal.AI prioritizes speed, PlanSwift builds comprehensive takeoffs with b
 
 **Real example:** A general contractor estimating a 30,000 SF office fit-out gets a complete takeoff that shows: 12,000 LF of drywall, quantities of studs/tape/joint compound, 8,500 SF of paint, labor hours, and cost. The estimator can then adjust crew productivity based on site conditions or complexity, but the baseline is consistent.
 
-**Price:** $150-400/month depending on features and number of users. Lower entry cost than Togal.AI but requires more hands-on work.
+**Price:** $2,000/year per seat for Essential (about $167/month) or $3,000/year for Core (about $250/month), billed annually, with a 14-day free trial. Lower entry cost than Togal.AI but requires more hands-on work.
 
 **Pros:**
 - Strong material quantity database (less guessing)

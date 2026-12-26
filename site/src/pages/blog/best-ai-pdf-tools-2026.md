@@ -13,7 +13,7 @@ AI PDF tools fix this by letting you ask questions about your documents instead 
 
 The market in 2026 has split into two camps. Lightweight chat tools like ChatPDF and Humata let you upload a PDF and start asking questions immediately — no installation, no account required in some cases. Full-featured PDF editors like Adobe Acrobat and UPDF have bolted AI assistants onto their existing editing suites, which makes sense if you already need to edit, annotate, and sign PDFs. A major consolidation signal landed in July 2026 when Apryse acquired PDF Tools AG from Smallpdf, suggesting more mergers are coming.
 
-Below are the 9 AI PDF tools worth using in 2026 — ranked by AI quality, pricing, and who they're built for. Every price listed is current as of August 2026.
+Below are the 9 AI PDF tools worth using in 2026 — ranked by AI quality, pricing, and who they're built for. Prices change often, so check each maker's pricing page before you buy.
 
 ---
 
@@ -25,11 +25,11 @@ Below are the 9 AI PDF tools worth using in 2026 — ranked by AI quality, prici
 | **Best for Quick Questions** | ChatPDF | Free / $7.58/mo (annual) | No signup, browser-based, page citations, supports 2,000-page docs |
 | **Best for Students** | Humata AI | Free / $1.99/mo (student) | Cheapest paid plan anywhere, GPT-4 powered, 60 free pages/month |
 | **Best for Developers** | PDF.ai | Free / $15/mo | Only tool with embeddable chatbot widget, full API, SOC2 certified |
-| **Best for Enterprise** | Adobe Acrobat AI | $4.99/mo add-on | Native PDF integration, agentic assistant, 100-doc cross-analysis |
-| **Best for Multi-Device** | UPDF AI | $4/mo or $79.99 lifetime | 10+ specialized agents, covers 4 devices, GPT-5 + DeepSeek R1 |
+| **Best for Enterprise** | Adobe Acrobat AI | $24.99/mo (Studio, annual, billed monthly) | Native PDF integration, agentic assistant, 100-doc cross-analysis |
+| **Best for Multi-Device** | UPDF AI | $79.99 lifetime (AI $69/year extra) | 10+ specialized agents, covers 4 devices, GPT-5 + DeepSeek R1 |
 | **Best for Researchers** | SciSpace | Free / $12/mo | 280M paper index, citation generator, literature review automation |
 | **Best for All-in-One Workflow** | Smallpdf | Free / $9/mo (annual) | Compress, merge, convert, eSign + AI summarization in one tool |
-| **Best Budget Desktop Editor** | Foxit PDF Editor | $132/year or $209.99 one-time | Perpetual license option, 20 free AI credits/month, enterprise discounts |
+| **Best Budget Desktop Editor** | Foxit PDF Editor | $129.99/year or $209.99 one-time | Perpetual license option (no AI Assistant), 300 free AI credits/month on subscriptions, enterprise discounts |
 
 ---
 
@@ -100,7 +100,7 @@ Before the reviews, five things determine whether a tool actually saves you time
 
 ## 3. Humata AI — Best Budget AI PDF Chat
 
-**Price:** Free (60 pages/month) / Student $1.99/mo (with .edu email) / Expert $9.99/mo / Team $99/mo (per workspace)
+**Price:** Free (60 pages/month) / Student $1.99/mo (with .edu email) / Expert $9.99/mo / Team $49/mo (per user)
 **Best for:** Students and budget-conscious researchers who need GPT-4-level analysis
 **Platforms:** Web
 
@@ -116,7 +116,7 @@ Humata's $1.99/month student plan is the cheapest meaningful AI PDF subscription
 - Free tier at 60 pages/month sounds generous but burns fast — one 30-page paper per assignment and you're halfway through your monthly allotment
 - Web-only with no desktop or mobile apps
 - No PDF editing capabilities — purely analysis and Q&A
-- Team plan jumps to $99/month per workspace, which is expensive for small teams compared to alternatives
+- Team plan is $49 per user per month, which adds up for small teams
 - Interface is functional but dated compared to ChatPDF or Adobe
 
 **Who it's for:** Students first, researchers second. The .edu pricing is the entire value proposition for students — nowhere else offers GPT-4-level PDF analysis for $2/month. For non-students, the Expert plan at $9.99/month is competitive but not exceptional. If you're not a student and don't need the budget option, ChatPDF or UPDF offer more features at similar price points.
@@ -153,7 +153,7 @@ Humata's $1.99/month student plan is the cheapest meaningful AI PDF subscription
 
 ## 5. Adobe Acrobat AI Assistant — Best for Enterprise
 
-**Price:** AI Add-on $4.99/mo (on top of Acrobat plan) / Acrobat Pro $19.99/mo (AI bundled) / Acrobat Studio $24.99/mo (Pro + Express + AI)
+**Price:** Acrobat Pro $19.99/mo annual, billed monthly, or $29.99 month-to-month (no AI Assistant) / Acrobat Studio $24.99/mo annual, billed monthly, or $34.99 month-to-month (Pro + Express + AI) / AI Assistant add-on $1.99/mo or $19.99/yr, for students and teachers on Acrobat Pro
 **Best for:** Enterprise teams, regulated industries, anyone already paying for Acrobat
 **Platforms:** Windows, macOS, iOS, Android, Web
 
@@ -166,8 +166,8 @@ Adobe's AI Assistant has a structural advantage no startup can replicate: it's b
 - **Enterprise data protection** — Adobe explicitly does not train AI models on customer documents. For legal, healthcare, and financial teams, this is non-negotiable
 
 **Limitations:**
-- Expensive if you're not already an Acrobat subscriber — the AI add-on is $4.99/month, but Acrobat Pro is $19.99/month underneath it. Total cost of $24.99/month is 3x what ChatPDF charges
-- The AI add-on is separate from Acrobat Pro unless you buy Acrobat Studio ($24.99/mo), which bundles everything. Confusing pricing tiers
+- Expensive if you're not already an Acrobat subscriber — AI Assistant comes with Acrobat Studio at $24.99/month (annual, billed monthly), about 3x what ChatPDF's annual plan charges
+- Acrobat Pro does not include AI Assistant; you need Acrobat Studio, unless you are a student or teacher adding it to Pro. Confusing pricing tiers
 - Overkill for "I just want to ask one question about this PDF" — the full Acrobat suite is powerful but heavy
 - Free AI credits are limited — you can try the AI features but not evaluate them properly without paying
 
@@ -179,25 +179,25 @@ Adobe's AI Assistant has a structural advantage no startup can replicate: it's b
 
 ## 6. UPDF AI — Best for Multi-Device Users
 
-**Price:** Free (limited) / Monthly $4/mo / Lifetime $79.99 (4 devices, all platforms) / Enterprise $99+/mo
+**Price:** Free (limited) / Lifetime $79.99 (4 devices, all platforms) / AI Assistant $69/year (separate subscription) / Enterprise $99+/mo
 **Best for:** Researchers and professionals who work across multiple devices
 **Platforms:** Web, Windows, Mac, iOS, Android
 
-UPDF's pitch is simple: pay once, use everywhere. The $79.99 lifetime license covers four devices across every platform — Windows, Mac, iOS, Android, and web. In a market of monthly subscriptions, a one-time payment that includes AI features across every device you own is compelling. But the real differentiator in 2026 is the specialized AI agents: instead of one generic chatbot, UPDF offers 10+ purpose-built agents for finance, legal, academic, and other verticals.
+UPDF's pitch is simple: pay once, use everywhere. The $79.99 lifetime license covers four devices across every platform — Windows, Mac, iOS, Android, and web. In a market of monthly subscriptions, a one-time payment for the editor across every device you own is compelling, though the AI Assistant is a separate yearly subscription. But the real differentiator in 2026 is the specialized AI agents: instead of one generic chatbot, UPDF offers 10+ purpose-built agents for finance, legal, academic, and other verticals.
 
 **What makes it stand out:**
-- **Lifetime license at $79.99** — covers 4 devices across all platforms. After 8 months, you've broken even compared to ChatPDF's $10/month. After a year, you're saving $40+ versus any subscription competitor
+- **Lifetime license at $79.99** — covers 4 devices across all platforms for the PDF editor. Add $69/year if you want the AI Assistant
 - **10+ specialized AI agents** — separate agents for finance analysis, legal review, academic research, and more. Each is tuned for its domain rather than being a generic "ask anything" chatbot. The academic agent includes paper search and scholar research features
 - **GPT-5 + DeepSeek R1** — uses current-generation models, not last year's. Most competitors are still on GPT-4 or don't disclose their model
 - **100 simultaneous PDFs (online)** — chat across up to 100 documents at once through the web interface, useful for literature reviews or contract comparisons
 
 **Limitations:**
-- The monthly plan at $4/month is cheap, but you need to evaluate whether the AI quality justifies it versus the free tier of ChatPDF
+- The AI Assistant costs $69/year on top of the license, so compare it with ChatPDF's free tier first
 - Specialized agents sound impressive but vary in quality — the finance and legal agents are strong, while others feel like prompt wrappers
 - Desktop apps occasionally lag behind the web version for new features
 - Enterprise pricing jumps significantly from the individual plans
 
-**Who it's for:** Multi-device users who want to avoid subscriptions, researchers doing cross-document analysis, and professionals in finance or legal who benefit from domain-specific AI agents. The lifetime license makes it the cheapest long-term option for anyone who'll use it regularly. If you only need AI PDF features occasionally, the free tiers of ChatPDF or Humata are a better fit.
+**Who it's for:** Multi-device users who want to avoid subscriptions for the editor, researchers doing cross-document analysis, and professionals in finance or legal who benefit from domain-specific AI agents. The lifetime license makes it a low-cost long-term editor for regular users; budget for the yearly AI fee if you need AI. If you only need AI PDF features occasionally, the free tiers of ChatPDF or Humata are a better fit.
 
 **[Try UPDF AI →](/tools/updf-ai)**
 
@@ -257,25 +257,25 @@ UPDF's pitch is simple: pay once, use everywhere. The $79.99 lifetime license co
 
 ## 9. Foxit PDF Editor — Best Budget Desktop Editor
 
-**Price:** Standard $132/year (~$11/mo) / Standard+ $159.99/year / Perpetual License $209.99 (one-time) / Enterprise custom (up to 30% off for 15+ users)
+**Price:** PDF Editor $129.99 per user/year / PDF Editor+ $159.99/year / Perpetual License $209.99 (one-time) / Enterprise custom (up to 30% off for 15+ users)
 **Best for:** Cost-conscious businesses wanting a perpetual license alternative to Adobe
 **Platforms:** Windows, macOS, Web
 
-Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, and the AI features added to recent versions maintain that strategy. The perpetual license at $209.99 is particularly attractive — pay once and own it forever, while Adobe charges $240/year minimum. The AI capabilities (20 free credits/month on Standard) are modest compared to dedicated AI PDF tools, but they're included rather than sold as an add-on.
+Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, and the AI features added to recent versions maintain that strategy. The perpetual license at $209.99 is particularly attractive — pay once and own it forever, while Adobe charges about $240/year for Acrobat Pro. The perpetual license does not include the AI Assistant. The subscriptions do, with 300 free credits a month, which is modest compared to dedicated AI PDF tools.
 
 **What makes it stand out:**
 - **Perpetual license at $209.99** — no subscription required. After one year, you've saved versus Adobe's annual pricing. After two years, you've saved $270+. For businesses that hate subscriptions, this is the last major PDF editor offering a buy-once option
-- **20 free AI credits/month** — the Standard plan includes document summarization, AI-assisted redaction, and chat-with-PDF at no additional cost. Not unlimited, but enough for occasional use without paying extra
+- **300 free AI credits/month** — the PDF Editor subscription includes document summarization, AI-assisted redaction, and chat-with-PDF at no additional cost. Not unlimited, but enough for occasional use without paying extra
 - **Enterprise volume discounts** — up to 30% off for teams of 15+. Adobe's enterprise pricing is notoriously opaque; Foxit publishes theirs
 - **Cloud document management** — subscription plans include cloud storage and collaboration features, bridging the gap between desktop editor and team workflow tool
 
 **Limitations:**
-- 20 AI credits per month is thin — power users will exhaust them in a day. Additional credits likely require an upgrade or add-on
+- 300 free AI credits a month may not be enough for heavy users. More likely requires an upgrade or add-on
 - The AI features feel bolted on rather than natively integrated. Adobe's AI understands document structure; Foxit's feels like a chatbot pointed at extracted text
 - Mac version historically lags behind Windows in features and stability
 - The interface looks dated compared to Adobe and UPDF — functional but not modern
 
-**Who it's for:** Businesses and professionals who want a full-featured PDF editor with occasional AI assistance and don't want to pay Adobe's subscription prices. The perpetual license is the key differentiator — if your team edits PDFs regularly but doesn't need deep AI features, Foxit delivers 80% of Adobe's capability at 40% of the cost. If AI is your primary need, the dedicated tools above are better.
+**Who it's for:** Businesses and professionals who want a full-featured PDF editor and don't want to pay Adobe's subscription prices. The perpetual license (which has no AI Assistant) is the key differentiator — if your team edits PDFs regularly but doesn't need deep AI features, Foxit delivers 80% of Adobe's capability at 40% of the cost. If AI is your primary need, the dedicated tools above are better.
 
 ---
 
@@ -287,11 +287,11 @@ Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, an
 | ChatPDF | ✅ 2 PDFs/day | $7.58/mo (annual) | ~$91 | No |
 | Humata AI | ✅ 60 pages/mo | $1.99/mo (student) | ~$24 (student) | No |
 | PDF.ai | ✅ Limited | $15/mo | ~$180 | No |
-| Adobe Acrobat AI | ✅ Limited credits | $4.99/mo add-on | ~$300 (with Pro) | No |
-| UPDF AI | ✅ Limited | $4/mo | ~$48 | ✅ $79.99 (4 devices) |
+| Adobe Acrobat AI | ✅ Limited credits | $24.99/mo (Studio) | ~$300 | No |
+| UPDF AI | ✅ Limited | $69/year (AI) | ~$69 | ✅ $79.99 (editor, 4 devices) |
 | SciSpace | ✅ Limited | $12/mo | ~$144 | No |
 | Smallpdf | ✅ 2 tasks/day | $9/mo (annual) | ~$108 | No |
-| [Foxit PDF Editor](/tools/foxit-pdf-editor) | ✅ Limited | $132/year | $132-160 | ✅ $209.99 |
+| [Foxit PDF Editor](/tools/foxit-pdf-editor) | ✅ Limited | $129.99/year | $130-160 | ✅ $209.99 |
 
 ---
 
@@ -305,9 +305,9 @@ Foxit has positioned itself as "Adobe Acrobat but cheaper" for over a decade, an
 
 **If you're building software:** PDF.ai is the only real option with a full API and embeddable widget. SOC2 certification matters if you're handling customer documents.
 
-**If your organization already uses Acrobat:** Add the AI Assistant for $4.99/month. The native integration and cross-document analysis across 100 PDFs justify the premium over standalone tools.
+**If your organization already uses Acrobat:** Move to Acrobat Studio ($24.99/month, annual, billed monthly), which includes the AI Assistant. The native integration and cross-document analysis across 100 PDFs justify the premium over standalone tools.
 
-**If you want one purchase, no subscriptions:** UPDF at $79.99 lifetime or Foxit at $209.99 perpetual. UPDF is better for AI features; Foxit is better for traditional PDF editing.
+**If you want one purchase for the editor:** UPDF at $79.99 lifetime (AI Assistant is a yearly extra) or Foxit at $209.99 perpetual (no AI Assistant). UPDF is better for AI features; Foxit is better for traditional PDF editing.
 
 **If you do academic research:** SciSpace. The 280M paper index and literature review automation aren't features you'll find anywhere else.
 
