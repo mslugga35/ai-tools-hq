@@ -22,14 +22,14 @@ The AI data analysis market ranges from no-code platforms designed for business 
 
 ## 1. Akkio — Best No-Code AI for Business Teams
 
-**Price:** $49/mo (Starter) / $99/mo (Professional) / Custom (Enterprise)
-**Free Tier:** 14-day free trial
+**Price:** On request (no published price)
+**Free Tier:** None listed; you book a demo
 
 Akkio is the tool we'd recommend to any business team that wants to start using AI for data analysis today, without hiring a data scientist. You upload a CSV or connect a data source, select what you want to predict, and Akkio builds a machine learning model in minutes. No code, no statistics background, no configuration of hyperparameters. It handles data cleaning, feature selection, model training, and deployment automatically.
 
 Akkio is designed for use cases like predicting next month's revenue by product category from historical sales data, or building a customer churn model from CRM data. For a no-code tool, that is useful for business decision-making.
 
-The Starter plan at $49/month includes 5 datasets and 1,000 predictions per month. Professional at $99/month bumps to 25 datasets and 10,000 predictions with API access. The limitation is complexity: Akkio handles tabular data and standard prediction tasks well, but it's not the right tool for image analysis, NLP, time-series with complex seasonality, or custom deep learning. For those, you need DataRobot or Dataiku.
+Akkio no longer publishes prices; you book a demo to get a quote. The limitation is complexity: Akkio handles tabular data and standard prediction tasks well, but it's not the right tool for image analysis, NLP, time-series with complex seasonality, or custom deep learning. For those, you need DataRobot or Dataiku.
 
 **Pros:**
 - True no-code experience; business analysts can build ML models without data science skills
@@ -226,7 +226,7 @@ The Community edition is free with a 10,000-row data limit, which is fine for le
 
 | Tool | Price | Free Tier | Best For | Key Feature |
 |------|-------|-----------|----------|-------------|
-| **Akkio** | $49/mo | 14-day trial | No-code predictive analytics | Models in minutes, no data science needed |
+| **Akkio** | On request | Demo only | No-code predictive analytics | Models in minutes, no data science needed |
 | **DataRobot** | Custom ($80K+/yr) | Educational tier | Enterprise AutoML | Automated model comparison with governance |
 | **Dataiku** | Free (Free Edition) / Custom | Yes (up to 3 users) | Collaborative data science | Visual + code dual interface |
 | **Obviously AI** | Now Zams (archived) | No longer available | — | — |

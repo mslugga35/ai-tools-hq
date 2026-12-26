@@ -242,7 +242,7 @@ For course creation, Descript handles the entire workflow: record lessons, edit 
 
 ### 8. Canva AI — Best for Professional Visuals Without a Designer
 
-**Price:** Free / $13/mo (Pro)
+**Price:** Free / $18/mo (Pro, billed monthly)
 **Free Tier:** Yes — generous feature set
 
 Your visual brand is what prospects see before they read a word of your content. Social media graphics, lead magnet covers, presentation decks, coaching workbooks, and website images all need to look professional and consistent. Canva AI handles all of this without a graphic designer.

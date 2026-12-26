@@ -198,7 +198,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 ## 7. Kahoot! — Best for Interactive Classroom Learning
 
-**Price:** Free (basic) · Student Bronze: $3/mo ($36 billed yearly) · Student Gold: $12/mo ($144 billed yearly) · Educator Gold + AccessPass: $25/host/mo ($180/yr)
+**Price:** Free (basic) · Student Bronze: $3/mo ($36 billed yearly) · Student Gold: $12/mo ($144 billed yearly) · Educator plans: see Kahoot's site for current prices
 **Best for:** Teachers and students who learn best through interactive, game-based quizzing
 **Platforms:** Web, iOS, Android
 
@@ -261,7 +261,7 @@ The "best" AI flashcard tool depends on how you study and what you're studying f
 
 **If you're studying for boards or bar exam:** Brainscape ($7.99/mo annual or $199.99 lifetime) for certified content libraries and rigorous spaced repetition. Anki for the algorithm purists.
 
-**If you're a teacher:** Kahoot ($25/host/mo) for live classroom engagement and AI quiz generation. Nothing else on this list matches Kahoot's classroom experience.
+**If you're a teacher:** Kahoot for live classroom engagement and AI quiz generation. Nothing else on this list matches Kahoot's classroom experience.
 
 **If you study mostly on your phone:** Gizmo. The most optimized mobile study UX with a multi-signal adaptive algorithm.
 

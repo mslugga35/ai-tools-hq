@@ -38,7 +38,7 @@ By 2026, the best fitness coaches aren't the ones with the most certifications. 
 | TrainHeroic | AI Programming | Strength athletes | $9.99/mo | 14-day trial |
 | Volt Athletics | AI Programming | Full program generation | $19.99/mo | 3-day trial |
 | Hevy Coach | AI Programming | Hypertrophy & general fitness | $25/mo | 30-day trial |
-| MacroFactor | Nutrition | Adaptive meal tracking | $21/mo | 14-day trial |
+| MacroFactor | Nutrition | Adaptive meal tracking | $11.99/mo or $71.99/yr | 7-day trial |
 | Eat This Much Pro | Meal Planning | Custom meal plan generation | $5/mo (billed yearly) | Free forever plan |
 | Sency.AI | Form Analysis | Real-time form feedback | $30/mo | 14-day trial |
 | Formcheck.AI | Movement Quality | Video movement assessment | $10/mo | Free limited |
@@ -165,19 +165,19 @@ By 2026, the best fitness coaches aren't the ones with the most certifications. 
 
 **Real Workflow:** Your client logs food for a week. MacroFactor sees they're hitting 130g protein and 1,900 calories. Their weight is steady. Macrofactor suggests dropping to 1,850 calories and keeping protein at 130g for two weeks. Your client's adherence improves because the targets are realistic, not aspirational. Every two weeks, the app refines again based on data. You check in monthly to make sure the trend matches their goal.
 
-**Pricing:** $21/month per client (team discounts available).
+**Pricing:** $11.99/month or $71.99/year per user. Each client has their own subscription; there is no coach portal.
 
 **Pros:**
 - Adapts to real-world adherence, not theoretical targets
 - Transparent math—shows why targets are changing
 - Prevents the endless "add 200 calories, hope they stick to it" cycle
 - Integrates with Apple Health and Fitbit
-- Coaches can track multiple clients in one dashboard
+- Clients can export their data or send screenshots to you
 
 **Cons:**
 - Clients must log food for 1-2 weeks before adaptation kicks in
 - Best for clients who will actually log consistently
-- Cost adds up if you're managing many clients (need to budget $20-30/client)
+- No coaching portal: each client needs their own subscription ($11.99/month or $71.99/year)
 - UI is clinical, not pretty
 
 ---
@@ -286,13 +286,13 @@ You don't need all 10 tools. You need the right three or four for your coaching 
 **Small Team (15-50 Clients): $200-300/month**
 - Trainerize Pro 5 ($23 and up by client seats): Better automation and API access
 - Volt Athletics ($19.99): AI program generation
-- MacroFactor ($60-80 for 5 clients): Adaptive nutrition
+- MacroFactor (about $60 for 5 clients who each pay $11.99): Adaptive nutrition
 - ChatGPT Plus ($20): Content and brainstorming
 
 **Gym Owner or Large Coaching Team (50+ Clients): $400-600/month**
 - Trainerize Pro 5 ($23 and up by client seats)
 - Volt Athletics ($19.99) or TrainHeroic (from $9.99): AI programming
-- MacroFactor ($150+ for 10+ clients): Nutrition management
+- MacroFactor (about $120 for 10 clients who each pay $11.99): Nutrition management
 - Sency.AI ($30): Real-time form feedback
 - ChatGPT Plus ($20): Content
 - Optional: Formcheck.AI ($10-20) for asynchronous form review
