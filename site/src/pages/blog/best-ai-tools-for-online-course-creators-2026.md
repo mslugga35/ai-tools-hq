@@ -88,7 +88,7 @@ We compared nine tools using only what their own product and pricing pages say. 
 
 **Best for.** Keeping lesson plans, scripts and launch tasks in one workspace.
 
-**Price.** Free is $0 per seat per month. Plus is $10 and Business is $20 per seat per month. The page says "Save up to 20% with yearly."
+**Price.** Free is $0 per seat per month. Plus is $10 and Business is $20 per seat per month, both billed yearly ($12 and $24 billed monthly).
 
 **Limits.** Free has a 5 MB file upload cap and 7 days of page history. Plus includes a "Trial of Notion AI." Business and Enterprise get monthly AI credits per seat. The page says the Plus plan, with a 1-member limit, is free for students and educators who sign up with a school email.
 
