@@ -135,7 +135,7 @@ Grammarly has matured beyond grammar checking. The 2026 version uses AI to detec
 - Works in any browser, email, Google Docs, Slack, Word
 - Tone detection aligns copy with audience intent
 - Business tier allows custom brand guides and team management
-- One of the cheapest premium tools ($12/mo)
+- One of the cheapest premium tools ($12/mo billed yearly)
 
 **Cons:**
 - Not a copy-generation tool; editing-only
@@ -161,7 +161,7 @@ Surfer SEO (now at surfer.ai) combines AI content generation with competitive SE
 - Keyword research built-in (no separate tool needed)
 
 **Cons:**
-- Expensive ($119+) for content-only tool
+- Expensive for a content-only tool (Standard is $99/mo billed yearly, $119 billed monthly)
 - AI writing quality not as strong as Claude or Jasper
 - Requires SEO knowledge to use effectively
 - Heavy feature set can overwhelm beginners

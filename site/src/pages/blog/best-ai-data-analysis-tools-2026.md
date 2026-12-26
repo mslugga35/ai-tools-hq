@@ -57,7 +57,7 @@ DataRobot is the heavyweight of automated machine learning. It doesn't just buil
 
 DataRobot's depth shows in how it handles a task like SaaS churn prediction. The platform builds many models, compares them on multiple metrics (AUC, recall, precision, F1), and recommends a top performer. Its model explainability dashboard is designed to show which features drove predictions and how, which teams can use to design targeted retention campaigns.
 
-DataRobot is enterprise-priced. Annual contracts typically start at $80K+ depending on usage, deployment model, and support tier. This makes sense for organizations where ML directly impacts revenue: fraud detection, demand forecasting, customer lifetime value prediction. For smaller teams or exploratory analysis, the cost is prohibitive. [Akkio](/tools/akkio) offers 80% of the value at 1% of the cost for simpler use cases.
+DataRobot is enterprise-priced. Annual contracts typically start at $80K+ depending on usage, deployment model, and support tier. This makes sense for organizations where ML directly impacts revenue: fraud detection, demand forecasting, customer lifetime value prediction. For smaller teams or exploratory analysis, the cost is prohibitive. [Akkio](/tools/akkio) is worth a look for simpler use cases.
 
 **Pros:**
 - Automated comparison of 47+ model types with detailed performance metrics
