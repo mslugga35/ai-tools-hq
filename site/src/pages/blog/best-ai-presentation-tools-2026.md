@@ -19,14 +19,14 @@ We felt the hype was overblown, so we decided to look into it ourselves. Our tea
 
 2. **Beautiful.ai** — If your team obsesses over design, this wins. Its template-based approach is aimed at teams that obsess over design polish.
 
-3. **Tome** — Best if you're telling a *story* rather than just listing facts. Built around narrative-to-slides generation, which suits case studies, customer stories, and educational content.
+3. **Tome** — Closed: the Tome presentation product shut down on April 30, 2025, so it can no longer be bought or used. See the Tome section below.
 
 ---
 
 ## 1. Gamma — Best Overall AI Presentation Tool
 
-**Price:** Free (with limits), Pro at $10/month  
-**Free Trial:** Yes, 10 slides/month free forever  
+**Price:** Free (with limits), Pro at $20/month  
+**Free Trial:** Yes, free plan with 400 credits, no time limit  
 **Best AI Feature:** Natural language slide generation + design system auto-application
 
 Gamma is designed to turn rough notes into a structured narrative. Type in a few notes about company growth and next quarter's plans, and it aims to build a short deck that follows a logical flow—problem, solution, results, roadmap—rather than bullet points that happen to sit on the same deck.
@@ -44,7 +44,7 @@ Editing is comment-based. Change a number in one slide and ask "update all metri
 - Built for a fast first draft of a complete deck
 
 **Cons:**
-- Limited free tier (10 slides/month requires upgrade)
+- Limited free tier (400 credits, no refill; free accounts cannot buy credits)
 - Occasional placeholder images are generic stock photos
 - Less visual flair than Beautiful.ai for premium/luxury brands
 
@@ -54,8 +54,8 @@ Editing is comment-based. Change a number in one slide and ask "update all metri
 
 ## 2. Beautiful.ai — Best for Design-First Teams
 
-**Price:** Free (limited), Premium at $12/month, Team at $25/month  
-**Free Trial:** Yes, 3 free decks/month  
+**Price:** Free (limited), Pro at $14.50/month billed yearly, Team at $40/user/month billed yearly  
+**Free Trial:** Yes, 14-day free trial (card required); 50 slides free via ChatGPT or Claude  
 **Best AI Feature:** Design system application + template intelligence
 
 If Gamma is the efficient consultant, Beautiful.ai is the award-winning creative director. Beautiful.ai is built to produce decks that look like they were designed in a legitimate design tool.
@@ -74,46 +74,46 @@ The one caveat: picking from a curated set of templates may take longer than gen
 
 **Cons:**
 - May take longer than tools that generate layouts on the fly
-- Free tier is extremely limited (3 decks/month)
+- Free access is extremely limited (50 slides, or a 14-day card-required trial)
 - Template library, while large, can feel repetitive
 
 **Best for:** Design-conscious teams, premium brands, VC presentations where aesthetics matter as much as content.
 
 ---
 
-## 3. Tome — Best for Storytelling and Narratives
+## 3. Tome — Closed (Was Aimed at Storytelling and Narratives)
 
-**Price:** Free, Pro at $8/month  
-**Free Trial:** Yes, unlimited free tier  
-**Best AI Feature:** Narrative arc detection and multi-format slides (text, image, video mixed naturally)
+**Price:** No longer sold (the presentation product was shut down on April 30, 2025)  
+**Free Trial:** No longer available  
+**Best AI Feature (when it operated):** Narrative arc detection and multi-format slides (text, image, video mixed naturally)
 
-Tome treats a presentation like a story, not a information dump. Give it a customer success case study and it is designed to structure it as: customer problem → solution approach → before/after metrics → how they did it → learnings. It can also create a "quote slide" that pulls the most impactful line from the narrative.
+Tome has been shut down and is no longer available. Tome treated a presentation like a story, not a information dump. A customer success case study was designed to be structured as: customer problem → solution approach → before/after metrics → how they did it → learnings. It could also create a "quote slide" that pulled the most impactful line from the narrative.
 
-Tome is aimed at storytelling-focused content (case studies, educational videos, customer stories), while Gamma's structured approach may suit data-heavy content (financial reports, technical specs) better.
+Tome was aimed at storytelling-focused content (case studies, educational videos, customer stories), while Gamma's structured approach may suit data-heavy content (financial reports, technical specs) better.
 
-Tome's built-in page design lets you mix text, images, embedded videos, and custom content blocks on the same slide without it looking messy. Embedded video is meant to get room in the layout instead of being compressed to a thumbnail. Small detail, big impact.
+Tome's built-in page design let you mix text, images, embedded videos, and custom content blocks on the same slide. Embedded video was meant to get room in the layout instead of being compressed to a thumbnail. Small detail, big impact.
 
-The AI knows when *not* to add things. Compared with Canva, which tends to over-decorate, Tome's AI is designed to suggest fewer images and more whitespace when the narrative is strong. Respects the design principle: empty space is a design choice, not a failure.
+Its AI was built to know when *not* to add things. Compared with Canva, which tends to over-decorate, Tome's AI was designed to suggest fewer images and more whitespace when the narrative is strong. Respects the design principle: empty space is a design choice, not a failure.
 
 **Pros:**
-- Best-in-class narrative structure and pacing
-- Genuinely unlimited free tier (unusual in this category)
-- Natural mixing of multiple content types per slide
-- Excellent for non-linear, branching presentations
+- Narrative structure and pacing were its focus
+- Mixed multiple content types per slide
+- Supported non-linear, branching presentations
+- No longer available
 
 **Cons:**
 - Less suitable for data-dense technical presentations
 - Templates feel more minimal (beautiful, but not as premium-looking as B.ai)
 - Export quality can vary depending on chosen format
 
-**Best for:** Marketers, educators, anyone telling a story with data as supporting evidence rather than the main event.
+**Best for:** No longer applicable; the product is closed.
 
 ---
 
 ## 4. SlidesAI — Best Google Slides Add-on
 
-**Price:** Free, Plus at $8/month  
-**Free Trial:** Yes, unlimited with free tier (15-slide limit per generation)  
+**Price:** Free, Pro at $10/user/month billed monthly ($120/user/year billed yearly)  
+**Free Trial:** Yes, free Basic plan (200 credits/month, up to 10 slides)  
 **Best AI Feature:** Seamless Google Slides integration + outline-to-deck in seconds
 
 You already use Google Slides. Most teams do. SlidesAI doesn't ask you to learn a new tool—it sits inside Slides as an add-on. Write your outline in a Google Doc or paste bullet points directly, hit "generate," and it builds slides *inside your existing workspace*.
@@ -127,7 +127,7 @@ One weakness to be aware of: custom branding is light. You can set colors and fo
 **Pros:**
 - Quick outline-to-deck generation inside Google Slides
 - Zero learning curve (already in Google Slides)
-- Unlimited free tier for basic usage
+- Free Basic plan for light usage
 - Real-time collaboration works seamlessly with native Slides
 
 **Cons:**
@@ -141,7 +141,7 @@ One weakness to be aware of: custom branding is light. You can set colors and fo
 
 ## 5. Canva AI (Magic Design) — Best for Non-Designers
 
-**Price:** Free, Pro at $13/month, Teams at $22/month  
+**Price:** Free, Pro at $12/month billed yearly ($18 billed monthly); Canva Teams is no longer sold (Business is $20.83/month billed yearly)  
 **Free Trial:** Yes, generous free tier  
 **Best AI Feature:** One-click layout generation from image + text
 
@@ -170,7 +170,7 @@ Canva's product ecosystem is actually its biggest asset. Templates, icons, stock
 
 ## 6. Pitch — Best for Collaborative Teams
 
-**Price:** Free, Pro at $8/month, Teams at $12/month per user  
+**Price:** Free, Plus at €10/month billed yearly, Team at €15/user/month billed yearly  
 **Free Trial:** Yes, unlimited free tier  
 **Best AI Feature:** Real-time collaboration + AI-powered slide suggestions during editing
 
@@ -190,7 +190,7 @@ Design is positioned as solid and functional rather than as polished as Beautifu
 
 **Cons:**
 - Design quality trails behind Gamma/Beautiful.ai
-- Free tier has storage limits (100MB)
+- Free tier has storage limits (10GB total, no video uploads)
 - Team pricing adds up if you have 10+ people
 
 **Best for:** Product teams, marketing departments, anyone building presentations with three or more people collaborating.
@@ -199,8 +199,8 @@ Design is positioned as solid and functional rather than as polished as Beautifu
 
 ## 7. Decktopus — Best for Quick One-Off Decks
 
-**Price:** Free, Premium at $9/month  
-**Free Trial:** Yes, free tier available  
+**Price:** Pro at $9.99/month billed yearly ($24.99/month billed monthly); no free plan  
+**Free Trial:** Signup credits (enough for a 3-slide deck)  
 **Best AI Feature:** Instant deck generation from single input (no outline needed)
 
 Decktopus takes the minimalist approach. You give it one piece of information—a topic, a product name, a business idea—and it builds a complete deck from scratch. No outline required. A prompt like "sustainable packaging startup" is meant to be enough for it to build a business plan presentation without you specifying the structure.
@@ -209,7 +209,7 @@ This is useful for people who freeze up with a blank canvas. You don't have to k
 
 The design is utilitarian and safe, not memorable. But that's not the point. The point is speed and confidence, and the founder doesn't have to think about slide order or narrative arc.
 
-The weakness: Limited customization once the deck is built. You can edit individual slides, but the AI won't help you restructure mid-build the way Gamma or Tome does. Good for one-off decks, less good for iterating on presentations your team will use repeatedly.
+The weakness: Limited customization once the deck is built. You can edit individual slides, but the AI won't help you restructure mid-build the way Gamma does. Good for one-off decks, less good for iterating on presentations your team will use repeatedly.
 
 **Pros:**
 - Generates a deck from zero structure
@@ -228,7 +228,7 @@ The weakness: Limited customization once the deck is built. You can edit individ
 
 ## 8. Slidebean — Best for Startup Pitch Decks
 
-**Price:** Free, Pro at $15/month, Investor at $25/month  
+**Price:** Free, Starter at $7/month billed yearly, Accelerate at $99/month billed monthly  
 **Free Trial:** Yes, free tier available  
 **Best AI Feature:** Pitch deck template intelligence + investor-optimized layouts
 
@@ -249,7 +249,7 @@ The AI includes investor-focused analytics too—Slidebean tracks how many inves
 **Cons:**
 - Specialized to pitching; not ideal for marketing or educational decks
 - Design quality drops significantly outside the pitch deck use case
-- Pricing is higher than generalist tools
+- The Accelerate plan costs more than generalist tools
 
 **Best for:** Founders pitching to investors, accelerator programs, anyone making the most important presentation of their business life.
 
@@ -257,8 +257,8 @@ The AI includes investor-focused analytics too—Slidebean tracks how many inves
 
 ## 9. Prezi AI — Best for Dynamic Presentations
 
-**Price:** Free, Pro at $10/month  
-**Free Trial:** Yes, free tier available  
+**Price:** Free (Basic), Plus at $19/month billed yearly  
+**Free Trial:** Yes, free Basic plan with 500 AI credits  
 **Best AI Feature:** Non-linear presentation structures + dynamic zooming navigation
 
 Prezi is the contrarian choice here. While every other tool builds slide-based presentations, Prezi builds infinite canvas presentations that zoom and pan. The AI generates an overall structure, then fills it with content in a way that supports dynamic, non-linear navigation.
@@ -329,13 +329,13 @@ We researched each tool using public information such as vendor websites, pricin
 
 ## Final Verdict
 
-**If you need the best overall tool:** Gamma. Strong on design consistency and narrative structure. The free tier is limited, but Pro at $10/month is a no-brainer.
+**If you need the best overall tool:** Gamma. Strong on design consistency and narrative structure. The free tier is limited, and Pro is $20/month.
 
 **If design is non-negotiable:** Beautiful.ai. Looks premium. Stays consistent.
 
 **If you're in Google Workspace:** SlidesAI. Don't switch tools. Stay in Slides, add AI, move forward.
 
-**If you tell stories:** Tome. The free tier is genuinely unlimited. Build narrative-first presentations.
+**If you tell stories:** Tome is closed and can no longer be used, so pick another tool from this list.
 
 **If you work on teams:** Pitch. Real-time collaboration without friction.
 

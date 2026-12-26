@@ -36,12 +36,12 @@ These 12 tools cover every part of the student workflow: understanding new mater
 | **Concept Learning** | [Claude](/tools/claude) | Free – $20/mo | Re-reading textbooks 3x |
 | **Research & Citations** | [Perplexity AI](/tools/perplexity-ai) | Free – $20/mo | Hours of Googling + source verification |
 | **Essay Writing** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Staring at a blank page |
-| **Grammar & Polish** | [Grammarly](/tools/grammarly) | Free – $30/mo | Peer proofreading |
-| **Math & Science** | [Wolfram Alpha](/tools/wolfram-alpha) | Free – $8/mo | Calculator + office hours |
-| **Presentations** | [Canva AI](/tools/canva-ai) | Free – $13/mo | Death-by-bullet-point slides |
+| **Grammar & Polish** | [Grammarly](/tools/grammarly) | Free – $12/mo (billing period not stated) | Peer proofreading |
+| **Math & Science** | [Wolfram Alpha](/tools/wolfram-alpha) | Free – $9.99/mo (billed monthly) | Calculator + office hours |
+| **Presentations** | [Canva AI](/tools/canva-ai) | Free – $18/mo (billed monthly) | Death-by-bullet-point slides |
 | **Note-Taking** | [Notion AI](/tools/notion-ai) | Free – $10/mo | Scattered notebooks |
-| **Flashcards & Review** | [Quizlet](/tools/quizlet) | Free – $8/mo | Manual flashcard writing |
-| **Video Lectures** | [Otter.ai](/tools/otter-ai) | Free – $17/mo | Scribbling notes mid-lecture |
+| **Flashcards & Review** | [Quizlet](/tools/quizlet) | Free – $2.99/mo (billed yearly) | Manual flashcard writing |
+| **Video Lectures** | [Otter.ai](/tools/otter-ai) | Free – $16.99/mo (billed monthly) | Scribbling notes mid-lecture |
 | **Scheduling** | [Notion AI](/tools/notion-ai) | Free – $10/mo | Forgetting deadlines |
 | **Group Projects** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Dysfunctional group chats |
 | **Exam Prep** | [Claude](/tools/claude) | Free – $20/mo | Cramming the night before |
@@ -78,7 +78,7 @@ For STEM students, Claude's reasoning capabilities handle multi-step math proofs
 
 ### 2. Wolfram Alpha — Best for Math, Science, and Data Problems
 
-**Price:** Free / $8/mo (Pro) / $5/mo (Pro for students)
+**Price:** Free / $9.99/mo billed monthly (Pro) / $5/mo billed annually at $60 (Pro for students)
 **Free Tier:** Yes — basic computations
 
 If Claude is your tutor for concepts, Wolfram Alpha is your tutor for computation. It doesn't approximate or guess — it computes exact answers to math, physics, chemistry, engineering, and statistics problems using a curated knowledge engine.
@@ -87,7 +87,7 @@ The step-by-step solutions are what make Wolfram Alpha worth the student discoun
 
 For science students, Wolfram Alpha handles unit conversions, chemical equations, molecular properties, physics formulas, and statistical analysis with the precision that AI chatbots can't match. Ask it to balance a chemical equation, compute the orbital velocity of a satellite, or run a chi-squared test on your lab data — every answer is computationally verified.
 
-The student plan at $5/month is one of the best deals in education technology. Unlimited step-by-step solutions, enhanced computation, and the ability to upload images of handwritten problems. That's less than a single coffee per week for a tool that replaces hours of struggling through solutions manuals.
+The student plan at $5/month (billed $60 annually) is one of the best deals in education technology. Unlimited step-by-step solutions, enhanced computation, and the ability to upload images of handwritten problems. That's less than a single coffee per week for a tool that replaces hours of struggling through solutions manuals.
 
 **Pros:**
 - Computationally exact answers — no AI hallucination risk for math/science
@@ -132,7 +132,7 @@ The workflow that works: use Perplexity to map the landscape of your topic quick
 
 ### 4. ChatGPT — Best for Brainstorming, Drafting, and Writing Assistance
 
-**Price:** Free / $20/mo (Plus) / $200/mo (Pro)
+**Price:** Free / $20/mo (Plus) / from $100/mo (Pro)
 **Free Tier:** Yes
 
 Every student has stared at a blank document with a blinking cursor, knowing the paper is due in 12 hours and having no idea where to start. ChatGPT solves the blank page problem — not by writing your paper, but by getting your ideas out of your head and onto the screen.
@@ -158,25 +158,25 @@ For group projects, ChatGPT serves as the neutral organizer. Paste everyone's re
 
 ### 5. Grammarly — Best for Polishing Papers and Catching Errors
 
-**Price:** Free / $30/mo (Premium) / Free for students at many universities
+**Price:** Free / $12/mo (Pro, billing period not stated) / Free for students at many universities
 **Free Tier:** Yes — grammar, spelling, punctuation
 
 Your professor won't fail you for one typo, but they will notice a pattern of grammatical errors, and it will cost you points on every assignment. Grammarly catches the mistakes that your eyes skip after reading your own writing for three hours straight.
 
-The free tier handles grammar, spelling, and punctuation — the fundamentals that separate a B paper from a B+ paper. Premium adds clarity suggestions (cutting wordy sentences, eliminating passive voice), tone detection (is your paper too casual for an academic audience?), and plagiarism checking. The plagiarism checker is worth the price alone during finals when you're writing fast and might accidentally paraphrase a source too closely.
+The free tier handles grammar, spelling, and punctuation — the fundamentals that separate a B paper from a B+ paper. Pro adds clarity suggestions (cutting wordy sentences, eliminating passive voice), tone detection (is your paper too casual for an academic audience?), and plagiarism checking. The plagiarism checker is worth the price alone during finals when you're writing fast and might accidentally paraphrase a source too closely.
 
-Many universities offer Grammarly Premium for free through institutional licenses. Check your school's IT portal or student resources page before paying — there's a good chance you already have access. If your school has a Grammarly for Education deal, you get Premium features at no cost for your entire enrollment.
+Many universities offer Grammarly Pro for free through institutional licenses. Check your school's IT portal or student resources page before paying — there's a good chance you already have access. If your school has a Grammarly for Education deal, you get Pro features at no cost for your entire enrollment.
 
 The browser extension works inside Google Docs, which is where most student writing happens. It catches errors in real time as you type — no need to copy-paste into a separate tool. It also works in email, Canvas, Blackboard, and any other web-based platform, so every discussion post and email to your professor goes out clean.
 
 **Pros:**
 - Browser extension works in Google Docs, Canvas, email — everywhere you write
-- Many universities provide Premium for free — check your school's resources
+- Many universities provide Pro for free — check your school's resources
 - Plagiarism checker catches accidental close paraphrasing
 - Tone detection ensures academic writing hits the right register
 
 **Cons:**
-- Premium at $30/month is steep if your school doesn't provide it free
+- Pro at $12/month is steep if your school doesn't provide it free
 - Sometimes flags intentional style choices as errors
 - Can make all writing sound the same if you accept every suggestion blindly
 
@@ -186,7 +186,7 @@ The browser extension works inside Google Docs, which is where most student writ
 
 ### 6. Canva AI — Best for Presentations That Don't Look Like Student Work
 
-**Price:** Free / $13/mo (Pro) / Free for students (Canva for Education)
+**Price:** Free / $18/mo billed monthly (Pro) / Free for students (Canva for Education)
 **Free Tier:** Yes — and the Education plan is free for verified students
 
 PowerPoint bullet points are where good ideas go to die. Your professor has sat through 30 identical presentations this week — the one with strong visuals and clear design stands out. Canva AI generates presentation designs from text descriptions, and the results look like they were made by someone who knows design (even if you don't).
@@ -214,14 +214,14 @@ Beyond presentations, Canva handles infographics (great for visual summaries in 
 
 ### 7. Notion AI — Best for Organizing Notes, Assignments, and Your Life
 
-**Price:** Free / $10/mo (Plus) / $10/mo add-on for AI
+**Price:** Free / $10/mo (Plus, billing period not stated) / $20/mo (Business, includes AI credits)
 **Free Tier:** Yes (limited AI queries) — Plus plan free for students
 
 The students who struggle most aren't the ones who don't study — they're the ones who can't find their notes, forget assignment due dates, and don't have a system. Notion gives you one place for everything: lecture notes, assignment trackers, reading lists, project plans, and course schedules. Notion AI makes that system actively work for you.
 
 The AI summarization feature transforms how you process information. Paste a 30-page research paper into Notion and ask the AI to extract the key arguments, methodology, and conclusions. Paste your scattered lecture notes and ask it to organize them into a structured study guide. These are tasks that take a long time manually.
 
-Notion's Plus plan is free for students with a verified .edu email. This gives you unlimited blocks (the free tier has a limit), unlimited file uploads, and 30-day version history. The AI add-on costs $10/month on top, but even without AI, Notion Plus is the best free organizational tool a student can get.
+Notion's Plus plan is free for students with a verified .edu email. This gives you unlimited blocks (the free tier has a limit), unlimited file uploads, and 30-day version history. Free and Plus include only a limited trial of Notion AI (full AI credits come with Business at $20/month), but even without full AI, Notion Plus is the best free organizational tool a student can get.
 
 The template gallery has student-specific setups: semester planners, GPA calculators, assignment trackers, reading logs, and study schedule generators. Duplicate a template, customize it for your courses, and you have a system that is quick to set up and can save time every week. The assignment tracker alone — with due dates, priority levels, and completion status — prevents the "I forgot about that paper" moments that tank grades.
 
@@ -233,14 +233,14 @@ The template gallery has student-specific setups: semester planners, GPA calcula
 
 **Cons:**
 - Learning curve — Notion's flexibility means more setup time than simpler apps
-- AI add-on costs $10/month even on the free student plan
+- Full Notion AI needs the $20/month Business plan; the free student plan has only a limited AI trial
 - Can become a productivity trap — building elaborate systems instead of studying
 
 ---
 
 ### 8. Otter.ai — Best for Lecture Transcription and Review
 
-**Price:** Free / $17/mo (Pro) / $40/mo (Business)
+**Price:** Free / $16.99/mo billed monthly (Pro) / $30/mo billed monthly (Business)
 **Free Tier:** Yes — 300 minutes/month
 
 Taking notes during a lecture forces a tradeoff: write fast and miss context, or listen carefully and miss details. Otter.ai eliminates the tradeoff by transcribing lectures in real time, so you can focus entirely on understanding the material while Otter captures every word.
@@ -268,7 +268,7 @@ For study groups, share transcripts so everyone has the same reference material.
 
 ### 9. Quizlet — Best for Flashcards and Spaced Repetition
 
-**Price:** Free / $8/mo (Plus)
+**Price:** Free / $2.99/mo billed yearly (Plus)
 **Free Tier:** Yes — create and study flashcards
 
 Spaced repetition is the single most evidence-backed study technique in cognitive science. It works by showing you information right before you'd forget it, strengthening the memory each time. Quizlet automates this process with AI-powered flashcards that adapt to what you know and what you don't.
@@ -348,8 +348,8 @@ The free tier includes 300MB of cloud storage for PDFs and syncs across devices.
 
 ### 12. Scribehow — Best for Step-by-Step Guides and Documentation
 
-**Price:** Free / $29/mo (Pro)
-**Free Tier:** Yes — up to 5 guides
+**Price:** Free / $25 or $35 per seat per month (Pro Personal, billing period not stated)
+**Free Tier:** Yes — up to 10 guides
 
 This one's a sleeper pick that becomes essential for specific situations: lab documentation, technical courses, group project hand-offs, and any assignment that requires you to document a process.
 
@@ -359,12 +359,12 @@ For teaching assistants, Scribehow is a force multiplier. Record the process for
 
 **Pros:**
 - Automatic screenshot capture — no manual screenshots or writing
-- Free tier covers 5 guides — enough for most course documentation needs
+- Free tier covers 10 guides — enough for most course documentation needs
 - Shareable links for group projects and study groups
 - Can save time on lab documentation and technical write-ups
 
 **Cons:**
-- Free tier limited to 5 guides — Pro is expensive for students at $29/month
+- Free tier limited to 10 guides — Pro is expensive for students at $25–$35 per seat per month
 - Only captures browser and desktop actions — not physical lab procedures
 - Overkill for simple tasks that don't need visual documentation
 
@@ -378,7 +378,7 @@ You don't need all 12. Start with your biggest academic pain point and expand fr
 [Claude](/tools/claude) (free) for concept explanations and exam prep. [Grammarly](/tools/grammarly) (free) for polishing every paper. [Canva AI](/tools/canva-ai) (free via Canva for Education) for presentations. [Notion AI](/tools/notion-ai) (free Plus plan for students) for organizing everything. Google NotebookLM (free) for research paper analysis. Zotero (free) for citations. Total: $0/month. This stack covers most of what students need.
 
 **The STEM Upgrade ($5-13/month):**
-Add [Wolfram Alpha](/tools/wolfram-alpha) Pro ($5/month student price) for math and science computation. Add [Otter.ai](/tools/otter-ai) (free tier) for lecture transcription. Add [Quizlet](/tools/quizlet) (free tier) for spaced repetition study. Total: $5/month. Each tool is meant to save time or improve retention.
+Add [Wolfram Alpha](/tools/wolfram-alpha) Pro ($5/month student price, billed $60 annually) for math and science computation. Add [Otter.ai](/tools/otter-ai) (free tier) for lecture transcription. Add [Quizlet](/tools/quizlet) (free tier) for spaced repetition study. Total: $5/month. Each tool is meant to save time or improve retention.
 
 **The Research-Heavy Stack ($20-25/month):**
 Everything above, plus [Perplexity AI](/tools/perplexity-ai) Pro ($20/month) for serious research with citations, and [ChatGPT](/tools/chatgpt) Plus ($20/month) for brainstorming and drafting. This is the stack for graduate students, thesis writers, and anyone producing research-heavy work regularly. Total: $25/month if you add both — pick the one that matches your workflow first.

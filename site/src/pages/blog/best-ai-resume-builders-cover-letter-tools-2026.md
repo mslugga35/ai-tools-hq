@@ -65,9 +65,9 @@ The limitation is pricing structure. Weekly billing at $13/week ($52/month effec
 
 **What it's best for:** Job seekers who want GPT-4 powered resume and cover letter writing at the lowest annual price, with professional templates that print well.
 
-**Pricing:** Free (limited features, no PDF downloads); Premium $8/month (annual billing at $96/year).
+**Pricing:** Free (limited features, unlimited downloads); Premium $8/month billed yearly ($96/year), or $24/month billed monthly.
 
-**Free trial:** Free tier for creation; Premium required for PDF export.
+**Free trial:** Free tier for creation and downloads; Premium required for the AI Writer.
 
 **Best AI feature:** Full resume generation from a job title — enter your role and the AI generates a complete resume draft with industry-specific bullet points, skills, and a professional summary that you customize.
 
@@ -88,7 +88,7 @@ Templates are another strength. Kickresume offers 35+ designs that range from co
 - Available in 30+ languages
 
 **Cons:**
-- Free tier doesn't include PDF downloads
+- Free tier doesn't include the AI Writer
 - Generated metrics are plausible but fictional — always replace with real data
 - Annual billing required for $8/month price — monthly is more expensive
 - Template customization options are limited compared to design-first tools
@@ -99,7 +99,7 @@ Templates are another strength. Kickresume offers 35+ designs that range from co
 
 **What it's best for:** Job seekers who want unlimited AI resume writing without recurring monthly fees, with a focus on ATS optimization.
 
-**Pricing:** Free (1 resume, limited AI); Pro $29/month; Lifetime $149 (one-time, unlimited everything).
+**Pricing:** Free (1 resume, limited AI); Pro $29/month billed monthly; Lifetime $149 (one-time, unlimited everything).
 
 **Free trial:** Free tier limited to one resume.
 
@@ -202,9 +202,9 @@ The LinkedIn optimization tool analyzes your profile's headline, summary, and ex
 
 **What it's best for:** Job seekers who want professionally designed, ATS-compatible templates with a guided builder experience — prioritizing visual quality over AI sophistication.
 
-**Pricing:** 7-day trial at $2.95; then $29.95/month or $74.95/6 months.
+**Pricing:** 7-day trial at $2.95; then $29.95 every 4 weeks or $49.95 every 3 months.
 
-**Free trial:** 7-day trial for $2.95 (auto-renews at $29.95/month).
+**Free trial:** 7-day trial for $2.95 (auto-renews at $29.95 every 4 weeks).
 
 **Best AI feature:** Profile-based content suggestions that analyze your job title and industry to recommend bullet point language, skills, and summary phrasing — less powerful than full AI generation, but more relevant than generic templates.
 
@@ -214,7 +214,7 @@ The AI features are present but not the core value. Content suggestions offer pr
 
 Where Resume.io excels is the output quality. PDFs render exactly as previewed — no misaligned text, no broken formatting, no font substitutions. The builder supports multiple export formats including PDF, DOCX, and plain text. The DOCX export is particularly useful for companies that require Word format uploads.
 
-The pricing model is the main drawback. The $2.95 trial auto-renews at $29.95/month, which catches users who forget to cancel. There's no annual plan at a significant discount — the 6-month plan at $74.95 ($12.49/month effective) is the most economical option but still expensive compared to Kickresume.
+The pricing model is the main drawback. The $2.95 trial auto-renews at $29.95 every 4 weeks, which catches users who forget to cancel. There's no annual plan at a significant discount — the quarterly plan at $49.95 ($16.65/month effective) is the most economical option but still expensive compared to Kickresume.
 
 **Pros:**
 - Best-looking templates that still parse correctly in ATS
@@ -225,7 +225,7 @@ The pricing model is the main drawback. The $2.95 trial auto-renews at $29.95/mo
 - Multi-language support for international job seekers
 
 **Cons:**
-- $2.95 trial auto-renews at $29.95/month — set a cancel reminder
+- $2.95 trial auto-renews at $29.95 every 4 weeks — set a cancel reminder
 - AI features are suggestion-based, not generative
 - No job description matching or ATS scoring
 - Expensive for extended job searches without annual pricing
@@ -342,7 +342,7 @@ The main limitation is the paywall. You can build your entire resume for free, b
 
 **What it's best for:** Job seekers who need a clean, professional resume without spending anything — FlowCV is the only tool we compared that offers free PDF downloads with no watermarks, no paywalls, and no trial period tricks.
 
-**Pricing:** Free (one resume with PDF download); $4/month for additional resumes and premium templates.
+**Pricing:** Free (one resume with PDF download); Pro $5/month billed monthly ($60/year billed yearly) for additional resumes and premium templates.
 
 **Free trial:** Not applicable — the free tier is the real product.
 
@@ -354,7 +354,7 @@ The free tier includes one resume with full customization, PDF download, and no 
 
 The templates are clean and professional — not as polished as Resume.io's, but well above what you'd get from a Word template. Real-time preview updates as you type, showing exactly how the final PDF will look. Spacing, margins, and font sizes adjust automatically to fit content on the page.
 
-The $4/month premium tier is genuinely optional. It adds additional resumes (the free tier limits you to one), premium templates, and custom sections. For most job seekers, one well-crafted resume is sufficient, making the free tier complete rather than crippled.
+The $5/month premium tier (billed monthly) is genuinely optional. It adds unlimited resumes (the free tier limits you to one), the Job Tracker, and AI writing tools. For most job seekers, one well-crafted resume is sufficient, making the free tier complete rather than crippled.
 
 The tradeoff is clear: FlowCV won't analyze your resume against job descriptions, generate bullet points, or optimize for ATS keywords. It's a design tool that happens to produce resumes, not an AI career assistant. Use it alongside Jobscan or ResumeWorded for the best free-only workflow.
 
@@ -363,7 +363,7 @@ The tradeoff is clear: FlowCV won't analyze your resume against job descriptions
 - Clean, professional templates that look modern
 - Real-time preview shows exactly how the PDF will render
 - No account required to start building
-- $4/month premium is genuinely optional
+- $5/month premium (billed monthly) is genuinely optional
 - No auto-renewing trials or hidden charges
 
 **Cons:**
@@ -382,7 +382,7 @@ The right tool depends on your situation:
 | Situation | Best Tool | Why |
 |-----------|-----------|-----|
 | Active job search, multiple applications | **Teal** | Job tracking + tailoring in one platform |
-| Budget-conscious, want AI writing | **Kickresume** | Best AI features at $8/month |
+| Budget-conscious, want AI writing | **Kickresume** | Best AI features at $8/month billed yearly |
 | Long job search, hate subscriptions | **Rezi** | $149 lifetime deal, unlimited AI |
 | Have a resume, not getting interviews | **Jobscan** | ATS optimization reveals keyword gaps |
 | Want free feedback before paying | **ResumeWorded** | Free scoring with line-by-line analysis |

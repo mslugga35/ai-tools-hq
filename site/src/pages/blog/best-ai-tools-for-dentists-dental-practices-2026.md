@@ -11,7 +11,7 @@ faqs:
   - question: "Do AI diagnostic tools replace dentists?"
     answer: "No. Diagnostic AI tools like Pearl and Overjet augment dentists by flagging potential pathology on radiographs — they don't make treatment decisions. Think of them as a second set of eyes that never gets tired during a 12-patient afternoon. The dentist still reviews every finding, correlates with clinical exam, and makes the treatment recommendation. The ROI comes from catching missed pathology and increasing treatment acceptance, not replacing clinical judgment."
   - question: "How much do dental AI tools cost?"
-    answer: "Entry-level patient engagement tools (Yapi) start at $500/month. Mid-range platforms (Weave, RevenueWell) run $700-3,000/month. Clinical AI (Pearl, Overjet) charges $200-600/month per provider. Full practice management platforms (Tab32) cost $2,500-4,500/month for multi-provider practices. Most tools offer free trials. Typical ROI appears within 60-90 days for patient engagement tools and 90-180 days for clinical AI."
+    answer: "Entry-level patient engagement tools (Yapi) start at $500/month. Weave starts at $199/month, and RevenueWell runs $700-3,000/month. Clinical AI (Pearl, Overjet) charges $200-600/month per provider. Tab32 starts at $95/month, plus per-use fees for claims and eligibility checks. Most tools offer free trials. Typical ROI appears within 60-90 days for patient engagement tools and 90-180 days for clinical AI."
   - question: "Which dental AI tool should my practice start with?"
     answer: "Start with your biggest revenue leak. If no-shows cost you $5K+/month, implement Weave first — it typically reduces no-shows 7-12% within 60 days. If you're missing pathology or struggling with treatment acceptance, pilot Pearl on one provider. If you lack visibility into practice performance, Dental Intelligence gives immediate KPI clarity. Most practices implement 2-3 tools within their first year, expanding outward from whatever solves their most expensive problem."
 ---
@@ -36,8 +36,8 @@ The dental AI market has matured past the hype phase. The tools that survived ar
 | **Pearl** | Clinical AI | X-ray analysis, pathology detection | $300/provider/mo | 90 days |
 | **Dentistry.AI** | Clinical AI | Treatment planning, clinical notes | $200/user/mo | 60 days |
 | **Overjet** | Clinical AI | Insurance verification, treatment planning | $400/mo | 90 days |
-| **Tab32** | Practice Management | Multi-location scheduling + billing | $2,500/mo | 6 months |
-| **Weave** | Patient Engagement | Reminders, recalls, reputation | $1,200/mo | 60 days |
+| **Tab32** | Practice Management | Multi-location scheduling + billing | $95/mo | 6 months |
+| **Weave** | Patient Engagement | Reminders, recalls, reputation | $199/mo | 60 days |
 | **Yapi** | Patient Engagement | Lightweight reminders + feedback | $500/mo | 30 days |
 | **RevenueWell** | Revenue Optimization | Recall campaigns, patient reactivation | $700/mo | 90 days |
 | **Dental Intelligence** | Analytics | KPI dashboards, production tracking | $1,500/mo | 60 days |
@@ -127,7 +127,7 @@ Overjet automates the insurance dance. It scans treatment plans, queries patient
 
 ## 4. Tab32 — Best All-in-One Practice Management for Groups
 
-**Price:** $2,500-4,500/month for 5-10 providers | ~$300-400/provider/month
+**Price:** Starts at $95/month with unlimited providers and users; claims and eligibility checks are billed per use
 **Best for:** Multi-location practices and DSOs that want one platform instead of five point solutions
 
 Tab32 is a cloud-native practice management system that handles scheduling (with chair + provider + time conflict detection), charting, billing, insurance claims, patient communication, and analytics in one platform. It eliminates the integration headaches of running separate scheduling, billing, and communication tools.
@@ -143,7 +143,7 @@ Tab32 is a cloud-native practice management system that handles scheduling (with
 - Real-time production reporting without end-of-month reconciliation
 
 **Cons:**
-- Not suitable for solo practices (over-engineered and expensive at small scale)
+- Built for multi-provider practices, so it may be more than a solo practice needs
 - 8-12 week implementation with significant staff retraining
 - Limited customization compared to enterprise dental platforms
 - Switching cost is high once committed (data migration out is complex)
@@ -154,7 +154,7 @@ Tab32 is a cloud-native practice management system that handles scheduling (with
 
 ## 5. Weave — Best Patient Engagement and No-Show Prevention
 
-**Price:** $1,200-3,000/month depending on volume and features
+**Price:** Base plan starts at $199/month; the Coordinate and Attract bundles are $149/month each
 **Best for:** Any practice with 100+ monthly appointments and a no-show problem
 
 Weave handles two-way patient texting, automated appointment reminders, missed-appointment recalls, online reputation management, and patient feedback collection. It's the tool that solves the most universally expensive problem in dentistry: the 15-25% of patients who simply don't show up.
@@ -184,7 +184,7 @@ Weave handles two-way patient texting, automated appointment reminders, missed-a
 **Price:** $500-1,200/month depending on volume
 **Best for:** Solo practices and small groups (2-3 providers) on tight budgets
 
-Yapi covers the essentials: appointment reminders, patient feedback surveys, and basic recall messaging. It's Weave without the reputation management, re-engagement campaigns, and advanced automation. For practices that just need patients to show up and want simple post-visit feedback, Yapi delivers 70% of Weave's value at 40% of the price.
+Yapi covers the essentials: appointment reminders, patient feedback surveys, and basic recall messaging. It's Weave without the reputation management, re-engagement campaigns, and advanced automation. For practices that just need patients to show up and want simple post-visit feedback, Yapi delivers 70% of Weave's value.
 
 **The workflow:** Appointment scheduled → SMS/email reminder sent → appointment completed → feedback survey sent → quarterly recall messages fire for overdue patients. That's it — intentionally simple.
 
@@ -202,7 +202,7 @@ Yapi covers the essentials: appointment reminders, patient feedback surveys, and
 - Not cost-effective above 300 appointments/month (Weave becomes better value)
 - Limited campaign customization and reporting
 
-**Bottom line:** Perfect for the solo dentist who just wants fewer no-shows without committing $2K+/month to a full platform. Start here, upgrade to Weave when you outgrow it.
+**Bottom line:** Perfect for the solo dentist who just wants fewer no-shows without committing to a full platform. Start here, upgrade to Weave when you outgrow it.
 
 ---
 

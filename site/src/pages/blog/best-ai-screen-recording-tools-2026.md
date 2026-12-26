@@ -33,7 +33,7 @@ We compared 15 AI screen recording tools across four workflows: quick team updat
 
 **What it's best for:** Turning raw screen recordings into polished videos without learning timeline editing — edit the transcript and the video follows.
 
-**Pricing:** Free (3 hours transcription); Creator $15/mo; Pro $30/mo.
+**Pricing:** Free (60 minutes of media per month); Hobbyist $16-$24/mo; Creator $24-$35/mo; Business $50-$65/mo (the page does not say which figure is billed monthly or yearly).
 
 **Best AI feature:** Text-based video editing. Descript transcribes your recording, then lets you edit the video by editing the transcript. Delete a sentence — the corresponding video clip is removed. Rearrange paragraphs — the video reorders. It's word processing for video.
 
@@ -55,7 +55,7 @@ The learning curve is real. Descript is more complex than Loom or Tella because 
 
 **Cons:**
 - Steeper learning curve than lightweight recorders
-- Pro tier at $30/mo is expensive for solo creators
+- Creator tier at $24-$35/mo is expensive for solo creators
 - Processing time on long videos — not real-time
 - Requires desktop app for full functionality
 
@@ -65,13 +65,13 @@ The learning curve is real. Descript is more complex than Loom or Tella because 
 
 **What it's best for:** Recording a quick screen share and sending it to your team — the fastest path from "I need to explain this" to "here's the link."
 
-**Pricing:** Free (25 recordings, 5-minute cap); Business $15/mo (annual); Business + AI $20/mo (annual).
+**Pricing:** Free (25 videos, 5-minute cap); Business $18/user/mo; Business + AI $24/user/mo (billed monthly or annually; the page does not say which applies to these figures).
 
 **Best AI feature:** AI summaries generate a written overview of your video so viewers can read the key points in 30 seconds instead of watching a 5-minute recording. Chapter markers let them jump to specific sections.
 
 Loom popularized async video communication and remains the simplest tool for the job. Two clicks to start recording, one click to stop, and you have a shareable link. The recipient sees the video in their browser with no downloads, no accounts, no friction.
 
-The AI features (available on Business + AI at $20/mo) add genuine value for busy teams. AI summaries mean your manager can read a paragraph instead of watching your 8-minute update. Auto-generated chapters let viewers jump to the section that's relevant to them. Filler word removal cleans up "um" and "uh" without manual editing. Silence trimming tightens the pacing automatically.
+The AI features (available on Business + AI at $24/user/mo) add genuine value for busy teams. AI summaries mean your manager can read a paragraph instead of watching your 8-minute update. Auto-generated chapters let viewers jump to the section that's relevant to them. Filler word removal cleans up "um" and "uh" without manual editing. Silence trimming tightens the pacing automatically.
 
 Loom's AI summaries are meant to capture the key points of a recording. Summaries may focus on the first topic in recordings that cover several, so skim the video before relying on one.
 
@@ -87,7 +87,7 @@ The free tier's 5-minute cap is the biggest limitation. Five minutes is enough f
 
 **Cons:**
 - Free tier capped at 5-minute recordings
-- AI features require Business + AI at $20/mo
+- AI features require Business + AI at $24/user/mo
 - Limited editing compared to Descript or Camtasia
 - Post-Atlassian acquisition pricing has increased
 
@@ -129,7 +129,7 @@ The cost is the barrier. At $249/year for Create and $599/year for Pro, Camtasia
 
 **What it's best for:** Recording async video messages that look polished without any editing — AI handles filler removal, silence trimming, and captioning automatically.
 
-**Pricing:** Free (10 videos, 5-minute limit); Pro $13/mo (annual); Premium $19/mo (annual).
+**Pricing:** No free plan (7-day free trial); Pro $16/user/mo (billed annually); Premium $24/user/mo (billed annually).
 
 **Best AI feature:** Automatic cleanup removes filler words and dead air, transcribes in 106 languages, and adds captions — transforming a rough recording into a clean, captioned video with zero manual editing.
 
@@ -139,7 +139,7 @@ Tella's automatic cleanup is designed to remove filler words and trim silences w
 
 The transcript-based editing lets you fine-tune by deleting text, similar to Descript but with a lighter interface. For videos that need minor cleanup rather than heavy production, this is the sweet spot — more control than Loom, less complexity than Descript.
 
-The 4K export on Pro is notable. Most screen recording tools cap at 1080p unless you pay for premium tiers. Tella delivers 4K at $13/month.
+The 4K export on Pro is notable. Most screen recording tools cap at 1080p unless you pay for premium tiers. Tella delivers 4K at $16/month billed annually.
 
 **Pros:**
 - AI filler removal and silence trimming with zero editing
@@ -150,7 +150,7 @@ The 4K export on Pro is notable. Most screen recording tools cap at 1080p unless
 - Custom branding on embedded videos (Premium)
 
 **Cons:**
-- Free tier limited to 10 videos and 5-minute length
+- No free plan, only a 7-day free trial
 - Web-first design can feel less native than desktop apps
 - Limited advanced editing compared to Camtasia or Descript
 - Newer tool with smaller community and fewer tutorials
@@ -161,7 +161,7 @@ The 4K export on Pro is notable. Most screen recording tools cap at 1080p unless
 
 **What it's best for:** Recording high-quality interviews, podcasts, and multi-participant sessions with studio-grade audio and separate tracks for each speaker.
 
-**Pricing:** Pro from $19/mo (monthly) or $24/mo (annual).
+**Pricing:** Pro $29/mo billed monthly or $24/mo billed annually.
 
 **Best AI feature:** AI auto-generates short clips from long recordings — upload an hour-long interview and Riverside identifies the most engaging moments and creates ready-to-share clips with captions and speaker labels.
 
@@ -255,7 +255,7 @@ The price point reflects the enterprise sales target. At $59+/month, Vidyard cos
 
 **What it's best for:** Capturing screenshots with annotations and recording quick screen videos — the lightweight option for teams that need documentation more than video production.
 
-**Pricing:** $39/year (subscription).
+**Pricing:** $39/year (billed yearly).
 
 **Best AI feature:** Smart Move uses AI to detect and reposition UI elements in screenshots — move a button, resize a dialog box, or rearrange interface elements without Photoshop, plus OCR text extraction that copies text directly from images.
 
@@ -287,7 +287,7 @@ At $39/year, Snagit is the cheapest paid option on this list. It won't replace D
 
 **What it's best for:** Recording meetings and screen shares directly in the browser with instant AI transcription and searchable video libraries.
 
-**Pricing:** Free (3 recordings/month); Growth $19/mo (annual); Business $34/mo (annual).
+**Pricing:** Free (recordings up to 45 minutes each, 2 transcriptions to try); Pro $19/mo (billed annually) or $30/mo (billed monthly); Max $34/mo (billed annually) or $69/mo (billed monthly).
 
 **Best AI feature:** Instant AI transcription with searchable video libraries — record a meeting, get a full transcript, search across all your recordings by keyword, and auto-generate meeting summaries with highlights and action items.
 
@@ -305,11 +305,11 @@ The browser-based approach means no installation, which is valuable for quick re
 - Meeting summaries with highlights and action items
 - AI chapter generation for long recordings
 - API access on Business tier for automation
-- Affordable Growth tier at $19/month
+- Affordable Pro tier at $19/month billed annually
 
 **Cons:**
 - Browser-dependent — limited full-screen desktop recording
-- Free tier restricted to 3 recordings per month
+- Free tier restricted to 2 transcriptions to try
 - AI features depend on audio quality
 - Smaller user base than Loom or Descript
 

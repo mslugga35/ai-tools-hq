@@ -21,15 +21,15 @@ Below are the 9 AI diagramming and whiteboard tools worth using in 2026 — rank
 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
-| **Best for Technical Diagrams** | Eraser | $15/user/mo | DiagramGPT generates architecture & sequence diagrams from plain English |
+| **Best for Technical Diagrams** | Eraser | $45/user/mo (billed yearly) | DiagramGPT generates architecture & sequence diagrams from plain English |
 | **Best for Flowcharts & Mind Maps** | Whimsical | $10/user/mo (annual) | Cleanest AI-generated flowcharts, beautiful default styling |
-| **Best for Team Workshops** | Miro | $8/user/mo | AI Sidekicks + Flows for brainstorming and retrospectives |
+| **Best for Team Workshops** | Miro | $8/user/mo (billed yearly) | AI Sidekicks + Flows for brainstorming and retrospectives |
 | **Best for Enterprise** | Lucidchart | $9/mo | 1,000+ templates, Visio import, SSO, data linking |
 | **Best for Text-to-Visual** | Napkin AI | $9/mo | Paste any text, get editable diagrams — flowcharts, timelines, pyramids |
-| **Best for Design Teams** | FigJam | $3/editor/mo | Cheapest paid tier, seamless Figma integration |
+| **Best for Design Teams** | FigJam | $3/collab seat/mo (full seat $16) | Cheapest paid tier, seamless Figma integration |
 | **Best Free Tool** | draw.io | Free | New Generate tool, no account required, works offline |
 | **Best Open Source** | Excalidraw | Free | Hand-drawn aesthetic, real-time collaboration, self-hostable |
-| **Best for Developers** | Mermaid Chart | $6.67/mo | Code-first diagrams, Git-friendly, CI/CD integration |
+| **Best for Developers** | Mermaid Chart | $10/user/mo (billed yearly) | Code-first diagrams, Git-friendly, CI/CD integration |
 
 ---
 
@@ -41,13 +41,13 @@ Before the reviews, five things separate the useful tools from the gimmicks:
 2. **Diagram type coverage** — Flowcharts are table stakes. The real test is whether the tool handles sequence diagrams, ER diagrams, architecture diagrams, mind maps, and wireframes. If you need to switch tools for different diagram types, the AI isn't saving you time
 3. **Export and integration** — A diagram trapped in a proprietary canvas is a dead diagram. You need SVG/PNG export, embed support for Notion/Confluence, and ideally version control integration for technical docs
 4. **Collaboration model** — Some tools charge per editor, others per viewer. If your whole team needs to see diagrams but only two people create them, the pricing model matters more than the sticker price
-5. **AI credit limits** — Nearly every tool uses a credit system now. Free tiers range from 5 AI generations (Eraser) to 500 credits per week (Napkin). Know what you'll burn through before you commit
+5. **AI credit limits** — Nearly every tool uses a credit system now. Free tiers range from 3 AI credits (Eraser) to 500 credits per week (Napkin). Know what you'll burn through before you commit
 
 ---
 
 ## 1. Eraser — Best AI Diagramming Tool for Technical Teams
 
-**Price:** Free (5 AI diagrams) / Starter $15/user/mo (annual) or $20/mo (monthly) / Business $45/user/mo (annual) / Enterprise custom
+**Price:** Free (3 AI credits) / Business $45/user/mo (billed yearly) or $60/user/mo (billed monthly) / Business Plus $42/user/mo (billed yearly, min. 10 seats) / Enterprise custom. The Starter plan is no longer offered to new teams.
 **Best for:** Engineering teams creating architecture diagrams, system design docs, and sequence diagrams
 **Platforms:** Web
 
@@ -60,8 +60,8 @@ Before the reviews, five things separate the useful tools from the gimmicks:
 - **Canvas mode** for freeform whiteboarding when you need to sketch before formalizing
 
 **Limitations:**
-- Free tier is extremely limited — 3 files, 5 AI diagram generations total
-- Pricing jumps steeply from Starter ($15) to Business ($45) with usage-based overages on both
+- Free tier is extremely limited — 3 files, 3 AI credits
+- Starter is no longer offered to new teams, so paid plans start at Business ($45/user/month billed yearly) with 100 AI credits a month
 - No offline mode — web-only
 - Less useful for non-technical diagrams (customer journey maps, org charts)
 
@@ -73,7 +73,7 @@ Before the reviews, five things separate the useful tools from the gimmicks:
 
 ## 2. Whimsical — Best AI for Flowcharts and Mind Maps
 
-**Price:** Free (100 AI actions lifetime) / Pro $10/editor/mo (annual) or $12/mo (monthly) / Organization $16/editor/mo (annual) / Enterprise custom
+**Price:** Free (100 AI actions lifetime) / Pro $10/editor/mo (annual) or $12/mo (monthly) / Business $20/editor/mo (annual) or $24/mo (monthly) / Enterprise custom
 **Best for:** Product managers, designers, and anyone who needs clean flowcharts fast
 **Platforms:** Web
 
@@ -99,7 +99,7 @@ Before the reviews, five things separate the useful tools from the gimmicks:
 
 ## 3. Miro AI — Best for Team Collaboration and Workshops
 
-**Price:** Free (10 AI credits/mo) / Starter $8/user/mo (annual) / Business $20/user/mo (annual) / Enterprise custom
+**Price:** Free (10 AI credits/mo) / Starter $8/user/mo (billed yearly) / Business $20/user/mo (billed yearly) / Enterprise custom
 **Best for:** Teams running brainstorming sessions, retrospectives, and collaborative planning
 **Platforms:** Web, Desktop (Windows/Mac), Mobile (iOS/Android)
 
@@ -178,17 +178,17 @@ Miro is the whiteboard most teams already use — and its AI layer, while not th
 
 ## 6. FigJam AI — Best for Design Teams on a Budget
 
-**Price:** Free (unlimited files) / Professional $3/editor/mo / Organization $5/editor/mo / Enterprise custom
+**Price:** Free (unlimited files) / Professional $16/full seat/mo or $3/collab seat/mo (billing period not stated) / Organization $55/full seat/mo (billed yearly) or $5/collab seat/mo / Enterprise custom
 **Best for:** Design teams already in Figma who need lightweight whiteboarding and brainstorming
 **Platforms:** Web, Desktop (Figma app), Mobile (iOS/Android)
 
-FigJam is Figma's whiteboard product, and its AI features focus on workshop facilitation rather than diagram generation. At $3/editor/month for the Professional plan, it's the cheapest paid option on this list — and if your team already pays for Figma, FigJam is included in your plan.
+FigJam is Figma's whiteboard product, and its AI features focus on workshop facilitation rather than diagram generation. At $3/collab seat/month on the Professional plan (a full seat is $16), it's the cheapest paid seat on this list — and if your team already pays for Figma, FigJam is included in your plan.
 
 **What makes it stand out:**
-- **Lowest paid price** — $3/editor/month for Professional, $5 for Organization. No other tool matches this for team whiteboarding
+- **Lowest paid price** — $3/collab seat/month for Professional, $5 for Organization (full seats are $16 and $55). No other tool matches this for team whiteboarding
 - **AI summarization** — clusters sticky notes into themes, summarizes brainstorm output, and generates action items from workshop content
 - **Seamless Figma integration** — drag designs from Figma into FigJam for design reviews, copy components back
-- **3,000 AI credits/month** on Professional — more generous than Miro's 25 credits on its equivalent tier
+- **3,000 AI credits/month** on a Professional full seat — more generous than Miro's 25 credits on its equivalent tier
 - **Free plan includes unlimited files** and unlimited collaborators — the most generous free tier for whiteboarding
 
 **Limitations:**
@@ -209,10 +209,10 @@ FigJam is Figma's whiteboard product, and its AI features focus on workshop faci
 **Best for:** Individual users and teams who want powerful diagramming without paying anything
 **Platforms:** Web, Desktop (Electron), Confluence/Jira/Google Drive/OneDrive integrations
 
-draw.io is completely free for individual use — no credit limits, no account required, no feature gates. The January 2026 Generate tool upgrade added AI-powered diagram creation from text prompts, and version 30.0.4 (May 2026) brought 3x performance improvements for large diagrams.
+draw.io is completely free for individual use — no credit system, no account required, no feature gates (the free hosted AI backend caps each request at 10,000 characters). The January 2026 Generate tool upgrade added AI-powered diagram creation from text prompts, and version 30.0.4 (May 2026) brought 3x performance improvements for large diagrams.
 
 **What makes it stand out:**
-- **Completely free** — no per-user pricing, no credit limits, no premium tier for individuals. The most generous pricing model on this list by far
+- **Completely free** — no per-user pricing, no credit system, no premium tier for individuals (the free hosted AI backend caps each request at 10,000 characters). The most generous pricing model on this list by far
 - **Generate tool** (January 2026) — AI-driven diagram generation from text prompts, accessible from the toolbar. Selects from multiple diagram generators based on your prompt
 - **Works everywhere** — browser, desktop app, Confluence plugin, Jira plugin, Google Drive, OneDrive, GitHub, GitLab. More integration options than any paid tool
 - **Offline support** — the desktop app works without internet, which no other tool on this list offers
@@ -259,7 +259,7 @@ draw.io is completely free for individual use — no credit limits, no account r
 
 ## 9. Mermaid Chart — Best for Developers Who Prefer Code
 
-**Price:** Free (unlimited diagrams) / Pro $6.67/mo (annual, $80/year) / Team and Enterprise custom
+**Price:** Free (3 diagrams) / Plus $10/user/mo (billed yearly) / Premium $20/user/mo (billed yearly) / Enterprise custom
 **Best for:** Developers who want diagrams defined in code, version-controlled, and rendered in CI/CD
 **Platforms:** Web, VS Code extension, GitHub/GitLab rendering, CLI
 
@@ -277,7 +277,7 @@ draw.io is completely free for individual use — no credit limits, no account r
 - Visual output is functional, not beautiful — diagrams look correct but lack the polish of Whimsical or even draw.io
 - Limited to Mermaid-supported diagram types — no freeform whiteboarding, no mind maps, no wireframes
 - The visual editor is relatively new and less mature than the text-based workflow
-- Collaboration features require the paid Team plan
+- Team collaboration features require a paid plan
 
 **Who it's for:** Developers who want diagrams to live alongside code in Git, teams that document systems in Markdown, and anyone who'd rather type `graph TD; A-->B` than drag boxes around a canvas.
 
@@ -296,7 +296,7 @@ draw.io is completely free for individual use — no credit limits, no account r
 | Team brainstorming and workshops | Miro | AI Sidekicks + 200 integrations |
 | Enterprise with Visio migration | Lucidchart | Best Visio import, data linking, compliance |
 | Turn written content into visuals | Napkin AI | Text-first, no canvas required |
-| Design team already on Figma | FigJam | $3/mo, included with Figma plans |
+| Design team already on Figma | FigJam | $3/collab seat/mo, included with Figma plans |
 | $0 budget, full features | draw.io | Completely free, works offline |
 | Open source, self-hostable | Excalidraw | MIT license, hand-drawn style |
 | Diagrams in Git repos | Mermaid Chart | Code-first, renders on GitHub/GitLab |
@@ -315,7 +315,7 @@ Yes, but with caveats. Eraser's DiagramGPT produces the most accurate technical 
 
 ### Which AI diagramming tool has the best free tier?
 
-draw.io is completely free with no restrictions for individual use — no credit limits, no account required, no feature gates. Among tools with AI, Napkin AI's 500 credits per week is the most generous free AI tier. Excalidraw is fully featured and free (AI extras cost $6-7/month). FigJam offers unlimited files with free collaboration. Eraser's free tier is the most restrictive at 3 files and 5 AI generations total.
+draw.io is completely free with no restrictions for individual use — no credit limits, no account required, no feature gates. Among tools with AI, Napkin AI's 500 credits per week is the most generous free AI tier. Excalidraw is fully featured and free (AI extras cost $6-7/month). FigJam offers unlimited files with free collaboration. Eraser's free tier is the most restrictive at 3 files and 3 AI credits.
 
 ### Do these tools work for non-technical diagrams?
 
@@ -327,7 +327,7 @@ draw.io is the only tool with full offline support via its desktop app — downl
 
 ### How do AI credits work for diagram generation?
 
-Most tools charge one AI credit per diagram generated or per AI action taken. Napkin AI charges roughly one credit per word selected for generation. Miro resets credits monthly (10-100 depending on plan). Whimsical's free tier gives 100 AI actions for the lifetime of your account — once they're gone, you upgrade or lose AI. FigJam gives Professional users 3,000 credits per month. Eraser and draw.io don't use credit systems on paid plans — you pay per seat and get unlimited AI generations.
+Most tools charge one AI credit per diagram generated or per AI action taken. Napkin AI charges roughly one credit per word selected for generation. Miro resets credits monthly (10-100 depending on plan). Whimsical's free tier gives 100 AI actions for the lifetime of your account — once they're gone, you upgrade or lose AI. FigJam gives Professional users 3,000 credits per month. Eraser's Business plan includes 100 AI credits a month, and draw.io has no credit system.
 
 **[Try Mermaid Chart →](/tools/mermaid-chart)**
 

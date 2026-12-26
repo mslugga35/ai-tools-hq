@@ -13,9 +13,9 @@ faqs:
   - question: "Are AI-generated game assets legal to sell commercially?"
     answer: "It depends on the tool and jurisdiction, but most commercial AI art tools (Scenario, Leonardo.ai, Midjourney) grant commercial usage rights on paid tiers. The legal landscape is evolving — check each tool's Terms of Service for your specific use case. Assets you generate on paid plans with these tools are generally cleared for commercial game releases."
   - question: "What AI tools work with Unity and Unreal Engine?"
-    answer: "Unity Muse is Unity's native AI assistant for code generation, sprite creation, and texture generation directly in the editor. Inworld AI has plugins for both Unity and Unreal Engine for NPC AI. Blockade Labs offers a Unity SDK for AI skyboxes. Most other tools (Scenario, Meshy, Leonardo.ai) export standard file formats (PNG, FBX, OBJ, GLTF) that import into any engine."
+    answer: "Unity Muse was Unity's native AI assistant, but Unity now calls it deprecated; Unity's in-editor assistant works directly in the editor. Inworld AI has plugins for both Unity and Unreal Engine for NPC AI. Blockade Labs offers a Unity SDK for AI skyboxes. Most other tools (Scenario, Meshy, Leonardo.ai) export standard file formats (PNG, FBX, OBJ, GLTF) that import into any engine."
   - question: "How much do AI game dev tools cost for indie developers?"
-    answer: "Most tools in this list offer free tiers or trials that cover indie development needs. Scenario's free tier gives you 100 generations per day. Meshy offers 5 free 3D model generations. Blockade Labs has a free tier for skybox generation. Your monthly budget depends on which tools matter most to your pipeline, so add up the paid tiers you actually need."
+    answer: "Most tools in this list offer free tiers or trials that cover indie development needs. Scenario's free tier gives you 50 daily credits. Meshy's free plan gives 100 monthly credits. Blockade Labs has a free preview tier for skybox generation (no exports). Your monthly budget depends on which tools matter most to your pipeline, so add up the paid tiers you actually need."
 ---
 
 ## AI Has Changed What a Small Game Team Can Build
@@ -44,16 +44,16 @@ We compared the tools in this list using public information, looking at how they
 
 | Tool | Category | Best For | Starting Price | Free Tier |
 |------|----------|----------|----------------|-----------|
-| Scenario | 2D Assets | Sprites, textures, concept art with style consistency | Free / $29/mo | Yes (100 gens/day) |
-| Meshy | 3D Assets | Text-to-3D and image-to-3D model generation | Free / $20/mo | Yes (5 models) |
-| Inworld AI | NPC AI | AI-driven NPC personalities and dialogue | Free / Custom | Yes (limited characters) |
-| Leonardo.ai | Concept Art | High-quality concept art and marketing assets | Free / $12/mo | 150 tokens/day |
-| Unity Muse | In-Engine AI | Code generation, sprites, textures inside Unity | Included with Unity Pro | Unity Personal (limited) |
-| Blockade Labs | Environments | 360-degree AI skyboxes and environments | Free / $12/mo | Yes (watermark) |
-| ElevenLabs | Voice Acting | AI voice generation for dialogue and narration | Free / $5/mo | Yes (10min/mo) |
-| Ludo.ai | Game Design | Market research, game concept ideation | Free / $19/mo | Yes (limited) |
+| Scenario | 2D Assets | Sprites, textures, concept art with style consistency | Free / from $15 (billing period not stated) | Yes (50 daily credits) |
+| Meshy | 3D Assets | Text-to-3D and image-to-3D model generation | Free / $20 billed monthly | Yes (100 credits/mo) |
+| Inworld AI | NPC AI | AI-driven NPC personalities and dialogue | Free / from $25 (billing period not stated) | Yes (On-Demand, up to 70 min TTS) |
+| Leonardo.ai | Concept Art | High-quality concept art and marketing assets | Free / $12 billed monthly | 150 tokens/day |
+| Unity Muse (deprecated) | In-Engine AI | Unity's in-editor AI assistant (Muse is deprecated) | Included with Unity Pro, Enterprise, Industry | Personal: free trial, then $10 (billing period not stated) |
+| Blockade Labs | Environments | 360-degree AI skyboxes and environments | Free / paid plans (see plans page) | Preview only (no exports) |
+| ElevenLabs | Voice Acting | AI voice generation for dialogue and narration | Free / $6 billed monthly | Yes (10min/mo) |
+| Ludo.ai | Game Design | Market research, game concept ideation | Free trial / $15/mo billed yearly | Free trial |
 | Promethean AI | 3D Scenes | AI-assisted environment and level assembly | Free / Custom | Yes (indie) |
-| Midjourney | Concept Art | High-fidelity concept art and visual development | $10/mo | No |
+| Midjourney | Concept Art | High-fidelity concept art and visual development | $10/mo billed monthly | No |
 
 ---
 
@@ -61,7 +61,7 @@ We compared the tools in this list using public information, looking at how they
 
 **What it's best for:** Generating sprites, textures, concept art, UI elements, and tilesets that maintain visual consistency across your entire game — because you train the AI on your own art style.
 
-**Pricing:** Free (100 generations/day, 5 custom models); Pro $29/mo (unlimited generations, 25 models); Enterprise custom.
+**Pricing:** Free (50 daily credits, personal and evaluation use only); Starter $15 (1,500 monthly credits); Pro $45 (5,000 monthly credits, custom model training, unlimited relaxed generations); Max $75; Enterprise custom. Billing period not stated.
 
 **Best AI feature:** Custom model training. Upload 10-15 examples of your game's art style, train a model, and every generation after that matches your visual identity. Other AI art tools generate beautiful images in random styles — Scenario generates images in *your* style.
 
@@ -77,7 +77,7 @@ The canvas editor lets you composite multiple generated elements into scenes, an
 - Transparent PNG export tuned for game sprites
 - API access for pipeline automation (generate assets in CI/CD)
 - Tileset and sprite sheet generation modes
-- Free tier is generous enough for indie prototyping
+- Free tier (50 daily credits) is for personal and evaluation use only; custom model training starts on Pro
 
 **Cons:**
 - Training a custom model requires 10-15 good reference images — need existing art direction
@@ -92,7 +92,7 @@ The canvas editor lets you composite multiple generated elements into scenes, an
 
 **What it's best for:** Converting text descriptions or reference images into textured 3D models that export in game-ready formats — without needing any 3D modeling experience.
 
-**Pricing:** Free (5 credits/day); Pro $20/mo (200 credits); Max $60/mo (unlimited).
+**Pricing:** Free (100 credits/month); Pro $20 billed monthly (1,000 credits/month); Premium $40 (3,000 credits/month, billing period not stated); Ultra and Studio plans above that.
 
 **Best AI feature:** Image-to-3D takes a single reference image (concept art, photo, screenshot) and generates a textured 3D model from it. You can go from a 2D concept sketch to a 3D prop.
 
@@ -115,7 +115,7 @@ Output formats include FBX, OBJ, GLTF, and STL. Polygon counts are adjustable by
 - UV maps may need fixing in a 3D editor
 - Animation and rigging are basic — complex characters still need traditional tools
 - Style consistency across many assets requires careful prompting
-- Free tier (5 credits/day) burns fast when iterating
+- Free tier (100 credits/month) burns fast when iterating
 
 ---
 
@@ -123,7 +123,7 @@ Output formats include FBX, OBJ, GLTF, and STL. Polygon counts are adjustable by
 
 **What it's best for:** Creating NPCs with persistent personalities, emotional responses, memory of past conversations, and context-aware dialogue that reacts to in-game events — without writing dialogue trees.
 
-**Pricing:** Free tier (limited characters and interactions); Custom pricing for studios. Backed by $125M+ in funding from Lightspeed, Intel, Samsung.
+**Pricing:** Free On-Demand tier (evaluation and prototyping, up to 70 minutes of TTS); Creator $25 / Builder $100 / Developer $300 / Growth $1,500 (billing period not stated); Enterprise custom. Backed by $125M+ in funding from Lightspeed, Intel, Samsung.
 
 **Best AI feature:** Character brains. You define a character's personality, backstory, knowledge, motivations, and emotional tendencies in natural language. The AI generates contextually appropriate dialogue in real time during gameplay — not from a script, but from the character's defined personality responding to the actual game situation.
 
@@ -144,7 +144,7 @@ The system includes safety controls (characters won't break lore or generate ina
 **Cons:**
 - Response latency — not ideal for fast-paced interactions
 - Requires internet connection for AI processing (no offline mode yet)
-- Custom pricing makes cost unpredictable for larger projects
+- Credit-based, usage-based pricing makes cost unpredictable for larger projects
 - Characters may break character under adversarial player prompts
 - Voice synthesis quality varies — best paired with ElevenLabs for premium voice
 
@@ -154,7 +154,7 @@ The system includes safety controls (characters won't break lore or generate ina
 
 **What it's best for:** Generating high-quality concept art, character designs, environment paintings, and marketing materials (store pages, social media, key art) with fine-grained control over style and composition.
 
-**Pricing:** Free (150 tokens/day); Apprentice $12/mo; Artisan $30/mo; Maestro $60/mo.
+**Pricing:** Free (150 tokens/day); Essential $12 billed monthly; Premium $30 billed monthly; Ultimate $60 billed monthly (previously named Apprentice, Artisan, Maestro).
 
 **Best AI feature:** AI Canvas with ControlNet-style guidance. Upload a rough sketch or wireframe, and Leonardo generates a polished concept painting that follows your composition exactly. You keep creative control over layout and posing while the AI handles rendering and detail.
 
@@ -187,9 +187,9 @@ For marketing assets, Leonardo excels at generating Steam store capsule art, soc
 
 **What it's best for:** AI-powered code generation, sprite creation, texture generation, and behavior scripting directly inside the Unity Editor — no context switching to external tools.
 
-**Pricing:** Included with Unity Pro ($185/mo per seat); limited access on Unity Personal (free).
+**Pricing:** Unity says "Unity Muse is a deprecated product offering." Its in-editor assistant is included in Unity Pro, Enterprise and Industry plans; Unity Personal gets a free trial, then $10 (billing period not stated). Use consumes AI credits.
 
-**Best AI feature:** Muse Chat lets you describe what you want in plain English and generates C# scripts, shader code, or editor workflows. "Create a script that makes this object follow the player at half speed and stop when within 2 meters" generates a C# script.
+**Best AI feature:** (Muse is deprecated; treat these as legacy features.) Muse Chat lets you describe what you want in plain English and generates C# scripts, shader code, or editor workflows. "Create a script that makes this object follow the player at half speed and stop when within 2 meters" generates a C# script.
 
 The biggest friction in game development isn't generating assets — it's integrating them. You can generate a beautiful sprite in Scenario, a 3D model in Meshy, and a skybox in Blockade Labs, but you still need to import them into Unity, write the code that makes them interactive, set up physics, create animations, and connect everything to your game logic. This integration work is where most development time actually goes.
 
@@ -205,13 +205,13 @@ Muse Behavior builds AI state machines from natural language descriptions. "This
 - Code generation targets C# scripts
 - Texture and sprite generation for rapid prototyping
 - Behavior tree generation from natural language
-- Included with Unity Pro (no additional cost)
+- In-editor assistant included with Unity Pro, Enterprise and Industry plans (use consumes AI credits)
 
 **Cons:**
 - Unity-only — no Unreal Engine or Godot support
 - Review and optimize generated code before production use
 - Sprite/texture generation is a secondary feature compared with dedicated tools like Scenario or Leonardo
-- Requires Unity Pro for full access ($185/mo)
+- Unity Personal needs a paid subscription after the free trial; use consumes AI credits
 - Still evolving — feature set changes with each Unity release
 
 ---
@@ -220,7 +220,7 @@ Muse Behavior builds AI state machines from natural language descriptions. "This
 
 **What it's best for:** Generating 360-degree panoramic skyboxes and environment backgrounds from text descriptions — seamless, high-resolution, and ready to drop into any 3D engine.
 
-**Pricing:** Free (watermarked, 3 generations); Starter $12/mo (150 generations); Pro $36/mo (unlimited).
+**Pricing:** Free (5 credits, preview only, no exports); paid Essential, Standard and Business plans (100, 300 and 500 credits/month); see the plans page for current prices.
 
 **Best AI feature:** Skybox AI generates a complete 360-degree equirectangular panorama from a single text prompt. The output is seamless — no visible seams when mapped to a sphere — and exports at resolutions up to 8K for VR or large display targets.
 
@@ -238,12 +238,12 @@ Blockade Labs provides a Unity SDK and Unreal plugin that let you generate and a
 - Unity SDK and Unreal plugin for in-engine generation
 - Style presets maintain consistency with your art direction
 - Skybox Mesh converts panoramas to 3D geometry
-- Free tier sufficient for testing and prototyping
+- Free tier lets you preview skyboxes (no exports)
 
 **Cons:**
 - Limited to skyboxes/panoramas — not a general environment tool
 - Complex scenes with specific architectural requirements may need multiple attempts
-- Free tier watermark and low generation limit
+- Free tier is preview-only with no exports
 - Style control is prompt-based — no fine-grained editing tools
 - Panoramas are static — no animated elements like moving clouds
 
@@ -253,7 +253,7 @@ Blockade Labs provides a Unity SDK and Unreal plugin that let you generate and a
 
 **What it's best for:** Generating natural-sounding voice lines for NPCs, narration, tutorials, and dialogue — with emotional range, multiple languages, and the ability to clone or create custom character voices.
 
-**Pricing:** Free (10 minutes/mo, 3 custom voices); Starter $5/mo (30 min); Creator $22/mo (100 min); Pro $99/mo (500 min, commercial license).
+**Pricing:** Free (about 10 minutes/mo, 3 custom voices); Starter $6/mo billed monthly (about 30 min, commercial license); Creator $22/mo billed monthly (about 121 min); Pro $99/mo billed monthly (about 600 min).
 
 **Best AI feature:** Voice Design creates entirely new synthetic voices from a text description. "A gruff, older male voice with a slight Scottish accent and a warm undertone" generates a unique voice you can use for any character — no voice actor needed, no licensing complications.
 
@@ -275,7 +275,7 @@ The multilingual support is a game-changer for studios targeting international m
 
 **Cons:**
 - Free tier (10 min/mo) burns through quickly when testing voices
-- Commercial license requires Pro tier ($99/mo)
+- Commercial license requires a paid plan (Starter, $6/mo billed monthly, and above)
 - Mouth sync data requires additional tools (Inworld, OVR LipSync)
 - Cloned voices require consent documentation
 - Not yet indistinguishable from top-tier professional actors for protagonist roles
@@ -286,7 +286,7 @@ The multilingual support is a game-changer for studios targeting international m
 
 **What it's best for:** Analyzing the competitive landscape, discovering trending game mechanics, generating game concepts, and validating ideas against market data before committing development resources.
 
-**Pricing:** Free (limited searches); Solo $19/mo; Team $49/mo.
+**Pricing:** Free trial (details not listed); Indie $15/mo billed yearly; Pro $35/mo billed yearly; Studio $300/mo billed yearly.
 
 **Best AI feature:** Game Concept Generator takes your initial idea ("cozy farming sim with combat elements and a dark folklore storyline"), analyzes it against existing games in the market, identifies what makes it unique, and generates a complete game design document outline with suggested mechanics, art styles, and monetization approaches.
 
@@ -304,14 +304,14 @@ The AI-generated game design documents are starting points, not finished product
 - Game concept generation with market positioning
 - GDD outline generation structures your design thinking
 - Image reference search for visual development
-- Free tier covers initial research phase
+- Free trial covers initial research phase
 
 **Cons:**
 - Game database skews toward Steam and mobile — console exclusives underrepresented
 - Revenue estimates are rough approximations, not exact data
 - AI-generated GDD outlines are generic starting points, not production-ready documents
 - Trend data reflects recent releases — may miss emerging indie movements
-- Solo plan limited to 50 searches per month
+- Indie plan limited to 4,800 credits per year and 5 active projects
 - Doesn't replace talking to actual players about what they want
 
 ---
@@ -352,7 +352,7 @@ The tool works with your existing asset libraries. Point it at a folder of 3D mo
 
 **What it's best for:** Generating stunning concept art, character designs, creature concepts, and world-building visuals at a quality level that rivals professional concept artists — when you need the visual bar set high.
 
-**Pricing:** Basic $10/mo (200 generations); Standard $30/mo (unlimited relaxed); Pro $60/mo (unlimited fast + stealth mode).
+**Pricing:** Basic $10/mo billed monthly (3.3 hours of fast GPU time); Standard $30/mo billed monthly (15 fast hours, unlimited Relax); Pro $60/mo billed monthly (30 fast hours, unlimited Relax, Stealth Mode).
 
 **Best AI feature:** The --sref (style reference) parameter takes a reference image and applies its visual style to your new generations. Upload one piece of finalized concept art, and every subsequent generation matches its color palette, rendering style, and detail level. Essential for maintaining visual consistency across a concept art pipeline.
 
@@ -390,7 +390,7 @@ The tools above work best in combination, not isolation. Here's how a practical 
 
 **Pre-Production:** Train a Scenario model on your finalized art direction. Use Meshy to create 3D blockouts of key assets. Generate skyboxes with Blockade Labs. Use Inworld to prototype NPC personalities and test dialogue systems.
 
-**Production:** Generate 2D assets with Scenario for consistency. Convert concept art to 3D with Meshy. Assemble environments with Promethean AI. Generate voice lines with ElevenLabs. Use Unity Muse for scripting and integration work.
+**Production:** Generate 2D assets with Scenario for consistency. Convert concept art to 3D with Meshy. Assemble environments with Promethean AI. Generate voice lines with ElevenLabs. Use Unity's in-editor AI assistant (Muse is deprecated) for scripting and integration work.
 
 **Polish:** Iterate on voice lines with ElevenLabs until the emotional delivery matches each scene. Refine 3D environments with Promethean. Generate marketing materials and store page assets with Leonardo and Midjourney.
 

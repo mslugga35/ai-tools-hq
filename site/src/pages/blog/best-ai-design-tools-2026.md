@@ -21,7 +21,7 @@ We researched AI-powered design tools across common workflows: social media grap
 
 ## 1. Canva Magic Studio — Best All-Around AI Design Platform
 
-**Price:** Free / Pro $15/mo / Teams $20/user/mo
+**Price:** Free / Pro $18/mo billed monthly ($12/mo billed yearly) / Business $20/user/mo (replaces Teams; billing period not stated)
 **Free Plan:** Yes (limited AI credits)
 **Free Trial:** 30 days (Pro)
 
@@ -40,7 +40,7 @@ The Magic Media image generator uses a mix of models (including Stable Diffusion
 **Cons:**
 - AI image generation quality trails dedicated tools like Midjourney
 - Free plan AI credits are limited
-- Pro plan pricing increased to $15/mo (was $13) — adds up for teams
+- Pro plan is $18/mo billed monthly — adds up for teams
 - Advanced AI features like Magic Animate feel gimmicky
 
 **Best for:** Marketing teams, content creators, and small businesses that need a single platform for all their visual content — not the best at any one thing, but the best at everything combined.
@@ -49,7 +49,7 @@ The Magic Media image generator uses a mix of models (including Stable Diffusion
 
 ## 2. Midjourney — Best AI Image Generator for Quality
 
-**Price:** Basic $10/mo / Standard $30/mo / Pro $60/mo / Mega $120/mo
+**Price:** Basic $10/mo / Standard $30/mo / Pro $60/mo / Mega $120/mo (all billed monthly)
 **Free Plan:** No
 **Free Trial:** No (removed in 2024)
 
@@ -77,7 +77,7 @@ Midjourney is used for categories such as product photography, editorial illustr
 
 ## 3. Recraft V3 — Best for Brand Designers & Vector Output
 
-**Price:** Free (50 daily credits) / Pro $10/mo / Max $30/mo / Business $48/mo
+**Price:** Free (50 daily credits) / Basic $12/mo / Advanced $33/mo / Pro $60/mo (all billed monthly)
 **Free Plan:** Yes (50 credits/day)
 **Free Trial:** N/A (free tier available)
 
@@ -105,8 +105,8 @@ The real-time collaboration features put Recraft closer to Figma territory than 
 
 ## 4. Adobe Firefly — Best for Creative Cloud Users
 
-**Price:** Free (25 credits/mo) / Premium $5/mo (100 credits) / Pro $15/mo (500 credits) / Max $60/mo (1,000 credits)
-**Free Plan:** Yes (25 credits/month)
+**Price:** Free (limited daily generations) / Standard $9.99/mo (2,000 credits) / Pro $19.99/mo (4,000 credits) / Pro Plus $49.99/mo (10,000 credits), all billed monthly
+**Free Plan:** Yes (limited daily generations)
 **Free Trial:** N/A (free tier available)
 
 Adobe Firefly is strategically important even if it's not the most exciting tool on this list. It's trained exclusively on licensed content (Adobe Stock, public domain, openly licensed works), which means it's the safest option for commercial use from a copyright perspective. For enterprises and agencies worried about IP litigation, Firefly is the easy choice.
@@ -122,7 +122,7 @@ Image quality has improved substantially with the Firefly Image 3 model. It's no
 - Credit-based pricing is flexible and predictable
 
 **Cons:**
-- 25 free credits/month is barely enough to evaluate the tool
+- The free plan is limited to a small number of daily generations
 - Image quality still trails Midjourney for artistic and editorial use
 - Requires Adobe ecosystem for the best experience
 - Credit costs add up quickly for high-volume generation
@@ -133,8 +133,8 @@ Image quality has improved substantially with the Firefly Image 3 model. It's no
 
 ## 5. Figma AI — Best for Product & UI Design
 
-**Price:** Free / Professional $15/seat/mo / Organization $55/seat/mo / Enterprise $90/seat/mo
-**AI Add-on:** $5-20/seat/mo depending on plan
+**Price:** Free / Professional $16/seat/mo / Organization $55/seat/mo billed annually / Enterprise $90/seat/mo billed annually
+**AI Credits:** Included per seat (3,000/mo on a Professional full seat); extra credits can be bought
 **Free Trial:** Yes
 
 Figma AI isn't an image generator — it's an AI-powered product design tool that makes UI/UX workflows dramatically faster. The AI features are embedded throughout the design process: auto-layout suggestions, component discovery, layer auto-naming, content generation, and image editing — all without leaving your design file.
@@ -150,7 +150,7 @@ Component finding is another time-saver. Instead of browsing through your design
 - Image editing (background removal, style changes) happens in the canvas
 
 **Cons:**
-- AI add-on pricing on top of already-expensive seat licenses
+- AI credits are limited per seat, and extra credits cost more
 - AI features are supplemental — you still need to know how to design
 - Image generation capabilities are limited compared to dedicated tools
 - Credits can run out during intensive design sprints
@@ -161,18 +161,18 @@ Component finding is another time-saver. Instead of browsing through your design
 
 ## 6. Microsoft Designer — Best Free AI Design Tool
 
-**Price:** Free (15 boosts/day) / Copilot Pro $20/mo (unlimited boosts)
+**Price:** Free (monthly credits) / Copilot Pro $20/mo
 **Free Plan:** Yes (generous)
 **Free Trial:** N/A
 
-Microsoft Designer deserves more attention than it gets. The free tier is legitimately useful — 15 image generation boosts per day, AI-powered layout suggestions, and access to DALL-E 3 for image creation. For individuals and small teams who can't justify a monthly subscription, Designer offers more free AI design capability than any competitor.
+Microsoft Designer deserves more attention than it gets. The free tier is legitimately useful — monthly free credits for AI image generation, AI-powered layout suggestions, and access to DALL-E 3 for image creation. For individuals and small teams who can't justify a monthly subscription, Designer offers a useful amount of free AI design capability.
 
 The DALL-E 3 integration produces solid results, especially for social media graphics and marketing materials. The automatic layout suggestions take your generated images and drop them into professionally designed templates with appropriate text placement, color schemes, and sizing for various platforms (Instagram, Facebook, LinkedIn, etc.).
 
 The integration with Microsoft 365 is the hidden advantage. Generated designs flow directly into PowerPoint, Word, and Teams. For enterprise teams already on Microsoft's stack, this is frictionless — no exporting, no file format issues, no additional accounts to manage.
 
 **Pros:**
-- Most generous free tier of any AI design tool (15 daily boosts)
+- Free tier with monthly credits for AI design
 - DALL-E 3 image generation produces quality results
 - Seamless integration with Microsoft 365 apps
 - Auto-layouts for multiple social platforms in one click
@@ -189,8 +189,8 @@ The integration with Microsoft 365 is the hidden advantage. Generated designs fl
 
 ## 7. Ideogram — Best for Text-in-Image Generation
 
-**Price:** Free (10 daily generations) / Plus $8/mo / Pro $20/mo / Teams $30/user/mo
-**Free Plan:** Yes (10 prompts/day)
+**Price:** No free plan (pay as you go from $10) / Plus $20/mo / Pro $60/mo / Team $30/user/mo (all billed monthly)
+**Free Plan:** No
 **Free Trial:** N/A
 
 Ideogram solved the hardest problem in AI image generation: text rendering. While every other tool produces garbled, misspelled text in images, Ideogram consistently generates accurate, readable text as part of the design. For anyone creating graphics with headlines, logos, posters, or social media quotes, this is transformative.
@@ -202,12 +202,12 @@ The 2.0 model also handles general image generation well. It's not Midjourney qu
 **Pros:**
 - Strong text rendering accuracy
 - Batch generation creates multiple variations for testing
-- Competitive pricing with a useful free tier
-- Brand consistency tools in Teams plan
+- Pay-as-you-go option (from $10) alongside subscriptions
+- Brand consistency tools in Team plan
 
 **Cons:**
 - Photorealistic image quality trails Midjourney
-- 10 free daily generations limit serious evaluation
+- No free plan or free trial for subscriptions, so you pay before evaluating
 - Style control isn't as nuanced as Midjourney's
 - Newer tool with a smaller user community
 
@@ -217,7 +217,7 @@ The 2.0 model also handles general image generation well. It's not Midjourney qu
 
 ## 8. Kittl — Best for Print & Merch Design
 
-**Price:** Free / Pro $10/mo / Expert $24/mo / Business $30/user/mo
+**Price:** Free / Pro $19/mo / Expert $49/mo (both billed monthly) / Max (see Kittl's pricing page)
 **Free Plan:** Yes (limited daily credits)
 **Free Trial:** N/A
 
@@ -245,7 +245,7 @@ What sets Kittl apart is the design-to-product pipeline. Export directly in form
 
 ## 9. Looka — Best for Logo & Brand Identity
 
-**Price:** Basic Logo $20 (one-time) / Premium Logo $96 (one-time) / Brand Kit $96/yr
+**Price:** Basic Logo $20 (one-time) / Premium Logo $65 (one-time) / Brand Kit $96/yr (billed annually)
 **Free Plan:** Generate logos free, pay to download
 **Free Trial:** N/A
 
@@ -253,11 +253,11 @@ Looka does one thing — AI-powered brand identity — and does it well enough t
 
 The best results should come from giving the AI strong direction through the style quiz and iterating through a few rounds of refinement. The output is unlikely to win design awards, but it's professional enough for a startup's first 1-2 years — leagues better than what most founders produce in PowerPoint or with generic logo makers.
 
-The one-time pricing model is refreshing. $96 gets you a high-res logo with full ownership, plus a complete brand kit that includes 300+ branded assets. No subscriptions, no credit limits, no ongoing costs. For a bootstrapped startup, that's an easy yes.
+The logo packages are one-time purchases: $65 gets you the Premium Logo with high-res files. The Brand Kit, with 300+ branded assets, is $96 billed annually. No credit limits. For a bootstrapped startup, that's an easy yes.
 
 **Pros:**
 - Complete brand identity in hours, not weeks
-- One-time pricing ($20-96) instead of monthly subscriptions
+- One-time logo packages ($20-65); Brand Kit is $96 billed annually
 - 300+ branded assets generated from your logo
 - Full ownership and commercial rights
 
@@ -273,19 +273,19 @@ The one-time pricing model is refreshing. $96 gets you a high-res logo with full
 
 ## 10. Playground AI — Best Budget Image Generator
 
-**Price:** Free (100 daily images) / Pro $12/mo (2,000 daily images) / Turbo $36/mo (unlimited + priority)
-**Free Plan:** Yes (100 images/day)
+**Price:** Free (5 Playground v3 images every 3 hours) / Pro $15/mo billed monthly ($12/mo billed yearly) / Pro Plus $45/mo billed monthly ($36/mo billed yearly)
+**Free Plan:** Yes (5 Playground v3 images every 3 hours)
 **Free Trial:** N/A
 
-Playground AI wins on volume. The free tier offers 100 image generations per day — more than any competitor — and the Pro plan bumps that to 2,000. For teams or individuals who need to generate high volumes of images (ad creative testing, content marketing, social media), Playground's pricing-per-image is unbeatable.
+Playground AI wins on value. The free tier offers 5 Playground v3 images every 3 hours, and the Pro plan bumps that to 75 every 3 hours plus 1,500 credits a month. For teams or individuals who need to generate many images (ad creative testing, content marketing, social media), Playground's pricing is low.
 
-The quality is solid without being exceptional. Using a mix of Stable Diffusion and proprietary models, Playground produces images that are suitable for blog posts, social media, and internal presentations. It's not Midjourney-quality, but at 100 free images per day, it doesn't need to be. The canvas editor lets you do basic design work — adding text, combining images, applying filters — without switching to another tool.
+The quality is solid without being exceptional. Using a mix of Stable Diffusion and proprietary models, Playground produces images that are suitable for blog posts, social media, and internal presentations. It's not Midjourney-quality, but with a free tier and a low-cost Pro plan, it doesn't need to be. The canvas editor lets you do basic design work — adding text, combining images, applying filters — without switching to another tool.
 
 The mixed-editing mode is worth mentioning. You can upload a photo, use AI to extend it, change the background, add or remove elements, and apply style transfers — all in the same session. For content teams doing high-volume "good enough" visual content, Playground offers the best value per dollar spent.
 
 **Pros:**
-- 100 free images per day is the most generous free tier available
-- Pro tier (2,000/day) is ideal for high-volume use cases
+- Free tier plus a low-cost Pro tier (1,500 credits/month)
+- Pro tier is suited to higher-volume use cases
 - Canvas editor handles basic design tasks
 - Mixed editing (upload + AI modify) is versatile
 
@@ -303,16 +303,16 @@ The mixed-editing mode is worth mentioning. You can upload a photo, use AI to ex
 
 | Tool | Best For | Starting Price | Free Tier | AI Image Gen | Vector Output | Text in Images |
 |------|----------|---------------|-----------|-------------|---------------|----------------|
-| Canva | All-around design | $15/mo | Yes | Good | No | Limited |
+| Canva | All-around design | $18/mo billed monthly | Yes | Good | No | Limited |
 | Midjourney | Image quality | $10/mo | No | Excellent | No | Fair |
-| Recraft | Brand & vectors | $10/mo | Yes | Great | **Yes** | Good |
-| Adobe Firefly | Creative Cloud users | $5/mo | Yes | Good | No | Fair |
-| Figma AI | UI/UX design | $15/seat/mo | Yes | Limited | Yes (via Figma) | N/A |
+| Recraft | Brand & vectors | $12/mo billed monthly | Yes | Great | **Yes** | Good |
+| Adobe Firefly | Creative Cloud users | $9.99/mo billed monthly | Yes | Good | No | Fair |
+| Figma AI | UI/UX design | $16/seat/mo | Yes | Limited | Yes (via Figma) | N/A |
 | Microsoft Designer | Free design | Free | **Yes** | Good | No | Fair |
-| Ideogram | Text-heavy graphics | $8/mo | Yes | Good | No | **Excellent** |
-| Kittl | Print & merch | $10/mo | Yes | Good | Some | Good |
+| Ideogram | Text-heavy graphics | $20/mo billed monthly | No | Good | No | **Excellent** |
+| Kittl | Print & merch | $19/mo billed monthly | Yes | Good | Some | Good |
 | Looka | Logo & branding | $20 one-time | Generate free | N/A | Yes | N/A |
-| Playground | Volume generation | $12/mo | **Yes (100/day)** | Decent | No | Limited |
+| Playground | Volume generation | $15/mo billed monthly | **Yes (5 per 3 hrs)** | Decent | No | Limited |
 
 ---
 
@@ -338,7 +338,7 @@ We did not run our own hands-on tests, so treat the quality comparisons as our r
 
 **For enterprise:** **Adobe Firefly** if you're in Creative Cloud. **Figma AI** if you're doing product design. Both offer IP-safe generation for commercial use.
 
-**For budget-conscious teams:** **Microsoft Designer** (free) for basic design. **Playground AI** (100 free images/day) for volume image generation. **Ideogram** ($8/mo) if text rendering matters.
+**For budget-conscious teams:** **Microsoft Designer** (free) for basic design. **Playground AI** (free tier) for volume image generation. **Ideogram** ($20/mo billed monthly) if text rendering matters.
 
 **For specific use cases:** **Kittl** for print/merch. **Looka** for brand identity. **Ideogram** for text-heavy graphics.
 

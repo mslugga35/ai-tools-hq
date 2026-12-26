@@ -1,13 +1,13 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Best AI Tools for Healthcare in 2026 (Clinical, Admin & Research)"
-description: "We researched AI healthcare tools across clinical decision support, medical imaging, administrative automation, and research. These 12 are actually worth implementing."
+description: "We researched AI healthcare tools across clinical decision support, medical imaging, administrative automation, and research. These 11 are actually worth implementing (Woebot, also covered, has been retired)."
 pubDate: 2026-04-21
 author: "AI Tools HQ"
 tags: ["healthcare ai", "medical ai", "clinical ai", "health tech", "2026"]
 ---
 
-Healthcare is one of the few industries where AI adoption genuinely saves lives—but it also carries real responsibility. Over the past year, we've researched the AI tools used by hospitals, clinics, imaging centers, and research labs. Most promise the world; some actually deliver. This guide covers the 12 tools we think healthcare organizations should seriously consider in 2026, organized by category with honest assessments of what works and what doesn't.
+Healthcare is one of the few industries where AI adoption genuinely saves lives—but it also carries real responsibility. Over the past year, we've researched the AI tools used by hospitals, clinics, imaging centers, and research labs. Most promise the world; some actually deliver. This guide covers 12 tools, 11 of which we think healthcare organizations should seriously consider in 2026 (Woebot's app was retired on June 30, 2025), organized by category with honest assessments of what works and what doesn't.
 
 The AI healthcare market is maturing fast. Early-stage hype has given way to real implementation challenges: regulatory compliance, data privacy, clinician adoption resistance, and integration with legacy hospital systems. The tools on this list have either solved these problems or are close enough that they're worth the investment. We've excluded experimental research projects and tools still in closed beta.
 
@@ -23,7 +23,7 @@ The AI healthcare market is maturing fast. Early-stage hype has given way to rea
 | Olive AI | Administrative RCM | Prior auth, claims processing | Custom |
 | Waystar | Healthcare RCM | Revenue cycle automation | Custom |
 | Ada Health | Patient Engagement | AI symptom checker | Freemium ($99/mo B2B) |
-| Woebot | Mental Health | Conversational therapy chatbot | Freemium ($29/mo enterprise) |
+| Woebot | Mental Health | Retired June 30, 2025; no new accounts | Not available |
 | Wysa | Mental Health Coaching | Personalized mental wellness | Free app (B2B custom) |
 | Insilico Medicine | Drug Discovery | AI-powered compound generation | Custom |
 | Recursion | Drug Discovery | Phenotypic screening + AI | Custom |
@@ -152,15 +152,15 @@ Limitations: Ada is not a diagnosis tool; it's a triage tool. Some patients expe
 
 ### Woebot
 
-**Starting price:** Free app (enterprise: $29/mo per user or custom site licensing)
+**Starting price:** Not available; the Woebot app was retired on June 30, 2025, and new accounts can no longer be created.
 
-Woebot is a conversational AI chatbot designed for mental health support. It's not a therapist; it's more like a supportive friend who knows about CBT techniques, breathing exercises, and when to escalate to a human mental health professional. Patients can text Woebot anytime for support, logging moods and coping strategies, and the bot responds with empathetic coaching.
+Woebot was a conversational AI chatbot designed for mental health support. It's not a therapist; it's more like a supportive friend who knows about CBT techniques, breathing exercises, and when to escalate to a human mental health professional. Patients can text Woebot anytime for support, logging moods and coping strategies, and the bot responds with empathetic coaching.
 
-Woebot is one of the few mental health AI tools with published clinical validation. Studies show it reduces anxiety and depression symptoms in some users, especially those who might not otherwise seek help due to cost or stigma. Huge adoption in colleges and universities as a mental health supplement.
+Woebot was one of the few mental health AI tools with published clinical validation. Studies showed it reduced anxiety and depression symptoms in some users, especially those who might not otherwise seek help due to cost or stigma. It had wide adoption in colleges and universities as a mental health supplement.
 
-The caveat: Woebot is a supplement, not a treatment. People with severe mental illness need real therapy. Woebot is best used in combination with human care, not as a standalone. Also, some users might disclose crisis information (suicidal ideation) to the bot, so implementation requires clear escalation protocols and crisis response integration. The free version is ad-supported, which some users find inappropriate for a mental health tool.
+The caveat: Woebot was a supplement, not a treatment. People with severe mental illness need real therapy. Chatbots like it are best used in combination with human care, not as a standalone. Also, some users might disclose crisis information (suicidal ideation) to the bot, so implementation requires clear escalation protocols and crisis response integration. The free version is ad-supported, which some users find inappropriate for a mental health tool.
 
-**Best for:** Universities, colleges, large employers offering mental health benefits, and health plans wanting to offer low-cost mental health support at scale.
+**Best for:** No longer available; organizations wanting low-cost mental health support at scale need another tool.
 
 ---
 

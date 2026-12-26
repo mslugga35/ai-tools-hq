@@ -28,14 +28,14 @@ The key distinction: the best AI music tools augment producers who know what the
 
 | Tool | Best For | Starting Price | Free Tier | Category |
 |------|----------|-----------------|-----------|----------|
-| iZotope RX 11 | Audio repair + restoration | $129 (Elements) | Trial only | Repair |
-| LALAL.AI | Stem separation | $15/mo | Limited free | Separation |
-| LANDR | AI mastering + distribution | $12.49/mo | Preview only | Mastering |
+| iZotope RX 11 | Audio repair + restoration | $99 (Elements) | Trial only | Repair |
+| LALAL.AI | Stem separation | $7.50/mo (billed yearly) | Limited free | Separation |
+| LANDR | AI mastering + distribution | $12.50/mo | Preview only | Mastering |
 | Suno | AI song generation | $10/mo | Limited free | Generation |
-| AIVA | AI composition + scoring | $15/mo | Limited free | Composition |
+| AIVA | AI composition + scoring | €11/mo (billed yearly) | Limited free | Composition |
 | Soundraw | Royalty-free AI music | $16.99/mo | Preview only | Generation |
 | BandLab | Free DAW + AI mastering | Free | Full DAW free | DAW + Mastering |
-| Splice AI | Sample discovery + creation | $9.99/mo | Trial | Samples |
+| Splice AI | Sample discovery + creation | $12.99/mo (billed yearly) | Trial | Samples |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why iZotope RX 11 is Our Top Pick</h3>
@@ -44,10 +44,10 @@ The key distinction: the best AI music tools augment producers who know what the
 
 ### 1. iZotope RX 11 — Best for Audio Repair & Restoration
 
-**Price:** $129 (Elements) / $399 (Standard) / $1,199 (Advanced)
+**Price:** $99 (Elements) / $399 (Standard) / $1,399 (Advanced)
 **Best for:** Cleaning up recordings, removing noise, repairing damaged audio, production-quality stem separation
 
-iZotope RX is the industry standard for audio repair, used in music production, post-production, podcasting, and forensic audio. Version 11 adds significantly improved AI models for noise profiling, dialogue isolation, and music rebalancing.
+iZotope RX is the industry standard for audio repair, used in music production, post-production, podcasting, and forensic audio. Version 11 adds significantly improved AI models for noise profiling, dialogue isolation, and music rebalancing. RX 12 is now the current version, and the prices here are RX 12 list prices.
 
 The key advantage over competitors: RX works as both a standalone application and a plugin inside your DAW. You can process entire files in the standalone editor or apply surgical fixes in real-time during a mix session. The Repair Assistant analyzes your audio and suggests a processing chain automatically — it's not always perfect, but it gets you 80% of the way in seconds.
 
@@ -60,7 +60,7 @@ The key advantage over competitors: RX works as both a standalone application an
 - **Batch Processing** — Apply repair chains to multiple files automatically
 
 #### Pricing
-Elements at $129 covers basic repair tools. Standard at $399 adds Music Rebalance and advanced spectral editing. Advanced at $1,199 is the full suite with Ambience Match, Spectral Recovery, and dialogue-focused modules. Frequent sales drop prices 30-50%.
+Elements at $99 covers basic repair tools. Standard at $399 adds Music Rebalance and advanced spectral editing. Advanced at $1,399 is the full suite with Ambience Match, Spectral Recovery, and dialogue-focused modules. Frequent sales drop prices 30-50%.
 
 #### Pros
 - Unmatched audio repair quality — nothing else comes close
@@ -78,7 +78,7 @@ Elements at $129 covers basic repair tools. Standard at $399 adds Music Rebalanc
 
 ### 2. LALAL.AI — Best for Stem Separation
 
-**Price:** $15/mo (Lite) / $30/mo (Plus) / $60/mo (Master)
+**Price:** $7.50/mo billed yearly at $90 (Lite) / $15/mo billed yearly at $180 (Pro)
 **Best for:** Isolating vocals, drums, bass, and instruments from mixed tracks for remixing, sampling, or karaoke
 
 LALAL.AI is a dedicated stem separation service that uses proprietary neural networks to split mixed audio into individual stems. It handles vocals, drums, bass, electric guitar, acoustic guitar, piano, synthesizer, strings, and wind instruments — with quality that's consistently above competitors on complex mixes.
@@ -90,10 +90,10 @@ The difference from iZotope's Music Rebalance: LALAL.AI processes in the cloud w
 - **Batch Processing** — Upload and process multiple tracks simultaneously
 - **Quality Levels** — Standard (fast) and Enhanced (slower, better quality) processing modes
 - **No Software Install** — Browser-based; works on any device
-- **API Access** — Developers can integrate separation into their own applications (Master plan)
+- **API Access** — Developers can integrate separation into their own applications (Pro plan)
 
 #### Pricing
-Lite at $15/month includes 90 minutes of processing. Plus at $30/month includes 300 minutes. Master at $60/month includes unlimited processing plus API access.
+Lite at $7.50/month (billed yearly at $90) includes 90 Fast Queue minutes per month. Pro at $15/month (billed yearly at $180) includes 250 Fast Queue minutes plus API access. Paid plans include unlimited Relaxed Queue minutes.
 
 #### Pros
 - Best-in-class vocal isolation quality
@@ -111,7 +111,7 @@ Lite at $15/month includes 90 minutes of processing. Plus at $30/month includes 
 
 ### 3. LANDR — Best for AI Mastering & Distribution
 
-**Price:** $12.49/mo (Basic) / $22.99/mo (Advanced) / $44.99/mo (Pro)
+**Price:** $12.50/mo (Basic) / $22.99/mo (Advanced) / $44.99/mo (Pro)
 **Best for:** Independent artists who need instant mastering and one-stop distribution to streaming platforms
 
 LANDR combines AI mastering with music distribution, sample packs, plugin rentals, and collaboration tools. The AI mastering engine analyzes your mix and applies genre-appropriate EQ, compression, stereo imaging, and loudness optimization — producing masters that are streaming-platform-ready in minutes.
@@ -127,7 +127,7 @@ Is it as good as a human mastering engineer? No. Is it 10x faster and 1/20th the
 - **Reference Mastering** — Upload a reference track and the AI matches its tonal and dynamic characteristics
 
 #### Pricing
-Basic at $12.49/month includes MP3 masters and limited distribution. Advanced at $22.99/month adds WAV masters and unlimited distribution. Pro at $44.99/month includes stem mastering and advanced analytics.
+Basic at $12.50/month includes MP3 masters and limited distribution. Advanced at $22.99/month adds WAV masters and unlimited distribution. Pro at $44.99/month includes stem mastering and advanced analytics.
 
 #### Pros
 - Fastest path from finished mix to streaming platforms
@@ -160,7 +160,7 @@ The primary use case isn't replacing songwriters — it's rapid prototyping. Des
 - **Commercial Rights** — Paid plans include full commercial usage rights for generated audio
 
 #### Pricing
-Free plan includes 5 generations per day with non-commercial license. Pro at $10/month includes 500 generations and commercial rights. Premier at $30/month includes 2,000 generations and priority processing.
+Free plan includes 50 credits per day with no commercial rights. Pro at $10/month billed monthly includes 2,500 credits per month and commercial rights. Premier at $30/month billed monthly includes 10,000 credits per month.
 
 #### Pros
 - Fastest way to go from concept to complete song
@@ -178,7 +178,7 @@ Free plan includes 5 generations per day with non-commercial license. Pro at $10
 
 ### 5. AIVA — Best for Film Scoring & Background Music
 
-**Price:** Free (limited) / $15/mo (Standard) / $49/mo (Pro)
+**Price:** Free (limited) / €11/mo billed yearly (Standard) / €33/mo billed yearly (Pro)
 **Best for:** Composers, filmmakers, and game developers who need AI-assisted scoring and background music
 
 AIVA (Artificial Intelligence Virtual Artist) generates classical, cinematic, and ambient compositions. Unlike Suno's vocal-focused pop music, AIVA specializes in instrumental scoring — orchestral arrangements, piano pieces, electronic ambient, and hybrid cinematic tracks. It's trained on classical music theory and produces compositions that follow traditional harmonic and structural rules.
@@ -194,7 +194,7 @@ AIVA is most useful as a composition assistant: generate a base arrangement, the
 - **Soundtrack Mode** — Generate cues timed to specific scene lengths for film and video scoring
 
 #### Pricing
-Free plan includes 3 downloads per month with AIVA-attributed license. Standard at $15/month includes 15 downloads with monetization rights. Pro at $49/month includes 300 downloads with full copyright ownership.
+Free plan includes 3 downloads per month with AIVA-attributed license. Standard at €11/month (billed yearly) includes 15 downloads with limited monetization rights. Pro at €33/month (billed yearly) includes 300 downloads with full copyright ownership.
 
 #### Pros
 - Best AI tool specifically for instrumental and orchestral composition
@@ -246,10 +246,10 @@ Completely free for the full DAW, AI mastering, and 16 tracks. BandLab Membershi
 
 ### 7. Splice AI — Best for AI-Powered Sample Discovery
 
-**Price:** $9.99/mo (Creator) / $19.99/mo (Creator+) / $39.99/mo (Creator Pro)
+**Price:** $12.99/mo billed yearly (Sounds) / $19.99 per month (Creator)
 **Best for:** Producers who use samples and loops as building blocks and want AI to surface the right sounds faster
 
-Splice's sample library is already the industry standard for loop and one-shot licensing. The AI layer adds intelligent search: describe the sound you want in natural language ("dark minimal techno hi-hat pattern, 128 BPM, slightly swung"), and Splice finds matching samples from its library of 100M+ sounds. It also analyzes your project and recommends complementary samples.
+Splice's sample library is already the industry standard for loop and one-shot licensing. The AI layer adds intelligent search: describe the sound you want in natural language ("dark minimal techno hi-hat pattern, 128 BPM, slightly swung"), and Splice finds matching samples from its library of 3M+ sounds. It also analyzes your project and recommends complementary samples.
 
 #### Key Features
 - **Natural Language Search** — Describe sounds in plain English instead of browsing genre/instrument categories
@@ -260,7 +260,7 @@ Splice's sample library is already the industry standard for loop and one-shot l
 - **Create** — AI-powered tool for generating custom drum patterns and melodic loops
 
 #### Pricing
-Creator at $9.99/month includes 100 credits. Creator+ at $19.99/month includes 300 credits and Splice Create. Creator Pro at $39.99/month includes 1,000 credits and priority AI features.
+Sounds at $12.99/month (billed yearly) includes about 100 monthly downloads. Creator at $19.99 per month includes about 200 monthly downloads and Splice Create.
 
 #### Pros
 - Largest curated sample library in the world
@@ -270,7 +270,7 @@ Creator at $9.99/month includes 100 credits. Creator+ at $19.99/month includes 3
 
 #### Cons
 - AI features are still evolving; natural language search has accuracy gaps
-- Credits don't roll over on lower tiers (use them or lose them)
+- Credits roll over to the next month, but expire 28 days after a cancelled plan ends
 - No mastering or mixing capabilities
 - Splice Create (AI generation) is basic compared to dedicated tools
 

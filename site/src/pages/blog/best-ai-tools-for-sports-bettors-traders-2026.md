@@ -21,11 +21,11 @@ Here's the AI stack serious bettors and traders are running in 2026.
 
 | Tool | Best For | Price | Category |
 |------|----------|-------|----------|
-| **TrendSpider** | Chart analysis, automated alerts, backtesting | $33-97/mo | Trading |
+| **TrendSpider** | Chart analysis, automated alerts, backtesting | $82-321 (billing period unclear) | Trading |
 | **Kalshi** | Event-based prediction markets (sports/politics/macro) | Free to use | Betting/Trading |
-| **The Hidden Bag** | AI-powered sports picks with capper consensus | Free-$29/mo | Sports Betting |
-| **ChatGPT / Claude** | Research, EV calculation, bankroll modeling | $20/mo | Both |
-| **Trade Ideas** | AI stock scanner, Holly AI for trade signals | $84-228/mo | Trading |
+| **The Hidden Bag** | AI-powered sports picks with capper consensus | Free-$99/mo (billed monthly) | Sports Betting |
+| **ChatGPT / Claude** | Research, EV calculation, bankroll modeling | $20/mo (Claude Pro billed monthly) | Both |
+| **Trade Ideas** | AI stock scanner, Holly AI for trade signals | $127-254/mo (billed monthly) | Trading |
 | **Pyth Network** | Real-time market data + sports oracle feeds | Developer pricing | Both |
 | **Bettor.ai** | Bet tracking, CLV analysis, model-based picks | $19-49/mo | Sports Betting |
 
@@ -49,7 +49,7 @@ AI tools that help you find edge, manage risk, and track results apply to both a
 
 ### 1. TrendSpider — Best for Technical Analysis + Alerts
 
-**Price:** $33/mo (basic) to $97/mo (advanced)  
+**Price:** $82 (Standard) to $321 (Advanced), billing period unclear  
 **Best For:** Technical traders who want AI-powered chart pattern detection and automated alerts
 
 TrendSpider automates chart analysis that would take a human analyst hours. It identifies multi-timeframe trendlines automatically, recognizes candlestick patterns across thousands of tickers simultaneously, and fires alerts the moment conditions are met — before you'd notice manually.
@@ -62,7 +62,7 @@ TrendSpider automates chart analysis that would take a human analyst hours. It i
 
 ### 2. Trade Ideas — Best for AI Stock Scanning
 
-**Price:** $84/mo (standard) to $228/mo (premium with Holly AI)  
+**Price:** $127/mo billed monthly (standard) to $254/mo billed monthly (premium with Holly AI)  
 **Best For:** Active day traders who want AI-generated trade ideas with a live track record
 
 Trade Ideas scans the entire US market in real time for patterns, unusual volume, momentum breaks, and statistical setups. Holly AI — their flagship model — generates ranked trade candidates each morning based on backtested setups with documented edge.
@@ -90,7 +90,7 @@ Kalshi is a CFTC-regulated prediction market that treats event outcomes as trade
 
 ### 4. The Hidden Bag — Best AI Consensus Picks Service
 
-**Price:** Free tier / $29/mo Pro  
+**Price:** Free tier / $99/month billed monthly  
 **Best For:** Bettors who want data-driven picks with multi-capper consensus and AI analysis
 
 The Hidden Bag aggregates picks from verified sports bettors and cappers, applies AI consensus analysis, and surfaces high-conviction plays where multiple sharp bettors agree. The model tracks CLV (Closing Line Value) for each capper — the single best proxy for long-run edge in sports betting.
@@ -116,7 +116,7 @@ A new wave of AI pick services in 2026 goes beyond "our model likes the under" t
 
 ### 6. ChatGPT / Claude — Best DIY Research and EV Calculator
 
-**Price:** $20/mo (either service)  
+**Price:** $20/mo (Claude Pro billed monthly; ChatGPT Plus $20/month)  
 **Best For:** Bettors and traders who want to build their own edge-finding process
 
 Both ChatGPT and Claude have become legitimately useful for sports betting and trading research when used correctly:
@@ -144,17 +144,17 @@ If you're serious about both activities, here's the stack that doesn't break the
 - The Hidden Bag Free — consensus sports picks with CLV tracking
 - Kalshi (transaction fees only) — prediction market exposure
 
-**Intermediate ($100-150/mo):**
-- TrendSpider ($33/mo) — technical chart analysis and alerts
-- Claude Pro ($20/mo) — research layer
-- The Hidden Bag Pro ($29/mo) — full sports consensus data
+**Intermediate ($200-250/mo):**
+- TrendSpider ($82, billing period unclear) — technical chart analysis and alerts
+- Claude Pro ($20/mo billed monthly) — research layer
+- The Hidden Bag ($99/month billed monthly) — full sports consensus data
 - Kalshi — expanded position sizing
 
-**Advanced ($200-300/mo):**
-- Trade Ideas ($84-228/mo) — full AI stock scanner with Holly AI
-- TrendSpider ($33/mo) — chart analysis
-- The Hidden Bag Pro ($29/mo)
-- Claude Pro or Max ($20-100/mo) — deeper research
+**Advanced ($330-540/mo):**
+- Trade Ideas ($127-254/mo billed monthly) — full AI stock scanner with Holly AI
+- TrendSpider ($82, billing period unclear) — chart analysis
+- The Hidden Bag ($99/month billed monthly)
+- Claude Pro ($20/mo billed monthly) or Max ($100/mo) — deeper research
 
 ---
 

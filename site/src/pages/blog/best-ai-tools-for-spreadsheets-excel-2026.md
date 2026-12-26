@@ -36,14 +36,14 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 
 | Tool | Best For | Pricing | Setup | AI Model |
 |------|----------|---------|-------|----------|
-| **SheetAI** | Google Sheets power users | Free + $9/mo | Add-on | OpenAI |
-| **Numerous AI** | Formula generation + automation | Free + $10/mo | Browser extension | Proprietary |
-| **Rows** | No-code automation + AI | Free tier + $30/mo | Web-based | OpenAI + custom |
-| **Arcwise** | SQL-like queries + reporting | $29/mo | Web-based | OpenAI |
-| **Formula Bot** | Quick one-off formulas | Free + $5/mo | Web-based | OpenAI |
-| **PromptLoop** | Bulk data extraction + enrichment | $29/mo | Google Sheets add-on | OpenAI |
-| **Coefficient** | Live Salesforce/HubSpot sync to Sheets | Free + $99/mo | Add-on | Proprietary |
-| **Julius AI** | Data analysis + visualization | Free + $10/mo | Web-based | OpenAI + Claude |
+| **SheetAI** | Google Sheets power users | Free (own API key) + $12/mo (billed monthly) | Add-on | OpenAI |
+| **Numerous AI** | Formula generation + automation | $10/mo (billed yearly), no free plan | Browser extension | Proprietary |
+| **Rows** | No-code automation + AI | Free tier + $8/user/mo (billed monthly) | Web-based | OpenAI + custom |
+| **Arcwise** | SQL-like queries + reporting | No public price (book a demo) | Web-based | OpenAI |
+| **Formula Bot** | Quick one-off formulas | Free + $20/mo (billed monthly) | Web-based | OpenAI |
+| **PromptLoop** | Bulk data extraction + enrichment | Free (500 credits/mo) + credit-based plans | Google Sheets add-on | OpenAI |
+| **Coefficient** | Live Salesforce/HubSpot sync to Sheets | Free + $49/mo or $99/user/mo (billing period not stated) | Add-on | Proprietary |
+| **Julius AI** | Data analysis + visualization | Free + $20/mo | Web-based | OpenAI + Claude |
 
 ---
 
@@ -65,7 +65,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Custom model training on your own data
 - Works offline; syncs when you reconnect
 
-**Pricing:** Free tier (50 requests/month), $9/month (unlimited).
+**Pricing:** Free with your own API key (unlimited use, you pay your provider); Starter $12/month billed monthly (up to 500 AI calls a month); Pro $29/month billed monthly.
 
 **Honest cons:** Limited to OpenAI's base models; no advanced formula writing; slower than competitors for complex queries.
 
@@ -87,7 +87,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Bulk fill across rows (auto-detects pattern)
 - Works in both Google Sheets and Excel
 
-**Pricing:** Free (30 requests/month), $10/month (unlimited).
+**Pricing:** No free plan; a 7-day free trial, then $10/month billed yearly (500 formula generations).
 
 **Honest cons:** Doesn't natively connect to external databases; limited to single-cell or column-level logic; no workflow automation.
 
@@ -110,7 +110,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Scheduled automations (run a workflow daily, hourly, or on a trigger)
 - Version history and audit logs
 
-**Pricing:** Free tier (up to 1,000 rows), $30/month (unlimited rows + integrations).
+**Pricing:** Free plan (5 AI Tasks/month); Plus $8/user/month billed monthly (200 AI Tasks/month); Pro $79/month + $8/user billed monthly (1,000 AI Tasks/month).
 
 **Honest cons:** Steeper learning curve than Google Sheets; requires a web-based workflow (not a desktop app); integrations can have latency on large datasets.
 
@@ -133,7 +133,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Export results as a CSV or embed as a table
 - Free data source discovery (point it at a folder, it catalogs what's there)
 
-**Pricing:** $29/month (includes 10 data sources + unlimited queries).
+**Pricing:** Arcwise no longer lists public pricing; its site now offers "Book a demo" and presents its product as an AI analyst for company data.
 
 **Honest cons:** Requires a web-based workflow (no offline mode); not for formula writing (it returns data, not formulas); setup can be finicky with large datasets.
 
@@ -155,7 +155,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Explains the formula in plain English
 - Reverses complex formulas (paste a formula, get an explanation)
 
-**Pricing:** Free (basic), $5/month (advanced formula logic).
+**Pricing:** Formula Bot is now called Better Analyst. Free (6 a day, 2 messages); Plus $20/month billed monthly.
 
 **Honest cons:** Stateless (no history); works best for simple formulas; can struggle with complex multi-step logic; no bulk operations.
 
@@ -177,7 +177,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Caching (don't re-process the same input twice)
 - Chrome extension for scraping (copy data from web pages into Sheets)
 
-**Pricing:** $29/month (1,000 rows/month). Pay-as-you-go plans available.
+**Pricing:** Free plan (500 credits per month); paid plans are credit-based and the page lists no fixed price.
 
 **Honest cons:** Can hit rate limits on external APIs; slow on very large datasets (1K+ rows); requires careful prompt writing for accurate results.
 
@@ -200,7 +200,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Automatic metric calculations (pipeline value, deal age, cycle time)
 - Row-level permissions (only see your own data)
 
-**Pricing:** Free tier (read-only, 1 sync), $99/month (unlimited syncs + two-way updates).
+**Pricing:** Free (3 data sources, 5,000-row imports); Starter $49/month; Pro $99/user/month. The page does not say whether these are billed monthly or yearly.
 
 **Honest cons:** CRM-specific (only works with Salesforce, HubSpot, Marketo, Dynamics); expensive for small teams; two-way sync can cause confusion if not careful.
 
@@ -223,7 +223,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Exports insights as charts or PDF reports
 - Remembers context across conversations
 
-**Pricing:** Free tier (limited), $10/month (unlimited datasets + premium viz).
+**Pricing:** Free; Plus $20/month; Pro $45/month (annual billing lowers these by about 20%).
 
 **Honest cons:** Not for formula writing (it returns charts, not formulas); requires uploading data (no live connections); export options are limited.
 
@@ -337,7 +337,7 @@ A: Iterate. Refine your prompt and try again. If you ask "sum sales by region" a
 
 ## Which Tool Should You Actually Choose?
 
-**If you use Google Sheets daily:** Start with **SheetAI** (free, zero friction) or **Numerous AI** (more powerful, still simple).
+**If you use Google Sheets daily:** Start with **SheetAI** (free with your own API key, zero friction) or **Numerous AI** (more powerful, still simple).
 
 **If you need formula help:** Use **Formula Bot** for quick lookups or **Numerous AI** for bulk generation.
 
@@ -358,7 +358,7 @@ The best combo for most teams:
 2. **PromptLoop** for data enrichment (if you do bulk enrichment)
 3. **Rows** or **Coefficient** for automation (if you have repetitive reports)
 
-Start with a free tier, test on real work, and expand from there. The spreadsheet skills gap is closing, and these tools are doing the closing.
+Start with a free plan where one exists, test on real work, and expand from there. The spreadsheet skills gap is closing, and these tools are doing the closing.
 
 ---
 

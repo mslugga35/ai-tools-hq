@@ -99,7 +99,7 @@ Google acquired [Photomath](/tools/photomath) in 2023, and the investment has be
 
 ## 3. Wolfram Alpha — Best for Advanced Math & STEM
 
-**Price:** Free (basic) · Pro: $9.99/mo or $60/yr · Pro Premium: $12/mo or $99/yr · Student discounts available (~30% off via UNiDAYS)
+**Price:** Free (basic) · Pro: $9.99/mo or $60/yr · Pro Premium: $12/mo or $99/yr · Pro for Students: $5/mo, billed $60 annually
 **Best for:** College STEM students, engineering, physics, statistics — anyone past Calc I
 **Platforms:** Web, iOS, Android
 
@@ -118,7 +118,7 @@ Google acquired [Photomath](/tools/photomath) in 2023, and the investment has be
 - The free tier is increasingly limited. Basic queries return results, but step-by-step solutions, practice problems, and extended computation time all require Pro
 - Covers STEM subjects deeply but doesn't help with humanities, writing, or social sciences
 
-**Who it's for:** The non-negotiable tool for college STEM students. If you're in engineering, physics, statistics, or any math-heavy program, Wolfram Alpha Pro is worth the $5/month (with student discount). It's not a tutor — it's a computational reference that happens to explain its work. Pair it with Khanmigo or ChatGPT Study Mode for the teaching component.
+**Who it's for:** The non-negotiable tool for college STEM students. If you're in engineering, physics, statistics, or any math-heavy program, Wolfram Alpha Pro is worth the $5/month (student plan, billed $60 annually). It's not a tutor — it's a computational reference that happens to explain its work. Pair it with Khanmigo or ChatGPT Study Mode for the teaching component.
 
 **[Try Wolfram Alpha →](/tools/wolfram-alpha)**
 
@@ -256,7 +256,7 @@ OpenAI launched Study Mode in July 2025, and it's the most significant free home
 
 ## 9. Google Gemini Study Tools — Best Ecosystem Integration
 
-**Price:** Free (Gemini) · AI Pro: free for eligible U.S. college students (1 year) · AI Plus: free for international students
+**Price:** Free (Gemini) · AI Pro: free for eligible U.S. college students (1 year; redeem until December 31, 2026) · AI Plus: free for international students
 **Best for:** Students already in the Google ecosystem who want AI study tools integrated into Search, Docs, and Lens
 **Platforms:** Web, iOS, Android, integrated into Google Search and Workspace
 
@@ -267,7 +267,7 @@ Google announced a wave of AI study features on August 19, 2026 — the most agg
 - **Practice quiz generation** — Describe what you're studying and Gemini generates a practice quiz with multiple choice, short answer, and open-ended questions. Quizzes include explanations for wrong answers
 - **Document-to-study-guide** — Upload a PDF, lecture slides, or class notes, and Gemini generates a structured study guide with key concepts, summaries, and review questions. Similar to what Quizlet and StudyFetch offer, but integrated into the Google ecosystem
 - **Google Lens homework scanning** — Point your camera at a homework problem and get an explanation, not just an answer. This is essentially what Socratic used to do, rebuilt natively into Lens with Gemini's capabilities
-- **Free AI Pro for students** — Eligible U.S. college students get one year of Google AI Pro free. Students outside the U.S. get AI Plus free. No other company is offering their top AI tier for free to students at this scale
+- **Free AI Pro for students** — Eligible U.S. college students get one year of Google AI Pro free if they redeem by December 31, 2026. Students outside the U.S. get AI Plus free. No other company is offering their top AI tier for free to students at this scale
 
 **What could be better:**
 - Brand new (August 2026). These features are weeks old and the quality will likely vary as Google iterates. Early adopters should expect rough edges
@@ -283,7 +283,7 @@ Google announced a wave of AI study features on August 19, 2026 — the most agg
 
 **If you want to learn, not just get answers:** Khanmigo ($4/mo for up to 10 accounts) or ChatGPT Study Mode (free). Both use Socratic questioning that builds understanding. Khanmigo is more structured; ChatGPT is more flexible.
 
-**If you need to check a worksheet fast:** Photomath (free for standard problems). Camera scan, see the solution, move on. Add Wolfram Alpha Pro ($5/mo with student discount) if the problems are past Calc I.
+**If you need to check a worksheet fast:** Photomath (free for standard problems). Camera scan, see the solution, move on. Add Wolfram Alpha Pro ($5/mo student plan, billed $60 annually) if the problems are past Calc I.
 
 **If you're struggling in math specifically:** Symbolab (~$7–10/mo) for the most detailed step-by-step breakdowns, then Mathway ($10/mo) if you need multiple math subjects in one tool.
 

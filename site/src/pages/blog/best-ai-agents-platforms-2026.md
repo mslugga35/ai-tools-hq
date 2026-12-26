@@ -24,7 +24,7 @@ Before we jump to the platforms: **an AI agent is NOT a chatbot.** A chatbot is 
 **Why agents matter now:**
 1. **Multi-step reasoning** — Claude, GPT-4, Gemini are finally good enough to plan 5+ step workflows without crashing.
 2. **Tool calling is reliable** — LLMs can consistently invoke APIs, databases, webhooks without hallucination.
-3. **Cost dropped 80%** — Haiku-tier models at $0.80/1M tokens let you run 1000 autonomous workflows for $1.
+3. **Cost dropped 80%** — Haiku-tier models at $0.10/1M input tokens (Claude Haiku 5.5) let you run 1000 autonomous workflows for $1.
 
 ---
 
@@ -35,10 +35,10 @@ Before we jump to the platforms: **an AI agent is NOT a chatbot.** A chatbot is 
 | **CrewAI** | Framework | Multi-agent systems, complex workflows | Free (open source) | Yes | Claude, GPT-4, Llama |
 | **AutoGen** | Framework | Research, debate, code generation | Free (open source) | Yes | Claude, GPT, custom |
 | **LangGraph** | Framework | Agentic state machines, LLM workflows | Free (open source) | Yes | Any LLM via LangChain |
-| **Relevance AI** | No-code platform | Business users, rapid prototyping | Free tier / $99/mo | No | Claude, GPT-4, custom |
+| **Relevance AI** | No-code platform | Business users, rapid prototyping | $29/mo billed monthly ($19/mo billed yearly) | No | Claude, GPT-4, custom |
 | **Cassidy AI** | No-code platform | Sales/support workflow automation | $499/mo | Minimal | Proprietary + Claude |
-| **Beam AI** | No-code platform | Marketing automation, campaign orchestration | $299/mo | No | Claude, GPT-4 |
-| **AgentGPT** | No-code platform | Goal-oriented agents, simple automation | Free / $20/mo | No | GPT-4 only |
+| **Beam AI** | No-code platform | Marketing automation, campaign orchestration | Free (20 tasks/mo) / $50/mo | No | Claude, GPT-4 |
+| **AgentGPT** | No-code platform | Goal-oriented agents, simple automation | Free / $40/mo billed monthly | No | GPT-3.5, GPT-4 |
 | **Claude Code** | Agent IDE | Development, codebase tasks, complex debugging | Via Claude API | Integrated | Claude 3.5 Sonnet+ |
 
 ---
@@ -132,7 +132,7 @@ LangGraph lets you define workflows as directed graphs. Each node is an LLM call
 - **Deployment ready** — Integrates with LangSmith (monitoring), LangServe (REST API)
 
 **Pricing:**
-Free and open source (core framework). LangSmith monitoring is paid ($0.001 per trace, enterprise pricing available).
+Free and open source (core framework). LangSmith monitoring has a free Developer plan (1 seat, up to 5k base traces per month) and a paid Plus plan ($39 per seat per month, then pay as you go); enterprise pricing available.
 
 **The honest limits:**
 - Requires Python + understanding of graph structures
@@ -166,15 +166,15 @@ A web-based IDE where you drag-and-drop agents, configure tools, set up integrat
 - **Deployment** — Deploy agents as APIs, scheduled jobs, or Slack bots
 
 **Pricing:**
-- Free tier: 10 agent runs/month, basic integrations
-- Pro: $99/month, unlimited runs, advanced features
-- Team: $499/month, multiple users, SSO
+- The Free plan has been retired
+- Pro: $29/month billed monthly ($19/month billed yearly), 2,500 Actions/month
+- Team: $349/month billed monthly ($234/month billed yearly), 7,000 Actions/month, multiple users
 
 **The honest limits:**
 - Can't access Relevance AI's underlying agent reasoning (black box prompting)
 - Complex multi-agent workflows are awkward to build
 - LLM model selection is limited (not every new model available day-1)
-- API rate limits on free tier bite quickly
+- Plan Action limits bite quickly (Pro includes 2,500 Actions/month)
 
 **When to use Relevance AI:**
 You're a PM or founder. You need to ship an agent prototype in a week. You're not willing to hire a developer. You want a single tool for monitoring, updates, and deployment.
@@ -238,9 +238,10 @@ A no-code platform for building marketing workflows: audience segmentation → p
 - **Attribution** — Track which campaigns drove conversions, revenue
 
 **Pricing:**
-- Starter: $299/month (10K contacts)
-- Growth: $999/month (50K contacts)
-- Enterprise: Custom
+- Free: 20 tasks/month
+- Pro: $50/month (200 tasks/month)
+- Scale: $3,990/month
+- Custom: quote-based
 
 **The honest limits:**
 - Content generation is average (similar quality to ChatGPT, not Claude)
@@ -273,11 +274,11 @@ A no-code web interface where you write a goal ("Find the 5 best AI agent platfo
 - **Export results** — Copy output to doc or API
 
 **Pricing:**
-- Free: 5 agent runs/month
-- Pro: $20/month, unlimited runs, advanced tools
+- Free: 5 demo agents a day
+- Pro: $40/month billed monthly, 30 agents a day, advanced tools
 
 **The honest limits:**
-- Only works with GPT-4 (no Claude, no Llama)
+- Only works with OpenAI GPT models (no Claude, no Llama)
 - No integration with your own tools/APIs (can't connect to CRM, Slack, etc.)
 - Results are mediocre for complex research (hallucinates company names, wrong data)
 - No history/memory (each run is isolated)
@@ -311,7 +312,7 @@ Claude becomes a developer on your machine. You ask it to analyze logs, refactor
 - **Streaming** — Real-time output as Claude works
 
 **Pricing:**
-Via Claude API: Claude 3.5 Sonnet at $3/1M input, $15/1M output tokens. Typical agentic task costs $0.10-$2.
+Via Claude API: Claude Sonnet 5.6 at $2/1M input, $10/1M output tokens. Typical agentic task costs $0.10-$2.
 
 **The honest limits:**
 - Requires you to run Claude Code IDE (not a managed platform)

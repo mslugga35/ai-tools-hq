@@ -18,7 +18,7 @@ AI image generation has exploded in 2024-2026. But which tools actually produce 
 | DALL-E 3 | Ease of use | $20/mo (ChatGPT+) | ⭐⭐⭐⭐ |
 | Stable Diffusion | Free/local | Free | ⭐⭐⭐⭐ |
 | Leonardo AI | Game assets | Free tier | ⭐⭐⭐⭐ |
-| Ideogram | Text in images | Free tier | ⭐⭐⭐⭐ |
+| Ideogram | Text in images | Plus: $20/mo billed monthly | ⭐⭐⭐⭐ |
 
 *Stars are our editorial judgment from public information, not test results.*
 
@@ -26,7 +26,7 @@ AI image generation has exploded in 2024-2026. But which tools actually produce 
 
 ## 1. Midjourney - Best Overall Quality
 
-**Price:** $10-60/month | **Free:** No
+**Price:** $10-120/month | **Free:** No
 
 Midjourney consistently produces the most stunning, artistic images. It's the choice of professional artists and designers.
 
@@ -62,7 +62,7 @@ DALL-E 3 integrated into ChatGPT makes it incredibly easy - just describe what y
 **Cons:**
 - Less artistic than Midjourney
 - Content restrictions
-- Requires ChatGPT Plus
+- Requires a ChatGPT plan
 
 **Best for:** Beginners, quick mockups, text-heavy images
 
@@ -95,7 +95,7 @@ Stable Diffusion is open-source and can run on your own computer for free. Unlim
 
 ## 4. Leonardo AI - Best for Game Assets
 
-**Price:** Free tier (150/day) | Pro: $12/mo
+**Price:** Free tier (150/day) | Essential: $12/mo
 
 Leonardo specializes in game assets, characters, and consistent style generation.
 
@@ -117,13 +117,12 @@ Leonardo specializes in game assets, characters, and consistent style generation
 
 ## 5. Ideogram - Best for Text in Images
 
-**Price:** Free tier | Pro: $7/mo
+**Price:** Plus: $20/mo billed monthly | **Free:** No free credits for new accounts
 
 Ideogram excels where others fail: rendering accurate text within images.
 
 **Pros:**
 - Best text rendering
-- Good free tier
 - Clean interface
 - Improving rapidly
 
@@ -139,7 +138,7 @@ Ideogram excels where others fail: rendering accurate text within images.
 
 ## 6. Adobe Firefly - Best for Professionals
 
-**Price:** Included with Creative Cloud | Standalone: $4.99/mo
+**Price:** Included with Creative Cloud | Standalone: from $9.99
 
 Firefly integrates directly into Photoshop and is trained only on licensed content - safe for commercial use.
 
@@ -161,12 +160,12 @@ Firefly integrates directly into Photoshop and is trained only on licensed conte
 
 ## 7. Playground AI - Best Free Web App
 
-**Price:** Free (500/day) | Pro: $15/mo
+**Price:** Free (5 images every 3 hours) | Pro: $15/mo billed monthly
 
-Playground offers a generous free tier with a clean web interface - no Discord or technical setup required.
+Playground offers a free tier with a clean web interface - no Discord or technical setup required.
 
 **Pros:**
-- Very generous free tier
+- Free tier available
 - Easy web interface
 - Multiple models
 - Good for beginners
@@ -175,7 +174,7 @@ Playground offers a generous free tier with a clean web interface - no Discord o
 - Quality below top tier
 - Less unique results
 
-**Best for:** Casual users, beginners wanting free generations
+**Best for:** Casual users, beginners wanting a free trial
 
 [Learn more about Playground AI →](/tools/playground-ai)
 
