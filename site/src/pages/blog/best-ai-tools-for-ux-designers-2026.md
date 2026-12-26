@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Best AI Tools for UX Designers in 2026: Top 8 Tools That Ship Faster"
-description: "Discover the 8 best AI tools for UX designers in 2026. Speed up wireframing, testing, and analysis with AI-powered design platforms. Free tiers included."
+description: "Discover 7 of the best AI tools for UX designers in 2026, plus a note on Galileo AI, now Google Stitch. Speed up wireframing, testing, and analysis with AI-powered design platforms. Free tiers included."
 pubDate: 2026-06-09
 author: "AI Tools HQ"
 tags: ["AI Tools", "UX Design", "Product Design", "Design Software", "Productivity"]
@@ -9,9 +9,9 @@ faqs:
   - question: "Can AI tools replace UX designers?"
     answer: "No. AI tools automate repetitive tasks like wireframing, testing analysis, and code generation—freeing designers to focus on strategy, user empathy, and creative problem-solving. The best designers in 2026 will be those who master AI augmentation, not those replaced by it."
   - question: "Which AI design tool has the best free tier?"
-    answer: "Figma AI and Uizard both offer strong free tiers. Figma includes AI features on free accounts (with limits), while Uizard's free plan allows 5 projects with AI generation. Maze offers free testing plans with limited AI features."
+    answer: "Figma AI and Uizard both offer strong free tiers. Figma includes AI features on free accounts (with limits), while Uizard's free plan allows 2 projects with 3 AI generations a month. Maze offers a free plan with 1 study per month."
   - question: "Do I need to code to use design-to-code tools?"
-    answer: "No. Tools like Locofy and Galileo AI generate production-ready code from your designs automatically. However, understanding basic web development concepts helps you refine the output and catch edge cases."
+    answer: "No. Tools like Locofy generate production-ready code from your designs automatically. However, understanding basic web development concepts helps you refine the output and catch edge cases."
   - question: "How much time do AI design tools actually save?"
     answer: "Depends on the workflow. Wireframing tools like Uizard are designed to speed up initial mockups, and testing tools like Maze to speed up analysis. We don't have verified time-saving figures, so try the free tiers on your own workflow."
   - question: "What's the learning curve for AI design tools?"
@@ -37,18 +37,18 @@ But not all AI design tools are created equal. Some are feature-bloat hype (with
 
 | Tool | Category | Best For | Starting Price | Free Tier |
 |------|----------|----------|-----------------|-----------|
-| **Figma AI** | Design & Prototyping | Collaborative design, layout generation | Free (paid tiers $12-45/mo) | Yes |
-| **Maze** | Testing & Analytics | AI-powered usability testing | Free (paid $99-499+/mo) | Yes |
-| **Attention Insight** | Eye-Tracking Prediction | Heatmap predictions without eye-tracking hardware | $99-299/mo | No |
-| **Uizard** | Wireframing & Prototyping | Text-to-design, sketch-to-wireframe | Free (paid $10-50/mo) | Yes |
-| **UXCam** | Session Analytics | Automated user behavior analysis | $99-499/mo | Free basic plan |
+| **Figma AI** | Design & Prototyping | Collaborative design, layout generation | Free (paid from $16/seat/mo billed yearly, $20 monthly) | Yes |
+| **Maze** | Testing & Analytics | AI-powered usability testing | Free (paid plans custom priced) | Yes |
+| **Attention Insight** | Eye-Tracking Prediction | Heatmap predictions without eye-tracking hardware | €29-299/mo | 14-day trial |
+| **Uizard** | Wireframing & Prototyping | Text-to-design, sketch-to-wireframe | Free (paid $12-39/mo billed yearly) | Yes |
+| **UXCam** | Session Analytics | Automated user behavior analysis | Custom quote | 14-day trial |
 | **Locofy** | Design-to-Code | Converting Figma designs to production code | $30-200/mo | Free (basic) |
-| **Galileo AI** | Generative UI | AI-generated UI designs from text prompts | $20-100/mo | Free 10 projects |
+| **Galileo AI** | Generative UI | — | Now Google Stitch | No longer offered |
 | **UserTesting AI** | Research Analysis | Auto-transcribed and AI-analyzed user research | $500-2000/mo | No |
 
 ## 1. Figma AI — Best for Collaborative Design & Layout Generation
 
-**Price:** Free tier available; paid plans start at $12/month (Professional).
+**Price:** Free tier available; paid plans start at $16/month per full seat billed yearly, $20 monthly (Professional).
 
 **Best for:** Teams building design systems, rapid iteration, and cross-functional handoff.
 
@@ -73,7 +73,7 @@ Figma AI is the least-disruptive entry point for most teams because it integrate
 
 ## 2. Maze — Best for AI-Enhanced Usability Testing
 
-**Price:** Free tier; paid plans start at $99/month.
+**Price:** Free plan (1 study per month); paid plans are custom priced.
 
 **Best for:** Product teams running constant user testing with limited UXR budgets.
 
@@ -83,7 +83,7 @@ Maze turns user testing into a continuous practice, not a quarterly checkpoint. 
 - Designed to cut session analysis time (AI auto-tags moments, generates summaries)
 - Integrates with all major design tools
 - Heatmaps + click maps automatically generated
-- Affordable ($99 is low for a testing platform)
+- Free to start, no credit card required
 - Free tier for small teams
 
 **Cons:**
@@ -98,7 +98,7 @@ Maze turns user testing into a continuous practice, not a quarterly checkpoint. 
 
 ## 3. Attention Insight — Best for AI Eye-Tracking & Heatmap Predictions
 
-**Price:** $99-299/month (no free tier).
+**Price:** €29-299/month, billed monthly (no free plan; 14-day free trial).
 
 **Best for:** E-commerce, SaaS dashboards, and teams optimizing for conversion metrics.
 
@@ -111,7 +111,7 @@ Eye-tracking tools are expensive (hardware + recruiting). Attention Insight skip
 - Scales to hundreds of designs/month
 
 **Cons:**
-- Expensive ($99/mo minimum) for small teams
+- Paid plans start at €29/mo, and the higher tiers get expensive for small teams
 - Predictions are good for layout but miss interaction nuance
 - No quantitative validation—just visual guidance
 - Can't replace actual user testing for critical decisions
@@ -123,7 +123,7 @@ Eye-tracking tools are expensive (hardware + recruiting). Attention Insight skip
 
 ## 4. Uizard — Best for Rapid Wireframing & Sketch-to-Design
 
-**Price:** Free tier available; paid plans $10-50/month.
+**Price:** Free tier available; paid plans $12-39/month billed yearly.
 
 **Best for:** Rapid ideation, converting sketches to polished wireframes, and non-designers building MVPs.
 
@@ -132,7 +132,7 @@ Uizard removes the "blank canvas paralysis." Type a description ("mobile app das
 **Pros:**
 - Text-to-design wireframes
 - Sketch-to-wireframe conversion
-- Free tier (5 projects, unlimited frames within each)
+- Free tier (2 projects, up to 5 screens each)
 - Generated designs follow modern UI patterns
 - Export to Figma for refinement
 
@@ -148,7 +148,7 @@ Uizard removes the "blank canvas paralysis." Type a description ("mobile app das
 
 ## 5. UXCam — Best for AI Session Analytics & User Behavior Insights
 
-**Price:** Free basic plan; paid plans $99-499/month.
+**Price:** Custom quote based on sessions; no free plan, 14-day free trial.
 
 **Best for:** Mobile and web apps where understanding user behavior at scale is critical.
 
@@ -157,7 +157,7 @@ UXCam records user sessions (with consent) and its AI auto-transcribes spoken fe
 **Pros:**
 - AI auto-tags user frustrations and confusion
 - Mobile + web in one platform
-- Affordable for mobile teams (free basic plan available)
+- 14-day free trial with up to 100,000 sessions
 - Funnels + session replay integrated
 - Auto-generated insights aimed at surfacing issues you might miss manually
 
@@ -196,28 +196,9 @@ Locofy connects directly to Figma and generates production-ready code (React, Vu
 
 ---
 
-## 7. Galileo AI — Best for AI-Generated UI Designs from Text
+## 7. Galileo AI — Now Google Stitch
 
-**Price:** Free tier (10 projects); paid $20-100/month.
-
-**Best for:** Generating UI inspiration, rapid prototyping, and non-designers building products.
-
-Galileo AI is pure generative design. Type a description ("e-commerce checkout flow optimized for mobile") and it generates a full multi-screen prototype with realistic content, proper spacing, and modern styling. Unlike Uizard (which focuses on wireframes), Galileo generates polished, stylized UI. Export as Figma files for further refinement or use as inspiration for your team's designs.
-
-**Pros:**
-- Generates polished, visually coherent designs (not just wireframes)
-- Perfect for inspiration and rapid iteration
-- Free tier (10 projects)
-- Exports to Figma for team collaboration
-- Includes realistic content/imagery in generated designs
-
-**Cons:**
-- Generated designs are starting points, not final products (customization required)
-- Styles can feel "generic AI" if you're not careful (needs designer taste applied)
-- Limited control over brand/design system integration
-- Best results when prompts are specific and detailed
-
-**Best for:** Founders and solopreneurs building MVPs; design inspiration and mood boarding; generating multiple variants for A/B testing; teams without design expertise.
+**Price:** Galileo AI is no longer a standalone product; its old site now redirects to Google Stitch.
 
 ---
 

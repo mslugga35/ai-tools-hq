@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: 8 Best AI Note-Taking Apps in 2026 (Compared for Speed, Search & Summaries)
-description: We compared 8 AI note-taking apps on transcription, smart search, and auto-summaries. Here are the best ranked for students, professionals, and teams.
+description: We compared 7 AI note-taking apps, and note that Mem is shutting down, on transcription, smart search, and auto-summaries. Here are the best ranked for students, professionals, and teams.
 pubDate: 2026-04-18
 author: AI Tools HQ
 tags: ["AI Notes", "Note-Taking", "Productivity", "Knowledge Management", "AI Tools"]
@@ -11,7 +11,7 @@ tags: ["AI Notes", "Note-Taking", "Productivity", "Knowledge Management", "AI To
 
 The traditional note-taking game changed forever when neural networks learned to read your handwriting, transcribe your voice, and find *exactly* what you wrote three months ago—without you remembering a single keyword. In 2026, vanilla note-takers that don't touch your content with AI feel like typing on a typewriter. The best modern apps don't just store notes; they work *for* you: auto-summarizing meetings, surfacing forgotten ideas when you need them, and turning voice rambles into structured knowledge.
 
-We compared eight leading AI note-taking platforms using public information, covering meetings, voice capture, web clipping, and search workflows. Below are our findings, ranked by overall utility, with specific pricing, features, and the real trade-offs you'll face.
+We compared seven leading AI note-taking platforms, plus Mem, which is shutting down, using public information, covering meetings, voice capture, web clipping, and search workflows. Below are our findings, ranked by overall utility, with specific pricing, features, and the real trade-offs you'll face.
 
 ---
 
@@ -20,7 +20,6 @@ We compared eight leading AI note-taking platforms using public information, cov
 | Use Case | Winner | Why |
 |----------|--------|-----|
 | **All-Around Best** | Notion AI | Fastest deployment, deepest integrations, AI everywhere |
-| **Best for Knowledge Work** | Mem | Semantic search & auto-tagging that actually works |
 | **Best for Builders** | Obsidian + AI plugins | Complete control, zero lock-in, endless customization |
 
 ---
@@ -30,12 +29,12 @@ We compared eight leading AI note-taking platforms using public information, cov
 **What it's best for:** Teams and power users already in Notion who want AI baked into their entire workspace.
 
 **Pricing:**
-- Free: $0 (no AI)
-- Plus: $12/user/month (includes Notion AI)
-- Business: $25/user/month
+- Free: $0 (limited trial of AI)
+- Plus: $10 per user/month billed yearly ($12 billed monthly); Notion AI is a trial only
+- Business: $20 per user/month billed yearly ($24 billed monthly) (includes monthly Notion AI credits)
 - Enterprise: Custom
 
-**Free trial:** Yes, 30 days
+**Free trial:** Limited trial of Notion AI on Free and Plus (length not stated)
 
 **Best AI feature:** Database-aware AI generation (writes summaries, fills columns, generates content based on your schema) + Q&A on databases.
 
@@ -43,7 +42,7 @@ Notion AI is less a note-taking tool and more a superpower injected into the not
 
 The transcription feature doesn't exist natively, but Notion integrates with RecordAI and other third-party recorders that drop auto-transcribed notes into your workspace. The real magic is the database querying: ask Notion AI "What are the main themes from my meetings this month?" and it scans your database, synthesizes across entries, and gives you a coherent summary. For teams using Notion as their backbone, this is a game-changer. Note quality depends entirely on how well you've structured your data—garbage in, garbage out applies harder here than anywhere else.
 
-The main friction is cost. If you have a 5-person team, Notion AI runs $60/month before you've done anything. The UI sometimes buries the AI button (especially on mobile), and the AI can occasionally hallucinate when working with sparse or ambiguous data. But for centralized collaboration where everything lives in Notion anyway, it's the path of least resistance.
+The main friction is cost. If you have a 5-person team, Notion AI on the Business plan runs $100/month billed yearly ($120 billed monthly) before you've done anything. The UI sometimes buries the AI button (especially on mobile), and the AI can occasionally hallucinate when working with sparse or ambiguous data. But for centralized collaboration where everything lives in Notion anyway, it's the path of least resistance.
 
 **Pros:**
 - Deeply integrated with database queries and column fills
@@ -53,7 +52,7 @@ The main friction is cost. If you have a 5-person team, Notion AI runs $60/month
 - Excellent for template-based workflows
 
 **Cons:**
-- AI feature locked behind $12/mo per user
+- Full AI access needs the Business plan ($20 per user/month billed yearly ($24 billed monthly)) (Plus has a trial only)
 - No native voice transcription (requires third-party integration)
 - Hallucinations increase when data structure is ambiguous
 - Can't customize the AI model or fine-tune on your own data
@@ -63,40 +62,9 @@ The main friction is cost. If you have a 5-person team, Notion AI runs $60/month
 
 ---
 
-## 2. Mem — Best for AI-Powered Knowledge Management
+## 2. Mem — Shutting Down
 
-**What it's best for:** Solo knowledge workers who want semantic search and automatic knowledge synthesis.
-
-**Pricing:**
-- Free: $0 (basic notes, limited search)
-- Pro: $12/month (unlimited notes, advanced search, AI features)
-- Team: $20/seat/month
-
-**Free trial:** Yes, 14 days
-
-**Best AI feature:** Semantic search that actually understands meaning + auto-tagging based on content + "Mem Assistant" that answers questions from your notes.
-
-Mem is built from the ground up for AI. Unlike Notion (which bolted AI on), or Obsidian (which bolts it in via plugins), Mem's core architecture assumes AI will touch every note. The search is semantic—it understands context and meaning, not just keywords.
-
-Auto-tagging is another standout. Drop a meeting transcript into Mem, and within seconds it tags it with meeting participants, topics, decisions, and follow-ups. The Mem Assistant (their chat interface) lets you ask questions about your notes: "What did I decide about Q3 roadmap?" and it searches and synthesizes across all relevant notes. The voice-to-notes feature is available, and there's a web clipper that preserves formatting and metadata.
-
-The drawback: Mem is entirely cloud-based, which means your notes live on their servers. If privacy or data residency is a concern, this isn't the tool. The free tier is genuinely limiting (no AI features), and the UI, while clean, doesn't offer much customization. For solo writers or researchers, though, Mem's knowledge synthesis is unbeatable. It's the closest thing to an AI that knows your brain.
-
-**Pros:**
-- Semantic search that understands meaning, not just keywords
-- Auto-tagging and auto-categorization saves massive time
-- Mem Assistant synthesizes answers from your notes (actual knowledge base)
-- Fast voice transcription with high accuracy
-- Slick, distraction-free UI
-
-**Cons:**
-- Cloud-only (no local storage or offline mode)
-- Limited collaboration features (more suited to solo use)
-- Free tier is nearly useless (AI locked behind paywall)
-- No export in bulk (tied to Mem ecosystem)
-- Mobile app is functional but basic
-
-**Best for:** Solo knowledge workers and researchers who want AI to organize and surface insights from their notes.
+Mem is shutting down on January 15, 2027, and has stopped selling new paid subscriptions, so we no longer recommend it.
 
 ---
 
@@ -105,17 +73,17 @@ The drawback: Mem is entirely cloud-based, which means your notes live on their 
 **What it's best for:** Writers, researchers, and thinkers who need to see connections between ideas.
 
 **Pricing:**
-- Free: $0 (basic notes, limited AI)
-- Pro: $10/month (daily AI features, advanced search)
-- Pro+ (coming 2026): $20/month (team collaboration)
+- Mac app: free, no subscription required
+- iPhone and iPad: paid subscription (see App Store for local pricing)
+- AI: optional, requires your own API key (provider charges are separate)
 
-**Free trial:** Yes, full free tier available
+**Free trial:** Not stated on Reflect's site
 
 **Best AI feature:** AI-powered note linking that suggests connections you missed + Auto-generated summaries of linked clusters.
 
-Reflect is the dark horse of the note-taking world. It's not as polished as Notion, not as AI-native as Mem, but it excels at one thing: helping you see relationships between ideas. The AI doesn't just summarize your notes—it reads them, identifies concepts, and suggests backlinks to other notes you've written.
+Reflect is the dark horse of the note-taking world. It's not as polished as Notion, but it excels at one thing: helping you see relationships between ideas. The AI doesn't just summarize your notes—it reads them, identifies concepts, and suggests backlinks to other notes you've written.
 
-The tool is built on a clean, distraction-free writing interface (similar to iA Writer). There's no database abstraction; it's just notes and links, which makes it perfect for long-form thinking and research workflows. The daily AI feature gives you one free AI action per day on the free tier, which is enough to test the linking feature. Voice notes work, but transcription isn't as aggressive as competitors—you record, wait a few seconds, and it transcribes locally (which is good for privacy, bad for speed).
+The tool is built on a clean, distraction-free writing interface (similar to iA Writer). There's no database abstraction; it's just notes and links, which makes it perfect for long-form thinking and research workflows. AI is optional and runs on your own API key, so you can test the linking feature at your own provider cost. Voice notes work, but transcription isn't as aggressive as competitors—you record, wait a few seconds, and it transcribes locally (which is good for privacy, bad for speed).
 
 Reflect is deliberately lean. There's no complex UI, no database features, no team templates. If you need a notes app to feel like a second brain that gently nudges you toward connections, Reflect is that app. The downside is maturity—the team is small, updates are periodic, and if you need extensive collaboration features, you'll outgrow it. But for solo deep work, it's excellent.
 
@@ -143,8 +111,8 @@ Reflect is deliberately lean. There's no complex UI, no database features, no te
 
 **Pricing:**
 - Base: Free (fully featured, all plugins)
-- Sync: $10/month (cloud sync across devices)
-- Publish: $20/month (publish notes to the web)
+- Sync: $5/user/month billed monthly ($4 billed yearly) (cloud sync across devices)
+- Publish: $10/site/month billed monthly ($8 billed yearly) (publish notes to the web)
 - AI plugins: $5–20/month (Copilot, Smart Connections, Text Generator)
 
 **Free trial:** N/A (free base app, paid features are optional)
@@ -180,12 +148,12 @@ The learning curve is steep. Obsidian assumes you understand YAML frontmatter, m
 **What it's best for:** Teams managing complex information (research, projects, portfolios) as interconnected objects.
 
 **Pricing:**
-- Free: $0 (limited spaces, basic features)
-- Plus: $12/month (unlimited spaces, AI summaries)
-- Pro: $18/month (advanced queries, team features)
+- Free (Basic): $0 (unlimited spaces and objects; no AI assistant)
+- Pro: $11.99/month billed monthly ($9.99/month billed yearly)
+- Believer: $14.99/month billed monthly (from $12.49/month billed yearly)
 - Business: Custom
 
-**Free trial:** Yes, 14 days
+**Free trial:** Yes, a Pro trial with no credit card
 
 **Best AI feature:** AI summaries of collections and cross-object insights + smart object creation from web clips.
 
@@ -193,7 +161,7 @@ Capacities sits between a note-taker and a database. Instead of flat "notes," yo
 
 The web clipper is excellent; it parses the article, auto-extracts key info, and creates an object with metadata (author, date, summary). Voice-to-notes works but isn't the primary focus of the app.
 
-The learning curve is moderate—you need to define your object types upfront (similar to Notion), but the UI is more intuitive. Collaboration is better than Mem but not as deep as Notion. The main limitation is that Capacities is still relatively young; some features are unpolished, and the team is smaller than Notion's. But if you manage complex information and need AI that understands your object structure, Capacities is excellent.
+The learning curve is moderate—you need to define your object types upfront (similar to Notion), but the UI is more intuitive. Collaboration is not as deep as Notion. The main limitation is that Capacities is still relatively young; some features are unpolished, and the team is smaller than Notion's. But if you manage complex information and need AI that understands your object structure, Capacities is excellent.
 
 **Pros:**
 - Object-based structure is more intuitive than flat databases
@@ -219,11 +187,11 @@ The learning curve is moderate—you need to define your object types upfront (s
 
 **Pricing:**
 - Free: $0 (basic nodes and supertags)
-- Believer: $10/month (advanced features, higher limits)
-- Pro: $20/month (API access, team collaboration)
+- Pro: $15/member/month billed yearly (unlimited meeting history, teams of up to 15)
+- Business: from $30/member/month billed yearly (unlimited members and team spaces)
 - Enterprise: Custom
 
-**Free trial:** Yes, full free tier available
+**Free trial:** Yes, a 14-day trial of Pro and Business, plus a free tier
 
 **Best AI feature:** AI-powered node generation from prompts + inline AI that rewrites, expands, or summarizes any node in your graph.
 
@@ -256,11 +224,11 @@ The catch: Tana has the steepest learning curve of all tools we compared. The co
 **What it's best for:** Teams and professionals who spend half their day in calls and need transcripts, summaries, and action items automatically extracted.
 
 **Pricing:**
-- Free: $0 (basic transcription, limited summaries)
-- Pro: $20/month (unlimited meetings, advanced summaries, AI follow-ups)
-- Team: $30/month per 5 users
+- Basic (free): $0 (AI meeting notes, 30 days of meeting history)
+- Business: $14/user/month billed monthly (unlimited meeting history, advanced AI models)
+- Enterprise: from $35/user/month
 
-**Free trial:** Yes, 30 days
+**Free trial:** No separate trial; the Basic plan is free
 
 **Best AI feature:** Real-time transcription during calls + AI-powered meeting summary with automatic action item extraction.
 
@@ -268,7 +236,7 @@ Granola is laser-focused on one problem: turn your calls into searchable, action
 
 The action item extraction is the killer feature: "John will send the proposal by Friday" gets automatically tagged as an action item assigned to John, due Friday. You can connect action items to Slack, Jira, or your note-taking app.
 
-The limitation: Granola is exclusively for meetings. If you take notes elsewhere or need voice capture on the go, you're out of luck. The free tier is limiting (only a few meetings per month), and the Pro plan at $20/month assumes heavy meeting usage. But if you're a consultant, project manager, or sales professional swimming in calls, Granola pays for itself in time saved transcribing and writing summaries.
+The limitation: Granola is exclusively for meetings. If you take notes elsewhere or need voice capture on the go, you're out of luck. The free tier is limiting (30 days of meeting history), and the Business plan at $14/month assumes heavy meeting usage. But if you're a consultant, project manager, or sales professional swimming in calls, Granola pays for itself in time saved transcribing and writing summaries.
 
 **Pros:**
 - Real-time transcription with high accuracy
@@ -293,31 +261,31 @@ The limitation: Granola is exclusively for meetings. If you take notes elsewhere
 **What it's best for:** Busy professionals, podcasters, and anyone who captures thoughts via voice and needs them converted to clean, written notes.
 
 **Pricing:**
-- Free: $0 (5 voice notes per month)
-- Monthly: $10/month (unlimited voice notes)
-- Annual: $100/year (unlimited voice notes, 20% savings)
+- Free: $0 (recordings up to 3 minutes)
+- Prime, 3 months: $33 (about $11/month)
+- Prime, 1 year: $99 (about $8.25/month, 25% savings)
 
 **Free trial:** Yes, full free tier available
 
 **Best AI feature:** Voice-to-text with editorial AI that cleans up rambling speech and structures it into coherent notes.
 
-AudioPen is simplicity incarnate. Open the app, press record, talk for as long as you want, and the AI transcribes and edits your voice into a clean, readable note. Unlike Granola (which is call-focused) or Mem (which does voice as a secondary feature), AudioPen is built entirely around capturing thoughts via voice.
+AudioPen is simplicity incarnate. Open the app, press record, talk for as long as you want, and the AI transcribes and edits your voice into a clean, readable note. Unlike Granola (which is call-focused), AudioPen is built entirely around capturing thoughts via voice.
 
 The magic is the "editorial AI"—it's not just transcription. AudioPen listens to your rambling, removes "umms" and false starts, restructures sentences, and formats the output. You can ask it to format as a list, bullet points, or prose. The tone of the output is conversational but polished.
 
-The trade-off: AudioPen is a one-trick pony. It doesn't integrate with other note-taking apps (you have to manually export), there's no web clipper, no team collaboration. It's purely voice capture. But if that's your primary workflow—capturing thoughts via voice and wanting them in clean text—AudioPen is unbeatable. The free tier gives you 5 notes per month, which is enough to test it.
+The trade-off: AudioPen is a one-trick pony. It doesn't integrate with other note-taking apps (you have to manually export), there's no web clipper, no team collaboration. It's purely voice capture. But if that's your primary workflow—capturing thoughts via voice and wanting them in clean text—AudioPen is unbeatable. The free tier limits recordings to 3 minutes, which is enough to test it.
 
 **Pros:**
 - Editorial AI that cleans up rambling speech
 - Extremely fast turnaround (note ready within seconds)
 - Simple, distraction-free interface
 - Flexible output formatting (bullet points, lists, prose)
-- Affordable ($10/mo or $100/yr)
+- Affordable ($99/yr)
 
 **Cons:**
 - One-trick pony (voice only, no other features)
 - No integrations with other note-taking apps
-- Free tier is limited (5 notes/month)
+- Free tier is limited (3-minute recordings)
 - No team collaboration
 - Limited organizational features (just a list of notes)
 
@@ -327,18 +295,18 @@ The trade-off: AudioPen is a one-trick pony. It doesn't integrate with other not
 
 ## Comparison Table: Features at a Glance
 
-| Feature | Notion AI | Mem | Reflect | Obsidian | Capacities | Tana | Granola | AudioPen |
+| Feature | Notion AI | Mem (closing) | Reflect | Obsidian | Capacities | Tana | Granola | AudioPen |
 |---------|-----------|-----|---------|----------|-----------|------|---------|----------|
-| **AI-Powered Search** | ✓ | ✓✓ | ✓ | Plugin | ✓ | ✓✓ | — | — |
-| **Voice Transcription** | Third-party | ✓✓ | ✓ | Plugin | ✓ | ✓ | ✓✓ | ✓✓✓ |
-| **Automatic Summaries** | ✓ | ✓ | ✓ | Plugin | ✓ | ✓ | ✓✓✓ | ✓ |
+| **AI-Powered Search** | ✓ | — | ✓ | Plugin | ✓ | ✓✓ | — | — |
+| **Voice Transcription** | Third-party | — | ✓ | Plugin | ✓ | ✓ | ✓✓ | ✓✓✓ |
+| **Automatic Summaries** | ✓ | — | ✓ | Plugin | ✓ | ✓ | ✓✓✓ | ✓ |
 | **Meeting Notes** | — | — | — | — | — | — | ✓✓✓ | — |
-| **Team Collaboration** | ✓✓ | Limited | Limited | Limited | ✓ | ✓✓ | ✓ | — |
+| **Team Collaboration** | ✓✓ | — | Limited | Limited | ✓ | ✓✓ | ✓ | — |
 | **Offline Mode** | — | — | ✓ | ✓✓ | — | — | — | ✓ |
 | **Local Storage** | — | — | ✓ | ✓✓ | — | — | — | Sync |
 | **No Lock-In** | — | — | — | ✓✓ | — | — | — | ✓ |
-| **Mobile App Quality** | ✓✓ | ✓✓ | ✓ | Limited | ✓ | ✓ | ✓✓ | ✓✓✓ |
-| **Price Entry** | Free | Free | Free | Free | Free | Free | Free | Free |
+| **Mobile App Quality** | ✓✓ | — | ✓ | Limited | ✓ | ✓ | ✓✓ | ✓✓✓ |
+| **Price Entry** | Free | — | Free | Free | Free | Free | Free | Free |
 
 ---
 
@@ -375,7 +343,6 @@ We compared the tools using publicly available information, looking at the same 
 - Non-technical / want simplicity → Continue to Q5
 
 **Question 5: What's your primary workflow?**
-- Solo knowledge work / need semantic search → **Mem** (best AI synthesis)
 - Writing and thinking / need connection discovery → **Reflect** (subtle, powerful linking)
 - Complex data / need object relationships → **Capacities** (intuitive object structure)
 - Maximum flexibility / willing to learn → **Tana** (infinitely flexible)

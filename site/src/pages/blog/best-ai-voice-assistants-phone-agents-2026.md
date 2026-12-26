@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Best AI Voice Assistants & Phone Agents in 2026: Handle Calls Without Hiring"
-description: "AI phone agents can now answer calls, book appointments, qualify leads, and handle support — 24/7. We compared 10+ voice AI platforms. Here are the 7 worth your money."
+description: "AI phone agents can now answer calls, book appointments, qualify leads, and handle support — 24/7. We compared 10+ voice AI platforms. Here are 6 worth your money, plus a note on PlayHT, which has shut down."
 pubDate: 2026-06-01
 author: "AI Tools HQ"
 tags: ["ai voice", "phone agents", "voice ai", "customer service", "automation", "2026"]
@@ -11,7 +11,7 @@ Two years ago, AI voice was novelty: robotic intonation, half-second delays, han
 
 The revolution happened quietly. In 2024, real-time latency dropped below 200ms. Voice models got better at hearing interruptions. By late 2025, we started seeing *actual deployments*—fitness studios automating class cancellations, SaaS companies handling first-touch support, outbound prospecting tools that don't sound like robots.
 
-We compared 10+ platforms using public information. Seven are worth serious evaluation. This guide cuts through the hype, shows you exactly what each does, and tells you the real cons nobody else mentions.
+We compared 10+ platforms using public information. Six are worth serious evaluation; a seventh, PlayHT, has shut down. This guide cuts through the hype, shows you exactly what each does, and tells you the real cons nobody else mentions.
 
 ---
 
@@ -34,21 +34,21 @@ Enterprises like ConversationLabs and Retell quietly deployed hundreds of agents
 
 ---
 
-## Quick Comparison: The 7 Best AI Voice Platforms
+## Quick Comparison: The Best AI Voice Platforms
 
 | Platform | Best For | Starting Price | Latency | Training Curve |
 |----------|----------|-----------------|---------|-----------------|
-| **Bland AI** | Outbound sales/calling | $0.05/min | 250ms | Very low |
-| **Vapi** | Custom voice automation | $1-3/mo | 150ms | Low |
-| **Retell AI** | Inbound + outbound hybrid | $0.20/min | 180ms | Medium |
+| **Bland AI** | Outbound sales/calling | $0.14/min (Start) | 250ms | Very low |
+| **Vapi** | Custom voice automation | $0.05/min hosting + provider costs | 150ms | Low |
+| **Retell AI** | Inbound + outbound hybrid | $0.07–0.44/min | 180ms | Medium |
 | **Air AI** | High-volume support | $0.08/min | 200ms | Low |
-| **Synthflow** | No-code appointment booking | $49/mo | 220ms | Very low |
-| **PlayHT** | Premium voice quality | $0.12/min | 190ms | Medium |
+| **Synthflow** | No-code appointment booking | Custom annual contract | 220ms | Very low |
+| **PlayHT** | Service shut down | — | — | — |
 | **Vocode** | Open-source, self-hosted | Free (+ infra) | 300ms+ | High |
 
 ---
 
-## The 7 Best AI Voice Assistants & Phone Agents
+## The Best AI Voice Assistants & Phone Agents
 
 ### 1. **Bland AI** — Best for Outbound Calling & Sales
 
@@ -68,14 +68,14 @@ Bland AI is purpose-built for calling. You upload a lead list (CSV), define a sc
 - Call recording + AI-generated summaries
 - Integrates with Zapier, Make, webhook callbacks
 
-**Pricing:** $0.05–0.08/minute depending on volume tier. No monthly minimum. You pay only for answered calls.
+**Pricing:** Start: $0.14/minute talk time with a $0 platform fee. Build: $0.12/minute plus a $299/month platform fee. Enterprise is custom.
 
 **Honest Cons:**
 - Outbound only (no inbound call answering)
 - Limited voice customization (3–4 preset voices)
 - Script adherence can be rigid—agents sometimes miss nuance in complex conversations
 
-**Real Cost Math:** 500 calls/week at 8 min/call = 4,000 min/week = ~$200–320/week. Comparable to 2 part-time SDRs without benefits, but infinitely scalable.
+**Real Cost Math:** 500 calls/week at 8 min/call = 4,000 min/week = ~$560/week on the Start plan. Comparable to 2 part-time SDRs without benefits, but infinitely scalable.
 
 ---
 
@@ -97,7 +97,7 @@ Vapi is the developer-friendly choice. It abstracts the complexity of voice (spe
 - Fallback to human agents mid-call
 - Full conversation logging and analysis
 
-**Pricing:** $1–3/month base + $0.06–0.15/minute for calls. Unlimited API calls.
+**Pricing:** $0 to start, or $29/month (Core), plus $0.05/minute Vapi hosting and separately billed transcriber, model and voice costs. Pro is $999/month minimum.
 
 **Honest Cons:**
 - Steeper learning curve (requires API familiarity or hiring a dev)
@@ -127,7 +127,7 @@ Retell straddles both worlds: solid inbound call handling (customer support, app
 - Knowledge base integration (agents pull FAQs live)
 - Seamless human handoff mid-conversation
 
-**Pricing:** $0.20/minute. Minimum commitment varies; starting tier ~$300/mo for 1,500 min/month.
+**Pricing:** Pay-as-you-go, $0.07–0.44/minute depending on LLM, voice and add-ons. No subscription or monthly minimum; new accounts get $10 in free credits.
 
 **Honest Cons:**
 - Pricier than Bland or Air AI on per-minute basis
@@ -161,7 +161,7 @@ Air AI optimizes for volume and cost. Built by Twilio veterans, it's laser-focus
 
 **Honest Cons:**
 - Less sophisticated conversation logic than Retell (good for simple queries, struggles with complex troubleshooting)
-- Voice quality is fine but not premium (PlayHT is noticeably more natural)
+- Voice quality is fine but not premium
 - Limited customization on outbound behavior
 - Escalation to human still requires manual queue configuration
 
@@ -187,7 +187,7 @@ Synthflow is the most approachable entry point. Drag-and-drop workflow builder, 
 - Auto-sync with Google Calendar, Calendly
 - SMS confirmation sending
 
-**Pricing:** $49/month (starter) to $299/month (unlimited). Includes 500–2,000 minutes depending on tier.
+**Pricing:** Custom annual agreement based on call volume; no public per-minute pricing, free plan or self-serve trial.
 
 **Honest Cons:**
 - Limited if you need complex business logic (no function calling, no real API integrations)
@@ -195,37 +195,13 @@ Synthflow is the most approachable entry point. Drag-and-drop workflow builder, 
 - Monthly pricing means you pay even if calls are low volume
 - Customer support is slow (24–48hr response)
 
-**When to Pick Synthflow:** You're small, you want to test voice without paying per-minute, and your workflow is straightforward.
+**When to Pick Synthflow:** You're small, you want a no-code builder under an annual agreement, and your workflow is straightforward.
 
 ---
 
-### 6. **PlayHT** — Best for Premium Voice Quality
+### 6. **PlayHT** — Service Shut Down
 
-PlayHT is the voice snob's choice. Its speech synthesis is often described as among the most natural-sounding—approaching human-quality in many cases.
-
-**What it is:** Voice platform built on high-quality TTS + LLM orchestration. Focus on conversational naturalness.
-
-**Best for:**
-- Premium customer experiences (luxury brands, high-touch services)
-- Voicemail + message delivery (where voice quality matters most)
-- Podcast/audio production workflows (secondary use)
-- Scenarios where agent voice is *part of the brand*
-
-**Key Features:**
-- 10+ ultra-realistic voices (multiple accents, genders, age ranges)
-- Emotion-aware synthesis (conveying tone, empathy)
-- Word-level control (phonetic pronunciation, emphasis)
-- Sub-200ms latency
-
-**Pricing:** $0.12–0.15/minute. Premium tier $2,000/mo for enterprise.
-
-**Honest Cons:**
-- Pricier than Bland or Air AI
-- Voice quality matters less if your agent is handling support for a budget mattress company (diminishing returns)
-- Integration ecosystem smaller than Retell or Vapi
-- Overkill for high-volume, transactional workflows
-
-**When to Pick PlayHT:** Your brand voice matters. You're handling premium customers. You can afford to pay 20–30% more.
+Play.ht's own site says "We have shut down the service," so we no longer recommend it.
 
 ---
 
@@ -271,7 +247,7 @@ Vocode is for engineers who want full control. It's open-source, self-hosted, an
 - **Problem:** Sales team spends 20 hrs/week on qualification calls (is this person even interested?).
 - **Solution:** Bland AI pre-qualifies 100 leads/week.
 - **Example:** SaaS startup dials 500 leads/week, Bland qualifies them, logs answers, hands off hot leads to sales.
-- **Cost:** 500 × 8 min × $0.06/min = $240/week. Replaces 5 hrs of SDR time.
+- **Cost:** 500 × 8 min × $0.14/min = $560/week. Replaces 5 hrs of SDR time.
 
 ### **Appointment Booking** (24/7 Availability)
 - **Problem:** Salons, dental offices lose evening/weekend bookings (phones close at 5 PM).
@@ -349,9 +325,7 @@ Don't just listen to a demo. Here's what separates mediocre from excellent:
 
 **Pick Air AI if:** You're handling 1,000+ inbound calls/month and want to minimize cost.
 
-**Pick Synthflow if:** You're small, non-technical, and want to test voice automation risk-free.
-
-**Pick PlayHT if:** Premium voice quality is part of your brand differentiation.
+**Pick Synthflow if:** You're small, non-technical, and want a no-code builder.
 
 **Pick Vocode if:** You have strict data residency or compliance requirements, and you have engineers.
 
