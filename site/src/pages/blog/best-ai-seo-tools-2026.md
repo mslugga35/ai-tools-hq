@@ -21,7 +21,7 @@ We compared AI SEO tools by researching their public features, pricing pages, an
 
 ## 1. Surfer SEO — Best Overall AI SEO Tool
 
-**Price:** From $49/mo (Discovery) / $119/mo (Standard) / $219/mo (Pro), all billed yearly / Custom (Enterprise)
+**Price:** From $49/mo (Discovery) / $99/mo (Standard) / $182/mo (Pro), all billed yearly / Custom (Enterprise)
 **Free Trial:** Check Surfer's site for current trial and refund terms
 **Best AI Feature:** Content Editor with real-time NLP scoring + AI auto-optimize
 

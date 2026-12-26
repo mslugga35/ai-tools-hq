@@ -152,7 +152,7 @@ The main limitation is premium assets. You'll see "upgrade required" messages on
 
 ## 5. Notion AI — Best AI for Note-Taking and Organization
 
-**Price:** Free | Plus: $10/seat/month (Business: $20/seat/month, includes AI credits)
+**Price:** Free | Plus: $10/seat/month billed yearly (Business: $20/seat/month billed yearly, includes AI credits)
 
 **Free Tier Details:** A limited trial of Notion's built-in AI features. Full access to Notion's database, wiki, and productivity features. No credit card required.
 
@@ -358,7 +358,7 @@ The main limitation is that Gamma is newer and has fewer templates than PowerPoi
 
 ## 12. Grammarly — Best Free Writing Assistant
 
-**Price:** Free | Pro: $12/month
+**Price:** Free | Pro: $12/month billed yearly ($30 billed monthly)
 
 **Free Tier Details:** 100 AI prompts per month. Real-time spell check, grammar corrections, and clarity suggestions. Browser extension included.
 

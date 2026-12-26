@@ -342,7 +342,7 @@ The main limitation is the paywall. You can build your entire resume for free, b
 
 **What it's best for:** Job seekers who need a clean, professional resume without spending anything — FlowCV offers free PDF downloads with no watermarks, no paywalls, and no trial period tricks.
 
-**Pricing:** Free (one resume and one cover letter with PDF download); Pro $5/month billed monthly ($60/year billed yearly) for more resumes and extra tools.
+**Pricing:** Free (one resume and one cover letter with PDF download); Pro $5/month billed yearly ($60 a year; paying monthly costs more) for more resumes and extra tools.
 
 **Free trial:** Not applicable — the free tier is the real product.
 
@@ -354,7 +354,7 @@ The free tier includes one resume with full customization, PDF download, and no 
 
 The templates are clean and professional — not as polished as Resume.io's, but well above what you'd get from a Word template. Real-time preview updates as you type, showing exactly how the final PDF will look. Spacing, margins, and font sizes adjust automatically to fit content on the page.
 
-The $5/month premium tier (billed monthly) is genuinely optional. It adds unlimited resumes (the free tier limits you to one), the Job Tracker, and AI writing tools. For most job seekers, one well-crafted resume is sufficient, making the free tier complete rather than crippled.
+The $5/month premium tier (billed yearly) is genuinely optional. It adds unlimited resumes (the free tier limits you to one), the Job Tracker, and AI writing tools. For most job seekers, one well-crafted resume is sufficient, making the free tier complete rather than crippled.
 
 The tradeoff is clear: FlowCV won't analyze your resume against job descriptions, generate bullet points, or optimize for ATS keywords. It's a design tool that happens to produce resumes, not an AI career assistant. Use it alongside Jobscan or ResumeWorded for the best free-only workflow.
 
@@ -363,7 +363,7 @@ The tradeoff is clear: FlowCV won't analyze your resume against job descriptions
 - Clean, professional templates that look modern
 - Real-time preview shows exactly how the PDF will render
 - Quick to start building
-- $5/month premium (billed monthly) is genuinely optional
+- $5/month premium (billed yearly) is genuinely optional
 - No auto-renewing trials or hidden charges
 
 **Cons:**

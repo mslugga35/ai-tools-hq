@@ -42,7 +42,7 @@ The tools below are organized by production stage. You don't need all 10 to star
 | **Cover Art & Graphics** | [Canva AI](/tools/canva-ai) | Free – $18/mo (billed monthly) | Outsourcing design |
 | **Content Repurposing** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Manual blog/social writing |
 | **Video Promos** | [Synthesia](https://synthesia.io?via=matt-morales) | From $19/mo | Video production team |
-| **Planning & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/seat | Spreadsheet chaos |
+| **Planning & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/seat (billed yearly) | Spreadsheet chaos |
 
 ---
 
@@ -295,7 +295,7 @@ The multi-language dubbing feature is particularly valuable for podcasters build
 
 ### 10. Notion AI — Best for Podcast Planning, Guest Management, and Workflow Tracking
 
-**Price:** Free / $10/seat (Plus, AI trial only) / $20/seat (Business, AI credits included)
+**Price:** Free / $10/seat billed yearly (Plus, AI trial only) / $20/seat billed yearly (Business, AI credits included)
 **Free Tier:** Yes (limited AI queries)
 
 Running a podcast is a project management challenge disguised as a creative one. Guest outreach, scheduling, episode planning, asset tracking, sponsorship management, content calendars — the operational overhead grows with every episode. Notion AI turns your podcast operations into a system that doesn't depend on your memory.
@@ -310,7 +310,7 @@ The sponsorship tracking template is underrated. Track sponsor outreach, rate ca
 - Guest pipeline, content calendar, and sponsorship tracking in one workspace
 - AI generates outreach emails, research briefs, and episode outlines
 - Template ecosystem includes podcast-specific setups ready to clone
-- Free tier covers basic planning — move to Business ($20/seat, AI credits included) when you scale
+- Free tier covers basic planning — move to Business ($20/seat billed yearly, AI credits included) when you scale
 
 **Cons:**
 - Setup time is significant — building your podcast workspace takes 2-4 hours upfront
@@ -331,6 +331,6 @@ You don't need all 10 tools. Start with your biggest time sink and work outward.
 Upgrade to [Descript](/tools/descript) ($24/mo billed monthly) — it's the single biggest quality-of-life improvement for weekly podcasters. Add [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) ($6/mo, billed monthly) for professional intros. Keep using Claude and Otter.ai free tiers. Add [Opus Clip](/tools/opus-clip) (free tier) for social clips. Total: $30/month, or $41 with Descript Creator. Every tool should save you more time than it costs.
 
 **Scaling & monetizing ($50-110/month):**
-The full stack tailored to your growth goals. Add [ChatGPT](/tools/chatgpt) Plus ($20/mo) for unlimited content repurposing. Add [Notion AI](/tools/notion-ai) (Business, $20/seat) for guest management and sponsorship tracking. Consider [Synthesia](https://synthesia.io?via=matt-morales) ($19/mo, billed monthly) if you're pitching video sponsorships or building a YouTube presence. Upgrade [Perplexity AI](/tools/perplexity-ai) Pro ($20/mo) for more Pro Searches. Total: about $50-110/month, depending on which you add. At this level, your podcast is a business — these tools are business expenses that pay for themselves in time saved and revenue generated.
+The full stack tailored to your growth goals. Add [ChatGPT](/tools/chatgpt) Plus ($20/mo) for unlimited content repurposing. Add [Notion AI](/tools/notion-ai) (Business, $20/seat billed yearly) for guest management and sponsorship tracking. Consider [Synthesia](https://synthesia.io?via=matt-morales) ($19/mo, billed monthly) if you're pitching video sponsorships or building a YouTube presence. Upgrade [Perplexity AI](/tools/perplexity-ai) Pro ($20/mo) for more Pro Searches. Total: about $50-110/month, depending on which you add. At this level, your podcast is a business — these tools are business expenses that pay for themselves in time saved and revenue generated.
 
 The podcasters growing fastest in 2026 aren't the ones with the best microphones or the most famous guests. They're the ones who publish consistently, repurpose relentlessly, and spend their time on content instead of production busywork. AI tools don't make you a better podcaster — they make you a faster one. And in podcasting, speed compounds into growth.
