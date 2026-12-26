@@ -20,13 +20,13 @@ We compared 10 AI headshot generators using public information. Below is what ea
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
 | **Best Overall** | HeadshotPro | $29–$59 (one-time) | 120+ styles, team discounts |
-| **Fastest Results** | Aragon AI | $18–$40 (one-time) | 15–45 min turnaround from only 6 input photos |
+| **Fastest Results** | Aragon AI | $44–$94 list (one-time) | 15–45 min turnaround from only 6 input photos |
 | **Most Headshots Per Dollar** | Secta AI | $49 (one-time) | 300+ headshots generated, 90+ styles, remix tool |
 | **Best Budget Option** | ProfilePicture.AI | $6.40–$19.80 (one-time) | Professional headshots starting under $7 |
-| **Best for Teams** | BetterPic | $35–$79 (one-time) | 4K resolution, human editor on premium, team API |
+| **Best for Teams** | BetterPic | $35–$79 (one-time) | 4K resolution, human retouching available, team API |
 | **Best Free Option** | Fotor AI | Free tier / $8.99/mo Pro | Only major player with a usable free tier |
 | **Best for Photo Restoration** | Remini | ~$9.99/mo | AI headshots plus old photo restoration in one app |
-| **Best Hybrid (AI + Human)** | Try It On AI | $17–$21 (one-time) | Real human editors review every output |
+| **Also Consider** | Try It On AI | From $35 (one-time) | 20–100 headshots with built-in edits |
 | **Fastest Turnaround** | The Multiverse AI | $29.99 (one-time) | Under 15 minutes, chat-based customization |
 | **Best Enterprise** | StudioShot | $29 (one-time) | Professional photographer retouching included |
 
@@ -79,7 +79,7 @@ The quality depends on three things:
 
 ## 2. Aragon AI — Fastest Turnaround with Fewest Input Photos
 
-**Price:** $18–$40 (with 20% promotional discount applied; standard $35–$75) — one-time
+**Price:** $44 / $56 / $94 list (a 20% off sale currently brings them to $35 / $45 / $75) — one-time
 **Best for:** People who want fast results and don't have 15+ selfies ready to upload
 **Turnaround:** 15–45 minutes
 
@@ -88,7 +88,7 @@ Aragon's differentiator is speed and convenience. It needs only 6 input photos �
 **What makes it stand out:**
 - **Only 6 input photos required** — fewer than most competitors, which need 10–20
 - **15–45 minute turnaround** — fast enough to do during a lunch break
-- **Frequent promotional pricing** brings the effective cost to $18–$40, making it competitive with budget options
+- **Promotional pricing** lowered the packages to $35–$75 when we checked in December 2026
 - Clean, simple interface with no complicated style selectors to navigate
 - 20–100 headshot outputs depending on tier
 
@@ -153,23 +153,23 @@ Secta generates the most images of any tool at its price point: 300+ headshots i
 
 ## 5. BetterPic — Best for Teams and Enterprise
 
-**Price:** $35 (Basic, 25 headshots) / $55 (Standard, 50 headshots) / $79 (Premium, 100 headshots) — one-time
+**Price:** $35 (Basic, 20 headshots) / $39 (Pro, 60 headshots) / $79 (Expert, 120 headshots) — one-time
 **Best for:** Companies doing team headshot rollouts, anyone who wants human-verified quality
-**Turnaround:** 1–3 hours (Premium includes human editor review)
+**Turnaround:** 60–90 minutes
 
-[BetterPic](/tools/betterpic)'s Premium tier includes actual human editing — a real person reviews and retouches your AI-generated headshots before delivery. The result should be more polished than pure AI output. They also offer team APIs and enterprise integrations for companies rolling out headshots at scale.
+[BetterPic](/tools/betterpic) lets you send a delivered image to a human editor for manual retouching, although its pricing table lists only AI edits for each plan. Retouching can give a more polished result than pure AI output. They also offer team APIs and enterprise integrations for companies rolling out headshots at scale.
 
 **What makes it stand out:**
 - **4K resolution at all tiers** — the highest standard resolution of any tool in this comparison
-- **Human editor on Premium plan** — real retouching, not just AI post-processing
+- **Human retouching available** — not just AI post-processing
 - **Team and enterprise plans** with API access for HR/HRIS integration
 - **8–14 input photos required** — reasonable middle ground
 
 **Limitations:**
-- Most expensive mainstream option at $79 for Premium
+- $79 for the Expert plan
 - Requires 8–14 photos (more than Aragon's 6, less than ProfilePicture's 15–20)
 - Human editing adds to turnaround time (2–3 hours vs. 1 hour for competitors)
-- Basic tier ($35 for 25 headshots) is poor value compared to Secta ($49 for 300+)
+- Basic tier ($35 for 20 headshots) is poor value compared to Secta ($49 for 300+)
 
 **Who it's for:** HR teams updating company headshots across departments, professionals in client-facing roles where quality perception matters (finance, consulting, law), and anyone willing to pay more for human-verified results.
 
@@ -255,29 +255,28 @@ Fotor is the only major AI headshot tool with a genuinely usable free tier. You 
 
 ---
 
-## 9. Try It On AI — Best Hybrid (AI + Human Editing)
+## 9. Try It On AI — Quick One-Time Headshot Packs
 
-**Price:** $17–$21 (Express plan includes 30-minute turnaround) — one-time
-**Best for:** People who want a safety net of human review on AI-generated results
-**Turnaround:** 30 minutes (Express) / 24 hours (Standard)
+**Price:** From $35 (20, 50 or 100 headshots) — one-time
+**Best for:** People who want results quickly without a subscription
+**Turnaround:** About 3 minutes, according to the maker
 
-[Try It On AI](/tools/try-it-on-ai) bridges the gap between fully automated tools and traditional photo studios. Every headshot batch goes through human editors who check for artifacts, fix lighting inconsistencies, and ensure the results look genuinely professional. The Express plan delivers in 30 minutes.
+[Try It On AI](/tools/try-it-on-ai) sells one-time headshot packs with built-in photo edits. Its site no longer mentions human review of each batch or an Express plan.
 
 **What makes it stand out:**
-- **Human editors review every output** — real eyes catching AI mistakes
+- **Built-in photo edits** — change jackets or backgrounds after generation
 - **Only 1 selfie required** for basic generation (competitors need 6–20)
 - **Quick initial generation** from a single photo
-- Express plan ($21) delivers human-reviewed results in 30 minutes
+- Packs delivered in about 3 minutes, according to the maker
 - Clean, straightforward pricing with no confusing tiers
 
 **Limitations:**
-- Higher per-unit cost since fewer total headshots are included
-- Standard (non-Express) delivery takes up to 24 hours
+- Entry price of $35 is higher than the cheapest tools here
 - Single-selfie generation produces less variety than multi-photo tools
 - Smaller style library compared to HeadshotPro or Secta
-- Limited post-generation editing tools
+- No human review listed, so check each image yourself
 
-**Who it's for:** Risk-averse professionals who want the convenience of AI generation with the quality assurance of human review. The 1-selfie input is ideal for people who want to test the concept with minimal effort.
+**Who it's for:** Professionals who want a quick, one-time headshot pack. The 1-selfie input is ideal for people who want to test the concept with minimal effort.
 
 **[Try Try It On AI →](/tools/try-it-on-ai)**
 
@@ -375,14 +374,14 @@ Policies vary by tool. Most claim to delete input photos and generated models wi
 <details>
 <summary><strong>Are AI headshots cheaper than a real photographer?</strong></summary>
 
-Significantly. A professional headshot session costs $150–$400 depending on your city, and you typically get 3–10 edited photos. The most expensive tool on this list (BetterPic at $79) delivers 100 edited headshots. Even if only 10% of AI outputs are usable, you're getting more options at a fraction of the cost. The tradeoff: a real photographer adapts to your features in real time, while AI tools sometimes miss.
+Significantly. A professional headshot session costs $150–$400 depending on your city, and you typically get 3–10 edited photos. Even a larger package such as BetterPic Expert ($79) delivers 120 headshots. Even if only 10% of AI outputs are usable, you're getting more options at a fraction of the cost. The tradeoff: a real photographer adapts to your features in real time, while AI tools sometimes miss.
 </details>
 
 ---
 
 ## Bottom Line
 
-For most people, **HeadshotPro** ($29–$59) is the safest bet — good style variety, team pricing. If speed matters more than variety, **Aragon AI** ($18–$40) delivers in 15–45 minutes from only 6 photos. If you're budget-constrained, **ProfilePicture.AI** starts at $6.40 and gets the job done.
+For most people, **HeadshotPro** ($29–$59) is the safest bet — good style variety, team pricing. If speed matters more than variety, **Aragon AI** ($44–$94 list price) delivers in 15–45 minutes from only 6 photos. If you're budget-constrained, **ProfilePicture.AI** starts at $6.40 and gets the job done.
 
 The market is mature enough in 2026 that any top-5 tool should produce results good enough for LinkedIn, company websites, and speaker bios. The remaining differences are speed, price, and how many usable shots you get per batch. Pick based on which of those three matters most to you.
 

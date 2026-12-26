@@ -21,7 +21,7 @@ Below are the 9 AI subtitle and caption tools worth using in 2026 — ranked by 
 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
-| **Best Overall** | VEED | $19/mo Lite | 125+ languages, dynamic animated captions, full video editor, 99%+ claimed accuracy |
+| **Best Overall** | VEED | Free plan; paid Creator and Pro plans | 125+ languages, dynamic animated captions, full video editor, 99%+ claimed accuracy |
 | **Best for Video/Podcast Editing** | Descript | $24/mo Hobbyist | Edit video by editing text — subtitles are a byproduct of the core workflow |
 | **Best for Social Media** | Kapwing | $16/mo Pro | 100+ caption style presets, browser-based, built for Instagram/TikTok/YouTube Shorts |
 | **Best Accuracy** | Happy Scribe | $17/mo Basic | AI + optional human review (99%+ accuracy), 150+ languages, SRT/VTT export |
@@ -51,7 +51,7 @@ Before the reviews, five things separate caption tools that save you hours from 
 
 ## 1. VEED — Best All-in-One Subtitle Generator
 
-**Price:** Free (watermark, 720p, 10-min limit) · Lite: $19/mo ($12/mo annual) · Pro: $49/mo (4K, 120 subtitle minutes)
+**Price:** Free (watermark, 720p, 10-min limit) · paid Creator and Pro plans (see VEED's pricing page for your currency)
 **Best for:** Creators who want subtitles, video editing, and social media export in one browser tab
 **Platforms:** Web (browser-based)
 
@@ -64,11 +64,11 @@ Before the reviews, five things separate caption tools that save you hours from 
 - **Full video editor included** — Trim, crop, add text overlays, background music, transitions, screen recording, and teleprompter — all in the same tool. If subtitles are one part of your video workflow, VEED handles most of the rest too
 
 **What could be better:**
-- The Pro plan at $49/month is expensive for creators who only need subtitles. You're paying for the full video editor whether you use it or not. If you just need SRT files, Sonix or Happy Scribe is cheaper
+- The Pro plan includes the full video editor, which you pay for whether you use it or not. If you just need SRT files, look at Sonix or Happy Scribe
 - The 10-minute video limit on the free plan is restrictive for testing with real content — most YouTube videos and podcast episodes exceed this
 - Caption accuracy is likely to be lower with heavy accents, overlapping speakers, or background music. Claimed accuracy figures such as 99%+ typically reflect ideal conditions, not real-world content
 
-**Who it's for:** Solo creators and small teams who want one tool for subtitles, video editing, and social media export. If you're already paying for a separate video editor and a separate caption tool, VEED consolidates both. The Lite plan at $12/month (annual) is competitive, but heavy users will need the Pro plan's higher minute caps.
+**Who it's for:** Solo creators and small teams who want one tool for subtitles, video editing, and social media export. If you're already paying for a separate video editor and a separate caption tool, VEED consolidates both. VEED says paid plans include unlimited subtitles within a fair-use limit of 50 hours a month.
 
 **[Try VEED →](/tools/veed)**
 
@@ -116,7 +116,7 @@ Kapwing understands that on social media, captions aren't just for accessibility
 - The Pro plan's subtitle minute cap (listed as 1,000 minutes) sounds generous but includes all AI features, not just captions. Heavy users of AI tools across the platform will hit the cap faster than expected
 - Caption accuracy is likely comparable to VEED but not as strong as Happy Scribe or Rev on challenging audio. Expect to do manual corrections on interview content
 
-**Who it's for:** Social media managers and creators who prioritize caption aesthetics as much as accuracy. If your captions need to look viral — not just be readable — Kapwing's style presets give you a head start. The Pro plan at $16/month (annual) is the most affordable option on this list for unlimited styled caption exports.
+**Who it's for:** Social media managers and creators who prioritize caption aesthetics as much as accuracy. If your captions need to look viral — not just be readable — Kapwing's style presets give you a head start. The Pro plan at $16/month (annual) covers unlimited styled caption exports.
 
 ---
 
@@ -172,7 +172,7 @@ Kapwing understands that on social media, captions aren't just for accessibility
 
 ## 6. Sonix — Best for Professional Video Production
 
-**Price:** Pay-as-you-go: $10/hr · Premium: $22/mo + $5/hr · Enterprise: custom
+**Price:** Pay-as-you-go: $10/hr · Core: $25/mo (5 hrs) · Advanced: $50/mo (20 hrs) · Pro: $80/mo (40 hrs), or $250 / $500 / $800 billed yearly · Extra hours $10/hr · Enterprise: custom
 **Best for:** Video producers, post-production teams, and editors working in Final Cut Pro, Premiere Pro, or DaVinci Resolve
 **Platforms:** Web (browser-based)
 
@@ -187,7 +187,7 @@ Kapwing understands that on social media, captions aren't just for accessibility
 **What could be better:**
 - The web-based editor is functional but dated compared to VEED and Kapwing. It handles subtitle editing well, but it's clearly designed for accuracy rather than visual appeal
 - No animated caption styles or burned-in social media captions. Sonix generates professional subtitle files, not TikTok-ready animated text. You'll need a separate tool for styled captions
-- The Premium plan at $22/month + $5/hour has a confusing hybrid pricing model. You're paying a subscription AND per-hour usage fees. At low volumes, the pay-as-you-go plan is cheaper. The Premium plan only saves money if you're consistently processing 4+ hours per month
+- Subscriptions include a set number of hours (Core is $25/month for 5), then charge $10 per extra hour. At low volumes pay-as-you-go is cheaper: Core only pays off above 2.5 hours a month
 
 **Who it's for:** Post-production professionals who need subtitle files that integrate seamlessly with their existing NLE workflow. If you edit in Premiere, Final Cut, or DaVinci Resolve, Sonix's native export formats save hours of manual subtitle importing and re-timing. If you edit in a browser-based tool or only need social media captions, Sonix is more capability than you need.
 
@@ -268,7 +268,7 @@ Opus Clip solves a different problem than the other tools on this list. Instead 
 
 ## How to Choose: Decision Framework
 
-**If you want one tool for everything (captions + video editing):** VEED ($19/mo Lite) or Descript ($24/mo Hobbyist). VEED is simpler and cheaper. Descript is more powerful if you edit long-form content.
+**If you want one tool for everything (captions + video editing):** VEED (Creator plan) or Descript ($24/mo Hobbyist). VEED is simpler. Descript is more powerful if you edit long-form content.
 
 **If caption accuracy is the priority:** Happy Scribe ($17/mo) for AI with optional human review. Rev ($25.49/mo) if you need compliance-grade output at high volume. Both export clean SRT/VTT files.
 

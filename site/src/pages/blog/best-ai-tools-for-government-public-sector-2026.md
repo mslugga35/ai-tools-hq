@@ -29,7 +29,7 @@ The tools in this guide have been vetted for government use. Each has either Fed
 | Tool | Best For | Starting Price | FedRAMP Status | Deployment |
 |------|----------|-----------------|----------------|-----------|
 | **Microsoft Azure AI (Gov)** | Overall AI platform for federal agencies | $100-500/month (pilots) | High (Complete) | Azure Government Cloud |
-| **AWS Bedrock (GovCloud)** | Multi-LLM access (Claude, GPT-4) | $0.003-0.015/token | High (Complete) | AWS GovCloud |
+| **AWS Bedrock (GovCloud)** | Multi-LLM access (Claude, GPT-4) | Per 1M tokens (varies by model) | High (Complete) | AWS GovCloud |
 | **Palantir AIP** | Defense and intelligence AI | Custom (Enterprise) | High (Complete) | FedRAMP High |
 | **Google Cloud AI (Gov)** | Document processing, ML pipelines | $50-300/month | Moderate (Complete) | Google Cloud Government |
 | **UiPath Government** | Process automation (RPA) | $150-400/robot/month | High (Complete) | On-Prem/Cloud Hybrid |
@@ -107,7 +107,7 @@ AWS Bedrock is a fully managed service that gives you access to frontier LLMs (C
 - **Serverless architecture** — no model hosting, fine-tuning infrastructure, or container orchestration to manage
 - **Knowledge Bases** — built-in RAG (retrieval-augmented generation) for connecting models to proprietary documents (case law, agency policy, classified briefs)
 - **Custom model imports** — if your agency trained a custom LLM, Bedrock can serve it
-- **Per-token pricing** — transparent, no hidden compute costs; $0.003-0.015 per token depending on model and input/output ratio
+- **Per-token pricing** — transparent, no hidden compute costs; priced per 1 million tokens, varying by model and input/output
 - **Batch processing API** — for large document processing jobs (e.g., reviewing 100,000 FOIA requests); 50% cheaper than real-time API
 - **FedRAMP High authorization** — government agencies can use immediately
 - **Guardrails** — built-in content filtering, PII masking, and toxicity detection
@@ -205,10 +205,10 @@ Google Cloud AI Government is Google Cloud Platform (GCP) deployed in FedRAMP-au
 
 **Pricing**
 
-- **Document AI extraction:** $0.015-0.04 per page (varies by document type)
-- **Vertex AI training:** $0.0004 per GPU hour; $0.0001 per TPU hour
+- **Document AI extraction:** $1.50 per 1,000 pages for OCR, $10 for layout parsing, $30 for form parsing or custom extraction (first volume tier)
+- **Vertex AI training:** billed by GPU or TPU hour (for scale, a basic NVIDIA T4 GPU lists at about $0.35 an hour; larger GPUs cost several dollars)
 - **Gemini API in GovCloud:** $0.0025-0.01 per 1K input tokens; $0.01-0.03 per 1K output tokens
-- **BigQuery:** $7.25 per TB scanned (standard edition); $50-100/month minimum for data lakes
+- **BigQuery:** $6.25 per TiB scanned on demand (first 1 TiB a month free); Standard edition is billed by slot-hour ($0.04)
 - Typical small agency spend: $50-300/month; large agencies (HHS, SSA): $10K-50K/month
 
 **Pros**
@@ -224,7 +224,7 @@ Google Cloud AI Government is Google Cloud Platform (GCP) deployed in FedRAMP-au
 
 - Document AI requires tuning for domain-specific documents (IRS forms, military contracts) — generic models work at 80%, fine-tuning gets to 95%+
 - Vertex AI has a steep learning curve for teams unfamiliar with ML engineering
-- BigQuery costs escalate quickly with large datasets (scanning 10 TB = $72.50 per query)
+- BigQuery costs escalate quickly with large datasets (scanning 10 TiB = $62.50 per query at on-demand rates)
 - No built-in responsible AI guardrails like Azure — you have to implement bias detection separately
 - GCP Government has limited regions (only U.S. datacenters); no international government options
 

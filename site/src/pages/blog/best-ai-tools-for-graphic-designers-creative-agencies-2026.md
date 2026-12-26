@@ -30,19 +30,19 @@ This guide breaks down the 8 most powerful AI design tools available today: real
 | Tool | Best For | Starting Price | Team Capacity | Speed Multiplier | Learning Curve |
 |------|----------|-----------------|---------------|--------------------|-----------------|
 | **Adobe Firefly** | Enterprise automation | $9.99/mo | Unlimited users | 4x | Moderate |
-| **Figma AI** | Collaborative teams | $12/mo (Figma Pro) | 1–100+ users | 3x | Low |
+| **Figma AI** | Collaborative teams | $16/mo (Professional, full seat) | 1–100+ users | 3x | Low |
 | **Canva Magic Studio** | SMBs & freelancers | Free–$20/mo | 1–5 users | 2.5x | Very Low |
 | **Midjourney** | Concept art & originals | $10–120/mo | Team plans available | 5x+ | High |
 | **Vectorizer.AI** | Raster-to-vector conversion | $10/month | Single user | 10x | Very Low |
 | **Khroma** | Color & pattern generation | Free–$99/mo | Single user | 3x | Low |
 | **Looka** | Logo design automation | $49–$299 per design | Single user | 8x | Very Low |
-| **Kittl** | Print-on-demand graphics | $9.99/mo | 1–3 users | 3x | Low |
+| **Kittl** | Print-on-demand graphics | $12/mo (billed annually) | 1–3 users | 3x | Low |
 
 ## Editor's Pick
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
 <strong style="color:#60a5fa;font-size:1.1em;">⭐ Editor's Pick: Adobe Firefly (Enterprise) + Figma AI (Collaboration)</strong>
-<p style="color:#cbd5e1;margin-top:0.75rem;font-size:0.95em;">For agencies scaling to 50+ monthly designs: Firefly handles batch generation and iteration at scale; Figma AI keeps teams synchronized and enables real-time feedback. Combined cost: $22–60/month per user. ROI: 300% within 6 months.</p>
+<p style="color:#cbd5e1;margin-top:0.75rem;font-size:0.95em;">For agencies scaling to 50+ monthly designs: Firefly handles batch generation and iteration at scale; Figma AI keeps teams synchronized and enables real-time feedback. Combined cost: about $26–36/month per user, before any Creative Cloud subscription. ROI: 300% within 6 months.</p>
 </div>
 
 ---
@@ -82,7 +82,7 @@ If you're not in the Adobe ecosystem or if you need cutting-edge artistic genera
 
 ## 2. Figma AI — Real-Time Design Collaboration
 
-**Pricing:** Included in Figma Pro ($12/month), Figma Teams ($144/month)  
+**Pricing:** Included in Figma Professional ($16/month per full seat); Organization is $55/month per full seat, billed annually  
 **Best For:** Design teams, collaborative workflows, rapid prototyping  
 **Speed Multiplier:** 3x–4x
 
@@ -99,7 +99,7 @@ Figma AI isn't a replacement for Figma—it's Figma with superpowers. You can ge
 **Specific Cons:**
 - Can't generate original images (only layout suggestions and copy)
 - AI suggestions are sometimes generic (needs designer refinement)
-- Requires Figma Pro minimum ($12/month + team setup overhead)
+- Requires a Figma Professional seat ($16/month per full seat + team setup overhead)
 - Doesn't integrate with design handoff to developers (limited to design canvas)
 
 **Real-World Use Case:**
@@ -187,7 +187,7 @@ If you need technical accuracy (precision matters) or if you can't handle a lear
 
 ## 5. Vectorizer.AI — Raster-to-Vector Magic
 
-**Pricing:** $10/month (subscription), $0.99–4.99 per image (pay-as-you-go)  
+**Pricing:** $9.99/month for unlimited web images (billed monthly); API plans start at $9.99/month for 50 images  
 **Best For:** Converting photos → vector graphics, logo cleanup, resizing for print  
 **Speed Multiplier:** 10x (converts in seconds vs. hours manual tracing)
 
@@ -205,7 +205,7 @@ Vectorizer.AI does one thing better than anything else: converts raster images (
 - Only handles one conversion task (not a full design tool)
 - Quality depends on input image quality (blurry input = blurry output)
 - Sometimes requires manual cleanup in Illustrator (30–60% of time is still needed)
-- Expensive for large batches ($4.99 × 50 images = $249 per batch)
+- API use is billed separately from the web app (from $9.99/month for 50 images)
 - Less effective on hand-drawn illustrations (better on photos and logos)
 
 **Real-World Use Case:**
@@ -215,7 +215,7 @@ A print design agency receives 80 client logo files per month. 40% are low-res J
 - **Monthly savings: 80 hours = 2 weeks of designer time**
 
 **When to Skip:**  
-If you only convert 1–2 images per month (pay-as-you-go costs justify it, but subscription is overkill).
+If you only convert 1–2 images per month, a subscription may be overkill (there is no pay-as-you-go option).
 
 ---
 
@@ -289,7 +289,7 @@ If you need a truly custom, heritage-quality logo or if you're doing corporate r
 
 ## 8. Kittl — Print-on-Demand Graphics Design
 
-**Pricing:** $9.99/month (Kittl Pro), $0 free tier  
+**Pricing:** $12/month billed annually (Kittl Pro), $0 free tier  
 **Best For:** Print-on-demand, t-shirt design, merchandise, social media  
 **Speed Multiplier:** 3x–4x
 
@@ -301,7 +301,7 @@ Kittl is a design tool specifically built for print-on-demand work (Printful, Me
 - Mock-up generator (show how design looks on actual product in seconds)
 - Print integration (export directly to Printful, Merch, Etsy)
 - Mobile app available
-- Affordable ($9.99/month is cheaper than Canva Pro)
+- Affordable ($12/month, billed annually)
 
 **Specific Cons:**
 - Limited to print/merchandise design (not suitable for web, packaging, complex layouts)
@@ -336,7 +336,7 @@ If you're not doing print-on-demand or merchandise design.
 - If you're converting photos → Vectorizer.AI ($10/month)
 - If you need color systems → Khroma ($99/month, but free tier works)
 - If you're making logos → Looka ($49 per project, no subscription)
-- If you're doing print → Kittl ($9.99/month)
+- If you're doing print → Kittl ($12/month, billed annually)
 
 ### Phase 3: Scale to Enterprise (Month 2+, Budget $100–300/month)
 **Goal:** Full production pipeline with AI
@@ -395,19 +395,19 @@ If you're not doing print-on-demand or merchandise design.
 - **Skip:** Figma (no team), Adobe (subscription bloat)
 
 ### For Small Agencies 3–8 Designers (Budget: $100–150/month)
-**Pick:** Figma AI ($12/month) + Adobe Firefly ($19.99/month) + Khroma ($99/month)
+**Pick:** Figma AI ($16/month) + Adobe Firefly ($19.99/month) + Khroma ($99/month)
 - Figma AI = real-time team collaboration (core value)
 - Firefly = batch generation + brand memory
 - Khroma = color system foundation
 - **Skip:** Midjourney (not production-focused), Canva (too simple for agency work)
 
 ### For Enterprise / Large Agencies 10+ Designers (Budget: $300+/month)
-**Pick:** Adobe Firefly ($54/month Creative Cloud) + Figma AI ($144/month Teams) + Midjourney ($30/month) + Khroma ($99/month)
+**Pick:** Adobe Firefly ($54/month Creative Cloud) + Figma AI ($55/month per full seat, Organization, billed annually) + Midjourney ($30/month) + Khroma ($99/month)
 - Firefly = production volume + licensing for client work
 - Figma = team coordination + handoff to developers
 - Midjourney = premium brand imagery
 - Khroma = design system colors
-- **Optional add-ons:** Kittl ($9.99/month) if doing print, Looka ($49 per logo) for logo batching
+- **Optional add-ons:** Kittl ($12/month) if doing print, Looka ($49 per logo) for logo batching
 
 ---
 

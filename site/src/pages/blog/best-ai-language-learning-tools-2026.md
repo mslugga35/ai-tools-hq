@@ -22,7 +22,7 @@ Below are the 9 AI language learning tools worth using in 2026 — ranked by AI 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
 | **Best Overall** | Duolingo Max | $14/mo (annual) | AI video calls + roleplay with GPT-4o, largest course library, free tier is genuinely useful |
-| **Best Structured Courses** | Babbel | $8/mo (annual) | Real-world conversation focus, GPT-4o partner, 14 languages, lifetime option at $299 |
+| **Best Structured Courses** | Babbel | $8.95/mo (annual) | Real-world conversation focus, GPT-4o partner, 14 languages, lifetime option at $299 |
 | **Best for Speaking Practice** | Speak | $8.25/mo (annual) | Built entirely around AI conversation, OpenAI-backed speech recognition, video-led lessons |
 | **Best Budget Option** | Talkpal AI | $4.99/mo (annual) | 130+ languages, roleplay/debate/call modes, AI conversation at half the price |
 | **Best for Immersion** | Rosetta Stone | $13.25/mo | No translation — learn like a child, new Fluency Builder track, 25 languages included |
@@ -74,7 +74,7 @@ Duolingo doesn't need an introduction — it's the most downloaded language app 
 
 ## 2. Babbel — Best Structured Courses
 
-**Price:** 12 months: $8/mo ($96/year) / 6 months: $13/mo / 3 months: $15/mo / Babbel Live: $99/mo / Group Plan: $30.95/mo for 6 / Lifetime: $299.99
+**Price:** 12 months: $8.95/mo ($107.40 billed once a year) / 6 months: $13/mo / 3 months: $15.25/mo ($45.75) / Babbel Live: $99/mo / Group Plan: $30.95/mo for 6 / Lifetime: $299.99
 **Best for:** Adults who want structured, practical conversation skills without gamification
 **Platforms:** iOS, Android, Web
 
@@ -291,7 +291,7 @@ AI can build vocabulary, drill grammar, and simulate conversation practice effec
 Duolingo (free tier or Max) is the best starting point. The gamified structure keeps beginners motivated during the hardest phase — when everything is new and progress feels slow. Once you've built basic vocabulary and grammar (typically 2-3 months), switch to or add a conversation-focused tool like Speak or Talkpal. Babbel is the best option if you want structured lessons without gamification from day one.
 
 **Is Duolingo Max worth $29.99/month?**
-Only if you'll actually use the AI features daily. The Video Call and Roleplay features use GPT-4o and are designed to feel like real conversations. But at $29.99/month ($14/month annually), you're paying more than Babbel + Talkpal combined. If you want AI conversation practice, Talkpal at $4.99/month (annual) is much cheaper and also focused on AI conversation. Duolingo Max is worth it if you're already in the Duolingo ecosystem and want everything in one app.
+Only if you'll actually use the AI features daily. The Video Call and Roleplay features use GPT-4o and are designed to feel like real conversations. But at $29.99/month ($14/month annually), you're paying about as much as Babbel + Talkpal combined. If you want AI conversation practice, Talkpal at $4.99/month (annual) is much cheaper and also focused on AI conversation. Duolingo Max is worth it if you're already in the Duolingo ecosystem and want everything in one app.
 
 **How many language apps should I use at once?**
 Two is the sweet spot: one structured course (Duolingo, Babbel, Pimsleur, or Rosetta Stone) plus one conversation practice tool (Speak, Talkpal, or HelloTalk). Three or more leads to app-switching fatigue and inconsistent practice. Consistency on one tool beats sporadic use of five. The exception is Pimsleur users, who benefit from adding a reading/writing tool since Pimsleur is audio-only.
