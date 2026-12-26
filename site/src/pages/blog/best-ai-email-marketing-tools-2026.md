@@ -58,7 +58,7 @@ We compared these ten platforms by reading each vendor's own product page and pr
 
 **Best for:** Marketing teams that already use HubSpot's CRM.
 
-**Price:** Free (for up to 2 users). Starter is $20 per seat per month at the regular price; HubSpot shows $7 as a limited-time price for new customers only. Professional is listed at $800 and $890 per month, and includes 3 core seats. Enterprise starts at $3,600 per month and includes 5 core seats.
+**Price:** Free (for up to 2 users). Starter is $20 per seat per month at the regular price; HubSpot shows $7 as a limited-time price for new customers only. Professional is $800 per month billed yearly or $890 billed monthly, and includes 3 core seats. Enterprise starts at $3,600 per month billed yearly and includes 5 core seats.
 
 **Limits:** Free allows 2,000 email sends per month with HubSpot branding. Starter includes 1,000 marketing contacts, Professional 2,000 and Enterprise 10,000. Professional and Enterprise carry a required one-time onboarding fee of $3,000 and $7,000. No free trial is listed for Marketing Hub.
 

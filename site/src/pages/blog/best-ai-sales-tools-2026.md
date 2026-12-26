@@ -58,8 +58,8 @@ Two products have changed hands. **Clari is now part of Salesloft** (merger anno
 **Price (USD).**
 - Free: 500 actions and 100 data credits per month, unlimited seats.
 - Flex: $50 per month, monthly billing only, with 3K actions and 500 data credits per month.
-- Launch: from $167 per month. Clay offers monthly or annual billing, and says annual saves 10%.
-- Growth: from $446 per month, same billing choices.
+- Launch: from $167 per month billed yearly ($185 billed monthly).
+- Growth: from $446 per month billed yearly ($495 billed monthly).
 - Enterprise: custom.
 - On Launch and Growth the price changes with the amount of actions and data credits you choose, so the starting price is not the price for every team.
 
@@ -193,7 +193,7 @@ Lavender's site says "ZoomInfo has acquired Lavender" and "The email coach retir
 | Tool | Best for | Price shown on vendor page | Free plan or trial |
 |------|----------|----------------------------|--------------------|
 | Apollo.io | Data plus outreach in one tool | Free; $49 / $79 per seat per month billed annually; Organization custom | Free plan; 14-day trial on paid plans |
-| Clay | Custom research and enrichment workflows | Free; Flex $50/mo; Launch from $167/mo; Growth from $446/mo; Enterprise custom | Free plan; free trial offered |
+| Clay | Custom research and enrichment workflows | Free; Flex $50/mo; Launch from $167/mo and Growth from $446/mo, billed yearly; Enterprise custom | Free plan; free trial offered |
 | Gong | Coaching, deal management, forecasting | Custom (per user plus platform fee) | Not stated |
 | Outreach | Engagement plus conversation intelligence | Custom (seats plus AI credits) | Not stated |
 | Salesloft (includes Clari) | Sales execution plus forecasting | Custom quote | Not stated |

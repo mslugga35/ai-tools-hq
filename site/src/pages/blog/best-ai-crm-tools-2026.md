@@ -30,7 +30,7 @@ We compared 10 products by reading each vendor's own product and pricing pages. 
 ## Short answer: which CRM fits which need
 
 - **You want to start free:** HubSpot CRM (free for up to 2 users), Zoho CRM (free for 3 users) or Attio (free for up to 3 seats).
-- **You want a low per-seat price for a small team:** Monday CRM (from $12 per seat per month on yearly billing), Zoho CRM (from US$14 per user per month) or Freshsales (from $9 per user per month billed annually).
+- **You want a low per-seat price for a small team:** Monday CRM (from $12 per seat per month on yearly billing), Zoho CRM (from US$14 per user per month billed yearly) or Freshsales (from $9 per user per month billed annually).
 - **Your team sells by phone:** Close, which has calling, SMS and email built in.
 - **You are a larger company and want an enterprise CRM:** Salesforce Sales Cloud.
 - **You want a modern, flexible data model with AI built in from the start:** Attio.
@@ -50,8 +50,8 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 **Price (USD).**
 - Free: $0 per month, "Free for up to 2 users. No credit card required."
 - CRM suite Starter: $20 per seat per month regular price. HubSpot shows a lower price, for new customers only.
-- CRM suite Professional: starts at $1,300 per month with 6 seats included; extra core seats from $45. It includes an AI customer agent.
-- CRM suite Enterprise: starts at $4,700 per month with 8 seats included; extra core seats from $75. It includes custom objects and single sign-on.
+- CRM suite Professional: starts at $1,300 per month billed yearly ($1,450 billed monthly, on an annual commitment) with 6 seats included; extra core seats from $45 billed yearly. It includes an AI customer agent.
+- CRM suite Enterprise: starts at $4,700 per month with 8 seats included (the page shows no monthly-billing option); extra core seats from $75. It includes custom objects and single sign-on.
 - Sales Hub (the sales tools): Free; Starter $20 (regular price); Professional from $100; Enterprise from $150, per seat per month.
 
 **Free plan and trial.** Free plan. Sales Hub also offers a 14-day free trial.
@@ -120,10 +120,10 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 
 **Price (USD).**
 - Free: $0 for 3 users, "Forever free". It includes contact management, reminders, reports and 5000 API calls per day.
-- Standard: US$14 per user per month. It adds email integration, built-in calling and multiple pipelines.
-- Professional: US$23 per user per month.
-- Enterprise: US$40 per user per month.
-- Zoho also lists an Ultimate edition and a lighter product, Bigin Express, at US$7 per user per month.
+- Standard: US$14 per user per month billed yearly (US$20 billed monthly). It adds email integration, built-in calling and multiple pipelines.
+- Professional: US$23 per user per month billed yearly (US$35 billed monthly).
+- Enterprise: US$40 per user per month billed yearly (US$50 billed monthly).
+- Zoho also lists an Ultimate edition and a lighter product, Bigin Express, at US$7 per user per month billed yearly.
 - The page offers monthly and annual billing and says yearly plans save up to 34%. It does not make clear which billing the displayed prices assume, so confirm on the page.
 
 **Free plan and trial.** Free edition for 3 users, and a free trial on paid editions.
@@ -141,8 +141,8 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 **Price (USD).**
 - Free: 500 actions and 100 data credits per month.
 - Flex: $50 per month, monthly billing only.
-- Launch: from $167 per month. Annual billing saves 10%.
-- Growth: from $446 per month.
+- Launch: from $167 per month billed yearly ($185 billed monthly).
+- Growth: from $446 per month billed yearly ($495 billed monthly).
 - Enterprise: custom.
 - On Launch and Growth the price changes with the actions and credits you choose.
 
@@ -229,12 +229,12 @@ One naming note: Salesforce's pricing and product pages now talk about **Agentfo
 
 | Tool | Best for | Prices shown on vendor page (USD) | Free plan or trial |
 |------|----------|-----------------------------------|--------------------|
-| HubSpot CRM | Free start | Free; CRM suite Starter $20 per seat, Professional from $1,300, Enterprise from $4,700 per month | Free for up to 2 users |
+| HubSpot CRM | Free start | Free; CRM suite Starter $20 per seat, Professional from $1,300 (billed yearly), Enterprise from $4,700 per month | Free for up to 2 users |
 | Salesforce Sales Cloud | Larger companies | $25 / $100 / $195 / $395 / $550 per user per month (billed annually above Starter) | 30-day trial |
 | Freshsales | Mid-priced small teams | $9 / $39 / $59 per user per month, billed annually | 14-day trial |
 | Pipedrive | Simple pipeline | See vendor page | 14-day trial |
-| Zoho CRM | Low cost, free edition | Free; US$14 / $23 / $40 per user per month | Free for 3 users; trial |
-| Clay | Prospect lists (not a CRM) | Free; $50; from $167; from $446; custom | Free plan; free trial |
+| Zoho CRM | Low cost, free edition | Free; US$14 / $23 / $40 per user per month billed yearly | Free for 3 users; trial |
+| Clay | Prospect lists (not a CRM) | Free; $50; from $167 and $446 billed yearly; custom | Free plan; free trial |
 | Attio | AI-first CRM | Free; Plus $50, Pro $125 per workspace per month billed monthly ($40 and $100 annual) | Free plan |
 | Monday CRM | Visual boards | $12 / $17 / $28 per seat per month yearly | 14-day trial |
 | Close | Phone-heavy teams | $35 / $99 / $139 per user per month annual; Solo $9 | 14-day trial |

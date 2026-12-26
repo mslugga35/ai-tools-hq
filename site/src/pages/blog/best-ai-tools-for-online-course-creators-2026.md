@@ -124,7 +124,7 @@ For slides and images you can also look at [Canva](https://www.canva.com) and [M
 | ChatGPT | Drafting | Free, $0 | From $8 per month | Limits on the free plan |
 | Claude | Drafting | Free, $0 | From $17 per month (annual) or $20 (monthly) | Usage limits reset every 5 hours and every week |
 | Jasper | Team marketing copy | 7-day trial | $59 per seat per month (yearly) or $69 (monthly) | Built for marketing teams |
-| Notion | Planning | Free, $0 | From $10 per seat per month | AI on Plus is a trial |
+| Notion | Planning | Free, $0 | From $10 per seat per month billed yearly | AI on Plus is a trial |
 | Pictory | Script to video | 14-day trial | From $25 per month (annual) or $29 (monthly) | 30 minutes a month on Starter, monthly billing |
 | Teachable | Hosting and selling | 7-day trial | From $29 per month (annual) or $39 (monthly) | 7.5% transaction fee on Starter |
 

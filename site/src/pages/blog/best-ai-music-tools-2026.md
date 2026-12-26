@@ -36,7 +36,7 @@ AI music tools differ most in two things: what you are allowed to do with the re
 
 **What it does:** Sells subscriptions for downloading AI-generated, royalty-free tracks.
 **Best for:** Creators (Creator plan) and music artists or producers (Artist plans).
-**Price:** Each plan shows two prices (the page says "up to 67% off with Annual"), so confirm which billing period applies. Creator $16.99 or $11.04 a month, unlimited downloads, mp3. Artist Starter $29.99 or $19.49, 10 downloads. Artist Pro $35.99 or $23.39, 20 downloads, mp3, wav and stems. Artist Unlimited $50 or $32.50, unlimited downloads. Enterprise (10+ employees) is by contact.
+**Price:** Each plan has a month-to-month price and a lower annual-billing price (monthly first below). Creator $16.99, or $11.04 a month billed yearly, unlimited downloads, mp3. Artist Starter $29.99 or $19.49, 10 downloads. Artist Pro $35.99 or $23.39, 20 downloads, mp3, wav and stems. Artist Unlimited $50 or $32.50, unlimited downloads. Enterprise (10+ employees) is by contact.
 **Limits:** No free plan is listed. Creator, Artist Starter and Enterprise list commercial use, background music use, and distribution and monetization on services such as Spotify and Apple Music. Read the licence at soundraw.io/license.
 
 ## Mubert
@@ -66,7 +66,7 @@ AI music tools differ most in two things: what you are allowed to do with the re
 |---|---|---|---|---|
 | Suno | Songs with vocals | Yes, no commercial rights | $8/mo (billed $96/yr) | Paid plans |
 | AIVA | Editable, ownable compositions | Yes, non-commercial | €11/mo + VAT, billed annually | Limited on Standard, full on Pro |
-| Soundraw | Creator and artist licensing | None listed | $11.04 or $16.99/mo (Creator) | Yes, per plan |
+| Soundraw | Creator and artist licensing | None listed | $16.99/mo, or $11.04 billed yearly (Creator) | Yes, per plan |
 | Mubert | Background music | Yes, attribution required | $14/mo monthly | Pro and up for monetized content |
 | Beatoven.ai | Video and podcast music | See vendor page | See vendor page | Non-exclusive licence per download |
 | Loudly | Instrumentals and songs | Yes | See vendor page | Paid plans |

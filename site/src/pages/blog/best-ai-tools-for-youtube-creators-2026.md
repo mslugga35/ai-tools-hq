@@ -133,7 +133,7 @@ vidIQ's Boost plan includes thumbnail creation (see below). AI Tools HQ also has
 | ChatGPT | Scripts, research | Yes | $8/mo (Go) |
 | ElevenLabs | Voiceover | Yes | $6/mo after $1 first month |
 | Synthesia | Avatar video | Yes (3-min cap, watermark) | $19/mo after $9 first month |
-| Descript | Text-based editing | Yes | $16 or $24 per person (Hobbyist) |
+| Descript | Text-based editing | Yes | $16 per person billed yearly, $24 monthly (Hobbyist) |
 | CapCut | Editing | Yes | $19.99/mo |
 | Opus Clip | Short clips | Yes | $15/mo |
 | vidIQ | Research | Yes | $16.58/mo billed yearly |

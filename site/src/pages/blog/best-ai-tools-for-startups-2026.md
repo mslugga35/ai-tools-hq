@@ -48,7 +48,7 @@ Start from the job you need done, not from the tool.
 
 **Best for:** Teams that already keep docs, wikis and roadmaps in Notion.
 
-**Price:** Notion lists Free at $0, Plus at $10 per seat per month, Business at $20 per seat per month, and custom Enterprise pricing. The page says "Save up to 20% with yearly".
+**Price:** Notion lists Free at $0, Plus at $10 per seat per month, Business at $20 per seat per month, both billed yearly ($12 and $24 billed monthly), and custom Enterprise pricing. The page says "Save up to 20% with yearly".
 
 **Limits:** AI is not fully included at $10. Plus has a "Trial of Notion AI", while Business includes 1,500 Standard credits and 500 Select credits per seat per month. Guests are free but see only pages they're invited to.
 
@@ -151,7 +151,7 @@ On November 30, 2026 the vendor announced that the Cursor desktop app "becomes t
 | Tool | Best for | Free option | Price signal (vendor pages, 23 Dec 2026) |
 |---|---|---|---|
 | Claude API | AI inside your product | No free tier; $5 minimum credit | Sonnet 5.5 $2 / $10 per MTok |
-| Notion AI | Docs + AI | Free plan; Plus has AI trial | Plus $10/seat/mo; Business $20/seat/mo |
+| Notion AI | Docs + AI | Free plan; Plus has AI trial | Plus $10/seat/mo; Business $20/seat/mo (billed yearly) |
 | Linear | Issue tracking | Free: 250 issues, 2 teams | Basic $10/user/mo; Business $16 (billed yearly) |
 | v0 | Prompt-to-app | Free: 7 messages/day | Business $100/user/mo |
 | Stripe | Payments | No setup fee | 2.9% + $0.30 domestic cards |

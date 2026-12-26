@@ -33,7 +33,7 @@ This guide compares money apps by what they are built to do. We compared them by
 
 **Best for:** Individuals and households on Apple devices. The plan lists iPhone, iPad, Mac and web.
 
-**Price:** $9 per month, or $109 billed yearly (the page presents this as a limited-time offer instead of $119).
+**Price:** $18 per month, or $119 billed yearly (the page showed a limited-time offer of $109 a year).
 
 **Limits:** Up to 3 people on one account. The page says "No tiers, no add-ons, no AI credits." It does not mention a free trial.
 
@@ -72,7 +72,7 @@ This guide compares money apps by what they are built to do. We compared them by
 | Tool | Best for | Published price | Free trial | Platforms | Notable limit |
 |---|---|---|---|---|---|
 | Monarch | Whole-picture view, couples | Core $14.99 per month or $99.99 per year; Plus $199.99 per year | 7 days | Web, iOS, Android | Plus has no monthly price |
-| Copilot Money | Apple users | $9 per month or $109 per year (limited-time offer, regular $119) | Not stated | iPhone, iPad, Mac, web | Up to 3 people |
+| Copilot Money | Apple users | $18 per month or $119 per year (limited-time offer $109) | Not stated | iPhone, iPad, Mac, web | Up to 3 people |
 | YNAB | Hands-on budgeting | $14.99 per month or $109 per year | 34 days | Ask the vendor | One currency per plan |
 | Rocket Money | Cutting subscriptions | See vendor page | See vendor page | See vendor page | See vendor page |
 | Wally | Budget without bank linking | Free; All Access $2.99 per month or $29.99 per year | Free tier | iPhone, Android | No bank sync, no web |

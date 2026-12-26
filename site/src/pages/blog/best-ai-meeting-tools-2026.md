@@ -47,7 +47,7 @@ We compared these tools by reading each vendor's own product page and pricing pa
 
 **Best for:** Individuals and small teams who want a free notetaker. Larger sales teams can look at the Business plan, which lists CRM field sync and Deal View.
 
-**Price:** Free ("Free forever"). Premium is listed at $20 and $16 per user per month; confirm which is monthly and which annual. Team shows $19 and $15 per user per month (2-user minimum). Business shows $34 and $25 per user per month (2-user minimum). Enterprise is by meeting request. Paid plans show a "90 day guarantee."
+**Price:** Free ("Free forever"). Premium is $16 per user per month billed yearly ($20 billed monthly). Team is $15 billed yearly ($19 monthly) and Business $25 billed yearly ($34 monthly), per user per month with a 2-user minimum. Enterprise is by meeting request. Paid plans show a "90 day guarantee."
 
 **Limits:** The free plan lists "Unlimited recordings + transcriptions" and "Instant AI call summaries." Advanced summaries and action items are listed under Premium and above. Fathom's own page says it saves "38-minutes per meeting on average"; that is the vendor's claim.
 
@@ -127,7 +127,7 @@ We compared these tools by reading each vendor's own product page and pricing pa
 |---|---|---|---|---|
 | Otter.ai | Free plan, 300 monthly minutes | $8.33 per user per month annual (Pro) | Yes, desktop | Searchable notes, sales/education/media |
 | Fireflies | Free plan | $10 per seat per month annual (Pro) | See vendor page | CRM and Slack sync |
-| Fathom | Free, unlimited recordings | $16 per user per month (Premium; confirm billing period) | Yes (beta) | Free start, sales on Business |
+| Fathom | Free, unlimited recordings | $16 per user per month billed yearly (Premium) | Yes (beta) | Free start, sales on Business |
 | tl;dv | Free plan | €18 per seat per month annual (Pro) | Yes | Sales and CS teams |
 | Granola | Free, 30 days of history | $14 per user per month (Business) | Yes | Bot-free notepad |
 | Krisp | 7-day trial only | $8 per user per month annual (Core) | Yes | Noise removal plus notes |

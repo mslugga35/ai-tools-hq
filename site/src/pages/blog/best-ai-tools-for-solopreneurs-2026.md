@@ -151,7 +151,7 @@ A one-person business rarely needs all eleven of these. Pick by the job you most
 
 **Best for:** People who want tasks placed on their calendar automatically.
 
-**Price:** Pro AI is $19 per seat per month. Business AI is $29 per seat per month. These are monthly prices; the page mentions an annual saving of 33% so check annual prices and the trial length at sign-up.
+**Price:** Pro AI is $19 per seat per month billed yearly ($29 billed monthly). Business AI is $29 billed yearly ($49 billed monthly). Check the trial length at sign-up.
 
 **Limits:** Pro AI includes 7,500 credits per seat per month; Business AI includes 15,000. Motion's own claims about accuracy and speed are the vendor's marketing statements.
 
@@ -161,7 +161,7 @@ A one-person business rarely needs all eleven of these. Pick by the job you most
 |---|---|---|---|
 | [Claude](/tools/claude) | General assistant | Yes, limited usage | Pro $17/mo annual or $20 monthly; Max $100/mo |
 | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=solopreneurs) | Email list | Yes, 2,500 subscribers | Pro $9/mo billed yearly |
-| [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=solopreneurs) | Contracts | Yes, 3 documents/mo | Light $10-$12/mo; Business $30-$36/mo |
+| [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=solopreneurs) | Contracts | Yes, 3 documents/mo | Light $12/mo, Business $36/mo ($10 and $30 billed yearly) |
 | [Granola](/tools/granola) | Meeting notes | Yes, 30-day history | Business $14/user/mo |
 | [Zaap](https://app.zaap.ai/create-url/?ref=matt&sub1=solopreneurs) | Link-in-bio, store | Yes | Pro $9/mo; Ultra $19/mo |
 | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=solopreneurs) | Avatar video | Yes (Basic) | Starter $19/mo; Pro $89/mo |
@@ -169,7 +169,7 @@ A one-person business rarely needs all eleven of these. Pick by the job you most
 | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=solopreneurs) | Memberships + CRM | 14-day trial | Start $37-$47/mo |
 | [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=solopreneurs) | Revenue analytics | None listed | Launch from $49/mo |
 | [Jasper](/tools/jasper) | Marketing copy | 7-day trial | Pro $59-$69/mo |
-| [Motion](/tools/motion) | Planning | Trial, length not stated | Pro AI $19/seat/mo |
+| [Motion](/tools/motion) | Planning | Trial, length not stated | Pro AI $19/seat/mo billed yearly |
 
 ## How to choose
 

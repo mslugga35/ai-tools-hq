@@ -37,7 +37,7 @@ This guide compares 9 AI tools for Shopify stores. We researched each vendor's o
 | Tool | Job | Free option | Price shown by the vendor |
 |---|---|---|---|
 | Shopify built-in AI | Admin assistant, text, images | Included with your Shopify plan | No separate charge stated |
-| Tidio | Chat support | Free plan; 7-day trial of paid plans | Starter $33 per month |
+| Tidio | Chat support | Free plan; 7-day trial of paid plans | Starter $33 per month billed yearly |
 | Jasper | Marketing copy | 7-day trial of Pro | Pro $69 per seat per month, monthly |
 | Photoroom | Product photos | Trial on Pro and Max | See vendor page |
 | Rebuy | Personalization, upsells | 14-day trial | From $25 per month per package |
