@@ -29,7 +29,7 @@ const buildToolLink = (affiliateLink: string, slug: string): string => {
   let url = affiliateLink
     .replace('https://synthesia.io?', 'https://synthesia.io/pricing?')
     .replace('https://baremetrics.com/?', 'https://baremetrics.com/pricing?')
-    .replace('https://www.signwell.com/?', 'https://app.signwell.com/accounts/sign-up?')
+    .replace('https://www.signwell.com/?', 'https://www.signwell.com/sign_up/?')
     .replace('https://emailoctopus.com/?', 'https://emailoctopus.com/pricing?')
     .replace('https://outseta.com/?', 'https://outseta.com/pricing?')
     .replace('https://www.heygen.com?', 'https://www.heygen.com/pricing?')
@@ -521,7 +521,7 @@ const faqSchema = {
           <p class="aff-label">Top Pick — Security</p>
           <strong class="aff-name">SignWell</strong>
           <p class="aff-desc">Beautiful e-signatures with tracking and templates. Trusted by 50K+ businesses.</p>
-          <a href={`https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=sidebar-${tool.slug}`} class="aff-btn" target="_blank" rel="noopener sponsored">
+          <a href={`https://www.signwell.com/sign_up/?via=matt-morales&sub1=sidebar-${tool.slug}`} class="aff-btn" target="_blank" rel="noopener sponsored">
             Try SignWell Free →
           </a>
         </div>
