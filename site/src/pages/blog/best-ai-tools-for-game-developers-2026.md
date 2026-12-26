@@ -13,7 +13,7 @@ faqs:
   - question: "Are AI-generated game assets legal to sell commercially?"
     answer: "It depends on the tool and jurisdiction, but most commercial AI art tools (Scenario, Leonardo.ai, Midjourney) grant commercial usage rights on paid tiers. The legal landscape is evolving — check each tool's Terms of Service for your specific use case. Assets you generate on paid plans with these tools are generally cleared for commercial game releases."
   - question: "What AI tools work with Unity and Unreal Engine?"
-    answer: "Unity Muse was Unity's native AI assistant, but Unity now calls it deprecated; Unity's in-editor assistant works directly in the editor. Inworld AI has plugins for both Unity and Unreal Engine for NPC AI. Blockade Labs offers a Unity SDK for AI skyboxes. Most other tools (Scenario, Meshy, Leonardo.ai) export standard file formats (PNG, FBX, OBJ, GLTF) that import into any engine."
+    answer: "Unity Muse was Unity's earlier AI product, but Unity now calls it deprecated; Unity's current assistant works directly in the editor. Blockade Labs offers a Unity SDK for AI skyboxes. Most other tools (Scenario, Meshy, Leonardo.ai) export standard file formats (PNG, FBX, OBJ, GLTF) that import into any engine."
   - question: "How much do AI game dev tools cost for indie developers?"
     answer: "Most tools in this list offer free tiers or trials that cover indie development needs. Scenario's free tier gives you 50 daily credits. Meshy's free plan gives 100 monthly credits. Blockade Labs has a free preview tier for skybox generation (no exports). Your monthly budget depends on which tools matter most to your pipeline, so add up the paid tiers you actually need."
 ---
@@ -26,7 +26,7 @@ That constraint is dissolving. AI tools in 2026 handle the parts of game develop
 
 But the tooling landscape is chaotic. Dozens of AI tools claim to help game developers, and most of them are generic image generators with a "game assets" marketing page bolted on. The tools that actually work for game development need to solve game-specific problems: style consistency across hundreds of assets, game-ready file formats and polygon counts, integration with Unity or Unreal, and the ability to iterate on a visual direction without starting from scratch every time.
 
-We compared the tools in this list using public information, looking at how they fit game development workflows — 2D sprite sheets, 3D environment props, NPC dialogue systems, voice lines, and concept art pipelines. Here are the ten that look strongest for production use.
+We compared the tools in this list using public information, looking at how they fit game development workflows — 2D sprite sheets, 3D environment props, NPC dialogue systems, voice lines, and concept art pipelines. Here are the ten we looked at; one of them, Inworld AI, has since retired its NPC tools.
 
 ---
 
@@ -36,7 +36,7 @@ We compared the tools in this list using public information, looking at how they
 
 **Best for 3D Asset Generation:** Meshy converts text descriptions or reference images into 3D models with textures, and outputs game-ready file formats (FBX, OBJ, GLTF) with adjustable polygon counts. A quick path from concept to 3D asset.
 
-**Best for NPC AI:** Inworld AI creates NPCs with persistent personalities, memories, and context-aware dialogue. Characters respond naturally to player actions without scripted dialogue trees. Has native plugins for Unity and Unreal Engine.
+**Best for Voice Acting:** ElevenLabs generates character voice lines and narration, with custom voices and many languages. (Our earlier NPC pick, Inworld AI, has retired its character tools.)
 
 ---
 
@@ -44,15 +44,15 @@ We compared the tools in this list using public information, looking at how they
 
 | Tool | Category | Best For | Starting Price | Free Tier |
 |------|----------|----------|----------------|-----------|
-| Scenario | 2D Assets | Sprites, textures, concept art with style consistency | Free / from $15 (billing period not stated) | Yes (50 daily credits) |
+| Scenario | 2D Assets | Sprites, textures, concept art with style consistency | Free / from $15 billed monthly | Yes (50 daily credits) |
 | Meshy | 3D Assets | Text-to-3D and image-to-3D model generation | Free / $20 billed monthly | Yes (100 credits/mo) |
-| Inworld AI | NPC AI | AI-driven NPC personalities and dialogue | Free / from $25 (billing period not stated) | Yes (On-Demand, up to 70 min TTS) |
+| Inworld AI | NPC AI | NPC character tools retired | Not sold for NPCs | n/a |
 | Leonardo.ai | Concept Art | High-quality concept art and marketing assets | Free / $12 billed monthly | 150 tokens/day |
-| Unity Muse (deprecated) | In-Engine AI | Unity's in-editor AI assistant (Muse is deprecated) | Included with Unity Pro, Enterprise, Industry | Personal: free trial, then $10 (billing period not stated) |
+| Unity in-editor AI (Muse is deprecated) | In-Engine AI | AI assistant inside Unity | Included with Unity Pro, Enterprise, Industry | Personal: free trial, then $10/mo |
 | Blockade Labs | Environments | 360-degree AI skyboxes and environments | Free / paid plans (see plans page) | Preview only (no exports) |
 | ElevenLabs | Voice Acting | AI voice generation for dialogue and narration | Free / $6 billed monthly | Yes (10min/mo) |
 | Ludo.ai | Game Design | Market research, game concept ideation | Free trial / $15/mo billed yearly | Free trial |
-| Promethean AI | 3D Scenes | AI-assisted environment and level assembly | Free / Custom | Yes (indie) |
+| Promethean AI | 3D Scenes | AI-assisted environment and level assembly | Free for individuals / check maker for team terms | Yes (individuals) |
 | Midjourney | Concept Art | High-fidelity concept art and visual development | $10/mo billed monthly | No |
 
 ---
@@ -61,7 +61,7 @@ We compared the tools in this list using public information, looking at how they
 
 **What it's best for:** Generating sprites, textures, concept art, UI elements, and tilesets that maintain visual consistency across your entire game — because you train the AI on your own art style.
 
-**Pricing:** Free (50 daily credits, personal and evaluation use only); Starter $15 (1,500 monthly credits); Pro $45 (5,000 monthly credits, custom model training, unlimited relaxed generations); Max $75; Enterprise custom. Billing period not stated.
+**Pricing:** Free (50 daily credits, personal and evaluation use only); Starter $15/mo (1,500 monthly credits); Pro $45/mo (5,000 monthly credits, custom model training); Max $75/mo; Enterprise custom. These are monthly prices; yearly billing saves about 33%.
 
 **Best AI feature:** Custom model training. Upload 10-15 examples of your game's art style, train a model, and every generation after that matches your visual identity. Other AI art tools generate beautiful images in random styles — Scenario generates images in *your* style.
 
@@ -92,7 +92,7 @@ The canvas editor lets you composite multiple generated elements into scenes, an
 
 **What it's best for:** Converting text descriptions or reference images into textured 3D models that export in game-ready formats — without needing any 3D modeling experience.
 
-**Pricing:** Free (100 credits/month); Pro $20 billed monthly (1,000 credits/month); Premium $40 (3,000 credits/month, billing period not stated); Ultra and Studio plans above that.
+**Pricing:** Free (100 credits/month); Pro $20 billed monthly (1,000 credits/month); Premium $40 billed monthly (3,000 credits/month); Ultra and Studio plans above that.
 
 **Best AI feature:** Image-to-3D takes a single reference image (concept art, photo, screenshot) and generates a textured 3D model from it. You can go from a 2D concept sketch to a 3D prop.
 
@@ -119,34 +119,9 @@ Output formats include FBX, OBJ, GLTF, and STL. Polygon counts are adjustable by
 
 ---
 
-## 3. Inworld AI — Best for NPC AI & Dialogue
+## 3. Inworld AI — NPC Tools Retired
 
-**What it's best for:** Creating NPCs with persistent personalities, emotional responses, memory of past conversations, and context-aware dialogue that reacts to in-game events — without writing dialogue trees.
-
-**Pricing:** Free On-Demand tier (evaluation and prototyping, up to 70 minutes of TTS); Creator $25 / Builder $100 / Developer $300 / Growth $1,500 (billing period not stated); Enterprise custom. Backed by $125M+ in funding from Lightspeed, Intel, Samsung.
-
-**Best AI feature:** Character brains. You define a character's personality, backstory, knowledge, motivations, and emotional tendencies in natural language. The AI generates contextually appropriate dialogue in real time during gameplay — not from a script, but from the character's defined personality responding to the actual game situation.
-
-Traditional NPC dialogue systems are dialogue trees — branching scripts where every possible player interaction is pre-written. This works for linear story games, but it falls apart in open-world or sandbox games where players can approach NPCs in unpredictable contexts. Writing enough dialogue to cover every scenario is impractical for most studios.
-
-Inworld replaces dialogue trees with AI-driven character brains. You describe who the character is — "A grumpy blacksmith named Hilda who lost her apprentice to the war and doesn't trust adventurers, but secretly hopes someone will bring her apprentice home" — and the AI generates appropriate dialogue for any player interaction. Ask about weapons and she's curt and professional. Ask about her apprentice and she gets defensive, then vulnerable. Come back after completing a quest related to her backstory and she remembers and responds differently.
-
-The system includes safety controls (characters won't break lore or generate inappropriate content), emotional state modeling (characters get happier, angrier, or sadder based on interactions), and memory (characters remember previous conversations and reference them later). The Unity and Unreal plugins handle the technical integration — characters lip-sync, gesture, and emote based on the AI-generated dialogue.
-
-**Pros:**
-- NPCs with genuine personality, memory, and emotional state
-- No dialogue trees to write — characters generate contextual responses
-- Unity and Unreal Engine plugins with lip-sync and gesture integration
-- Safety controls prevent lore-breaking or inappropriate responses
-- Characters remember previous conversations across play sessions
-- Scales from indie prototypes to AAA productions
-
-**Cons:**
-- Response latency — not ideal for fast-paced interactions
-- Requires internet connection for AI processing (no offline mode yet)
-- Credit-based, usage-based pricing makes cost unpredictable for larger projects
-- Characters may break character under adversarial player prompts
-- Voice synthesis quality varies — best paired with ElevenLabs for premium voice
+**What happened:** Inworld used to be our pick for AI-driven NPCs. The company now states that Inworld Runtime, its Unity and Unreal SDKs and the character tools have been retired, so we no longer recommend it for NPC characters or dialogue. Inworld now sells voice AI and model API services.
 
 ---
 
@@ -183,36 +158,23 @@ For marketing assets, Leonardo excels at generating Steam store capsule art, soc
 
 ---
 
-## 5. Unity Muse — Best for In-Engine AI Assistance
+## 5. Unity's In-Editor AI — Best for In-Engine AI Assistance
 
-**What it's best for:** AI-powered code generation, sprite creation, texture generation, and behavior scripting directly inside the Unity Editor — no context switching to external tools.
+**What it's best for:** AI help with code and editor tasks directly inside the Unity Editor, without switching to external tools.
 
-**Pricing:** Unity says "Unity Muse is a deprecated product offering." Its in-editor assistant is included in Unity Pro, Enterprise and Industry plans; Unity Personal gets a free trial, then $10 (billing period not stated). Use consumes AI credits.
+**Pricing:** The in-editor assistant is included in Unity Pro, Enterprise and Industry plans. Unity Personal gets a free trial, then $10/month. Unity's older product, Unity Muse, is deprecated, and features advertised under the Muse name should not be expected.
 
-**Best AI feature:** (Muse is deprecated; treat these as legacy features.) Muse Chat lets you describe what you want in plain English and generates C# scripts, shader code, or editor workflows. "Create a script that makes this object follow the player at half speed and stop when within 2 meters" generates a C# script.
-
-The biggest friction in game development isn't generating assets — it's integrating them. You can generate a beautiful sprite in Scenario, a 3D model in Meshy, and a skybox in Blockade Labs, but you still need to import them into Unity, write the code that makes them interactive, set up physics, create animations, and connect everything to your game logic. This integration work is where most development time actually goes.
-
-Unity Muse lives inside the editor and understands Unity's API, component system, and project structure. When you ask it to "add a health bar that depletes when the player takes damage and flashes red below 20%," it is designed to generate a C# script for the task. The aim is Unity-specific code rather than generic code.
-
-The sprite and texture generation features use AI to create assets directly in the editor. Right-click on a material slot, describe the texture you want, and Muse generates it with the correct format and resolution for your render pipeline. Treat the output as prototyping and placeholder art, and plan to replace it with final art before shipping.
-
-Muse Behavior builds AI state machines from natural language descriptions. "This enemy patrols between waypoints, chases the player when spotted within 10 meters, and returns to patrol after losing sight for 5 seconds" is meant to generate a behavior tree with the corresponding script.
+The biggest friction in game development isn't generating assets, it's integrating them. You still need to import them into Unity, write the code that makes them interactive, set up physics, create animations, and connect everything to your game logic. An assistant that lives inside the editor is aimed at that integration work.
 
 **Pros:**
-- Zero context switching — everything happens inside the Unity Editor
-- Understands Unity's API, components, and project structure
-- Code generation targets C# scripts
-- Texture and sprite generation for rapid prototyping
-- Behavior tree generation from natural language
-- In-editor assistant included with Unity Pro, Enterprise and Industry plans (use consumes AI credits)
+- Works inside the Unity Editor
+- Included with Unity Pro, Enterprise and Industry plans
 
 **Cons:**
-- Unity-only — no Unreal Engine or Godot support
+- Unity only, with no Unreal Engine or Godot support
 - Review and optimize generated code before production use
-- Sprite/texture generation is a secondary feature compared with dedicated tools like Scenario or Leonardo
-- Unity Personal needs a paid subscription after the free trial; use consumes AI credits
-- Still evolving — feature set changes with each Unity release
+- Unity Personal needs a paid subscription after the free trial
+- Feature set is still changing
 
 ---
 
@@ -276,7 +238,7 @@ The multilingual support is a game-changer for studios targeting international m
 **Cons:**
 - Free tier (10 min/mo) burns through quickly when testing voices
 - Commercial license requires a paid plan (Starter, $6/mo billed monthly, and above)
-- Mouth sync data requires additional tools (Inworld, OVR LipSync)
+- Mouth sync data requires additional tools (OVR LipSync, for example)
 - Cloned voices require consent documentation
 - Not yet indistinguishable from top-tier professional actors for protagonist roles
 
@@ -320,7 +282,7 @@ The AI-generated game design documents are starting points, not finished product
 
 **What it's best for:** Rapidly assembling 3D environments from asset libraries using AI-driven placement, scaling, and arrangement — speeding up level building.
 
-**Pricing:** Free for indie developers (under $100K revenue); Studio and Enterprise tiers with custom pricing.
+**Pricing:** A free version is offered to individuals. Check prometheanai.com for current team and commercial terms.
 
 **Best AI feature:** Natural language scene direction. Describe the environment you want — "a cluttered medieval alchemist's workshop with shelves of potions, a central worktable, dim candlelight, and herbs hanging from the ceiling" — and Promethean places, scales, and arranges assets from your library to match the description.
 
@@ -333,7 +295,7 @@ The tool works with your existing asset libraries. Point it at a folder of 3D mo
 **Pros:**
 - Natural language scene direction for rapid environment assembly
 - Works with your existing asset libraries
-- Free for indie developers under $100K revenue
+- Free version available to individuals
 - Maintains spatial coherence and interior design logic
 - Iterative refinement through natural language commands
 - Integrates with Unreal Engine and standard 3D pipelines
@@ -373,7 +335,7 @@ The lack of a dedicated application (Midjourney runs through Discord or a web in
 - Standard and Pro tiers include unlimited relaxed-mode generations
 
 **Cons:**
-- No API access for pipeline automation (v6)
+- No API access for pipeline automation
 - Discord/web interface is friction for professional workflows
 - No canvas, inpainting, or compositing tools like Scenario or Leonardo
 - $10/mo minimum — no free tier
@@ -388,9 +350,9 @@ The tools above work best in combination, not isolation. Here's how a practical 
 
 **Concept Phase:** Start with Ludo.ai for market research and concept validation. Use Midjourney for visual development — exploring art styles, character designs, and environment concepts. Use Leonardo.ai for more controlled concept art when you need specific compositions or poses.
 
-**Pre-Production:** Train a Scenario model on your finalized art direction. Use Meshy to create 3D blockouts of key assets. Generate skyboxes with Blockade Labs. Use Inworld to prototype NPC personalities and test dialogue systems.
+**Pre-Production:** Train a Scenario model on your finalized art direction. Use Meshy to create 3D blockouts of key assets. Generate skyboxes with Blockade Labs. Prototype NPC dialogue with a general language model and test it early.
 
-**Production:** Generate 2D assets with Scenario for consistency. Convert concept art to 3D with Meshy. Assemble environments with Promethean AI. Generate voice lines with ElevenLabs. Use Unity's in-editor AI assistant (Muse is deprecated) for scripting and integration work.
+**Production:** Generate 2D assets with Scenario for consistency. Convert concept art to 3D with Meshy. Assemble environments with Promethean AI. Generate voice lines with ElevenLabs. Use Unity's in-editor AI assistant for scripting and integration work.
 
 **Polish:** Iterate on voice lines with ElevenLabs until the emotional delivery matches each scene. Refine 3D environments with Promethean. Generate marketing materials and store page assets with Leonardo and Midjourney.
 
@@ -400,8 +362,8 @@ Total cost depends on which paid tiers you need. The tools don't replace human c
 
 ## Bottom Line
 
-AI game development tools in 2026 are past the novelty stage and into genuine production utility. Scenario and Meshy are built for game-ready assets. Inworld offers NPC interactions beyond traditional scripting. ElevenLabs makes voice acting accessible to any budget.
+AI game development tools in 2026 are past the novelty stage and into genuine production utility. Scenario and Meshy are built for game-ready assets. ElevenLabs makes voice acting accessible to any budget.
 
 The winners are studios that use these tools to amplify human creativity — exploring more ideas faster, iterating on concepts that would have been too expensive to test, and filling production gaps that would have required hiring specialists. The tools handle the repetitive work; your team handles the creative decisions that make your game distinct.
 
-Start with the problem that's bottlenecking your project. If it's art assets, try Scenario. If it's 3D modeling, try Meshy. If it's NPC dialogue, try Inworld. Each tool has a free tier that lets you evaluate whether it fits your workflow before committing budget. The best tool is the one that removes your biggest bottleneck, not the one with the most impressive demo reel.
+Start with the problem that's bottlenecking your project. If it's art assets, try Scenario. If it's 3D modeling, try Meshy. Each tool has a free tier that lets you evaluate whether it fits your workflow before committing budget. The best tool is the one that removes your biggest bottleneck, not the one with the most impressive demo reel.

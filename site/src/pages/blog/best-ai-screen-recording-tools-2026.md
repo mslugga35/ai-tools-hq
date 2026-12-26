@@ -33,7 +33,7 @@ We compared 15 AI screen recording tools across four workflows: quick team updat
 
 **What it's best for:** Turning raw screen recordings into polished videos without learning timeline editing — edit the transcript and the video follows.
 
-**Pricing:** Free (60 minutes of media per month); Hobbyist $16-$24/mo; Creator $24-$35/mo; Business $50-$65/mo (the page does not say which figure is billed monthly or yearly).
+**Pricing:** Free (60 minutes of media per month); Hobbyist $24/mo billed monthly ($16/mo billed yearly); Creator $35/mo ($24 yearly); Business $65/mo ($50 yearly).
 
 **Best AI feature:** Text-based video editing. Descript transcribes your recording, then lets you edit the video by editing the transcript. Delete a sentence — the corresponding video clip is removed. Rearrange paragraphs — the video reorders. It's word processing for video.
 
@@ -55,7 +55,7 @@ The learning curve is real. Descript is more complex than Loom or Tella because 
 
 **Cons:**
 - Steeper learning curve than lightweight recorders
-- Creator tier at $24-$35/mo is expensive for solo creators
+- Creator tier at $35/mo billed monthly ($24 billed yearly) is expensive for solo creators
 - Processing time on long videos — not real-time
 - Requires desktop app for full functionality
 
@@ -97,7 +97,7 @@ The free tier's 5-minute cap is the biggest limitation. Five minutes is enough f
 
 **What it's best for:** Creating polished training videos, product demos, and educational content with cursor effects, annotations, and professional-grade editing.
 
-**Pricing:** Create $249/year; Pro $599/year.
+**Pricing:** Starter $39/year; Essentials $179.88/year; Create $249/year; Pro $599/year (all billed yearly).
 
 **Best AI feature:** AI background removal replaces your webcam background without a green screen, while auto-generated captions add accurate subtitles in multiple languages — combined with cursor visualization that automatically highlights clicks and keystrokes.
 
@@ -107,7 +107,7 @@ The AI additions in the 2026 version address Camtasia's historical weakness: pos
 
 Cursor and keystroke visualization is Camtasia's unique strength for software tutorials. The tool automatically detects mouse clicks and keyboard inputs, then adds visual highlights — click ripples, keystroke callouts, and zoom effects — that guide viewers' attention to exactly what you're demonstrating. No other tool does this as well.
 
-The cost is the barrier. At $249/year for Create and $599/year for Pro, Camtasia is the most expensive option. But for teams producing training content at scale, the production quality justifies the investment.
+The cost is the barrier for the higher plans. At $249/year for Create and $599/year for Pro, they are among the most expensive options here. But for teams producing training content at scale, the production quality justifies the investment.
 
 **Pros:**
 - Most robust editing suite with timeline, effects, and animations
@@ -118,7 +118,7 @@ The cost is the barrier. At $249/year for Create and $599/year for Pro, Camtasia
 - Behavior capture auto-detects clicks and typing
 
 **Cons:**
-- Highest cost of any screen recorder ($249-599/year)
+- Upper plans are expensive (Create $249/year, Pro $599/year)
 - Desktop-only — no web-based recording
 - Steeper learning curve than lightweight tools
 - Annual subscription required (no monthly option)
@@ -191,7 +191,7 @@ For screen recording specifically, Riverside handles screen share recordings wit
 
 **What it's best for:** Creating interactive step-by-step guides automatically — record yourself clicking through a workflow and Guidde turns it into a structured tutorial with text overlays.
 
-**Pricing:** Free (25 guides); Pro $19/mo (annual); Business $39/mo (annual).
+**Pricing:** Free (25 guides); Pro $19/mo billed yearly ($29 billed monthly); Business $39/mo billed yearly ($59 billed monthly).
 
 **Best AI feature:** Records your screen, detects each click and page transition, and auto-generates an interactive step-by-step guide with screenshots, text descriptions, and numbered instructions — no writing required.
 
@@ -223,7 +223,7 @@ The limitation is scope. Guidde is purpose-built for step-by-step documentation.
 
 **What it's best for:** Sending personalized video messages to prospects with analytics that show who watched, how long, and which sections they replayed.
 
-**Pricing:** Starts at $59+/mo (contact sales for custom pricing).
+**Pricing:** Free plan; Starter price is not listed on Vidyard's pricing page (check their site); Teams and Enterprise are custom priced.
 
 **Best AI feature:** AI Video Agent generates automated video responses, while AI script generation creates personalized outreach scripts based on the recipient's profile and company — turning cold outreach into warm video communication.
 
@@ -233,7 +233,7 @@ The viewer analytics are Vidyard's core differentiator. Vidyard reports not just
 
 AI script generation creates personalized video scripts based on prospect data — company name, industry, role, recent news. The AI agent feature can auto-generate response videos for common questions, scaling video communication beyond what human recording allows.
 
-The price point reflects the enterprise sales target. At $59+/month, Vidyard costs more than every other tool on this list. But for sales teams where a single closed deal justifies months of tooling costs, the ROI math works.
+The pricing reflects a sales-team target, with team plans quoted by sales. For sales teams where a single closed deal justifies months of tooling costs, the ROI math works.
 
 **Pros:**
 - Best-in-class viewer analytics with attention heatmaps
@@ -244,7 +244,7 @@ The price point reflects the enterprise sales target. At $59+/month, Vidyard cos
 - Persona-based personalization at scale
 
 **Cons:**
-- Most expensive option at $59+/month
+- Team pricing is not published
 - Overkill for non-sales use cases
 - Requires setup and CRM integration for full value
 - Learning curve for analytics and automation features
@@ -265,10 +265,10 @@ The AI text extraction (OCR) is genuinely useful. Snagit reads text from screens
 
 Smart Move detects UI elements in screenshots and lets you reposition them. Need to change the order of buttons in a mockup? Want to crop a dialog box without cutting off content? Smart Move handles it intelligently, filling in the background behind moved elements.
 
-At $39/year, Snagit is the cheapest paid option on this list. It won't replace Descript or Camtasia for video production, but for teams that primarily need screenshots with occasional screen recordings, it's the right fit.
+At $39/year, Snagit is one of the cheapest paid options on this list. It won't replace Descript or Camtasia for video production, but for teams that primarily need screenshots with occasional screen recordings, it's the right fit.
 
 **Pros:**
-- Cheapest annual option at $39/year
+- Low annual price at $39/year
 - AI text extraction (OCR) copies text from screenshots
 - Smart Move repositions UI elements intelligently
 - AI background noise removal on recordings
@@ -304,7 +304,7 @@ The browser-based approach means no installation, which is valuable for quick re
 - AI transcription with keyword-searchable video library
 - Meeting summaries with highlights and action items
 - AI chapter generation for long recordings
-- API access on Business tier for automation
+- API access on higher tiers for automation
 - Affordable Pro tier at $19/month billed annually
 
 **Cons:**
@@ -369,7 +369,7 @@ Guidde. Record a workflow and get a step-by-step guide with screenshots and inst
 Vidyard. Viewer analytics show who watched what, and AI scripts personalize outreach at scale.
 
 **You mostly need screenshots with occasional recordings:**
-Snagit. The cheapest option with the best annotation tools and OCR text extraction.
+Snagit. A low-cost option with strong annotation tools and OCR text extraction.
 
 **You want maximum quality at zero cost:**
 OBS Studio with LocalVocal and NVIDIA Broadcast plugins. Free, unlimited, and local — but requires setup.

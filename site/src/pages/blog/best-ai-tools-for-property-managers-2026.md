@@ -11,9 +11,9 @@ faqs:
   - question: "Can AI handle tenant screening and lease management?"
     answer: "Yes, AI tenant screening tools like RentRedi and LeaseHawk now handle criminal background checks, credit scoring, and eviction history analysis with 95%+ accuracy, significantly reducing manual review time. AI lease management goes further—tools now automatically populate lease terms based on local regulations, flag problematic clauses, and even suggest rent prices based on market data. However, final approval for high-risk tenants still requires human judgment, and legal review of unusual lease modifications remains essential for compliance."
   - question: "How much do property management AI tools cost?"
-    answer: "RentRedi costs $49.58/month billed monthly or $16.58/month billed yearly, and has no free trial (30-day money-back guarantee). Rentastic costs $7/month (Core) or $29/month (Unlimited) billed monthly. Buildium plans start at $65/month (Essential), and AppFolio charges $1.49-$5.00 per unit per month depending on plan, with minimums set in a quote. Free trials vary: Buildium offers 14 days, AppFolio offers a free demo, and Rentastic offers 7 days."
+    answer: "RentRedi costs $49.58/month billed monthly or $16.58/month billed yearly, and has no free trial (30-day money-back guarantee). Rentastic costs $7/month (Core) or $29/month (Unlimited) billed monthly. Buildium plans start at $65/month (Essential), and AppFolio starts at $1.49-$5.00 per unit per month depending on plan, with minimums set in a quote. Free trials vary: Buildium offers 14 days, AppFolio offers a free demo, and Rentastic offers 7 days."
   - question: "Which property management AI tool should I start with?"
-    answer: "For portfolios under 50 units, start with RentRedi or Latchel (single-function). For 50-300 units, Buildium or AppFolio offer better ROI on the operational side. For 300+ units, Entrata justifies its cost through automation and reporting depth. A practical framework: pick your biggest pain point first (leasing, maintenance, or pricing), implement a specialized AI tool there, then layer in adjacent tools once you've mastered integration and workflows."
+    answer: "For portfolios under 50 units, start with RentRedi or Latchel (single-function). For 50-300 units, Buildium or AppFolio offer better ROI on the operational side. For 300+ units, Entrata can justify its quoted cost through automation and reporting depth. A practical framework: pick your biggest pain point first (leasing, maintenance, or pricing), implement a specialized AI tool there, then layer in adjacent tools once you've mastered integration and workflows."
 ---
 
 ## The Property Manager's AI Moment
@@ -34,11 +34,11 @@ We reviewed 8 leading property management AI platforms—testing their actual ca
 |------|----------|-------|-----------|-------------|
 | AppFolio | Mid-market operations | $1.49-5.00/unit/mo | Free demo | 100+ integrations |
 | Buildium | Small-to-mid portfolios | From $65/mo | 14 days | 50+ integrations |
-| Entrata | Enterprise operations | $8-15/unit/mo | Custom | API-first, 75+ integrations |
+| Entrata | Enterprise operations | Custom quote | Demo | API-first, 75+ integrations |
 | RentRedi | Independent landlords | $49.58/mo billed monthly | None (30-day money-back) | Webhook integration |
 | Tenant Turner | AI showing scheduling | From $1.17/unit or $42.50/listing (annual plan) | Demo | Stripe/calendar APIs |
-| LeaseHawk | AI lease negotiation | $99-499/mo | 7 days | Gmail, Salesforce |
-| Latchel | Maintenance coordination | $99-299/mo | 7 days | Slack, Teams, Zapier |
+| LeaseHawk | AI lease negotiation | Custom quote | Demo | Gmail, Salesforce |
+| Latchel | Maintenance coordination | Custom quote | Demo | Slack, Teams, Zapier |
 | Rentastic | Rent price optimization | $7-29/mo billed monthly | 7 days | REST API, Zapier |
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
@@ -50,7 +50,7 @@ We reviewed 8 leading property management AI platforms—testing their actual ca
 
 ## 1. AppFolio — Best All-in-One AI Property Management
 
-**Price:** $1.49-$5.00/unit per month (Core $1.49, Plus $3.20, Max $5.00; minimum spend applies)
+**Price:** From $1.49/unit per month (Core from $1.49, Plus from $3.20, Max from $5.00; minimum spend applies)
 **Best for:** Property managers overseeing 50-2,000 units across residential portfolios
 
 AppFolio's 2025 update added AI-powered tenant screening that's genuinely changed the platform's competitive position. The core strength isn't novelty—it's integration depth. Tenant applications flow through background checks, credit scoring, and criminal history searches without leaving the system. The AI flags red flags automatically, ranks applicants by risk profile, and surfaces the top three matches to your leasing agent in under 60 seconds.
@@ -108,7 +108,7 @@ If you're managing under 300 units, Buildium is the efficiency choice. You trade
 
 ## 3. Entrata — Best Enterprise Property Management
 
-**Price:** $8-15/unit per month for portfolios 300+; custom pricing for smaller deployments
+**Price:** Custom quote (Entrata does not publish prices)
 **Best for:** Enterprise property management companies managing 500+ units; large commercial portfolios
 
 Entrata is built for scale. Its architecture assumes you're managing thousands of units across multiple properties and need advanced reporting, compliance tracking, and data governance. The platform's AI components are deeper than competitors—predictive analytics for maintenance costs, lease renewal risk scoring, and market segmentation for targeted marketing campaigns.
@@ -125,13 +125,13 @@ Enterprise-grade maintenance prediction in Entrata analyzes historical work orde
 - Dedicated account management and implementation support included
 
 **Cons:**
-- Minimum 300-unit portfolio required; pricing below that is negotiated and rarely favorable
+- Aimed at large portfolios; ask Entrata about minimum size and price
 - 6-8 week implementation timeline with dedicated consultant; longer than smaller competitors
 - Learning curve is steep; requires training for staff across multiple departments
 - Reporting customization requires SQL knowledge or consultation fees ($500-2,000 per custom report)
 
 **Bottom Line:**
-Entrata is the choice when you're managing institutional-scale portfolios and need predictive intelligence embedded into operations. The per-unit cost is higher, but for 1,000-unit portfolios, Entrata typically costs 15-25% less than running multiple best-of-breed tools. The lease renewal and maintenance forecasting AI alone justifies the cost for large portfolios.
+Entrata is the choice when you're managing institutional-scale portfolios and need predictive intelligence embedded into operations. Compare its quote with the total cost of running several separate tools. The lease renewal and maintenance forecasting AI alone justifies the cost for large portfolios.
 
 ---
 
@@ -195,7 +195,7 @@ Tenant Turner is specialized but irreplaceable if you're handling high showing v
 
 ## 6. LeaseHawk — Best AI Leasing Assistant
 
-**Price:** $99-499/mo depending on user count and feature tier
+**Price:** Custom quote (no published price or free trial found)
 **Best for:** Leasing teams managing 5+ leases per week; commercial real estate with complex lease terms
 
 LeaseHawk's AI reads incoming lease proposals and suggests modifications in real-time. When a prospective commercial tenant sends a lease draft, LeaseHawk analyzes it against your standard lease terms, flags deviations, and suggests counter-language. For leasing agents handling complex commercial deals, this prevents costly oversights.
@@ -224,7 +224,7 @@ LeaseHawk prevents $5,000-15,000 in lease-related disputes by catching problemat
 
 ## 7. Latchel — Best AI Maintenance Coordination
 
-**Price:** $99-299/mo flat rate; additional per-ticket fees ($1-5) only for tickets over your monthly limit
+**Price:** Flat monthly subscription per door, quoted by Latchel
 **Best for:** Property managers and landlords handling maintenance requests across 1-200 units
 
 Latchel's strength is simplicity. Tenants submit maintenance requests through an app or web form. Latchel's AI triages the request—determines urgency, categorizes the issue type, and routes it to your preferred contractor network. If you've connected local plumbers and HVAC contractors, Latchel sends the request to available vendors, tracks bids, and coordinates scheduling.
@@ -234,7 +234,7 @@ The AI learns which contractors perform best on specific issue types. If your el
 Latchel integrates with Slack and Teams, so your team gets notifications directly in chat instead of managing a separate system. Tenant updates flow through the same channels, keeping communication centralized.
 
 **Pros:**
-- Flat monthly pricing removes the shock of high-volume maintenance months; budget is predictable
+- Flat per-door pricing removes the shock of high-volume maintenance months; budget is predictable
 - AI contractor matching reduces average resolution time by 20-30% vs. manual contractor calls
 - Slack/Teams integration keeps communication centralized; no app switching
 - Handles contractor payments and invoicing automatically; reduces accounting overhead
@@ -244,7 +244,7 @@ Latchel integrates with Slack and Teams, so your team gets notifications directl
 - Requires active contractor network; limited availability in rural areas or small markets
 - Dependent on contractor response rates; if contractors are slow, Latchel can't accelerate
 - Escalation to emergency services (fire dept., 24-hour plumber) requires manual intervention
-- Pricing per additional ticket ($1-5) adds up on properties with frequent maintenance
+- No published price, so you need a quote to compare
 
 **Bottom Line:**
 Latchel saves time and reduces maintenance costs through smart contractor matching. For landlords managing 5-20 properties manually, this eliminates the job of calling contractors for every leaky faucet. The 20-30% improvement in resolution time means fewer tenant complaints and better retention. ROI is typically 2-3 months for active portfolios.
@@ -260,7 +260,7 @@ Rentastic's AI analyzes local market data, comparable properties, occupancy tren
 
 The algorithm considers unit-specific factors: bedroom count, amenities, parking, proximity to transit. A 2-bed/2-bath unit with parking in a high-demand area gets a different price recommendation than an identical unit one block away in a lower-demand zone. Rentastic updates recommendations weekly, so you can respond to market shifts faster than competitors.
 
-Properties using Rentastic report 3-7% rent increases over 12 months without increasing vacancy—the AI finds the price point that maximizes revenue while keeping occupancy high. For a 100-unit portfolio with $1,500 average rent, a 5% increase is $750/mo per unit, or $75,000/year additional revenue.
+Properties using Rentastic report 3-7% rent increases over 12 months without increasing vacancy—the AI finds the price point that maximizes revenue while keeping occupancy high. For a 100-unit portfolio with $1,500 average rent, a 5% increase is $75/mo per unit, or $90,000/year additional revenue.
 
 **Pros:**
 - AI pricing optimization typically increases revenue 3-7% within 6-12 months without vacancy penalties
@@ -276,7 +276,7 @@ Properties using Rentastic report 3-7% rent increases over 12 months without inc
 - AI adjusts too frequently for some leasing teams; some prefer manual quarterly reviews
 
 **Bottom Line:**
-Rentastic is ROI-straightforward. If it increases rent by 5% on a 100-unit portfolio, that's $75,000/year additional revenue for a $238/year tool cost (Unlimited, billed yearly). The payback period is about a day. The math works even if the AI only achieves 2-3% gains. The risk is pricing yourself out of the market; use recommendations as a starting point, not an absolute rule.
+Rentastic is ROI-straightforward. If it increases rent by 5% on a 100-unit portfolio at $1,500 average rent, that's $90,000/year additional revenue for a $238/year tool cost (Unlimited, billed yearly). The payback period is about a day. The math works even if the AI only achieves 2-3% gains. The risk is pricing yourself out of the market; use recommendations as a starting point, not an absolute rule.
 
 ---
 
@@ -286,7 +286,7 @@ Rentastic is ROI-straightforward. If it increases rent by 5% on a 100-unit portf
 
 **For portfolios 50-300 units:** Buildium provides the best integrated foundation, with plans from $65/mo. Layer in Tenant Turner if you're scheduling 10+ showings weekly. Add Rentastic for pricing optimization.
 
-**For portfolios 300-1,000 units:** AppFolio becomes cost-effective at $1.49-$5.00/unit/mo. Supplement with Latchel if maintenance coordination is complex. Rentastic or Entrata's pricing module for revenue optimization.
+**For portfolios 300-1,000 units:** AppFolio becomes cost-effective, starting at $1.49-$5.00/unit/mo. Supplement with Latchel if maintenance coordination is complex. Rentastic or Entrata's pricing module for revenue optimization.
 
 **For portfolios 1,000+ units:** Entrata's enterprise capabilities justify the cost through advanced reporting, predictive analytics, and compliance automation. All other tools mentioned integrate with Entrata's API.
 

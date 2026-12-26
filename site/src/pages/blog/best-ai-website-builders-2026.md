@@ -23,7 +23,7 @@ We've compared the 10 leading AI website builders across startup viability, ente
 
 | Tool | Best For | Starting Price |
 |------|----------|-----------------|
-| **v0.dev** | Developers building custom, component-based sites | Free (with Vercel account) |
+| **v0.dev** | Developers building custom, component-based sites | Free (7 messages/day) |
 | **Bolt.new** | Launching full-stack prototypes in minutes | Free tier available |
 | **Lovable** | Non-technical founders wanting production-ready quality | $25/month (Pro) |
 
@@ -33,9 +33,9 @@ We've compared the 10 leading AI website builders across startup viability, ente
 
 **What it's best for:** Developers and technical founders building customizable, modern web applications with reusable component libraries.
 
-**Pricing:** Free (requires Vercel account). Optional paid integrations through Vercel.
+**Pricing:** Free; Plus $30 per user/month; Business $100 per user/month.
 
-**Free trial:** Unlimited free generation; comes with Vercel's free tier ($0/month for hobby projects).
+**Free trial:** Free plan limited to 7 messages per day.
 
 **Best AI feature:** V0 generates entire React component libraries from natural language descriptions. You describe a "payment form with Stripe integration and dark mode toggle," and it produces production-ready code using shadcn/ui components, Tailwind CSS, and modern React patterns. The tool understands design systems and ships code that works immediately without debugging.
 
@@ -129,7 +129,7 @@ Lovable aims to ship designs production-ready: responsive across devices, fast-l
 
 **What it's best for:** Designers and teams building visually sophisticated, interactive websites with complex animations and microinteractions.
 
-**Pricing:** Free tier for basic projects; Basic at $10/month for a custom domain and more.
+**Pricing:** Free tier for basic projects; Basic at $10/month billed yearly for a custom domain and more.
 
 **Free trial:** Full free tier; premium features on paid plan.
 
@@ -289,11 +289,11 @@ The trade-off is sophistication for simplicity. Squarespace prioritizes design b
 
 **What it's best for:** Bootstrap startups, small businesses, and individuals needing an affordable all-in-one solution.
 
-**Pricing:** $2.99/month (48-month term, paid upfront); $10.99/month renewal. Hosting included.
+**Pricing:** $10.99/month regular renewal price. A promotional $2.99/month applies to a 48-month term paid upfront. Hosting included.
 
 **Free trial:** No free trial; 30-day money-back guarantee.
 
-**Best AI feature:** Hostinger's AI builder generates complete sites from simple text prompts and handles hosting, email, and SSL automatically. The AI isn't as sophisticated as premium builders but is effective for straightforward business sites, blogs, and portfolios. The value proposition is simplicity and price: $2.99/month on the 48-month term for hosting + builder + SSL + email is aggressively cheap.
+**Best AI feature:** Hostinger's AI builder generates complete sites from simple text prompts and handles hosting, email, and SSL automatically. The AI isn't as sophisticated as premium builders but is effective for straightforward business sites, blogs, and portfolios. The value proposition is simplicity and price: A promotional $2.99/month on the 48-month term for hosting + builder + SSL + email is aggressively cheap, but it renews at $10.99/month.
 
 Hostinger is the budget option, but doesn't feel cheap in execution. The platform generates serviceable sites quickly; security is included, and the hosting is aimed at small-to-medium traffic sites.
 
@@ -320,7 +320,7 @@ Basic customization (colors, fonts, images) is meant to be simple. For a solo co
 
 **What it's best for:** Startups building landing pages for idea validation, pre-launch signups, and rapidly testing market demand without full site complexity.
 
-**Pricing:** Free tier available; Pro at $8/month.
+**Pricing:** Free tier available; check Mixo's site for current paid prices.
 
 **Free trial:** Full free tier indefinitely.
 
@@ -359,7 +359,7 @@ The simplicity is both strength and weakness. Mixo sites look simple because the
 | **Hosting Included** | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Custom Code Access** | ✓ | ✓ | Limited | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | **Learning Curve** | High | Medium | Low | Medium | Low | High | Low | Low | Low | Very Low |
-| **Starting Price** | Free | Free | $25/mo | Free | Free | $14/mo billed yearly | $29/mo billed yearly | $25/mo billed monthly | $2.99/mo (48-month term) | Free |
+| **Starting Price** | Free | Free | $25/mo | Free / $10/mo billed yearly | Free | $14/mo billed yearly | $29/mo billed yearly | $25/mo billed monthly | $10.99/mo ($2.99 promo, 48-month term) | Free |
 
 *Stars are our editorial judgment from public information, not test results.*
 
@@ -386,7 +386,7 @@ A: v0.dev, Bolt.new, and Framer allow code access or exports. 10Web (WordPress) 
 A: It depends on the project. Mixo and Bolt.new are built for the fastest starts; Lovable, v0.dev, and Durable take longer; Wix, Squarespace, Hostinger, and 10Web take longer still for a polished site; and Framer depends on animation complexity.
 
 **Q: Which builder has the lowest total cost?**
-A: Hostinger ($2.99/month on the 48-month term, $10.99/month renewal, includes hosting) is the absolute cheapest for full sites. Mixo free tier works for landing pages. v0.dev is free if you use Vercel's free hosting. For long-term budgets beyond the introductory term, factor in Hostinger's renewal pricing; it becomes less cheap.
+A: Among paid plans here, Hostinger is one of the cheapest at first: a promotional $2.99/month on the 48-month term, then $10.99/month at renewal, with hosting. Framer's Basic plan is $10/month billed yearly. Mixo free tier works for landing pages. v0.dev has a free plan limited to 7 messages per day. For long-term budgets beyond the introductory term, factor in Hostinger's renewal pricing; it becomes less cheap.
 
 **Q: Can AI builders handle complex business logic (bookings, subscriptions, etc.)?**
 A: Bolt.new handles impressive backend logic. Wix and 10Web have mature booking/subscription features. Lovable can scaffold these but may require manual refinement. Simpler builders (Mixo, Durable, Hostinger) are limited to basic forms and static content.

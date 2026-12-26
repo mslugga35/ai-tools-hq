@@ -21,7 +21,7 @@ We researched AI-powered design tools across common workflows: social media grap
 
 ## 1. Canva Magic Studio — Best All-Around AI Design Platform
 
-**Price:** Free / Pro $18/mo billed monthly ($12/mo billed yearly) / Business $20/user/mo (replaces Teams; billing period not stated)
+**Price:** Free / Pro $18/mo billed monthly ($12/mo billed yearly) / Business $25/user/mo billed monthly or $250/user/yr billed yearly (replaces Teams)
 **Free Plan:** Yes (limited AI credits)
 **Free Trial:** 30 days (Pro)
 
@@ -77,8 +77,8 @@ Midjourney is used for categories such as product photography, editorial illustr
 
 ## 3. Recraft V3 — Best for Brand Designers & Vector Output
 
-**Price:** Free (50 daily credits) / Basic $12/mo / Advanced $33/mo / Pro $60/mo (all billed monthly)
-**Free Plan:** Yes (50 credits/day)
+**Price:** Free (limited credits) / Basic $12/mo / Pro $20/mo / Teams $22/seat/mo (all billed monthly)
+**Free Plan:** Yes (limited credits; images are public)
 **Free Trial:** N/A (free tier available)
 
 Recraft stands out for what AI design tools can do. Unlike every other image generator that outputs rasters, Recraft generates true vector graphics — SVGs you can scale to billboard size without a single pixel. For brand designers, logo creators, and anyone who needs scalable assets, this is a game-changer.
@@ -94,7 +94,7 @@ The real-time collaboration features put Recraft closer to Figma territory than 
 - Mockup generator and video generation built in
 
 **Cons:**
-- 50 free credits/day sounds generous but burns fast with iterations
+- Free plan credits are limited and burn fast with iterations
 - Vector quality occasionally needs manual cleanup in Illustrator
 - Less photorealistic than Midjourney for camera-style imagery
 - Smaller community means fewer prompting guides and resources
@@ -133,7 +133,7 @@ Image quality has improved substantially with the Firefly Image 3 model. It's no
 
 ## 5. Figma AI — Best for Product & UI Design
 
-**Price:** Free / Professional $16/seat/mo / Organization $55/seat/mo billed annually / Enterprise $90/seat/mo billed annually
+**Price:** Free / Professional $16/seat/mo billed annually ($20 billed monthly) / Organization $55/seat/mo billed annually / Enterprise $90/seat/mo billed annually
 **AI Credits:** Included per seat (3,000/mo on a Professional full seat); extra credits can be bought
 **Free Trial:** Yes
 
@@ -161,25 +161,25 @@ Component finding is another time-saver. Instead of browsing through your design
 
 ## 6. Microsoft Designer — Best Free AI Design Tool
 
-**Price:** Free (monthly credits) / Copilot Pro $20/mo
+**Price:** Free (monthly credits) / Microsoft 365 Premium $19.99/mo (Copilot Pro is no longer sold)
 **Free Plan:** Yes (generous)
 **Free Trial:** N/A
 
-Microsoft Designer deserves more attention than it gets. The free tier is legitimately useful — monthly free credits for AI image generation, AI-powered layout suggestions, and access to DALL-E 3 for image creation. For individuals and small teams who can't justify a monthly subscription, Designer offers a useful amount of free AI design capability.
+Microsoft Designer deserves more attention than it gets. The free tier is legitimately useful — monthly free credits for AI image generation and AI-powered layout suggestions. For individuals and small teams who can't justify a monthly subscription, Designer offers a useful amount of free AI design capability.
 
-The DALL-E 3 integration produces solid results, especially for social media graphics and marketing materials. The automatic layout suggestions take your generated images and drop them into professionally designed templates with appropriate text placement, color schemes, and sizing for various platforms (Instagram, Facebook, LinkedIn, etc.).
+The image generator produces solid results, especially for social media graphics and marketing materials. The automatic layout suggestions take your generated images and drop them into professionally designed templates with appropriate text placement, color schemes, and sizing for various platforms (Instagram, Facebook, LinkedIn, etc.).
 
 The integration with Microsoft 365 is the hidden advantage. Generated designs flow directly into PowerPoint, Word, and Teams. For enterprise teams already on Microsoft's stack, this is frictionless — no exporting, no file format issues, no additional accounts to manage.
 
 **Pros:**
 - Free tier with monthly credits for AI design
-- DALL-E 3 image generation produces quality results
+- Built-in image generation produces quality results
 - Seamless integration with Microsoft 365 apps
 - Auto-layouts for multiple social platforms in one click
 
 **Cons:**
 - Design customization is more limited than Canva
-- Advanced features require Copilot Pro ($20/mo)
+- Higher AI limits need a paid Microsoft 365 plan (Microsoft 365 Premium is $19.99/mo)
 - Template selection is smaller than Canva's library
 - No vector output or advanced design tools
 
@@ -217,7 +217,7 @@ The 2.0 model also handles general image generation well. It's not Midjourney qu
 
 ## 8. Kittl — Best for Print & Merch Design
 
-**Price:** Free / Pro $19/mo / Expert $49/mo (both billed monthly) / Max (see Kittl's pricing page)
+**Price:** Free / Pro $19/mo / Expert $49/mo / Max $85/mo (all billed monthly)
 **Free Plan:** Yes (limited daily credits)
 **Free Trial:** N/A
 
@@ -307,7 +307,7 @@ The mixed-editing mode is worth mentioning. You can upload a photo, use AI to ex
 | Midjourney | Image quality | $10/mo | No | Excellent | No | Fair |
 | Recraft | Brand & vectors | $12/mo billed monthly | Yes | Great | **Yes** | Good |
 | Adobe Firefly | Creative Cloud users | $9.99/mo billed monthly | Yes | Good | No | Fair |
-| Figma AI | UI/UX design | $16/seat/mo | Yes | Limited | Yes (via Figma) | N/A |
+| Figma AI | UI/UX design | $16/seat/mo billed annually | Yes | Limited | Yes (via Figma) | N/A |
 | Microsoft Designer | Free design | Free | **Yes** | Good | No | Fair |
 | Ideogram | Text-heavy graphics | $20/mo billed monthly | No | Good | No | **Excellent** |
 | Kittl | Print & merch | $19/mo billed monthly | Yes | Good | Some | Good |
@@ -344,4 +344,4 @@ We did not run our own hands-on tests, so treat the quality comparisons as our r
 
 The best tool depends on your workflow. Most professional teams end up using 2-3 tools from this list — a general design platform (Canva or Adobe Express) plus a specialized image generator (Midjourney, Recraft, or Ideogram). Start with your most common use case and expand from there.
 
-*Pricing and features are current as of April 2026. We review this guide quarterly and update it when significant changes occur.*
+*Prices were checked in December 2026. Check each maker's site for current pricing.*

@@ -25,7 +25,7 @@ We felt the hype was overblown, so we decided to look into it ourselves. Our tea
 
 ## 1. Gamma — Best Overall AI Presentation Tool
 
-**Price:** Free (with limits), Pro at $20/month  
+**Price:** Free (with limits); check Gamma's site for current paid plan prices  
 **Free Trial:** Yes, free plan with 400 credits, no time limit  
 **Best AI Feature:** Natural language slide generation + design system auto-application
 
@@ -112,7 +112,7 @@ Its AI was built to know when *not* to add things. Compared with Canva, which te
 
 ## 4. SlidesAI — Best Google Slides Add-on
 
-**Price:** Free, Pro at $10/user/month billed monthly ($120/user/year billed yearly)  
+**Price:** Free, Pro at $120/user/year billed yearly (about $10/user/month); check SlidesAI for the month-to-month price  
 **Free Trial:** Yes, free Basic plan (200 credits/month, up to 10 slides)  
 **Best AI Feature:** Seamless Google Slides integration + outline-to-deck in seconds
 
@@ -200,7 +200,7 @@ Design is positioned as solid and functional rather than as polished as Beautifu
 ## 7. Decktopus — Best for Quick One-Off Decks
 
 **Price:** Pro at $9.99/month billed yearly ($24.99/month billed monthly); no free plan  
-**Free Trial:** Signup credits (enough for a 3-slide deck)  
+**Free Trial:** No free plan listed; check Decktopus for trial terms  
 **Best AI Feature:** Instant deck generation from single input (no outline needed)
 
 Decktopus takes the minimalist approach. You give it one piece of information—a topic, a product name, a business idea—and it builds a complete deck from scratch. No outline required. A prompt like "sustainable packaging startup" is meant to be enough for it to build a business plan presentation without you specifying the structure.
@@ -286,7 +286,7 @@ Downsides: Learning curve is steep. The Prezi paradigm takes time to learn, so t
 
 ## 10. Microsoft Copilot for PowerPoint — Best for Enterprise
 
-**Price:** Included with Microsoft 365 subscription  
+**Price:** Included with Microsoft 365 Personal and Family (usage limits apply); work plans need a paid Copilot add-on  
 **Free Trial:** Yes, Microsoft 365 trial available  
 **Best AI Feature:** Native integration with Microsoft ecosystem + organizational data accessibility
 
@@ -303,7 +303,7 @@ Design quality doesn't exceed Gamma or Beautiful.ai, but for enterprise, it's no
 **Pros:**
 - Seamless integration with Microsoft 365
 - Understands and applies organizational branding and standards
-- Accessible to any Microsoft 365 subscriber (no additional cost)
+- Included in personal Microsoft 365 plans (work plans pay extra for Copilot)
 - Strong security and compliance for enterprise environments
 
 **Cons:**
@@ -329,7 +329,7 @@ We researched each tool using public information such as vendor websites, pricin
 
 ## Final Verdict
 
-**If you need the best overall tool:** Gamma. Strong on design consistency and narrative structure. The free tier is limited, and Pro is $20/month.
+**If you need the best overall tool:** Gamma. Strong on design consistency and narrative structure. The free tier is limited; check Gamma's site for paid prices.
 
 **If design is non-negotiable:** Beautiful.ai. Looks premium. Stays consistent.
 

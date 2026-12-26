@@ -33,15 +33,15 @@ We compared nine of the best options using public information. Here's what each 
 
 | Use Case | Best Pick | Price | What It Replaces |
 |---|---|---|---|
-| Complete brand identity (logo + colors + fonts) | Looka | $20-96 | $2,000+ designer consultation |
+| Complete brand identity (logo + colors + fonts) | Looka | $20 or $65 one-time; Brand Kit $96/year | $2,000+ designer consultation |
 | Artistic/creative logos with fine control | Midjourney | $10-30/mo billed monthly | Stock libraries + Fiverr artists |
-| Concept exploration (fast, cheap) | DALL-E 3 | $20/mo ChatGPT+ or per-use | Mood boards + Pinterest boards |
+| Concept exploration (fast, cheap) | ChatGPT Images (replaced DALL-E 3) | Free (limited) or $20/mo ChatGPT Plus | Mood boards + Pinterest boards |
 | Text-heavy logos (badges, wordmarks) | Ideogram | $20/mo billed monthly (no free plan) | Hand-lettering designer |
-| Completely free option | Hatchful by Shopify | Free | Logo templates, limited options |
+| Completely free option | Shopify Logo Maker (was Hatchful) | Free | Basic logo options |
 | Minimalist/modern geometry | Brandmark | $35-195 one-time | Adobe Stock + local freelancer |
 | Tech startup vibes (gradients, clean lines) | LogoAI | $10 for a 7-day trial, then $20/mo | Design template libraries |
-| Full brand packages (logo + social + business cards) | Designs.ai | $9.90-79/mo billed yearly | Entire agency workflow |
-| All-in-one for non-designers | Tailor Brands | $20-99 | Hiring a brand consultant |
+| Full brand packages (logo + social + business cards) | Designs.ai | $9.90-79/mo (check billing term) | Entire agency workflow |
+| All-in-one for non-designers | Tailor Brands | See Tailor Brands' site | Hiring a brand consultant |
 
 ---
 
@@ -63,7 +63,7 @@ The workflow is straightforward. You tell Looka about your business (industry, v
 - Works for every industry and style
 
 **Cons:**
-- Premium files are pricey if you only want the logo ($20)
+- Vector files need the $65 Premium package (the $20 Basic package is a single PNG)
 - Can feel corporate if you want experimental/artistic
 
 ---
@@ -78,7 +78,7 @@ The downside: it's not optimized for logos. You might get a beautiful image that
 
 **Price:** $10/month (Basic) to $30/month (Standard), billed monthly; $8 and $24 per month billed yearly
 
-**Free Tier:** Limited free trial (about 25 free prompts, then paid)
+**Free Tier:** None (no free trial on the website or Discord)
 
 **Pros:**
 - Highest creative ceiling—truly unique logos possible
@@ -95,13 +95,13 @@ The downside: it's not optimized for logos. You might get a beautiful image that
 
 ---
 
-## 3. DALL-E 3 — Best for Quick Concept Exploration
+## 3. DALL-E 3 (now ChatGPT Images) — Best for Quick Concept Exploration
 
-DALL-E 3 is the fast-casual option. No specialized interface, no logo-specific settings—just a text prompt and an image. It's good for rapid concept testing when you're still figuring out what you want. "What would a logo for a productivity app look like if it was shaped like a checklist?"
+DALL-E 3 has been replaced by ChatGPT Images, the image generator built into ChatGPT. It is the fast-casual option. No specialized interface, no logo-specific settings—just a text prompt and an image. It's good for rapid concept testing when you're still figuring out what you want. "What would a logo for a productivity app look like if it was shaped like a checklist?"
 
-This is your brainstorming tool, not your final answer tool. But if you're comparing five different conceptual directions and need to visualize them quickly, DALL-E 3 through ChatGPT+ is the fastest way to test ideas.
+This is your brainstorming tool, not your final answer tool. But if you're comparing five different conceptual directions and need to visualize them quickly, ChatGPT Images is the fastest way to test ideas.
 
-**Price:** $20/month ChatGPT Plus, or pay-per-use through the API
+**Price:** Free with limits, or $20/month ChatGPT Plus
 
 **Free Tier:** Limited image creation on ChatGPT Free; ChatGPT Plus includes more
 
@@ -124,7 +124,7 @@ This is your brainstorming tool, not your final answer tool. But if you're compa
 
 Ideogram has one superpower: it renders readable text inside designs. Most AI generators butcher text (scrambled letters, floating words, nonsensical fonts). This matters if your logo is a wordmark, a badge with text, or a monogram.
 
-The downside: Ideogram is newer and smaller than Midjourney or DALL-E. The community is smaller. The iteration tools aren't as polished. But if you specifically need readable text in your logo, nothing else comes close.
+The downside: Ideogram is newer and smaller than Midjourney or ChatGPT. The community is smaller. The iteration tools aren't as polished. But if you specifically need readable text in your logo, nothing else comes close.
 
 **Price:** Plus at $20/month billed monthly ($16/month billed yearly); pay-as-you-go credits also available
 
@@ -147,25 +147,25 @@ The downside: Ideogram is newer and smaller than Midjourney or DALL-E. The commu
 
 ## 5. Hatchful by Shopify — Best Free Option
 
-If you're bootstrapping and have zero dollars, Hatchful is free (Shopify now calls the tool Shopify Logo Maker). And it's not terrible. You describe your business, answer a few questions, and it generates logos from templates. It's limited (it is template-based), but for a placeholder that's better than Comic Sans in a square, it works.
+If you're bootstrapping and have zero dollars, Shopify Logo Maker (formerly Hatchful) is free. And it's not terrible. You enter your brand name, and its AI generates logo options that you can edit or regenerate. It's limited, but for a placeholder that's better than Comic Sans in a square, it works.
 
-The real value: if you already use Shopify, Hatchful integrates natively. Your logo can populate your store instantly. This is the only tool on the list with real platform integration.
+If you already use Shopify, you can add the downloaded logo to your store.
 
 This is not for logos you're proud of. It's for "we need something in the next 10 minutes and have no budget." It's a tactical tool, not a strategic one.
 
 **Price:** Free
 
-**Free Tier:** 100% free, no paid tier
+**Free Tier:** Free; you give an email address to get the files
 
 **Pros:**
 - Completely free
 - Integrated with Shopify stores
 - Fast, simple process
-- Download all formats
-- No account required
+- High-resolution PNG download
+- Made by Shopify
 
 **Cons:**
-- Very limited style variety (template-based, not generative)
+- Limited style variety
 - Outputs look generic/corporate
 - Can't customize colors or fonts much
 - Not suitable for brands you care about
@@ -233,7 +233,7 @@ The workflow is templated. You answer questions about your brand, it generates l
 
 The tradeoff: the designs are template-based, not fully custom. If you want a unique logo, you'll feel constrained. But if you want a complete visual system that's cohesive, professional, and ready to deploy, nothing beats the speed.
 
-**Price:** $9.90/month (Go) to $79/month (Pro), billed yearly
+**Price:** $9.90/month (Go) to $79/month (Pro); check whether the price shown is for yearly billing
 
 **Free Tier:** Limited trial, then paid
 
@@ -260,7 +260,7 @@ It's the least intimidating tool on the list. If you've never used any design so
 
 The downside: the quality is good but not exceptional. It's not going to blow anyone away. But it's professional enough, and it's fast.
 
-**Price:** $20-99 depending on package
+**Price:** Check Tailor Brands' site for current pricing
 
 **Free Tier:** Limited (can generate, but limited downloads)
 
@@ -283,11 +283,11 @@ The downside: the quality is good but not exceptional. It's not going to blow an
 
 | Tier | Budget | Tool | Best For |
 |---|---|---|---|
-| **Bootstrap** | $0-20 | Hatchful (free) or DALL-E 3 ($20) | Side projects, MVPs, testing ideas |
+| **Bootstrap** | $0-20 | Shopify Logo Maker (free) or ChatGPT Images | Side projects, MVPs, testing ideas |
 | **Startup** | $20-100 | Looka ($20-96) or LogoAI ($10 trial, then $20/mo) | Early-stage companies, product launches |
 | **Scale** | $100-500 | Looka Brand Kit ($96/year billed yearly) + designer revision | Established brands, professional rebrand |
 
-**Bootstrap ($0-20):** Start with Hatchful or a free DALL-E trial. If you need something quick and have zero budget, you can get a passable logo quickly. Downside: it looks like a template.
+**Bootstrap ($0-20):** Start with Shopify Logo Maker or ChatGPT's free image tool. If you need something quick and have zero budget, you can get a passable logo quickly. Downside: it looks like a template.
 
 **Startup ($20-100):** Spend $20-96 on Looka or LogoAI. You get a professional, cohesive logo that looks intentional. This is the sweet spot for product launches, MVPs, and early-stage companies.
 

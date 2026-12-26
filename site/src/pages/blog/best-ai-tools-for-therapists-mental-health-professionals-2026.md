@@ -11,7 +11,7 @@ faqs:
   - question: "Are AI therapy tools HIPAA compliant?"
     answer: "Reputable AI therapy tools are designed with HIPAA compliance as a baseline requirement. Tools like Mentalyc, Blueprint Health, and SimplePractice maintain BAAs (Business Associate Agreements), encrypt data at rest and in transit, and undergo regular security audits. However, compliance is shared responsibility — therapists must verify BAA signing, configure access controls properly, and never paste patient data into non-HIPAA tools like ChatGPT. Always request the vendor's SOC 2 report and signed BAA before onboarding."
   - question: "How much do therapy AI tools cost?"
-    answer: "Clinical documentation AI (Mentalyc) runs $19.99-$119.99/month per clinician, billed monthly. Practice management platforms run from $49-$99/month for SimplePractice, billed monthly (TherapyNotes pricing not confirmed). Outcome measurement tools (Blueprint Health) cost $69-$129 per seat per month. Patient engagement chatbots (Limbic) are typically covered by health systems, not individual practices. Most tools offer 14-30 day free trials. ROI appears within 30-60 days for documentation tools — therapists typically save 5-8 hours weekly on notes."
+    answer: "Clinical documentation AI (Mentalyc) runs $19.99-$119.99/month per clinician, billed monthly. Practice management platforms run from $49-$99/month for SimplePractice, billed monthly, and from $69/month for a solo TherapyNotes user. Outcome measurement tools (Blueprint Health) cost $69-$129 per seat per month. Patient engagement chatbots (Limbic) are typically covered by health systems, not individual practices. Most tools offer 14-30 day free trials. ROI appears within 30-60 days for documentation tools — therapists typically save 5-8 hours weekly on notes."
   - question: "Can AI write therapy notes for me?"
     answer: "AI can draft therapy notes based on session recordings or structured inputs, but the clinician must review and sign every note. Tools like Mentalyc listen to sessions (with patient consent) and generate SOAP, DAP, or progress notes in your preferred format within minutes. The AI handles structure, formatting, and clinical language — you verify accuracy, add clinical impressions, and ensure the note reflects your professional judgment. Most therapists report 70-80% time savings on documentation while maintaining note quality."
 ---
@@ -36,13 +36,13 @@ But in 2026, therapy is changing. A new class of AI tools designed specifically 
 | Tool | Primary Use | Starting Price | Best For | HIPAA | Free Trial |
 |------|-------------|-----------------|----------|-------|-----------|
 | **Mentalyc** | Session notes | $19.99/month (billed monthly) | Solo practitioners, documentation speed | Yes (BAA) | 14 days |
-| **Blueprint Health** | Outcome measurement | $69/seat/month | Evidence-based treatment tracking | Yes (BAA) | 30 days |
+| **Blueprint Health** | Outcome measurement | $69/seat/month | Evidence-based treatment tracking | Yes (BAA) | Free trial |
 | **SimplePractice** | Practice management | $49/month (billed monthly) | All-in-one suite (scheduling, billing, notes) | Yes (BAA) | 30 days |
 | **Limbic** | Patient screening | Enterprise | Intake automation, crisis detection | Yes (BAA) | Custom demo |
-| **TherapyNotes** | Insurance billing | $45/month | Therapists who code and bill in-house | Yes (BAA) | 14 days |
-| **Alma** | Group practice ops | $60/month per provider | Group practices, referral networks | Yes (BAA) | 30 days |
+| **TherapyNotes** | Insurance billing | $69/month (solo) | Therapists who code and bill in-house | Yes (BAA) | 30 days |
+| **Alma** | Group practice ops | $125/month, or $1,140/year | Group practices, referral networks | Yes (BAA) | Not listed |
 | **Woebot Health** | Patient engagement | None | Retired June 30, 2025; no new accounts | n/a | n/a |
-| **Upheal** | Session analytics | $39/month (AI Notes) | Supervision, quality assurance, skill development | Yes (BAA) | Free trial |
+| **Upheal** | Session analytics | Free plan; $39/month (AI Notes) | Supervision, quality assurance, skill development | Yes (BAA) | Free trial |
 
 ---
 
@@ -108,7 +108,7 @@ What makes this clinically relevant: Blueprint uses validated instruments recogn
 
 SimplePractice is the heavyweight here — not a single-purpose tool but a complete practice management platform. It handles scheduling, client intake, session notes, progress notes, treatment plans, insurance credentialing, payment processing, and client communication. Thousands of therapists and psychiatrists use it as their backbone.
 
-The AI angle: SimplePractice recently integrated AI-assisted clinical notes. You can start a note with a prompt or outline, and the AI fills in templates. The note generation is less sophisticated than Mentalyc (its Note Taker add-on transcribes sessions), but it's integrated into a platform you're already using for scheduling and billing, which saves context-switching.
+The AI angle: SimplePractice recently integrated AI-assisted clinical notes. You can start a note with a prompt or outline, and the AI fills in templates. The note generation is less sophisticated than Mentalyc (its Note Taker, a paid add-on at $35/month, transcribes sessions), but it's integrated into a platform you're already using for scheduling and billing, which saves context-switching.
 
 What matters: SimplePractice is battle-tested. Your patients can book appointments online, you get reminders, they pay via the portal, you document, and insurance claims flow out. It's not the slickest UX, but it works. HIPAA compliance is real — signed BAA, regular audits, encryption throughout.
 
@@ -158,7 +158,7 @@ What matters: Limbic is designed for systems with dozens or hundreds of therapis
 
 ## 5. TherapyNotes — Best for Insurance Billing
 
-**Price:** $45–$80/month  
+**Price:** $69/month for a solo clinician; group practices $89 for the first clinician and $60 for each additional one  
 **Best for:** Therapists who handle their own billing and CPT coding
 
 TherapyNotes is the EHR built specifically for therapists who bill insurance. It has no bells and whistles, but every bell and whistle it has is optimized for the claim submission workflow: CPT code selection, diagnosis code matching, treatment plan generation that satisfies insurance requirements, billing dashboards, claim tracking, patient statements.
@@ -175,10 +175,9 @@ What matters: Insurance billing is a compliance minefield. If you code wrong, cl
 - Strong in denials management
 
 **Cons:**
-- Limited to documentation and billing (no scheduling or client portal)
+- AI features are a paid add-on
 - Less polished UI than SimplePractice
 - Smaller user community = fewer integration options
-- Requires therapist to handle scheduling separately
 
 **Bottom line:** If you're a solo practitioner billing insurance directly, TherapyNotes saves you hours on coding and claims management. If your practice does capitated or sliding-scale-only work, skip it.
 
@@ -186,7 +185,7 @@ What matters: Insurance billing is a compliance minefield. If you code wrong, cl
 
 ## 6. Alma — Best for Group Practice Management
 
-**Price:** $60–$100 per provider/month  
+**Price:** $125/month, or $1,140 per year (about $95/month); check Alma for taxes and any first-year offer  
 **Best for:** Group therapy practices, multi-location clinics, clinicians working in referral networks
 
 Alma is a newer all-in-one platform specifically designed for group practices. It combines client management, scheduling, insurance credentialing, AI-assisted notes, and financial reporting in one interface. It also has a unique referral network feature — therapists can share clients within the Alma network and manage warm handoffs.
@@ -239,7 +238,7 @@ What mattered: Woebot was typically not purchased by solo practitioners; it was 
 
 ## 8. Upheal — Best Session Analytics
 
-**Price:** $39/month for AI Notes, $99/month for EHR Pro (billed monthly in advance)  
+**Price:** Free plan; $39/month for AI Notes, $99/month for EHR Pro (billed monthly in advance)  
 **Best for:** Therapists in training, supervisors, practices focused on skill development and quality assurance
 
 Upheal is a quality assurance tool. You record your sessions (with patient consent), and Upheal analyzes them for therapeutic techniques: did you use open-ended questions? Did you validate the client's emotions? Did you reflect back what they said? It scores your session against evidence-based practices and gives you feedback.
@@ -286,8 +285,8 @@ Ask yourself these questions:
 - No (sliding scale, capitated, etc.) → Mentalyc, Blueprint Health, or Alma
 
 **4. What's your budget?**
-- Under $100/month → Mentalyc or Blueprint Health
-- $100–200/month for integrated tools → SimplePractice or Alma
+- Under $100/month → Mentalyc (entry plans), Blueprint Health, SimplePractice or TherapyNotes
+- $100–200/month → Alma (monthly), or add-ons and higher tiers
 - Enterprise/custom → Limbic, group rates on any platform
 
 **5. How important is AI-specific features?**

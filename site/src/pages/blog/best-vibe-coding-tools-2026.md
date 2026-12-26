@@ -31,19 +31,19 @@ It's a workflow shift, not just a tool upgrade. The mental model changes from "w
 
 | Tool | Best For | Price | Code Export | Backend Support |
 |------|----------|-------|-------------|-----------------|
-| **Lovable** | Non-devs shipping products | Free / $25 (billing period not stated) | ✅ GitHub | ✅ Supabase native |
-| **Bolt.new** | Full-stack prototypes | Free / $25 (billing period not stated) | ✅ Full | ✅ Yes |
-| **v0.dev** | Developer UI components | Free / $30 per user (Plus, billing period not stated) | ✅ Full | ⚠️ Via Vercel integrations |
-| **Replit** | Beginners, zero setup | Free Mode / $20 Core (billing period not stated) | ✅ Download | ✅ Built-in PostgreSQL |
-| **Cursor (now Grok Build)** | Developers with codebase context | Free / from $8 (billing period not stated) | N/A (IDE) | N/A |
-| **Windsurf (now Devin Desktop)** | Developers wanting a free tier | Free / $20 Pro (billing period not stated) | N/A (IDE) | N/A |
+| **Lovable** | Non-devs shipping products | Free / $25/mo billed monthly | ✅ GitHub | ✅ Supabase native |
+| **Bolt.new** | Full-stack prototypes | Free / $25/mo billed monthly | ✅ Full | ✅ Yes |
+| **v0.dev** | Developer UI components | Free / $30 per user per month (Plus) | ✅ Full | ⚠️ Via Vercel integrations |
+| **Replit** | Beginners, zero setup | Core $20/mo billed monthly | ✅ Download | ✅ Built-in PostgreSQL |
+| **Cursor (now Grok Build)** | Developers with codebase context | Free / from $8/mo billed monthly | N/A (IDE) | N/A |
+| **Windsurf (now Devin Desktop)** | Developers wanting a free tier | Free / $20/mo Pro | N/A (IDE) | N/A |
 | **Claude Code** | Complex autonomous tasks | $20/mo billed monthly | N/A (terminal) | N/A |
 
 ---
 
 ## 1. Lovable — Best Vibe Coding Tool for Non-Developers
 
-**Price:** Free (5 build credits/day, up to 30 a month) / $25 Pro / $50 Business (billing period not stated) / Enterprise custom
+**Price:** Free (5 build credits/day, up to 30 a month) / $25/month Pro / $50/month Business, billed monthly / Enterprise custom
 
 Lovable (formerly GPT Engineer) is the tool that most closely matches the vibe coding ideal. You describe an app, it builds it. When something breaks, you describe the fix in plain English. There's no terminal, no package.json, no deployment scripts. Just a chat interface and a live preview.
 
@@ -61,7 +61,7 @@ The GitHub sync means your code is always version-controlled. You can export it 
 
 ## 2. Bolt.new — Best for Full-Stack Speed
 
-**Price:** Free (1M tokens/month, 300K daily limit) / $25 Pro (10M tokens/month, billing period not stated)
+**Price:** Free (1M tokens/month, 300K daily limit) / $25/month Pro billed monthly (10M tokens/month)
 
 Bolt runs a complete Node.js environment in your browser. Describe an app, and Bolt builds the frontend, backend, database schema, and wires it all together. What makes Bolt uniquely fast: it installs npm packages mid-session, runs your code live, and handles state management without asking you to explain it.
 
@@ -77,7 +77,7 @@ For vibe coding, Bolt's pitch is **complexity tolerance**: it is designed to kee
 
 ## 3. v0.dev — Best for Developer UI Components
 
-**Price:** Free ($0/month, $5 monthly credits, 7-message daily limit) / Plus $30 per user (includes $30 monthly credits, billing period not stated). The $20/month Premium plan is being sunsetted for new users
+**Price:** Free ($0/month, $5 monthly credits, 7-message daily limit) / Plus $30 per user per month (includes $30 monthly credits). The $20/month Premium plan is being sunsetted for new users
 
 v0 is Vercel's generative UI tool. It produces React + Tailwind code from descriptions or screenshots. The output uses TypeScript, prop interfaces, and shadcn/ui primitives. Developers use v0 to bootstrap component libraries they'll maintain long-term.
 
@@ -93,27 +93,27 @@ For vibe coding, v0's role is **UI generation**, not app building. You describe 
 
 ## 4. Replit — Best for Zero-Setup Vibe Coding
 
-**Price:** Free Mode (up to 30 hours of chat, up to 60 projects) / Core $20 (billing period not stated; page also shows $18/month billed annually)
+**Price:** Core $20/month billed monthly ($18/month billed yearly) / Pro $100/month ($90 billed yearly). The pricing page lists no free plan.
 
 Replit is the easiest entry point for absolute beginners. There's nothing to install. Open a browser, describe your app, and Replit's Agent builds it — frontend, backend, database, and deployment. From "I want a task management app" to a live URL.
 
-Replit's Agent (now on version 3) supports 50+ programming languages, includes built-in PostgreSQL, and deploys automatically. Free Mode is limited to up to 30 hours of chat and up to 60 projects. The Core plan at $20 includes $20 towards more powerful models.
+Replit's Agent supports 50+ programming languages, includes built-in PostgreSQL, and deploys automatically. The Core plan at $20/month includes up to 30 hours of chat and up to 60 projects on Free Mode, plus $20 towards more powerful models.
 
 **Who it's for:** Complete beginners, hackathon participants, and anyone who needs a working prototype fast without any infrastructure knowledge.
 
 **Limitations:** Effort-based pricing is unpredictable — heavy Agent usage has cost some users $350 in a single day. Cloud-only with no offline mode. Development environment resources are limited for larger projects.
 
-[Try Replit Free →](/tools/replit-ai)
+[Try Replit →](/tools/replit-ai)
 
 ---
 
-## 5. Cursor — Best Vibe Coding Tool for Developers
+## 5. Cursor (now Grok Build) — Best Vibe Coding Tool for Developers
 
-**Price:** Cursor is now Grok Build. Free (limited agent requests) / Plus $8 / Premium $30 / Super $100 / Ultra $200 (billing period not stated)
+**Price:** Cursor is now Grok Build. Free (limited agent requests) / Plus $8 / Premium $30 / Super $100 / Ultra $200 per month, billed monthly
 
 Cursor (now Grok Build) is what vibe coding looks like when you're a developer who still writes code. It's a full VS Code fork with AI at its core. Describe what you want in the Composer, and Cursor plans, edits across multiple files, and shows you exactly what changed. You stay in the editor — Cursor does the legwork.
 
-For vibe coding specifically, Cursor's **Background Agents** are the killer feature. You describe a feature, Cursor works on it in the background while you do something else, and you review the changes when it's done. It's the closest thing to delegating to a junior developer who's actually good.
+For vibe coding specifically, the **cloud agents** (Premium plan and up) are the killer feature. You describe a feature, the agent works on it in the background while you do something else, and you review the changes when it's done. It's the closest thing to delegating to a junior developer who's actually good.
 
 **Who it's for:** Full-stack developers and team leads who want to vibe code within a production-grade editor with full codebase context.
 
@@ -125,11 +125,11 @@ For vibe coding specifically, Cursor's **Background Agents** are the killer feat
 
 ## 6. Windsurf (now Devin Desktop) — Vibe Coding for Developers
 
-**Price:** Free (light quota) / $20 Pro (billing period not stated)
+**Price:** Free (light quota) / $20/month Pro
 
-Windsurf (formerly Codeium) is now Devin Desktop, a standalone AI code editor with its Cascade agentic assistant. The free tier gives a light quota to code with agents, with limited model availability. Pro at $20 adds full model availability and cloud agents.
+Windsurf (formerly Codeium) is now Devin Desktop, a standalone AI code editor. Its Devin Local agent has replaced the older Cascade assistant. The free tier gives a light quota to code with agents, with limited model availability. Pro at $20 adds full model availability and cloud agents.
 
-Cascade handles multi-step tasks — file creation, refactoring, debugging — with less manual guidance than traditional autocomplete tools. Context awareness indexes your codebase and produces suggestions that understand your project's patterns.
+Devin Local is built to handle multi-step tasks — file creation, refactoring, debugging — with less manual guidance than traditional autocomplete tools. Context awareness indexes your codebase and produces suggestions that understand your project's patterns.
 
 **Who it's for:** Developers and students who want agentic coding features with a free tier to start.
 
@@ -141,7 +141,7 @@ Cascade handles multi-step tasks — file creation, refactoring, debugging — w
 
 **Price:** Included with Claude Pro ($20/mo billed monthly) / Max (from $100/month)
 
-Claude Code is the vibe coding tool for tasks that require actual reasoning — not just component generation. It lives in your terminal. You describe a complex task ("refactor this Express API into microservices and write tests"), and Claude Code plans, executes, and commits the work. With a 200k token context window, it handles large codebases other tools can't.
+Claude Code is the vibe coding tool for tasks that require actual reasoning — not just component generation. It lives in your terminal. You describe a complex task ("refactor this Express API into microservices and write tests"), and Claude Code plans, executes, and commits the work. With a large context window, it is built to work across large codebases.
 
 For vibe coding, Claude Code is most powerful as a **problem solver**. When Lovable or Bolt generates broken code, Claude Code can diagnose why and fix it. When you're debugging a production issue at 2am, it can trace through your entire codebase and find the root cause.
 
@@ -161,7 +161,7 @@ For vibe coding, Claude Code is most powerful as a **problem solver**. When Lova
 | Complete beginner | **Replit** | Zero setup |
 | Developer with existing codebase | **Cursor (now Grok Build)** | Best in-editor agentic workflow |
 | Developer wanting a free tier | **Windsurf (now Devin Desktop)** | Free tier with a light agent quota |
-| Complex task / legacy code | **Claude Code** | 200k context, best reasoning |
+| Complex task / legacy code | **Claude Code** | Large context, strong reasoning |
 
 ---
 

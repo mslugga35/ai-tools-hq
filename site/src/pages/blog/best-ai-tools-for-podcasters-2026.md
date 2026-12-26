@@ -9,7 +9,7 @@ faqs:
   - question: "Can AI tools really improve podcast quality?"
     answer: "Yes. AI-powered editing tools like Descript remove filler words, silence gaps, and mouth clicks automatically — tasks that used to take an audio engineer hours by hand. ElevenLabs can generate professional intros and outros that sound broadcast-quality. And AI transcription tools like Otter.ai produce show notes and timestamps that drive discoverability on search engines. The quality ceiling hasn't changed (that still depends on your content), but the production floor has risen dramatically."
   - question: "What's the minimum AI budget for a new podcaster?"
-    answer: "Zero dollars. Claude (free tier) handles episode research and scripting. Otter.ai (free tier, 300 min/month, 30 min per conversation) covers transcription. Canva (free tier) creates cover art. That's enough to launch and produce your first 10 episodes without spending a cent. Once you're committed and publishing weekly, Descript ($24/mo) is the single best investment — it replaces a dedicated audio editor. Add ElevenLabs ($6/mo, billed monthly) for professional intros when your listener count crosses 500."
+    answer: "Zero dollars. Claude (free tier) handles episode research and scripting. Otter.ai (free tier, 300 min/month, 30 min per conversation) covers transcription. Canva (free tier) creates cover art. That's enough to launch and produce your first 10 episodes without spending a cent. Once you're committed and publishing weekly, Descript ($24/mo, billed monthly) is the single best investment — it replaces a dedicated audio editor. Add ElevenLabs ($6/mo, billed monthly) for professional intros when your listener count crosses 500."
   - question: "Will listeners know if I use AI tools?"
     answer: "Not if you use them correctly. AI editing tools clean up audio the same way a human editor would — removing filler words, normalizing volume, reducing background noise. Listeners hear a better show, not 'AI-generated content.' Where AI becomes noticeable (and potentially off-putting) is when it replaces the host entirely. Use AI to enhance your production quality and workflow, not to replace your personality and perspective. That's what makes your podcast unique."
   - question: "Which AI tool should a podcaster learn first?"
@@ -33,13 +33,13 @@ The tools below are organized by production stage. You don't need all 10 to star
 
 | Workflow Stage | Best Pick | Price | What It Replaces |
 |---|---|---|---|
-| **Editing & Production** | [Descript](/tools/descript) | Free – $35/mo | Audio engineer |
+| **Editing & Production** | [Descript](/tools/descript) | Free – $35/mo (billed monthly) | Audio engineer |
 | **Voice & Intros** | [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) | Free – $22/mo | Voice actor for intros |
 | **Episode Research** | [Claude](/tools/claude) | Free – $20/mo | Hours of manual research |
 | **Guest Research** | [Perplexity AI](/tools/perplexity-ai) | Free – $20/mo | Endless Googling |
-| **Transcription** | [Otter.ai](/tools/otter-ai) | Free – $16.99/mo | Manual transcription services |
-| **Short Clips** | [Opus Clip](/tools/opus-clip) | Free – $29 | Manual clip editing |
-| **Cover Art & Graphics** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Outsourcing design |
+| **Transcription** | [Otter.ai](/tools/otter-ai) | Free – $16.99/mo (billed monthly) | Manual transcription services |
+| **Short Clips** | [Opus Clip](/tools/opus-clip) | Free – $29/mo | Manual clip editing |
+| **Cover Art & Graphics** | [Canva AI](/tools/canva-ai) | Free – $18/mo (billed monthly) | Outsourcing design |
 | **Content Repurposing** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Manual blog/social writing |
 | **Video Promos** | [Synthesia](https://synthesia.io?via=matt-morales) | From $19/mo | Video production team |
 | **Planning & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/seat | Spreadsheet chaos |
@@ -68,7 +68,7 @@ Beyond episode prep, Claude handles the tedious production writing: episode desc
 - Free tier handles 5-10 episode prep sessions per week
 
 **Cons:**
-- No web browsing — pair with Perplexity for real-time research
+- Web search is built in, but Perplexity is better set up for source-first research
 - Scripted episodes can sound stiff if you read Claude's output verbatim — use it as structure, not a teleprompter
 - Free tier throttles during peak hours
 
@@ -77,7 +77,7 @@ Beyond episode prep, Claude handles the tedious production writing: episode desc
 ### 2. Perplexity AI — Best for Guest Research and Trending Topics
 
 **Price:** Free / $20/mo (Pro)
-**Free Tier:** Yes — 5 Pro searches/day
+**Free Tier:** Yes — 3 Pro Searches/day
 
 Perplexity solves the part of episode prep that Claude can't: real-time information. When you're researching a guest, a trending topic, or breaking news in your niche, you need current data with sources — not a language model's training data from months ago.
 
@@ -89,7 +89,7 @@ For topic-based episodes, Perplexity's focus modes let you search specific sourc
 - Every answer includes citations — verify claims before putting them on air
 - Focus modes target Reddit, academic, YouTube, or general web sources
 - Real-time data that Claude and ChatGPT can't match
-- Free tier's 5 Pro searches/day is enough for weekly episode prep
+- Free tier's 3 Pro Searches/day is enough for weekly episode prep
 
 **Cons:**
 - Not as strong for creative tasks — use Claude for scripting and outlines
@@ -102,7 +102,7 @@ For topic-based episodes, Perplexity's focus modes let you search specific sourc
 
 ### 3. Descript — Best All-in-One Podcast Editor
 
-**Price:** Free / $24/mo (Hobbyist) / $35/mo (Creator)
+**Price:** Free / $24/mo (Hobbyist) / $35/mo (Creator), billed monthly ($16 and $24 billed yearly)
 **Free Tier:** Yes — 1 hour of transcription
 
 Descript changed podcast editing the way Google Docs changed word processing. Instead of scrubbing through a waveform and cutting audio by timestamp, you edit a text transcript. Delete a sentence from the transcript, and Descript removes it from the audio. Rearrange paragraphs, and the audio follows. If you can edit a document, you can edit a podcast.
@@ -138,12 +138,12 @@ The voice library includes hundreds of natural-sounding voices across accents, a
 
 Voice cloning is where ElevenLabs gets genuinely powerful for podcasters. Clone your own voice with a few minutes of sample audio, and you can generate voiceovers, corrections, and inserts in your voice without re-recording. Realized you mispronounced a guest's company name after editing? Generate a corrected clip in your cloned voice and drop it in. This saves the nightmare of setting up your mic again to record a 5-second fix.
 
-For podcasters who want to reach international audiences, ElevenLabs' dubbing feature translates and re-voices your episodes in 29 languages while preserving your voice's characteristics. A Spanish-speaking audience hears your show in Spanish, in something that sounds recognizably like you.
+For podcasters who want to reach international audiences, ElevenLabs' dubbing feature translates and re-voices your episodes in many languages while preserving your voice's characteristics. A Spanish-speaking audience hears your show in Spanish, in something that sounds recognizably like you.
 
 **Pros:**
 - Studio-quality voice generation for intros, outros, and ad reads
 - Voice cloning enables quick corrections without re-recording
-- Dubbing in 29 languages opens your show to global audiences
+- Dubbing opens your show to global audiences
 - $6/mo Starter plan (billed monthly) is enough for weekly intros and occasional clips
 
 **Cons:**
@@ -158,7 +158,7 @@ For podcasters who want to reach international audiences, ElevenLabs' dubbing fe
 
 ### 5. Otter.ai — Best for Automated Transcription and Show Notes
 
-**Price:** Free / $16.99/mo (Pro) / $30/mo (Business)
+**Price:** Free / $16.99/mo (Pro) / $30/mo (Business), billed monthly; less when billed yearly
 **Free Tier:** Yes — 300 minutes/month
 
 Show notes are the SEO engine of podcasting. Google can't index audio, but it can index a well-structured transcript with headers, timestamps, and key takeaways. Otter.ai makes transcription effortless.
@@ -185,7 +185,7 @@ The free tier gives 300 minutes per month, but caps each conversation at 30 minu
 
 ### 6. Opus Clip — Best for Turning Episodes into Short-Form Clips
 
-**Price:** Free / $15 (Starter) / $29 (Pro)
+**Price:** Free / $15/mo (Starter) / $29/mo (Pro)
 **Free Tier:** Yes — one clip per day, with watermark
 
 The fastest-growing podcast audiences in 2026 are built on short-form platforms. A 5-minute clip from your episode that goes viral on YouTube Shorts, TikTok, or Instagram Reels drives more new listeners than months of SEO. Opus Clip automates the clip creation process that would otherwise take hours.
@@ -212,7 +212,7 @@ For video podcasters, Opus Clip automatically reframes for vertical format and t
 
 ### 7. Canva AI — Best for Cover Art, Audiograms, and Social Graphics
 
-**Price:** Free / $18/mo (Pro) / $30/seat/mo (Teams)
+**Price:** Free / $18/mo (Pro) / $25/person/mo (Business), billed monthly. Canva Teams is no longer sold.
 **Free Tier:** Yes
 
 Your podcast cover art is the first thing potential listeners see. A professional-looking cover signals quality content — a pixelated Canva template signals "I started this podcast last Tuesday." Canva AI bridges that gap by generating custom artwork that looks designed, not templated.
@@ -256,7 +256,7 @@ For podcasters who monetize through sponsorships, ChatGPT also writes host-read 
 - Turns one transcript into blog posts, newsletters, social content, and ad scripts
 - Strong understanding of platform-specific formatting (Twitter threads, LinkedIn, Instagram)
 - Free tier handles most repurposing workflows
-- GPT-4o voice mode can even help with pronunciation prep for ad reads
+- ChatGPT's voice mode can even help with pronunciation prep for ad reads
 
 **Cons:**
 - Repurposed content needs your editorial voice layered on top — raw output sounds generic
@@ -281,14 +281,14 @@ The multi-language dubbing feature is particularly valuable for podcasters build
 
 **Pros:**
 - Professional video promos without cameras, lighting, or video editing skills
-- 140+ AI avatars with natural movements and expressions
+- 125+ AI avatars with natural movements and expressions
 - Multi-language support for international podcast promotion
 - Sponsorship pitch videos for rate cards
 
 **Cons:**
 - AI avatars are clearly AI — don't use for content where authenticity matters
 - $19/mo minimum is steep for hobbyist podcasters
-- Free Basic plan is limited (3-minute videos, watermark)
+- Free Basic plan is limited to 10 minutes of studio video a month
 - Video length limits on lower plans can constrain longer promos
 
 ---
@@ -327,10 +327,10 @@ You don't need all 10 tools. Start with your biggest time sink and work outward.
 **Just starting out ($0/month):**
 [Claude](/tools/claude) (free) for episode research and scripting. [Otter.ai](/tools/otter-ai) (free tier, 300 min/month, 30 min per conversation) for transcription and show notes. [Canva AI](/tools/canva-ai) (free) for cover art. Total: $0/month. Focus on content and consistency — production polish can wait until you've proven you'll stick with it.
 
-**Weekly publisher ($25-45/month):**
-Upgrade to [Descript](/tools/descript) ($24/mo) — it's the single biggest quality-of-life improvement for weekly podcasters. Add [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) ($6/mo, billed monthly) for professional intros. Keep using Claude and Otter.ai free tiers. Add [Opus Clip](/tools/opus-clip) (free tier) for social clips. Total: $30-45/month. Every tool should save you more time than it costs.
+**Weekly publisher ($30-41/month):**
+Upgrade to [Descript](/tools/descript) ($24/mo billed monthly) — it's the single biggest quality-of-life improvement for weekly podcasters. Add [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) ($6/mo, billed monthly) for professional intros. Keep using Claude and Otter.ai free tiers. Add [Opus Clip](/tools/opus-clip) (free tier) for social clips. Total: $30/month, or $41 with Descript Creator. Every tool should save you more time than it costs.
 
-**Scaling & monetizing ($60-100/month):**
-The full stack tailored to your growth goals. Add [ChatGPT](/tools/chatgpt) Plus ($20/mo) for unlimited content repurposing. Add [Notion AI](/tools/notion-ai) (Business, $20/seat) for guest management and sponsorship tracking. Consider [Synthesia](https://synthesia.io?via=matt-morales) ($19/mo, billed monthly) if you're pitching video sponsorships or building a YouTube presence. Upgrade [Perplexity AI](/tools/perplexity-ai) Pro ($20/mo) for unlimited research. Total: $60-100/month. At this level, your podcast is a business — these tools are business expenses that pay for themselves in time saved and revenue generated.
+**Scaling & monetizing ($50-110/month):**
+The full stack tailored to your growth goals. Add [ChatGPT](/tools/chatgpt) Plus ($20/mo) for unlimited content repurposing. Add [Notion AI](/tools/notion-ai) (Business, $20/seat) for guest management and sponsorship tracking. Consider [Synthesia](https://synthesia.io?via=matt-morales) ($19/mo, billed monthly) if you're pitching video sponsorships or building a YouTube presence. Upgrade [Perplexity AI](/tools/perplexity-ai) Pro ($20/mo) for more Pro Searches. Total: about $50-110/month, depending on which you add. At this level, your podcast is a business — these tools are business expenses that pay for themselves in time saved and revenue generated.
 
 The podcasters growing fastest in 2026 aren't the ones with the best microphones or the most famous guests. They're the ones who publish consistently, repurpose relentlessly, and spend their time on content instead of production busywork. AI tools don't make you a better podcaster — they make you a faster one. And in podcasting, speed compounds into growth.

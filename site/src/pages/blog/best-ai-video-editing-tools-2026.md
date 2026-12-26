@@ -20,13 +20,13 @@ Here are the 10 AI video editing tools worth considering in 2026.
 | DaVinci Resolve | Professional color & VFX | Free / $295 one-time (Studio) | AI-powered color grading + node editor |
 | Adobe Premiere Pro | Broadcast & enterprise teams | $22.99/mo (annual plan, billed monthly) | Seamless Adobe ecosystem + Firefly AI |
 | Opus Clip | Short-form repurposing | Free / $15/mo | Auto-clips long videos into viral shorts |
-| Descript | Podcast & long-form video | Free / $24/mo | Edit video like a document + AI cleanup |
+| Descript | Podcast & long-form video | Free / $24/mo billed yearly | Edit video like a document + AI cleanup |
 | CapCut | TikTok creators & teams | Free / $19.99/mo billed monthly | Effect library + AI bg removal + templates |
 | Captions | Auto-caption generation | Free / $29.99/mo | Speed & accuracy + multi-language support |
 | Zubtitle | AI subtitles & branding | Free / $19/mo billed monthly | Styled captions + speaker identification |
 | Vidyo.ai | LinkedIn repurposing | Free / $29/mo | Extract talking-head clips from long videos |
 | Topaz Video AI | Quality upscaling & denoising | $59/mo billed monthly | Upscale 1080p→4K + remove compression artifacts |
-| Adobe Podcast | Audio cleanup | Free | Remove background noise + room tone |
+| Adobe Podcast | Audio cleanup | Free (limited) | Remove background noise + room tone |
 
 ---
 
@@ -64,7 +64,7 @@ Adobe markets the generative fill feature heavily. It's aimed at removing logos 
 
 ## 3. Opus Clip — Best for Repurposing Long Videos into Viral Shorts
 
-**Free / $15/month (Starter) / $29/month (Pro)**
+**Free (one clip a day) / $15/month (Starter) / $29/month (Pro)**
 
 Opus Clip solves a specific problem that creators face constantly: you record a 45-minute podcast, live stream, or long-form video, and you need 15-20 short clips for TikTok, Shorts, and Instagram Reels. Manual clipping is slow. Opus Clip automates it.
 
@@ -80,7 +80,7 @@ The tool integrates with YouTube, Spotify, and Apple Podcasts, so you can drop a
 
 ## 4. Descript — Best for Podcast & Long-Form Video Editing
 
-**Free / $24/month (Creator) / $50/month (Business)**
+**Free / $24/month (Creator) / $50/month (Business), billed yearly; $35 and $65 billed monthly**
 
 Descript flips the editing paradigm entirely: you edit video by editing the transcript. Delete a sentence from the transcript, and the video deletes that soundbite—including automatic jump cuts. It's genuinely revolutionary once you realize how much faster it is to find and remove filler ("um," "uh," long pauses) by searching the transcript rather than scrubbing through video.
 
@@ -162,7 +162,7 @@ The primary use case is LinkedIn content (where talking-head videos perform best
 
 ## 9. Topaz Video AI — Best for Upscaling & Quality Enhancement
 
-**$59/month billed monthly | $299/year billed annually**
+**$59/month billed monthly | $39/month with an annual commitment | $299/year billed annually**
 
 Topaz Video AI is the only tool on this list that focuses on video quality enhancement rather than editing. But if you're working with lower-resolution footage (1080p interviews, older camera footage, compressed streams), Topaz becomes essential.
 
@@ -180,19 +180,19 @@ It's a subscription, not free, and it's slow, but if you're dealing with low-qua
 
 ## 10. Adobe Podcast — Best for Audio Cleanup
 
-**Free (limited to 10 minutes/upload) | Included with Creative Cloud subscription**
+**Free (30 minutes per file, 1 hour a day) | Paid plan for longer files and more (check Adobe)**
 
 Adobe Podcast is a single-purpose tool: remove background noise, room tone, and echo from audio. It's powered by the same AI that cleans up Zoom calls, and it's built for speech cleanup.
 
 The interface is dead simple: upload audio, click "Enhance," and download the result.
 
-The limitation is the 10-minute upload cap on the free version, and the lack of deeper controls (no ability to target specific frequencies or boost certain ranges). For hardcore audio engineers, this is too simplistic. For content creators who just need "less bad," it's perfect.
+The limitation is the cap on file length and daily processing on the free version, and the lack of deeper controls (no ability to target specific frequencies or boost certain ranges). For hardcore audio engineers, this is too simplistic. For content creators who just need "less bad," it's perfect.
 
-If you're already subscribed to Creative Cloud, this is included and requires zero setup.
+If you already pay Adobe, check whether your plan includes the paid features.
 
 **Best for:** Podcast cleanup, remote recording cleanup, quick audio enhancement before uploading.
 
-**Limitation:** No granular controls; 10-minute limit on free version; designed for speech, not music mixing.
+**Limitation:** No granular controls; 30-minute file limit on free version; designed for speech, not music mixing.
 
 ---
 

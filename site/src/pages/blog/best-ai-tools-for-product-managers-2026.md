@@ -37,12 +37,12 @@ This guide covers eight AI-powered tools that product teams are shipping with in
 |------|----------|----------|-----------------|-----------|
 | **Productboard** | Roadmapping | Feature prioritization & feedback | Not published (per maker, 5 minimum) | No free plan listed |
 | **Linear** | Project Management | Engineering-driven sprints | $10/user/mo (billed yearly) | Yes (250 issues, 2 teams) |
-| **Dovetail** | User Research | Insight synthesis & tagging | $4,800/yr (billed annually) | 30-day trial (Gold plan) |
-| **Notion AI** | Documentation | Product specs & wikis | Business $20/seat/mo (AI included; billing period not stated) | Limited AI trial on Free |
-| **Amplitude** | Analytics | Behavioral analytics & A/B testing | Custom (event-based) | Yes (2M events/month) |
+| **Dovetail** | User Research | Insight synthesis & tagging | Quote (Bronze at $4,800/yr is "coming soon") | 30-day trial (Gold plan) |
+| **Notion AI** | Documentation | Product specs & wikis | Business $20/seat/mo billed yearly (AI included) | Limited AI trial on Free |
+| **Amplitude** | Analytics | Behavioral analytics & A/B testing | Free; Plus starts at $0; higher plans custom | Yes (2M events/month) |
 | **Coda AI** | Product Workflows | Dynamic specs & templates | Pro $12/Doc Maker/mo (billed yearly), AI included | Limited free tier |
-| **Loom AI** | Async Communication | Video walkthroughs & demos | $18/user/mo (Business; billing period not stated) | Yes (limited: 25 recordings, 5 min) |
-| **Cycle** | Feedback Management | Customer feedback loops | $99/mo | 14-day trial |
+| **Loom AI** | Async Communication | Video walkthroughs & demos | $18/user/mo (Business) | Yes (limited: 25 recordings, 5 min) |
+| **Cycle** | Feedback Management | Closed in October 2025 | Not sold | None |
 
 ## 1. Productboard — Best for Feature Prioritization & Customer Feedback Synthesis
 
@@ -124,7 +124,7 @@ Unlike general note-taking tools, Dovetail is built for research methodology. It
 
 ## 4. Notion AI — Best for Product Documentation & Wiki Maintenance
 
-**Price:** Included in Notion Business at $20/seat/month (billing period not stated); Free and Plus plans get only a trial
+**Price:** Included in Notion Business at $20/seat/month billed yearly; Free and Plus plans get only a trial
 
 **Best for:** Teams that live in Notion and need AI to write product specs, user stories, feature documentation, and keep wikis current without manual updates.
 
@@ -203,11 +203,11 @@ Example: build a feature spec that auto-populates user impact numbers from Ampli
 
 ## 7. Loom AI — Best for Async Product Communication
 
-**Price:** Free Starter plan (25 recordings, 5 minutes each); Business $18/user/month; Business + AI $24/user/month (billing period not stated)
+**Price:** Free Starter plan (25 recordings, 5 minutes each); Business $18/user/month; Business + AI $24/user/month (yearly billing saves up to 17%)
 
 **Best for:** Distributed teams that need lightweight async communication and want to eliminate meetings without losing clarity.
 
-Loom AI lets you record screen walkthroughs with automatic transcription and AI-generated summaries. Instead of calling a 30-minute meeting to explain a feature, record a 5-minute Loom, and Loom's AI generates a summary, timestamps, and action items. Stakeholders can watch async, ask questions in comments, and you avoid the synchronous tax.
+Loom AI lets you record screen walkthroughs with automatic transcription; AI-generated summaries need the Business + AI plan. Instead of calling a 30-minute meeting to explain a feature, record a 5-minute Loom, and Loom's AI generates a summary, timestamps, and action items. Stakeholders can watch async, ask questions in comments, and you avoid the synchronous tax.
 
 For PMs, this is game-changing: create a weekly feature update Loom that syncs with Slack, or record a customer research finding and share it instantly. Loom's AI transcribes in real-time and generates a text version for search and accessibility.
 
@@ -220,36 +220,16 @@ For PMs, this is game-changing: create a weekly feature update Loom that syncs w
 
 **Cons:**
 - AI summaries can miss nuance in complex explanations
-- Transcription is English-only (captions work in other languages)
+- AI summaries and chapters require the higher Business + AI plan
 - Limited collaboration features compared to video editing tools
 
 **Best for:** Distributed teams and PMs who want to reduce meeting time without losing stakeholder alignment.
 
 ---
 
-## 8. Cycle — Best for Closing the Feedback-to-Feature Loop
+## 8. Cycle — Closed
 
-**Price:** $99–249/month (per team)
-
-**Best for:** Product teams that need structured feedback loops from customers and want to track customer requests through to shipped features.
-
-Cycle is a specialized feedback management tool built for PMs. It centralizes customer feedback from multiple sources (email, in-app, surveys, support tickets), lets you prioritize by customer segment and revenue impact, and tracks closure (when a requested feature ships). Unlike a general tool, Cycle is designed specifically for the "customer asks → prioritization → shipping → closure" loop.
-
-Cycle's AI auto-tags feedback and suggests which existing feature requests it duplicates. This deduplication is designed to save time for teams with active user communities. It integrates with Slack and email.
-
-**Pros:**
-- Built specifically for product feedback workflows
-- Deduplication AI
-- Customer segmentation by revenue/segment (not all feedback is equal)
-- Closure tracking (know when you've shipped and told the customer)
-- Lightweight and fast (no feature creep)
-
-**Cons:**
-- Smaller tool (fewer integrations than Productboard)
-- Pricing comparable to Productboard but less feature-rich
-- Requires discipline to keep feedback structure clean
-
-**Best for:** Mid-market teams that receive 50+ feature requests per month and need a lightweight alternative to Productboard.
+Cycle was acquired by Atlassian and its standalone product shut down on October 31, 2025, so we no longer recommend it. If you want a dedicated feedback tool, look at Productboard; Atlassian points this kind of work to Jira Product Discovery.
 
 ---
 

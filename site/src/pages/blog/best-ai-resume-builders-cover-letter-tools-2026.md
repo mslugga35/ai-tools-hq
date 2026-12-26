@@ -19,11 +19,11 @@ We compared AI resume builders using their public feature descriptions, pricing 
 
 ## Quick Summary: Our Top 3 Picks
 
-**Best Overall:** Teal combines job tracking, AI resume tailoring, and unlimited free usage into a single platform — it's the closest thing to a job search command center.
+**Best Overall:** Teal combines job tracking, AI resume tailoring, and a generous free tier into a single platform — it's the closest thing to a job search command center.
 
-**Best Value:** Kickresume offers GPT-4 powered resume and cover letter generation at $8/month on an annual plan — the strongest AI features at the lowest price point.
+**Best Value:** Kickresume offers GPT-4 powered resume and cover letter generation at $8/month billed yearly, a low price for AI writing features.
 
-**Best One-Time Purchase:** Rezi's $149 lifetime deal gives you unlimited AI resume writing forever — it pays for itself in five months compared to monthly subscriptions.
+**Best One-Time Purchase:** Rezi's $149 lifetime deal is a single payment for long-term use, equal to about five months of the monthly Pro plan (check what it includes before buying).
 
 ---
 
@@ -57,13 +57,13 @@ The limitation is pricing structure. Weekly billing at $13/week ($52/month effec
 - Weekly billing ($13/week) is deceptively expensive if left running
 - AI generation locked behind paywall — free tier is analysis only
 - Cover letter quality trails dedicated cover letter tools
-- No lifetime or annual pricing option to reduce costs
+- No lifetime option (a quarterly plan lowers the monthly cost)
 
 ---
 
 ## 2. Kickresume — Best Value AI Resume Builder
 
-**What it's best for:** Job seekers who want GPT-4 powered resume and cover letter writing at the lowest annual price, with professional templates that print well.
+**What it's best for:** Job seekers who want GPT-4 powered resume and cover letter writing at a low yearly price, with professional templates that print well.
 
 **Pricing:** Free (limited features, unlimited downloads); Premium $8/month billed yearly ($96/year), or $24/month billed monthly.
 
@@ -80,7 +80,7 @@ The cover letter generator is similarly capable. It produces letters that refere
 Templates are another strength. Kickresume offers 35+ designs that range from conservative (finance, law) to modern (tech, creative). ATS compatibility matters here, because many resume builders have fancy layouts that break when uploaded to applicant tracking systems, so check how your chosen template parses.
 
 **Pros:**
-- Lowest annual price ($8/month) for GPT-4 powered features
+- Low yearly price ($8/month billed yearly) for AI writing features
 - Full resume generation from just a job title
 - 35+ ATS-compatible templates that print cleanly
 - Cover letter generator references company and role specifically
@@ -99,13 +99,13 @@ Templates are another strength. Kickresume offers 35+ designs that range from co
 
 **What it's best for:** Job seekers who want unlimited AI resume writing without recurring monthly fees, with a focus on ATS optimization.
 
-**Pricing:** Free (1 resume, limited AI); Pro $29/month billed monthly; Lifetime $149 (one-time, unlimited everything).
+**Pricing:** Free (1 resume, 3 PDF downloads, limited AI); Pro $29/month billed monthly or $57 every 3 months; Lifetime $149 one-time (check which Pro tools it includes before buying).
 
 **Free trial:** Free tier limited to one resume.
 
 **Best AI feature:** Unlimited AI content writer that generates, rewrites, and optimizes bullet points with a focus on ATS keyword density — the only tool we compared that explicitly shows your keyword match percentage against job descriptions.
 
-Rezi's value proposition is simple: pay $149 once, get unlimited AI resume writing forever. For anyone whose job search extends beyond five months (the break-even point against $29/month), the lifetime deal is the most economical option in this category.
+Rezi's value proposition is simple: pay $149 once instead of a subscription. For anyone whose job search extends beyond about five months (the break-even point against $29/month), the lifetime deal can be the cheaper choice, provided it includes the tools you need. It does not include the monthly expert review.
 
 The AI writer generates bullet points from brief descriptions of your responsibilities. You type "managed a team of engineers to deliver a payment processing system," and Rezi expands it into a quantified, action-verb-led bullet point. The output consistently follows the "accomplished X by doing Y, resulting in Z" format that recruiters prefer.
 
@@ -114,7 +114,7 @@ ATS optimization is Rezi's differentiator. Every resume gets a real-time score s
 The limitation is template variety. Rezi offers clean, professional layouts, but the selection is smaller than Kickresume or Resume.io. If you need a visually creative resume (graphic design, marketing), Rezi's minimalist templates may feel restrictive.
 
 **Pros:**
-- $149 lifetime deal — no recurring costs, unlimited usage
+- $149 lifetime deal with no recurring cost
 - Real-time ATS score with keyword match percentages
 - AI writer follows proven "accomplished X by Y, resulting in Z" format
 - Section completeness checker prevents missing key resume sections
@@ -133,7 +133,7 @@ The limitation is template variety. Rezi offers clean, professional layouts, but
 
 **What it's best for:** Job seekers who already have a resume and want to optimize it for specific job descriptions by maximizing ATS keyword match rates.
 
-**Pricing:** Free (5 scans/month); Premium starts at $29.98/quarter.
+**Pricing:** Free (5 scans/month); Premium $49.95 billed monthly, or $89.95 every 3 months (about $30/month).
 
 **Free trial:** 5 free scans per month.
 
@@ -157,7 +157,7 @@ The LinkedIn optimization tool is an underrated bonus. It analyzes your LinkedIn
 
 **Cons:**
 - Not a resume builder — you need an existing resume
-- Premium pricing ($29.98/quarter) for unlimited scans
+- Premium is expensive ($49.95 monthly, or $89.95 every 3 months)
 - Suggestions are keyword-focused, not context-aware (may recommend adding a skill you don't have)
 - Interface is functional but dated compared to newer tools
 - No cover letter features
@@ -237,24 +237,24 @@ The pricing model is the main drawback. The $2.95 trial auto-renews at $29.95 ev
 
 **What it's best for:** Job seekers applying to many positions who need fast, per-job resume tailoring without spending 30 minutes customizing each application.
 
-**Pricing:** Free (full tailoring, analysis, PDF export); Premium approximately $15/month for advanced features.
+**Pricing:** Free (preview of tailored resumes); Pro about $14.90/month or $34.90 per quarter. Downloading the finished PDF generally needs Pro.
 
-**Free trial:** Core features are completely free.
+**Free trial:** You can try tailoring free; downloads are a paid feature.
 
 **Best AI feature:** Automated per-job tailoring — paste a job description and ResuFit rewrites your resume's bullet points and skills to match the specific role's requirements.
 
 ResuFit solves the volume problem in modern job searching. When you're applying to 10-20 positions per week, manually tailoring each resume is unsustainable. ResuFit takes your base resume and a job description, then rewrites bullet points to incorporate the job's specific keywords, skills, and qualifications.
 
-The free tier is surprisingly complete. You get per-job tailoring, resume analysis, and PDF downloads without paying. This is unusual — most tools lock their best features behind a paywall and offer a crippled free experience. ResuFit's business model appears to monetize power users who need additional templates and formatting options.
+The free tier lets you see a tailored resume on screen before you pay. Downloading the finished document and getting cover letters are Pro features.
 
 The tailoring engine rewrites bullet points to incorporate job-specific language. As with any keyword-driven tailoring, review the output for awkward phrasing or keyword stuffing before you send it.
 
 The tool is newer and less established than Teal or Rezi, which means a smaller template library and fewer integrations. But for the specific use case of high-volume tailoring, it looks like the most efficient option we compared.
 
 **Pros:**
-- Completely free core features — rare in this category
+- Free preview lets you judge the tailoring before paying
 - Per-job tailoring from a pasted job description
-- No paywall for PDF downloads
+- Fast per-job workflow
 - Effective keyword incorporation from job descriptions
 - Streamlined interface focused on speed
 - Available in multiple languages
@@ -272,7 +272,7 @@ The tool is newer and less established than Teal or Rezi, which means a smaller 
 
 **What it's best for:** Career changers and non-traditional candidates who need to reframe their experience for a new industry, with AI that helps translate skills across domains.
 
-**Pricing:** 7-day free trial; paid plans vary (pricing has been inconsistent on their website — verify before purchasing).
+**Pricing:** Free plan valid for 7 days; paid plans are billed monthly, quarterly or every six months, so check Enhancv's pricing page for current amounts.
 
 **Free trial:** 7-day trial period.
 
@@ -307,7 +307,7 @@ Note: Enhancv's pricing page has had intermittent display issues. Verify current
 
 **What it's best for:** First-time resume writers and non-technical users who want a step-by-step wizard that removes all guesswork from the resume creation process.
 
-**Pricing:** Free to create; download requires paid plan at approximately $5.95/month equivalent (annual billing at $71.40/year).
+**Pricing:** Free to create; downloading a PDF needs a paid plan: a $1.95 14-day trial that renews at $25.95 every 4 weeks, or $71.40 billed yearly ($5.95/month).
 
 **Free trial:** Free creation; payment for downloads.
 
@@ -340,9 +340,9 @@ The main limitation is the paywall. You can build your entire resume for free, b
 
 ## 10. FlowCV — Best Truly Free Resume Builder
 
-**What it's best for:** Job seekers who need a clean, professional resume without spending anything — FlowCV is the only tool we compared that offers free PDF downloads with no watermarks, no paywalls, and no trial period tricks.
+**What it's best for:** Job seekers who need a clean, professional resume without spending anything — FlowCV offers free PDF downloads with no watermarks, no paywalls, and no trial period tricks.
 
-**Pricing:** Free (one resume with PDF download); Pro $5/month billed monthly ($60/year billed yearly) for additional resumes and premium templates.
+**Pricing:** Free (one resume and one cover letter with PDF download); Pro $5/month billed monthly ($60/year billed yearly) for more resumes and extra tools.
 
 **Free trial:** Not applicable — the free tier is the real product.
 
@@ -362,7 +362,7 @@ The tradeoff is clear: FlowCV won't analyze your resume against job descriptions
 - Truly free — PDF downloads with no watermarks or paywalls
 - Clean, professional templates that look modern
 - Real-time preview shows exactly how the PDF will render
-- No account required to start building
+- Quick to start building
 - $5/month premium (billed monthly) is genuinely optional
 - No auto-renewing trials or hidden charges
 
@@ -370,7 +370,7 @@ The tradeoff is clear: FlowCV won't analyze your resume against job descriptions
 - Minimal AI features — no content generation or optimization
 - Limited to one resume on the free tier
 - No ATS scoring or job description matching
-- No cover letter builder
+- Free plan is limited to one cover letter
 - Smaller template library than paid competitors
 
 ---
@@ -382,8 +382,8 @@ The right tool depends on your situation:
 | Situation | Best Tool | Why |
 |-----------|-----------|-----|
 | Active job search, multiple applications | **Teal** | Job tracking + tailoring in one platform |
-| Budget-conscious, want AI writing | **Kickresume** | Best AI features at $8/month billed yearly |
-| Long job search, hate subscriptions | **Rezi** | $149 lifetime deal, unlimited AI |
+| Budget-conscious, want AI writing | **Kickresume** | AI writing at $8/month billed yearly |
+| Long job search, hate subscriptions | **Rezi** | $149 one-time lifetime deal |
 | Have a resume, not getting interviews | **Jobscan** | ATS optimization reveals keyword gaps |
 | Want free feedback before paying | **ResumeWorded** | Free scoring with line-by-line analysis |
 | Applying to 10+ jobs per week | **ResuFit** | Streamlined per-job tailoring |
@@ -399,9 +399,9 @@ You don't need to pay for a great resume. Combine these free tools:
 1. **FlowCV** (design and export) — create and download your resume PDF
 2. **ResumeWorded** (scoring and feedback) — get line-by-line improvement suggestions
 3. **Jobscan** (ATS optimization, 5 scans/month) — verify keyword matching for top-priority applications
-4. **ResuFit** (tailoring) — customize your resume for each job description
+4. **ResuFit** (tailoring preview) — see suggested changes for each job description, then apply them in FlowCV
 
-This stack covers creation, analysis, ATS optimization, and per-job tailoring — all free.
+This stack covers creation, analysis, ATS optimization, and tailoring ideas, all on free plans.
 
 ---
 
@@ -414,6 +414,6 @@ We compared each tool using public information, looking at how it would serve fo
 - Compared how each tool describes its bullet point generation
 - Compared the steps from blank page to finished PDF as the tools describe them
 - Compared cover letter features where available
-- Researched pricing and free tier limitations from public vendor information as of June 2026
+- Researched pricing and free tier limitations from public vendor information, rechecked in late December 2026
 
 Pricing, features, and AI capabilities change frequently. We'll update this post quarterly to reflect the current state of each tool.

@@ -30,12 +30,12 @@ There's also a compliance angle. Pesticide application logging, state-specific r
 |------|----------|-----------------|------------|---------------|
 | PestRoutes (now FieldRoutes) | Mid-to-large pest control ops | Custom pricing | Demo only | Moderate |
 | FieldRoutes | Enterprise pest control | Custom pricing | Demo only | Complex |
-| GorillaDesk | Small pest control companies | $49/mo | 14 days | Easy |
+| GorillaDesk | Small pest control companies | $49/mo (billed monthly, 1 route) | 14 days | Easy |
 | Briostack | Growing pest control teams | Custom pricing | Demo only | Moderate |
 | Jobber | Multi-trade with pest control | $49/mo (Core, billed monthly) | 14 days | Easy |
 | Housecall Pro | Small home service teams | $79/mo (Basic, billed monthly) | 14 days | Easy |
 | PestPac by WorkWave | Full-suite pest management | Custom pricing | Demo only | Moderate |
-| ServiceTitan | Large multi-trade operations | Custom pricing | 14 days | Moderate |
+| ServiceTitan | Large multi-trade operations | Custom pricing | Demo only | Moderate |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why FieldRoutes (formerly PestRoutes) is Our Top Pick</h3>
@@ -122,7 +122,7 @@ GorillaDesk is a lightweight field service platform designed for small pest cont
 - **Chemical Tracking** — Basic pesticide usage logging with report generation
 
 #### Pricing
-Basic plan at $49/month, billed monthly, includes basic features for 1 route. Pro plan at $99/month, billed monthly, adds route optimization, automation, and advanced reporting. Growth plan at $149/month, billed monthly, includes CRM and marketing features.
+Plans are priced per route. For 1 route, Basic is $49/month, billed monthly, with scheduling, invoicing, automations and routing. Pro is $99/month and adds a customer portal, online booking, subscriptions and GPS tracking. Growth is $149/month and adds a sales pipeline and advanced scheduling. Extra routes cost more.
 
 #### Pros
 - Most affordable pest-control-specific platform

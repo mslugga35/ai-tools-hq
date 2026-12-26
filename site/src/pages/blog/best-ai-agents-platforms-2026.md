@@ -24,7 +24,7 @@ Before we jump to the platforms: **an AI agent is NOT a chatbot.** A chatbot is 
 **Why agents matter now:**
 1. **Multi-step reasoning** — Claude, GPT-4, Gemini are finally good enough to plan 5+ step workflows without crashing.
 2. **Tool calling is reliable** — LLMs can consistently invoke APIs, databases, webhooks without hallucination.
-3. **Cost dropped 80%** — Haiku-tier models at $0.10/1M input tokens (Claude Haiku 5.5) let you run 1000 autonomous workflows for $1.
+3. **Cost dropped 80%** — Haiku-tier models at $0.10/1M input tokens (Claude Haiku 5.5) keep high-volume agent steps cheap.
 
 ---
 
@@ -33,13 +33,13 @@ Before we jump to the platforms: **an AI agent is NOT a chatbot.** A chatbot is 
 | Platform | Type | Best For | Starting Price | Code Required? | Model Choice |
 |----------|------|----------|-----------------|----------------|--------------|
 | **CrewAI** | Framework | Multi-agent systems, complex workflows | Free (open source) | Yes | Claude, GPT-4, Llama |
-| **AutoGen** | Framework | Research, debate, code generation | Free (open source) | Yes | Claude, GPT, custom |
+| **AutoGen** | Framework (archived) | No longer maintained | Free (open source) | Yes | Claude, GPT, custom |
 | **LangGraph** | Framework | Agentic state machines, LLM workflows | Free (open source) | Yes | Any LLM via LangChain |
 | **Relevance AI** | No-code platform | Business users, rapid prototyping | $29/mo billed monthly ($19/mo billed yearly) | No | Claude, GPT-4, custom |
-| **Cassidy AI** | No-code platform | Sales/support workflow automation | $499/mo | Minimal | Proprietary + Claude |
+| **Cassidy AI** | No-code platform | Sales/support workflow automation | Not published (book a demo) | Minimal | Proprietary + Claude |
 | **Beam AI** | No-code platform | Marketing automation, campaign orchestration | Free (20 tasks/mo) / $50/mo | No | Claude, GPT-4 |
-| **AgentGPT** | No-code platform | Goal-oriented agents, simple automation | Free / $40/mo billed monthly | No | GPT-3.5, GPT-4 |
-| **Claude Code** | Agent IDE | Development, codebase tasks, complex debugging | Via Claude API | Integrated | Claude 3.5 Sonnet+ |
+| **AgentGPT** | No-code platform | Goal-oriented agents, simple automation | Free / $40/mo billed monthly (code archived) | No | GPT-3.5, GPT-4 |
+| **Claude Code** | Agent IDE | Development, codebase tasks, complex debugging | Claude Pro from $20/mo, or Claude API usage | Integrated | Claude Sonnet and Opus |
 
 ---
 
@@ -78,36 +78,9 @@ You're a developer or data engineer. You need multi-agent coordination. You want
 
 ---
 
-### 2. **AutoGen** — Best for Collaborative AI Research
+### 2. **AutoGen** — No Longer Maintained
 
-AutoGen (Microsoft Research) is the OG multi-agent framework. It's more research-focused than CrewAI—built to model conversations between AI agents, useful for debate, code review, and complex reasoning.
-
-**What it is:**
-AutoGen defines agents as stateful conversationalists. Agents pass messages, respond based on conversation history, and decide when to call tools or pass to the next agent. It's more flexible (but also more work) than CrewAI.
-
-**Best for:**
-- Multi-turn reasoning (agent A proposes, agent B critiques, agent C refines)
-- Code generation + review loops
-- Literature reviews (query agent → abstract summarizer → fact-checker)
-- Debate/consensus workflows (for high-stakes decisions)
-
-**Key features:**
-- **Flexible conversation patterns** — Chain agents, group chats, conditional routing
-- **Customizable LLM stacking** — Mix fast cheap models with expensive reasoning models
-- **Code execution sandbox** — Agents can write + run Python in an isolated environment
-- **Human-in-the-loop** — Pause workflow, ask human, resume
-
-**Pricing:**
-Free and open source. LLM costs only.
-
-**The honest limits:**
-- Steeper learning curve than CrewAI (more abstraction layers)
-- Code can get messy with complex agent graphs
-- Conversation-based design is powerful but not ideal for simple linear workflows
-- Error recovery is manual
-
-**When to use AutoGen:**
-You need agents to reason collaboratively. You're running code-generation workflows. You're prototyping novel agentic patterns. You have a research or academic use case.
+Microsoft has archived AutoGen and no longer maintains it (no bug or security fixes), so we do not recommend it for new projects. Microsoft points new users to its successor, Microsoft Agent Framework, and offers a migration guide for existing AutoGen users.
 
 ---
 
@@ -165,7 +138,7 @@ A web-based IDE where you drag-and-drop agents, configure tools, set up integrat
 - **Model flexibility** — Switch between Claude, GPT-4, local models
 - **Deployment** — Deploy agents as APIs, scheduled jobs, or Slack bots
 
-**Pricing:**
+**Pricing** (the public pricing page may show only Enterprise, so confirm these plans are still open to new accounts):
 - The Free plan has been retired
 - Pro: $29/month billed monthly ($19/month billed yearly), 2,500 Actions/month
 - Team: $349/month billed monthly ($234/month billed yearly), 7,000 Actions/month, multiple users
@@ -202,9 +175,7 @@ A Sales Operations platform disguised as an agent builder. You configure lead sc
 - **Analytics dashboard** — Track conversion, open rates, bounce rates per workflow
 
 **Pricing:**
-- Starter: $499/month (1000 leads/month)
-- Growth: $999/month (5000 leads/month)
-- Enterprise: Custom
+Cassidy does not publish prices; you book a demo for a quote.
 
 **The honest limits:**
 - Laser-focused on sales; not useful for other workflows
@@ -213,7 +184,7 @@ A Sales Operations platform disguised as an agent builder. You configure lead sc
 - Requires CRM setup; can't work standalone
 
 **When to use Cassidy AI:**
-You have a sales team and predictable lead flow. You're tired of SDRs spending 4 hours/day on repetitive research. You have a tech stack (HubSpot/Salesforce) and want to automate within it. Budget is $500+/month.
+You have a sales team and predictable lead flow. You're tired of SDRs spending 4 hours/day on repetitive research. You have a tech stack (HubSpot/Salesforce) and want to automate within it, and you have budget for a sales-quoted tool.
 
 ---
 
@@ -254,7 +225,9 @@ You run email marketing. You want to move beyond Mailchimp templates. You have a
 
 ---
 
-### 7. **AgentGPT** — Best for Simple Goal-Oriented Agents
+### 7. **AgentGPT** — Simple Goal-Oriented Agents (Code Archived)
+
+**Note:** The AgentGPT code repository was archived on January 28, 2026 and is read-only. The hosted site still lists plans, but we do not recommend paying for a project that is no longer being developed in the open.
 
 AgentGPT is the simplest agent platform on this list. It's essentially "give the AI a goal, let it loop until it's done."
 
@@ -284,7 +257,7 @@ A no-code web interface where you write a goal ("Find the 5 best AI agent platfo
 - No history/memory (each run is isolated)
 - No way to set up recurring workflows or automation
 
-**When to use AgentGPT:**
+**When AgentGPT may still be useful:**
 You want to try agents without commitment. You're doing one-off research. You have $0 budget. You don't need integrations with existing tools.
 
 ---
@@ -308,7 +281,7 @@ Claude becomes a developer on your machine. You ask it to analyze logs, refactor
 - **File system access** — Read/write to repos, configs, databases
 - **Bash execution** — Run tests, deploy, query DBs
 - **Tool use** — LLMs, external APIs, webhooks
-- **Reasoning** — Claude 3.5 Sonnet reasoning mode for complex debugging
+- **Reasoning** — extended thinking in current Claude models for complex debugging
 - **Streaming** — Real-time output as Claude works
 
 **Pricing:**
@@ -354,7 +327,7 @@ Relevance AI + Claude
 - Fact-checking is still needed before publishing
 
 **Customer support escalation:**
-AutoGen + GPT-4
+LangGraph + Claude
 - First agent classifies ticket urgency
 - Second agent drafts response for simple issues
 - Complex issues routed to human with summary
@@ -371,19 +344,19 @@ Claude Code agent
 A: They'll steal repetitive parts of your job (research, data entry, scheduling). Your job becomes "supervise the agent, handle exceptions." If your job is 100% repetitive, yes, learn to build agents.
 
 **Q: Do I need to code to use agents?**
-A: No. Relevance AI, Cassidy AI, Beam AI, AgentGPT are all no-code. But you'll hit limits without some technical knowledge (API integration, data schema, error handling).
+A: No. Relevance AI, Cassidy AI and Beam AI are all no-code. But you'll hit limits without some technical knowledge (API integration, data schema, error handling).
 
 **Q: How much does it cost to run an agent?**
-A: $0.01-$1 per execution depending on complexity and LLM choice. CrewAI with Haiku: $0.01. AutoGen with GPT-4: $0.50. Runs 1000x/month = $10-$500/month in LLM costs.
+A: Roughly $0.01-$1 per execution depending on complexity and LLM choice: a small model such as Haiku sits at the low end, a frontier model on a long task at the high end. Runs 1000x/month = $10-$500/month in LLM costs.
 
 **Q: Which LLM is best for agents?**
-A: Claude 3.5 Sonnet for reasoning. GPT-4 for creative tasks. Haiku for simple repetitive workflows (cost-efficient). Test with your use case; don't assume.
+A: A current Claude Sonnet or Opus model (or an equivalent GPT model) for reasoning, and Haiku for simple repetitive workflows (cost-efficient). Test with your use case; don't assume.
 
 **Q: How do I debug a broken agent?**
 A: Check logs (all platforms have them). Add verbose mode. Ask the agent to "explain your reasoning." Reduce scope (test one step at a time). For code-based frameworks: add print statements.
 
 **Q: Can agents work offline?**
-A: CrewAI and AutoGen can, but they need a local LLM (Llama 2, Mistral). Quality is 30-50% lower than Claude/GPT-4. No-code platforms require internet.
+A: CrewAI can, but it needs a local LLM (Llama 2, Mistral). Quality is 30-50% lower than Claude/GPT-4. No-code platforms require internet.
 
 ---
 
@@ -391,11 +364,11 @@ A: CrewAI and AutoGen can, but they need a local LLM (Llama 2, Mistral). Quality
 
 - **You're a business user:** → Relevance AI (fastest prototype) or Cassidy AI (if sales)
 - **You're a Python developer:** → CrewAI (easiest start) or LangGraph (production-ready)
-- **You're a startup founder:** → AgentGPT (free trial) → Relevance AI (scale)
+- **You're a startup founder:** → CrewAI or Relevance AI
 - **You need production reliability:** → LangGraph + Claude Code
 - **You're in sales:** → Cassidy AI
 - **You're in marketing:** → Beam AI
-- **You're building research workflows:** → AutoGen or CrewAI
+- **You're building research workflows:** → CrewAI or LangGraph
 
 ---
 

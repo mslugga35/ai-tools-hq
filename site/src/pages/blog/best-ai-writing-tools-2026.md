@@ -14,13 +14,13 @@ Looking for the best AI writing tool? We compared popular AI writers to find the
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Our Top Pick</p>
   <p style="color:#e2e8f0;font-weight:700;font-size:1.1rem;margin:0 0 1rem;">Jasper — Best AI Writing Tool for Marketing Teams</p>
   <a href="/tools/jasper" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Try Jasper Free (7 Days) →</a>
-  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">7-day free trial &nbsp;·&nbsp; No credit card required</p>
+  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">7-day free trial of Pro</p>
 </div>
 
 ## Quick Summary: Top 3 Picks
 
 1. **Jasper** - Best overall for marketing teams
-2. **Copy.ai** - Best for beginners (great free tier)
+2. **Copy.ai** - Best for beginners (simple to learn)
 3. **Claude** - Best for long-form content
 
 ---
@@ -47,14 +47,14 @@ Jasper is the industry leader for a reason. It excels at marketing copy, blog po
 
 ---
 
-## 2. Copy.ai - Best Free Option
+## 2. Copy.ai - Best for Beginners
 
-**Price:** Free tier available | Chat plan: $29/month billed monthly ($24/month billed yearly)
+**Price:** Chat plan: $29/month billed monthly ($24/month billed yearly); no free plan listed
 
-Copy.ai offers the most generous free plan in the industry - 2,000 words/month with no credit card required.
+Copy.ai no longer lists a free plan. Its self-serve Chat plan covers 5 seats and unlimited words in chat.
 
 **Pros:**
-- Excellent free tier
+- Unlimited words in chat on the Chat plan
 - Simple, clean interface
 - Great for short-form copy
 - Fast output
@@ -106,7 +106,7 @@ Writesonic offers unlimited team members on all of its plans.
 - Quality varies by template
 - Interface can be cluttered
 
-**Best for:** Budget-conscious creators, bloggers
+**Best for:** Teams and bloggers
 
 [Try Writesonic →](/tools/writesonic)
 
@@ -120,13 +120,11 @@ Rytr no longer sells an AI writing tool; it is now an AI relationship manager an
 
 **Best for:** Not applicable (the former AI writing tool is no longer sold)
 
-[Try Rytr →](/tools/rytr)
-
 ---
 
 ## 6. Grammarly - Best for Editing
 
-**Price:** Free tier | Pro: $12/month
+**Price:** Free tier | Pro: $12/month billed yearly ($30 billed monthly)
 
 While not a pure AI writer, Grammarly's AI features now include rewriting and tone adjustment, making it essential for polishing content.
 
@@ -138,7 +136,7 @@ While not a pure AI writer, Grammarly's AI features now include rewriting and to
 
 **Cons:**
 - Not for generating content from scratch
-- Premium required for best features
+- Pro plan required for best features
 
 **Best for:** Everyone who writes (pair with another AI writer)
 
@@ -148,7 +146,7 @@ While not a pure AI writer, Grammarly's AI features now include rewriting and to
 
 ## 7. Notion AI - Best for Note-Takers
 
-**Price:** Included in the Business plan ($20/seat/month); Plus ($10/seat/month) has only a trial of Notion AI
+**Price:** Included in the Business plan ($20/seat/month billed yearly); Plus ($10/seat/month billed yearly) has only a trial of Notion AI
 
 If you already use Notion, its built-in AI is a no-brainer. It summarizes, expands, and improves text right where you work.
 
@@ -170,7 +168,7 @@ If you already use Notion, its built-in AI is a no-brainer. It summarizes, expan
 
 ## 8. Sudowrite - Best for Fiction
 
-**Price:** Hobby & Student $10/month, Professional $22/month
+**Price:** Hobby & Student $10/month billed yearly ($19 billed monthly), Professional $22/month billed yearly ($29 billed monthly)
 
 Sudowrite is specifically designed for fiction writers, with features like "describe" and "brainstorm" that help with creative writing.
 
@@ -248,7 +246,7 @@ We compared each tool using public information (vendor pages, pricing and featur
 ## FAQs
 
 ### Which AI writing tool is best for beginners?
-**Copy.ai** - generous free tier, simple interface, no learning curve.
+**Copy.ai** - simple interface and a short learning curve.
 
 ### Which AI writer produces the most human-like content?
 **Claude** - our pick for the most natural, nuanced writing, based on our research.
@@ -266,11 +264,11 @@ If you write regularly, yes. The time saved easily justifies $20-50/month for mo
 The best AI writing tool depends on your needs:
 
 - **Marketing teams:** Jasper
-- **Beginners:** Copy.ai (free)
+- **Beginners:** Copy.ai
 - **Long-form writers:** Claude
 - **Fiction writers:** Sudowrite
 
-Start with free tiers to test before committing to a paid plan.
+Start with free tiers or trials to test before committing to a paid plan.
 
 ---
 

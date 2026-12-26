@@ -21,13 +21,12 @@ Here's the AI stack serious bettors and traders are running in 2026.
 
 | Tool | Best For | Price | Category |
 |------|----------|-------|----------|
-| **TrendSpider** | Chart analysis, automated alerts, backtesting | $82-321 (billing period unclear) | Trading |
+| **TrendSpider** | Chart analysis, automated alerts, backtesting | $82-321/mo billed monthly (less billed yearly) | Trading |
 | **Kalshi** | Event-based prediction markets (sports/politics/macro) | Free to use | Betting/Trading |
-| **The Hidden Bag** | AI-powered sports picks with capper consensus | Free-$99/mo (billed monthly) | Sports Betting |
+| **The Hidden Bag** | AI-powered sports picks with capper consensus | $9.99 day pass to $99/mo | Sports Betting |
 | **ChatGPT / Claude** | Research, EV calculation, bankroll modeling | $20/mo (Claude Pro billed monthly) | Both |
 | **Trade Ideas** | AI stock scanner, Holly AI for trade signals | $127-254/mo (billed monthly) | Trading |
 | **Pyth Network** | Real-time market data + sports oracle feeds | Developer pricing | Both |
-| **Bettor.ai** | Bet tracking, CLV analysis, model-based picks | $19-49/mo | Sports Betting |
 
 ---
 
@@ -49,7 +48,7 @@ AI tools that help you find edge, manage risk, and track results apply to both a
 
 ### 1. TrendSpider — Best for Technical Analysis + Alerts
 
-**Price:** $82 (Standard) to $321 (Advanced), billing period unclear  
+**Price:** $82/mo (Standard) to $321/mo (Advanced) billed monthly; yearly billing costs less  
 **Best For:** Technical traders who want AI-powered chart pattern detection and automated alerts
 
 TrendSpider automates chart analysis that would take a human analyst hours. It identifies multi-timeframe trendlines automatically, recognizes candlestick patterns across thousands of tickers simultaneously, and fires alerts the moment conditions are met — before you'd notice manually.
@@ -62,7 +61,7 @@ TrendSpider automates chart analysis that would take a human analyst hours. It i
 
 ### 2. Trade Ideas — Best for AI Stock Scanning
 
-**Price:** $127/mo billed monthly (standard) to $254/mo billed monthly (premium with Holly AI)  
+**Price:** $127/mo billed monthly (Standard) to $254/mo billed monthly (Premium with Holly AI); yearly billing is $1,068 or $2,136  
 **Best For:** Active day traders who want AI-generated trade ideas with a live track record
 
 Trade Ideas scans the entire US market in real time for patterns, unusual volume, momentum breaks, and statistical setups. Holly AI — their flagship model — generates ranked trade candidates each morning based on backtested setups with documented edge.
@@ -90,7 +89,7 @@ Kalshi is a CFTC-regulated prediction market that treats event outcomes as trade
 
 ### 4. The Hidden Bag — Best AI Consensus Picks Service
 
-**Price:** Free tier / $99/month billed monthly  
+**Price:** $9.99 day pass, $30 weekly, $99 monthly or $699 yearly  
 **Best For:** Bettors who want data-driven picks with multi-capper consensus and AI analysis
 
 The Hidden Bag aggregates picks from verified sports bettors and cappers, applies AI consensus analysis, and surfaces high-conviction plays where multiple sharp bettors agree. The model tracks CLV (Closing Line Value) for each capper — the single best proxy for long-run edge in sports betting.
@@ -103,12 +102,9 @@ The Hidden Bag aggregates picks from verified sports bettors and cappers, applie
 
 ---
 
-### 5. Bettor.ai / Sharp Picks AI
+### 5. Model-Based Pick Services
 
-**Price:** $19-49/mo depending on plan  
-**Best For:** Bettors who want model-generated picks with explicit probability estimates
-
-A new wave of AI pick services in 2026 goes beyond "our model likes the under" to give you explicit probability estimates with confidence intervals. The better services show you when their model's implied probability differs significantly from the market's implied probability — that gap is the advertised edge.
+Some pick services give explicit probability estimates and show when the model's implied probability differs from the market's. That gap is the advertised edge. (We previously named Bettor.ai here; its web address is now a domain sale page, so we removed it.)
 
 **What to look for when evaluating:** Does it show CLV results? Does it publish its model's long-term record with ROI, not just win percentage? Win percentage without ROI is useless for evaluating edge.
 
@@ -139,20 +135,20 @@ The key is specificity. Vague questions get generic answers. Precise questions w
 
 If you're serious about both activities, here's the stack that doesn't break the bank:
 
-**Entry level ($40-50/mo):**
+**Entry level (from $20/mo):**
 - Claude Pro ($20/mo) — research, EV calculations, transcript analysis
-- The Hidden Bag Free — consensus sports picks with CLV tracking
+- The Hidden Bag Day Pass ($9.99 when needed) — consensus sports picks with CLV tracking
 - Kalshi (transaction fees only) — prediction market exposure
 
 **Intermediate ($200-250/mo):**
-- TrendSpider ($82, billing period unclear) — technical chart analysis and alerts
+- TrendSpider ($82/mo billed monthly) — technical chart analysis and alerts
 - Claude Pro ($20/mo billed monthly) — research layer
 - The Hidden Bag ($99/month billed monthly) — full sports consensus data
 - Kalshi — expanded position sizing
 
 **Advanced ($330-540/mo):**
 - Trade Ideas ($127-254/mo billed monthly) — full AI stock scanner with Holly AI
-- TrendSpider ($82, billing period unclear) — chart analysis
+- TrendSpider ($82/mo billed monthly) — chart analysis
 - The Hidden Bag ($99/month billed monthly)
 - Claude Pro ($20/mo billed monthly) or Max ($100/mo) — deeper research
 
@@ -162,7 +158,7 @@ If you're serious about both activities, here's the stack that doesn't break the
 
 If your trading spans crypto and DeFi (not just equities), one tool deserves a standalone mention:
 
-**[Fere AI](https://fere.ai)** is an autonomous crypto portfolio agent that monitors positions across multiple chains (Ethereum, Solana, Base, Arbitrum), surfaces AI-driven market signals with reasoning explanations, and can execute DeFi strategies autonomously within parameters you define.
+**[Fere AI](https://www.fereai.xyz)** is an autonomous crypto portfolio agent that monitors positions across multiple chains (Ethereum, Solana, Base, Arbitrum), surfaces AI-driven market signals with reasoning explanations, and can execute DeFi strategies autonomously within parameters you define.
 
 Where TrendSpider and Trade Ideas excel for equities, Fere AI fills the same role for crypto — except it also handles DeFi positions (LP tokens, lending, yield farming) that traditional trading tools can't touch. The signal quality is notably better than simple price alerts: Fere explains *why* a signal fired, not just that it did.
 

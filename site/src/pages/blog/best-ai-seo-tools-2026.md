@@ -15,14 +15,14 @@ We compared AI SEO tools by researching their public features, pricing pages, an
 
 1. **Surfer SEO** — Best overall for content teams that want AI-driven on-page optimization tied directly to real-time SERP data.
 2. **Semrush** — Best all-in-one platform for agencies and in-house teams who need keyword research, backlinks, and AI content in one suite.
-3. **Frase** — Best budget pick for solo operators and small teams who want research-to-draft workflows without enterprise pricing.
+3. **Frase** — Best pick for solo operators and small teams who want research-to-draft workflows without enterprise pricing.
 
 ---
 
 ## 1. Surfer SEO — Best Overall AI SEO Tool
 
 **Price:** From $49/mo (Discovery) / $119/mo (Standard) / $219/mo (Pro), all billed yearly / Custom (Enterprise)
-**Free Trial:** 7-day money-back guarantee
+**Free Trial:** Check Surfer's site for current trial and refund terms
 **Best AI Feature:** Content Editor with real-time NLP scoring + AI auto-optimize
 
 Surfer has been the default on-page optimization tool for serious SEO teams for years, but their 2026 AI suite is what cemented the top spot. The headline feature is the Content Editor — it analyzes the top 20 ranking pages for your target keyword, builds a semantic model of the topic, and grades your draft in real time against 100+ on-page signals (word count, heading structure, entity coverage, NLP terms, internal links, media).
@@ -75,20 +75,20 @@ Semrush Copilot is the other big 2026 upgrade. It watches your projects and proa
 
 ---
 
-## 3. Frase — Best Budget AI SEO Tool
+## 3. Frase — Best Research-to-Draft Workflow
 
 **Price:** From $69/mo (Starter) / $159/mo (Professional) / $449/mo (Scale), all billed monthly
 **Free Trial:** 7-day free trial (no credit card)
 **Best AI Feature:** SERP research + AI article generation in one workflow
 
-Frase is what Surfer was five years ago, before enterprise pricing crept in — a tight, focused tool that combines SERP research, content briefs, and AI writing into one fast workflow. For solo operators and small teams, Frase delivers much of Surfer's value at a lower price.
+Frase is what Surfer was five years ago, before enterprise pricing crept in — a tight, focused tool that combines SERP research, content briefs, and AI writing into one fast workflow. For solo operators and small teams, Frase puts research and drafting in one place.
 
 The core workflow is simple: enter a target keyword, Frase scrapes the top 20 results, extracts headings and questions, clusters related topics, and spits out a draft outline in about 30 seconds. From there, you can prompt the AI writer to expand any section using the research it just pulled — which means the AI is grounded in actual SERP content, not hallucinated filler.
 
 
 
 **Pros:**
-- Cheapest path to a real research-brief-draft workflow
+- A real research-brief-draft workflow in one tool
 - AI writer is grounded in scraped SERP data, not generic prompts
 - Topic clusters feature is genuinely useful for planning content calendars
 - Fast enough to brief and draft a full post in under an hour
@@ -99,7 +99,7 @@ The core workflow is simple: enter a target keyword, Frase scrapes the top 20 re
 - Interface is less polished than Surfer or Semrush
 - Outline suggestions sometimes include irrelevant tangents from low-quality SERP results
 
-**Best for:** Freelancers, solo bloggers, and small content teams who want SERP-grounded AI writing on a tight budget.
+**Best for:** Freelancers, solo bloggers, and small content teams who want SERP-grounded AI writing without stitching tools together.
 
 ---
 
@@ -157,8 +157,8 @@ Clearscope's 2026 update added an AI research assistant that pulls authoritative
 
 ## 6. MarketMuse — Best for Topic Authority Strategy
 
-**Price:** From $149/mo (Standard) / $399/mo (Team) / Custom
-**Free Trial:** Free plan available
+**Price:** Not published. MarketMuse is now part of Siteimprove; contact them for pricing
+**Free Trial:** Check with Siteimprove
 **Best AI Feature:** Topic authority scoring + content cluster planning
 
 MarketMuse approaches SEO differently. Instead of optimizing one page at a time, it analyzes your entire site and tells you which topics you have authority on, which you do not, and exactly what to publish next to build it. In 2026, this whole-site strategic layer is the most valuable feature on the list for anyone running a site with 50+ pages.
@@ -169,7 +169,7 @@ MarketMuse's AI builds a topic model of your entire domain, scores your authorit
 - Only tool with a true whole-site topic authority model
 - AI recommends exact pages to write based on strategic gaps
 - Content briefs are the deepest on the market (40+ pages common)
-- Free plan lets you evaluate before committing
+- Now backed by Siteimprove
 
 **Cons:**
 - Expensive compared to tactical on-page tools
@@ -302,7 +302,7 @@ Every tool on this list was compared across five criteria using public informati
 | Frase | $69/mo billed monthly | Good | Solo operators on a budget |
 | Ahrefs | $129/mo billed monthly | Fair | Data-driven SEO teams |
 | Clearscope | $129/mo billed monthly | Fair | Premium editorial teams |
-| MarketMuse | $149/mo | Good | Topic authority strategy |
+| MarketMuse | Contact Siteimprove | Good | Topic authority strategy |
 | NeuronWriter | $23/mo billed monthly | Good | Surfer alternative |
 | Writesonic | $79/mo billed yearly | Great | High-volume publishing |
 | SE Ranking | $129/mo billed monthly | Fair | Affordable all-in-one |
@@ -310,7 +310,7 @@ Every tool on this list was compared across five criteria using public informati
 
 ## The Bottom Line
 
-If you are running a content operation and ranking is your primary metric, **Surfer SEO** is still the clearest leader — its SERP-grounded optimization engine is built around live SERP data. If you need one platform to cover research, backlinks, and reporting, **Semrush** is the only serious all-in-one option for agencies and in-house teams. And if you are watching every dollar, **Frase** delivers 80% of the research-to-draft workflow from $69/mo billed monthly.
+If you are running a content operation and ranking is your primary metric, **Surfer SEO** is still the clearest leader — its SERP-grounded optimization engine is built around live SERP data. If you need one platform to cover research, backlinks, and reporting, **Semrush** is the only serious all-in-one option for agencies and in-house teams. If you are watching every dollar, **NeuronWriter** starts at $23/mo billed monthly, and **Frase** offers a fuller research-to-draft workflow from $69/mo billed monthly.
 
 The biggest shift in 2026: AI SEO tools have moved past "generate a generic outline" and into grounded, SERP-aware workflows where every suggestion is tied to what is actually ranking right now. The best tools understand your brand voice, your existing site authority, and the exact semantic gaps between your content and the competition. The teams still hand-copying H2s from Ahrefs into a blank Google Doc are not more thoughtful — they are just slower.
 

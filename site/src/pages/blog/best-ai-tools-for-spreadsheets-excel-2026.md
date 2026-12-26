@@ -11,7 +11,7 @@ Spreadsheets are the unsung heroes of modern work. You're probably spending 5–
 
 AI spreadsheet tools have finally caught up. In 2026, you can write a prompt like "give me the top 10 customers by quarterly revenue" and get a working formula in seconds. No more Googling SUMPRODUCT syntax at 2 PM on a Friday.
 
-We researched AI spreadsheet tools using public information about their features and pricing. Here are the 8 that look most useful.
+We researched AI spreadsheet tools using public information about their features and pricing. Here are the 8 we looked at; one has since closed and another is now sold by demo only.
 
 ## Why AI Spreadsheet Tools Matter (And Why You're Probably Wasting Time)
 
@@ -38,12 +38,12 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 |------|----------|---------|-------|----------|
 | **SheetAI** | Google Sheets power users | Free (own API key) + $12/mo (billed monthly) | Add-on | OpenAI |
 | **Numerous AI** | Formula generation + automation | $10/mo (billed yearly), no free plan | Browser extension | Proprietary |
-| **Rows** | No-code automation + AI | Free tier + $8/user/mo (billed monthly) | Web-based | OpenAI + custom |
-| **Arcwise** | SQL-like queries + reporting | No public price (book a demo) | Web-based | OpenAI |
-| **Formula Bot** | Quick one-off formulas | Free + $20/mo (billed monthly) | Web-based | OpenAI |
+| **Rows** | Closed (wound down May 2026) | Not sold | n/a | n/a |
+| **Arcwise** | Company data analyst (demo only) | No public price (book a demo) | Web-based | OpenAI |
+| **Formula Bot** (now Better Analyst) | Quick one-off formulas | Free + $20/mo (billed monthly) | Web-based | OpenAI |
 | **PromptLoop** | Bulk data extraction + enrichment | Free (500 credits/mo) + credit-based plans | Google Sheets add-on | OpenAI |
-| **Coefficient** | Live Salesforce/HubSpot sync to Sheets | Free + $49/mo or $99/user/mo (billing period not stated) | Add-on | Proprietary |
-| **Julius AI** | Data analysis + visualization | Free + $20/mo | Web-based | OpenAI + Claude |
+| **Coefficient** | Live Salesforce/HubSpot sync to Sheets | Free + $49/mo or $99/user/mo | Add-on | Proprietary |
+| **Julius AI** | Data analysis + visualization | Free + $20/mo (billed monthly) | Web-based | OpenAI + Claude |
 
 ---
 
@@ -93,55 +93,21 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 
 ---
 
-### 3. Rows — Best for No-Code Automation + AI
+### 3. Rows — Closed
 
-**What it is:** A web-based spreadsheet platform (think Airtable + Zapier hybrid) with built-in AI. You can create workflows, automate tasks, and integrate APIs without code.
-
-**Best for:**
-- Teams building custom data pipelines
-- Connecting Google Sheets/Excel to APIs (Stripe, Slack, HubSpot, etc.)
-- Scheduled reports that auto-generate and email
-- Small businesses that need automation but don't have developers
-
-**Key features:**
-- Web-based spreadsheet (similar feel to Sheets, but more power)
-- AI-powered query builder (ask in English, it generates SQL-like logic)
-- Native integrations with 100+ apps (Slack, Airtable, Gmail, Stripe, Salesforce)
-- Scheduled automations (run a workflow daily, hourly, or on a trigger)
-- Version history and audit logs
-
-**Pricing:** Free plan (5 AI Tasks/month); Plus $8/user/month billed monthly (200 AI Tasks/month); Pro $79/month + $8/user billed monthly (1,000 AI Tasks/month).
-
-**Honest cons:** Steeper learning curve than Google Sheets; requires a web-based workflow (not a desktop app); integrations can have latency on large datasets.
+Rows joined Superhuman, and the company announced that Rows.com would wind down on May 31, 2026. We no longer recommend it. For scheduled data syncs and reports, look at Coefficient.
 
 ---
 
-### 4. Arcwise — Best for SQL-Like Queries Without Writing SQL
+### 4. Arcwise — Now Sold by Demo Only
 
-**What it is:** A web-based tool that lets you ask natural language questions about your data and returns results in a table or chart. Think ChatGPT for spreadsheet queries.
-
-**Best for:**
-- Analysts who want to skip SQL (but get SQL-like power)
-- Exploring datasets quickly (top 10 customers, trends, outliers)
-- Building custom reports without code
-- Teams with multiple data sources (spreadsheets, CSVs, databases)
-
-**Key features:**
-- Natural language data queries (e.g., "what's the average order value by country?")
-- Automatic chart suggestions
-- Multi-dataset joins (upload a CSV, ask a question across it and Sheets)
-- Export results as a CSV or embed as a table
-- Free data source discovery (point it at a folder, it catalogs what's there)
-
-**Pricing:** Arcwise no longer lists public pricing; its site now offers "Book a demo" and presents its product as an AI analyst for company data.
-
-**Honest cons:** Requires a web-based workflow (no offline mode); not for formula writing (it returns data, not formulas); setup can be finicky with large datasets.
+**What it is now:** Arcwise presents itself as an AI analyst for company data. Its site offers "Book a demo" and lists no public pricing, so it is no longer a tool you can simply sign up for to query a spreadsheet. For plain-English data questions, look at Julius AI.
 
 ---
 
 ### 5. Formula Bot — Best for One-Off Formula Needs
 
-**What it is:** A simple web tool where you paste your spreadsheet question and get a formula back. No setup, no account required.
+**What it is:** A web tool where you paste your spreadsheet question and get a formula back. It is now called Better Analyst and also does data analysis. No credit card is needed for the free plan.
 
 **Best for:**
 - Quick formula lookups (you don't want to Google Reddit threads)
@@ -155,9 +121,9 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Explains the formula in plain English
 - Reverses complex formulas (paste a formula, get an explanation)
 
-**Pricing:** Formula Bot is now called Better Analyst. Free (6 a day, 2 messages); Plus $20/month billed monthly.
+**Pricing:** Free (6 credits a day, about 2 messages); Plus $20/month billed monthly (yearly billing saves up to 20%).
 
-**Honest cons:** Stateless (no history); works best for simple formulas; can struggle with complex multi-step logic; no bulk operations.
+**Honest cons:** Very small free allowance; check complex multi-step logic carefully.
 
 ---
 
@@ -200,7 +166,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Automatic metric calculations (pipeline value, deal age, cycle time)
 - Row-level permissions (only see your own data)
 
-**Pricing:** Free (3 data sources, 5,000-row imports); Starter $49/month; Pro $99/user/month. The page does not say whether these are billed monthly or yearly.
+**Pricing:** Free (3 data sources, 5,000-row imports); Starter $49/month; Pro $99/user/month. Yearly billing saves 17%.
 
 **Honest cons:** CRM-specific (only works with Salesforce, HubSpot, Marketo, Dynamics); expensive for small teams; two-way sync can cause confusion if not careful.
 
@@ -223,7 +189,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Exports insights as charts or PDF reports
 - Remembers context across conversations
 
-**Pricing:** Free; Plus $20/month; Pro $45/month (annual billing lowers these by about 20%).
+**Pricing:** Free; Plus $20/month; Pro $45/month billed monthly ($16 and $37 per month billed yearly).
 
 **Honest cons:** Not for formula writing (it returns charts, not formulas); requires uploading data (no live connections); export options are limited.
 
@@ -249,7 +215,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 
 **Traditional approach:** Research SUMPRODUCT, test the formula on a small subset, debug when it breaks on edge cases.
 
-**AI approach:** Prompt Formula Bot or Numerous AI: "Calculate profit margin = (revenue - COGS) / revenue, where revenue is adjusted for tiered discounts: 5% for sales < $10K, 10% for $10K–50K, 15% for > $50K."
+**AI approach:** Prompt Better Analyst (formerly Formula Bot) or Numerous AI: "Calculate profit margin = (revenue - COGS) / revenue, where revenue is adjusted for tiered discounts: 5% for sales < $10K, 10% for $10K–50K, 15% for > $50K."
 
 **Result:** It returns a formula you can verify on a few rows before deploying.
 
@@ -261,7 +227,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 
 **Traditional approach:** Spend Wednesday building the report from scratch. Risk of errors.
 
-**AI approach:** Set up a Rows workflow that syncs your Salesforce data daily, auto-calculates all metrics, and emails the report Wednesday morning.
+**AI approach:** Set up a scheduled Coefficient sync that pulls your Salesforce data into Sheets each day, with your metrics calculated in the sheet.
 
 **Result:** The report is ready when you arrive, with little manual work.
 
@@ -287,7 +253,7 @@ AI-generated formulas are *usually* correct, but edge cases exist. Always spot-c
 
 ### 2. **Using the Wrong Tool for the Task**
 
-Don't use Numerous AI for large-scale data enrichment (use PromptLoop). Don't use Arcwise for formula writing (use Formula Bot). Know your tool's strength.
+Don't use Numerous AI for large-scale data enrichment (use PromptLoop). Don't use Julius AI for formula writing (use Formula Bot, now Better Analyst). Know your tool's strength.
 
 ### 3. **Poor Prompt Writing**
 
@@ -319,7 +285,7 @@ A: It depends on the tool and your data. Most use OpenAI APIs or their own serve
 
 **Q: Do these tools work with Excel, or just Google Sheets?**
 
-A: Most work with both, but support varies. Numerous AI and Formula Bot support Excel natively. Rows is web-only. Coefficient and PromptLoop are Sheets-focused.
+A: Most work with both, but support varies. Numerous AI and Formula Bot (Better Analyst) support Excel. Coefficient and PromptLoop are Sheets-focused.
 
 **Q: How accurate is the AI on complex formulas?**
 
@@ -327,7 +293,7 @@ A: Accuracy depends on formula complexity. Simple formulas (SUMIF, VLOOKUP) are 
 
 **Q: Can I use these tools on historical data, or only new data?**
 
-A: Both. Most tools process your existing data and can be scheduled to run on new data going forward. PromptLoop and Rows excel at this (scheduled, recurring jobs).
+A: Both. Most tools process your existing data and can be scheduled to run on new data going forward. Coefficient is built for scheduled, recurring refreshes.
 
 **Q: What if the AI generates a wrong formula?**
 
@@ -343,9 +309,9 @@ A: Iterate. Refine your prompt and try again. If you ask "sum sales by region" a
 
 **If you're extracting/enriching data at scale:** Use **PromptLoop** (web scraping, API calls, bulk enrichment).
 
-**If you want to skip SQL but analyze data:** Use **Arcwise** or **Julius AI** (both great for exploratory work).
+**If you want to skip SQL but analyze data:** Use **Julius AI** for exploratory work.
 
-**If you're automating reports and workflows:** Use **Rows** (build pipelines) or **Coefficient** (sync CRM data).
+**If you're automating reports and workflows:** Use **Coefficient** (sync CRM data).
 
 ---
 
@@ -356,7 +322,7 @@ AI spreadsheet tools can save heavy users time on routine work. They're not magi
 The best combo for most teams:
 1. **Numerous AI** for quick formula generation
 2. **PromptLoop** for data enrichment (if you do bulk enrichment)
-3. **Rows** or **Coefficient** for automation (if you have repetitive reports)
+3. **Coefficient** for automation (if you have repetitive reports)
 
 Start with a free plan where one exists, test on real work, and expand from there. The spreadsheet skills gap is closing, and these tools are doing the closing.
 

@@ -20,7 +20,7 @@ faqs:
 
 ## Why AI Tools Matter for Music Producers in 2026
 
-Music production has always been technology-dependent — from tape machines to DAWs, every generation of tools reshaped what producers could create. AI is the latest shift, and it's hitting multiple parts of the workflow simultaneously. Stem separation that took hours of manual EQ work now happens in seconds. Mastering that required a $200/hour engineer is available for $10/month. Melody and chord generation tools produce starting points that would have taken a songwriter an afternoon of noodling.
+Music production has always been technology-dependent — from tape machines to DAWs, every generation of tools reshaped what producers could create. AI is the latest shift, and it's hitting multiple parts of the workflow simultaneously. Stem separation that took hours of manual EQ work now happens in seconds. Mastering that required a $200/hour engineer is available by monthly subscription. Melody and chord generation tools produce starting points that would have taken a songwriter an afternoon of noodling.
 
 The key distinction: the best AI music tools augment producers who know what they want. They're not "make music for me" buttons — they're "handle the tedious parts so I can focus on creative decisions" tools. Here's what's worth using.
 
@@ -28,26 +28,26 @@ The key distinction: the best AI music tools augment producers who know what the
 
 | Tool | Best For | Starting Price | Free Tier | Category |
 |------|----------|-----------------|-----------|----------|
-| iZotope RX 11 | Audio repair + restoration | $99 (Elements) | Trial only | Repair |
+| iZotope RX 12 | Audio repair + restoration | $99 (Elements) | Trial only | Repair |
 | LALAL.AI | Stem separation | $7.50/mo (billed yearly) | Limited free | Separation |
-| LANDR | AI mastering + distribution | $12.50/mo | Preview only | Mastering |
-| Suno | AI song generation | $10/mo | Limited free | Generation |
+| LANDR | AI mastering + distribution | See LANDR's site | Preview only | Mastering |
+| Suno | AI song generation | $10/mo (billed monthly) | Limited free | Generation |
 | AIVA | AI composition + scoring | €11/mo (billed yearly) | Limited free | Composition |
-| Soundraw | Royalty-free AI music | $16.99/mo | Preview only | Generation |
+| Soundraw | Royalty-free AI music | See Soundraw's site | Preview only | Generation |
 | BandLab | Free DAW + AI mastering | Free | Full DAW free | DAW + Mastering |
 | Splice AI | Sample discovery + creation | $12.99/mo (billed yearly) | Trial | Samples |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
-  <h3 style="margin-top: 0; color: white;">Why iZotope RX 11 is Our Top Pick</h3>
-  <p>iZotope RX 11 isn't the flashiest AI music tool, but it's the most universally useful. Every producer, engineer, and podcaster encounters audio problems — noise, clicks, bleed, room resonance — and RX fixes them better than anything else. Its AI-powered modules (Music Rebalance, Repair Assistant, De-hum) save hours per session. It's the tool that working professionals actually pay for and use daily.</p>
+  <h3 style="margin-top: 0; color: white;">Why iZotope RX 12 is Our Top Pick</h3>
+  <p>iZotope RX 12 isn't the flashiest AI music tool, but it's the most universally useful. Every producer, engineer, and podcaster encounters audio problems — noise, clicks, bleed, room resonance — and RX fixes them better than anything else. Its AI-powered modules (Music Rebalance, Repair Assistant, De-hum) save hours per session. It's the tool that working professionals actually pay for and use daily.</p>
 </div>
 
-### 1. iZotope RX 11 — Best for Audio Repair & Restoration
+### 1. iZotope RX 12 — Best for Audio Repair & Restoration
 
 **Price:** $99 (Elements) / $399 (Standard) / $1,399 (Advanced)
 **Best for:** Cleaning up recordings, removing noise, repairing damaged audio, production-quality stem separation
 
-iZotope RX is the industry standard for audio repair, used in music production, post-production, podcasting, and forensic audio. Version 11 adds significantly improved AI models for noise profiling, dialogue isolation, and music rebalancing. RX 12 is now the current version, and the prices here are RX 12 list prices.
+iZotope RX is the industry standard for audio repair, used in music production, post-production, podcasting, and forensic audio. RX 12 is now the current version, following RX 11, which added improved AI models for noise profiling, dialogue isolation, and music rebalancing. The prices here are RX 12 list prices.
 
 The key advantage over competitors: RX works as both a standalone application and a plugin inside your DAW. You can process entire files in the standalone editor or apply surgical fixes in real-time during a mix session. The Repair Assistant analyzes your audio and suggests a processing chain automatically — it's not always perfect, but it gets you 80% of the way in seconds.
 
@@ -111,7 +111,7 @@ Lite at $7.50/month (billed yearly at $90) includes 90 Fast Queue minutes per mo
 
 ### 3. LANDR — Best for AI Mastering & Distribution
 
-**Price:** $12.50/mo (Basic) / $22.99/mo (Advanced) / $44.99/mo (Pro)
+**Price:** LANDR Studio comes in Essentials, Standard and Pro tiers; check LANDR's site for current prices
 **Best for:** Independent artists who need instant mastering and one-stop distribution to streaming platforms
 
 LANDR combines AI mastering with music distribution, sample packs, plugin rentals, and collaboration tools. The AI mastering engine analyzes your mix and applies genre-appropriate EQ, compression, stereo imaging, and loudness optimization — producing masters that are streaming-platform-ready in minutes.
@@ -127,7 +127,7 @@ Is it as good as a human mastering engineer? No. Is it 10x faster and 1/20th the
 - **Reference Mastering** — Upload a reference track and the AI matches its tonal and dynamic characteristics
 
 #### Pricing
-Basic at $12.50/month includes MP3 masters and limited distribution. Advanced at $22.99/month adds WAV masters and unlimited distribution. Pro at $44.99/month includes stem mastering and advanced analytics.
+LANDR's plans are now called LANDR Studio Essentials, Standard and Pro. Higher tiers add WAV masters. LANDR's own pages show different prices, so check the current price before you buy.
 
 #### Pros
 - Fastest path from finished mix to streaming platforms
@@ -160,7 +160,7 @@ The primary use case isn't replacing songwriters — it's rapid prototyping. Des
 - **Commercial Rights** — Paid plans include full commercial usage rights for generated audio
 
 #### Pricing
-Free plan includes 50 credits per day with no commercial rights. Pro at $10/month billed monthly includes 2,500 credits per month and commercial rights. Premier at $30/month billed monthly includes 10,000 credits per month.
+Free plan includes 50 credits per day with no downloads and no commercial rights. Pro at $10/month billed monthly includes 2,500 credits and 20 downloads per month, plus commercial rights. Premier at $30/month billed monthly includes 10,000 credits and 60 downloads per month.
 
 #### Pros
 - Fastest way to go from concept to complete song
@@ -212,7 +212,7 @@ Free plan includes 3 downloads per month with AIVA-attributed license. Standard 
 
 ### 6. BandLab — Best Free DAW with AI Features
 
-**Price:** Free (full DAW) / $9.99/mo (Membership for premium sounds)
+**Price:** Free (full DAW) / $14.99/mo (Pro membership; annual $99 the first year, then $149)
 **Best for:** Beginners, collaborators, and budget-conscious producers who want a capable DAW with AI mastering at no cost
 
 BandLab is a free, browser-based DAW that includes AI mastering, a sample library, virtual instruments, and real-time collaboration. It's not competing with Pro Tools or Ableton on features — it's competing on accessibility. A producer in any country with a browser can make and release music without spending a dollar.
@@ -220,7 +220,7 @@ BandLab is a free, browser-based DAW that includes AI mastering, a sample librar
 The AI mastering in BandLab's free tier produces results comparable to LANDR's basic tier. For demos, SoundCloud releases, and social media content, it's genuinely sufficient.
 
 #### Key Features
-- **Free Cloud DAW** — 12-track recording and mixing in the browser with virtual instruments and effects
+- **Free Cloud DAW** — Multitrack recording and mixing in the browser with virtual instruments and effects
 - **AI Mastering** — One-click mastering with genre-adaptive processing; free on all plans
 - **Real-Time Collaboration** — Multiple producers edit the same project simultaneously from anywhere
 - **Mobile Recording** — Full-featured mobile apps (iOS/Android) for recording and editing on the go
@@ -228,7 +228,7 @@ The AI mastering in BandLab's free tier produces results comparable to LANDR's b
 - **Songstarter AI** — Generates beat and chord progression ideas as starting points
 
 #### Pricing
-Completely free for the full DAW, AI mastering, and 16 tracks. BandLab Membership at $9.99/month adds premium sample packs, sounds, and increased storage.
+The DAW and basic mastering presets are free. BandLab Pro at $14.99/month (or $99 the first year, then $149 a year) adds a 32-track Studio, more mastering presets, pro effects and distribution.
 
 #### Pros
 - Genuinely free with no feature gates on core DAW functionality
@@ -237,7 +237,7 @@ Completely free for the full DAW, AI mastering, and 16 tracks. BandLab Membershi
 - Huge user community for feedback and discovery
 
 #### Cons
-- 12-track limit constrains complex productions
+- Free track count is lower than Pro's 32, which can constrain complex productions
 - Plugin support is limited compared to desktop DAWs
 - Mixing capabilities are basic (no advanced routing or bus processing)
 - Browser-based means latency issues for real-time recording
@@ -278,7 +278,7 @@ Sounds at $12.99/month (billed yearly) includes about 100 monthly downloads. Cre
 
 ## How to Build an AI-Enhanced Production Workflow
 
-**Step 1: Repair first.** Start every session with iZotope RX to clean recordings and fix problems. AI repair on the front end prevents compounding issues during mixing.
+**Step 1: Repair first.** Start every session with iZotope RX 12 to clean recordings and fix problems. AI repair on the front end prevents compounding issues during mixing.
 
 **Step 2: Generate and explore.** Use Suno, AIVA, or Splice AI to generate ideas, references, and building blocks. Treat AI output as raw material, not finished product.
 

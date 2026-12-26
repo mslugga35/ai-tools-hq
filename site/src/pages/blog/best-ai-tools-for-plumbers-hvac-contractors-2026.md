@@ -29,7 +29,7 @@ The skilled trades are under unprecedented pressure. Labor shortages mean you're
 | ServiceTitan | Full-suite plumbing/HVAC ops | Quote-based (not published) | Demo only | Moderate |
 | Housecall Pro | Solo and small team shops | $79/mo billed monthly (1 user) | 14 days | Easy |
 | FieldEdge | Existing Comtech users | Quote-based (not published) | None | Moderate |
-| Jobber | All trades + field service | $29/mo billed yearly (Core, 1 user) | 14 days | Easy |
+| Jobber | All trades + field service | $49/mo billed monthly or $29 billed yearly (Core, 1 user) | 14 days | Easy |
 | XOi Technologies | Diagnostics and documentation | Quote-based (not published) | Demo only | Moderate |
 | CompanyCam | Photo/video job documentation | $63/mo billed yearly (Core, 1 user) | Yes (length not stated) | Easy |
 | Successware | Successware HVAC-specific | Quote-based (not published) | Demo only | Moderate |
@@ -64,7 +64,7 @@ ServiceTitan does not publish its prices; pricing is quoted through a "Get Prici
 - Advanced reporting and business intelligence built in
 
 #### Cons
-- Higher price point; can cost $50k+ annually for growing teams
+- Higher price point for growing teams (ask for a quote)
 - Steeper learning curve; typically requires 2-4 weeks of full setup and training
 - Overkill for solo contractors or small teams under 5 technicians
 - Customization sometimes requires consulting fees
@@ -120,7 +120,7 @@ Housecall Pro's Basic plan (1 user) is $79 per month billed monthly or $59 per m
 - Shops wanting a fast MVP before committing to a larger platform
 
 #### Our Verdict
-Housecall Pro is the best choice for contractors who need 80% of ServiceTitan's features at 30% of the cost. The mobile experience is genuinely excellent, and onboarding is fast. You give up some advanced dispatch logic and financial reporting, but for most small plumbing shops, that trade-off is worthwhile. After 2-3 years of scaling, you'll likely outgrow it—but that's success, not a weakness.
+Housecall Pro is a strong choice for contractors who want most core features with published prices. The mobile experience is genuinely excellent, and onboarding is fast. You give up some advanced dispatch logic and financial reporting, but for most small plumbing shops, that trade-off is worthwhile. After 2-3 years of scaling, you'll likely outgrow it—but that's success, not a weakness.
 
 ---
 
@@ -180,7 +180,7 @@ Jobber is a modern field service platform serving all trades—plumbing, HVAC, e
 - **Team Messaging** — Built-in chat for dispatchers and field teams to coordinate throughout the day
 
 #### Pricing
-Jobber's Core plan (1 user) is $29 per month billed yearly, and its Grow plan is $149 per month billed yearly. Each additional user costs $29 per month. Jobber offers a 14-day free trial.
+Jobber's Core plan (1 user) is $49 per month billed monthly or $29 per month billed yearly (lower in the first year), and its Grow plan is $199 billed monthly or $149 billed yearly. Each additional user costs $29 per month. Jobber offers a 14-day free trial.
 
 #### Pros
 - Modern, intuitive interface; no steep learning curve
