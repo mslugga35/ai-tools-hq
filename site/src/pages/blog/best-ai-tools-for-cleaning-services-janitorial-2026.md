@@ -421,7 +421,7 @@ Start with a free trial or demo, invite your team into a test account, and see h
 ## Sources
 
 - [Jobber Official Site](https://getjobber.com)
-- [ZenMaid Official Site](https://www.zentask.io)
+- [ZenMaid Official Site](https://get.zenmaid.com)
 - [Swept Official Site](https://sweptapp.com)
 - [ServiceTitan Official Site](https://www.servicetitan.com)
 - [Maidily Official Site](https://www.maidily.com)

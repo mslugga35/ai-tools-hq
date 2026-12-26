@@ -407,7 +407,7 @@ We maintain an updated list of [the best free AI tools for 2026](/blog/best-free
 - [Best AI Design Tools](/blog/best-ai-design-tools-2026)
 - [Best AI Coding Tools](/blog/best-ai-coding-tools-2026)
 - [Best AI Marketing Tools](/blog/best-ai-marketing-tools-2026)
-- [Best AI Video Tools](/blog/best-ai-video-tools-2026)
+- [Best AI Video Tools](/blog/best-ai-video-generator-tools-2026)
 - [Best AI Meeting Tools](/blog/best-ai-meeting-tools-2026)
 - [Best AI SEO Tools](/blog/best-ai-seo-tools-2026)
 - [Best AI Email Marketing Tools](/blog/best-ai-email-marketing-tools-2026)

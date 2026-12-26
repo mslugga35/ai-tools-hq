@@ -26,7 +26,7 @@ A one-person business rarely needs all eleven of these. Pick by the job you most
 
 - **A general assistant for writing, analysis and planning:** [Claude](/tools/claude). It has a free plan with limited usage and paid plans above that.
 - **An email list you own:** [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=solopreneurs). Its free plan allows up to 2,500 subscribers.
-- **Contracts and signatures:** [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=solopreneurs). The free plan allows 3 documents a month.
+- **Contracts and signatures:** [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=solopreneurs). The free plan allows 3 documents a month.
 - **Meeting notes without a bot in the call:** [Granola](/tools/granola). Its free plan keeps 30 days of meeting history.
 - **A link-in-bio page with a store and email:** [Zaap](https://app.zaap.ai/create-url/?ref=matt&sub1=solopreneurs). It has a free plan; selling digital products needs a paid plan.
 - **Talking-head video from a script:** [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=solopreneurs), aimed mainly at business teams.
@@ -161,7 +161,7 @@ A one-person business rarely needs all eleven of these. Pick by the job you most
 |---|---|---|---|
 | [Claude](/tools/claude) | General assistant | Yes, limited usage | Pro $17/mo annual or $20 monthly; Max $100/mo |
 | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=solopreneurs) | Email list | Yes, 2,500 subscribers | Pro $9/mo billed yearly |
-| [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=solopreneurs) | Contracts | Yes, 3 documents/mo | Light $12/mo, Business $36/mo ($10 and $30 billed yearly) |
+| [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=solopreneurs) | Contracts | Yes, 3 documents/mo | Light $12/mo, Business $36/mo ($10 and $30 billed yearly) |
 | [Granola](/tools/granola) | Meeting notes | Yes, 30-day history | Business $14/user/mo |
 | [Zaap](https://app.zaap.ai/create-url/?ref=matt&sub1=solopreneurs) | Link-in-bio, store | Yes | Pro $9/mo; Ultra $19/mo |
 | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=solopreneurs) | Avatar video | Yes (Basic) | Starter $19/mo; Pro $89/mo |

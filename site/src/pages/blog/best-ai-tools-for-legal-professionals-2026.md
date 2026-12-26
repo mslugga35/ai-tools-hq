@@ -19,7 +19,7 @@ We researched the tools that law firms are adopting, from solo practitioners to 
 | **Legal Research** | CoCounsel (Westlaw) | From $735.25/mo (Westlaw Advantage with CoCounsel) |
 | **Contract Drafting** | Spellbook | Custom pricing |
 | **Practice Management** | Clio | From $49/user/mo |
-| **Document Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=legal) | Free – $30/mo billed yearly |
+| **Document Signing** | [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=legal) | Free – $30/mo billed yearly |
 | **General AI Assistant** | Claude | $20/mo billed monthly |
 | **Contract Lifecycle** | Ironclad | Custom (enterprise) |
 
@@ -149,7 +149,7 @@ Clio has been renaming its tiers, so compare what each one includes on its prici
 **Price:** Free (3 docs/month) | $30/month billed yearly, or $36 billed monthly (Business) | Custom (Enterprise)
 **Free Tier:** Yes — 3 documents per month, unlimited signers
 
-Every attorney sends documents for signature: engagement letters, contracts, settlement agreements, NDAs, closing documents. [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=legal) is the DocuSign alternative built for firms that don't want to pay DocuSign's enterprise pricing for what's essentially a commodity function.
+Every attorney sends documents for signature: engagement letters, contracts, settlement agreements, NDAs, closing documents. [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=legal) is the DocuSign alternative built for firms that don't want to pay DocuSign's enterprise pricing for what's essentially a commodity function.
 
 At $30/month billed yearly (Business plan), you get unlimited documents, 3 included senders, custom branding, and AI features that matter in a legal context: auto-field detection identifies where signatures, dates, initials, and client information go on any uploaded document — including scanned PDFs. Upload a standard engagement letter once, and SignWell creates a reusable template with fields auto-populated.
 
@@ -169,7 +169,7 @@ The signer experience is meant to be simpler than DocuSign's. Completion rates m
 
 **Best for:** Solo practitioners and small law firms sending engagement letters, NDAs, and client contracts who want DocuSign-quality e-signature at a fraction of the cost.
 
-[Try SignWell free →](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=legal)
+[Try SignWell free →](https://www.signwell.com/sign_up/?via=matt-morales&sub1=legal)
 
 ---
 
@@ -242,7 +242,7 @@ The repository analysis feature is powerful for mature legal operations: natural
 | **CoCounsel** | Legal Research | From $735.25/mo | ✅ Verified | ❌ | ❌ |
 | **Spellbook** | Contract Drafting | Custom pricing | ❌ | ✅ | ❌ |
 | **Clio** | Practice Management | $49–$149/user/mo | ❌ | ❌ | ✅ |
-| **[SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=legal)** | Document Signing | Free–$30/mo billed yearly | ❌ | ❌ | Partial |
+| **[SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=legal)** | Document Signing | Free–$30/mo billed yearly | ❌ | ❌ | Partial |
 | **Claude** | General AI Writing | Free–$25/user/mo billed monthly | ❌ | Partial | ❌ |
 | **Ironclad** | CLM (Enterprise) | Custom | ❌ | ✅ | Partial |
 
@@ -262,7 +262,7 @@ For most small-to-mid-size law firms, the practical AI stack is:
 - Harvey AI or CoCounsel — legal research and document review (negotiated enterprise rate)
 - Spellbook (custom pricing) — for transactional attorneys who draft contracts in Word
 - A higher Clio tier (see Clio for current price) — practice management for the whole firm
-- [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=legal) — e-signature across all client documents
+- [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=legal) — e-signature across all client documents
 
 The era of "wait and see" is over for legal AI. Firms adopting Harvey, CoCounsel, and Spellbook are betting that AI can speed up routine legal work, and clients are starting to ask why their matter takes as long as it does.
 

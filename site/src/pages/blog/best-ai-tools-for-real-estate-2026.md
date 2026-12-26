@@ -39,7 +39,7 @@ We researched AI tools through the lens of a working real estate agent's daily w
 | **Listing Voiceovers** | [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) | Free – $22/mo | Voice actor |
 | **Marketing Materials** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Graphic designer |
 | **Email Campaigns** | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) | Free – from $9/mo billed yearly | Email marketing service |
-| **Contract Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=real-estate) | Free – $36/mo | DocuSign (at half the price) |
+| **Contract Signing** | [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=real-estate) | Free – $36/mo | DocuSign (at half the price) |
 | **CRM + Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=real-estate) | From $47/mo | Separate CRM + invoicing tools |
 | **Market Research** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Hours of manual research |
 | **Scheduling** | [Motion](/tools/motion) | $29/seat/mo billed yearly, $49 monthly (Business AI) | Showing coordination headaches |
@@ -197,7 +197,7 @@ The free tier is exceptionally generous for agents building their database. 2,50
 **Price:** Free (3 docs/month) / $12/mo (Light) / $36/mo (Business), or $10 and $30/mo billed yearly
 **Free Tier:** Yes — 3 documents per month
 
-Real estate runs on signatures. Purchase agreements, disclosures, addendums, lease agreements, inspection waivers — the paperwork never ends. [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=real-estate) handles all of it at a fraction of what DocuSign charges.
+Real estate runs on signatures. Purchase agreements, disclosures, addendums, lease agreements, inspection waivers — the paperwork never ends. [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=real-estate) handles all of it at a fraction of what DocuSign charges.
 
 The free tier gives you 3 documents per month, which works for newer agents. The Business plan at $36/month ($30/month billed yearly) includes unlimited documents, templates, and team features — compared to DocuSign's $45/month for similar capabilities. For a profession that sends dozens of documents per transaction, the savings add up fast.
 

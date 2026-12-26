@@ -18,7 +18,7 @@ We researched AI tools specifically through the lens of a small business owner: 
 |---|---|---|
 | **AI Assistant** | ChatGPT / Claude | Free – $20/mo |
 | **Email Marketing** | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=small-business) | Free – $24/mo |
-| **Document Signing** | [SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=small-business) | Free – $36/mo |
+| **Document Signing** | [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=small-business) | Free – $36/mo |
 | **Revenue Analytics** | [Baremetrics](https://baremetrics.com/pricing?via=matt&sub1=small-business) | From $49/mo |
 | **All-in-One CRM/Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=small-business) | From $47/mo |
 | **Video Creation** | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=small-business) | From $19/mo |
@@ -115,7 +115,7 @@ The free tier at 2,500 subscribers is larger than Mailchimp's, which only lets y
 **Price:** Free (3 documents/mo) / $12/mo (Light) / $36/mo (Business), billed monthly; $10 / $30 billed yearly  
 **Free Tier:** Yes — 3 documents per month
 
-[SignWell](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=small-business) is the small business alternative to DocuSign's corporate pricing. At $36/month billed monthly ($30 billed yearly) for the Business plan, you get unlimited documents, up to 3 senders, custom branding, and the AI features that save real time: auto-field detection, smart template suggestions, and a document assistant that identifies missing signatures or data before you send.
+[SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=small-business) is the small business alternative to DocuSign's corporate pricing. At $36/month billed monthly ($30 billed yearly) for the Business plan, you get unlimited documents, up to 3 senders, custom branding, and the AI features that save real time: auto-field detection, smart template suggestions, and a document assistant that identifies missing signatures or data before you send.
 
 The auto-field detection is where SignWell earns its keep. Upload any contract — even a scanned PDF — and the AI identifies where signatures, dates, and initials should go. You get a suggested template quickly rather than dragging fields onto a document manually.
 
@@ -135,7 +135,7 @@ SignWell aims for a simpler interface than DocuSign and HelloSign, with less fri
 
 **Best for:** Service businesses, freelancers, and small agencies sending contracts, proposals, and NDAs regularly who need a DocuSign alternative at a fraction of the cost.
 
-[Try SignWell free →](https://app.signwell.com/accounts/sign-up?via=matt-morales&sub1=small-business)
+[Try SignWell free →](https://www.signwell.com/sign_up/?via=matt-morales&sub1=small-business)
 
 ---
 

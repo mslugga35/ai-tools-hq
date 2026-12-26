@@ -414,7 +414,7 @@ The data is clear: contractors using modern field service software save 3-5 hour
 - [Housecall Pro Official](https://www.housecallpro.com)
 - [FieldEdge Official](https://www.fieldedge.com)
 - [Jobber Official](https://www.getjobber.com)
-- [XOi Technologies Official](https://www.xoitechnologies.com)
+- [XOi Technologies Official](https://xoi.io)
 - [CompanyCam Official](https://www.companycam.com)
 - [Successware Official](https://www.successware.net)
 - [BuildOps Official](https://www.buildops.com)
