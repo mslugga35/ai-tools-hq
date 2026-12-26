@@ -28,13 +28,13 @@ The tools below range from full-service field management platforms to specialize
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|------------|---------------|
-| ServiceTitan | Mid-to-large electrical shops | $149/user/mo | 14 days | Moderate |
-| Housecall Pro | Small residential shops | $99/mo | 14 days | Easy |
-| AccuLynx | Commercial + residential mix | $185/user/mo | Demo only | Moderate |
-| Jobber | Solo electricians and small crews | $149/mo (base) | 7 days | Easy |
+| ServiceTitan | Mid-to-large electrical shops | Quote only (not published) | Demo | Moderate |
+| Housecall Pro | Small residential shops | $59/mo (billed yearly) | 14 days | Easy |
+| AccuLynx | Commercial + residential mix | Quote only (not published) | Demo only | Moderate |
+| Jobber | Solo electricians and small crews | $49/mo (base, billed monthly) | 14 days | Easy |
 | Trimble Accubid | Large commercial estimating | $2,500+/yr | 30 days | Complex |
-| UpKeep | Facility maintenance electricians | $45/user/mo | Free tier | Easy |
-| CompanyCam | Job documentation + inspections | $50/mo | 7 days | Easy |
+| UpKeep | Facility maintenance electricians | $24/user/mo (billed monthly) | Free trial | Easy |
+| CompanyCam | Job documentation + inspections | $63/mo (billed yearly) | Free trial | Easy |
 | Esticom | Cloud-based electrical takeoff | $169/mo | 14 days | Moderate |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
@@ -56,7 +56,7 @@ ServiceTitan is a comprehensive field service management platform with deep supp
 - **Integrated Financing** — Offers customer financing at point of sale for panel upgrades and rewiring projects
 
 #### Pricing
-Starts at $149 per technician per month. Shops with 10-15 electricians typically pay $2,500-4,000/month for the full platform with marketing and financial modules.
+Pricing is quote-based and not published; ServiceTitan asks you to request pricing or a demo.
 
 #### Pros
 - Most mature dispatch AI in the industry
@@ -87,7 +87,7 @@ Housecall Pro is a streamlined field service platform designed for smaller trade
 - **HCP Pro Assist** — AI assistant that drafts customer emails, generates job descriptions, and suggests upsell opportunities
 
 #### Pricing
-Starts at $99/month for the Basic plan (1 user). Essentials at $149/month adds automation and online booking. Max plan at $249/month includes advanced reporting and marketing tools.
+Basic is $59/month billed yearly ($79 billed monthly) for 1 user. Essentials is $149/month billed yearly ($189 monthly) for 5 users and adds automation and online booking. Max is $299/month billed yearly ($329 monthly) for 8 users and includes advanced reporting and marketing tools.
 
 #### Pros
 - Easiest setup in the category; most shops are live in under a day
@@ -151,7 +151,7 @@ Jobber is a field service management platform built for small-to-mid-sized home 
 - **Batch Invoicing** — Invoice multiple completed jobs at once with one-click send
 
 #### Pricing
-Core plan starts at $149/month (up to 2 users). Connect plan at $249/month adds automated follow-ups and online booking. Grow plan at $449/month includes job costing and advanced reporting.
+Core plan is $49/month billed monthly ($29/month billed yearly after the first-year promo), 1 user included. Connect is $139/month billed monthly ($99 billed yearly) and adds automated follow-ups and online booking. Grow is $199/month billed monthly ($149 billed yearly) and includes job costing and advanced reporting.
 
 #### Pros
 - Clean, intuitive interface that technicians actually use
@@ -215,7 +215,7 @@ CompanyCam is a photo and video documentation platform designed for field servic
 - **Team Feed** — Real-time photo stream from all active jobs; office staff monitors progress without phone calls
 
 #### Pricing
-Standard plan at $50/user/month. Pro plan at $99/user/month adds advanced reporting, integrations, and custom branding.
+Core plan at $63/month, Crew at $129/month, and Scale at $199/month, all billed yearly (monthly billing is also offered).
 
 #### Pros
 - Dead simple to use; technicians adopt it immediately
@@ -247,10 +247,10 @@ UpKeep is a maintenance management platform used by facility electricians and ma
 - **Compliance Reporting** — Generates maintenance compliance reports for OSHA, insurance, and regulatory audits
 
 #### Pricing
-Free tier available (limited features, up to 3 users). Starter at $45/user/month. Professional at $75/user/month. Business+ plan with predictive AI starts at $120/user/month.
+No free plan; a free trial is offered on Essential and Premium. Essential is $24/user/month and Premium is $55/user/month (billed monthly). Professional and Enterprise are quoted on request.
 
 #### Pros
-- Free tier lets small operations start without financial commitment
+- Free trial lets small operations try it without financial commitment
 - Strong mobile app designed for warehouse and plant environments
 - Predictive maintenance AI is genuinely useful for high-value equipment
 - IoT sensor integrations for real-time equipment monitoring

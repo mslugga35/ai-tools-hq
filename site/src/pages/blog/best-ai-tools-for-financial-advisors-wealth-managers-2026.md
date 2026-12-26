@@ -28,12 +28,12 @@ The adoption curve is accelerating. In 2024, AI tools in financial services were
 
 | Tool | Best For | Price | Free Trial | Integration |
 |------|----------|-------|-----------|-------------|
-| **Holistiplan** | AI Tax Planning | $350-600/mo | 14 days | QuickenConnect, Envestnet |
+| **Holistiplan** | AI Tax Planning | $749-$15,499/year (billed yearly) | 7 days | QuickenConnect, Envestnet |
 | **Orion Portfolio Solutions** | Portfolio Analytics | $1,200-3,500/mo | Custom demo | Schwab, Fidelity, E*TRADE |
-| **Right Capital** | Financial Planning | $400-800/mo | 30 days | Salesforce, Redtail, most custodians |
-| **Nitrogen** | Risk Assessment | $300-700/mo | 14 days | Orion, Morningstar, Envestnet |
+| **Right Capital** | Financial Planning | $149.95-$254.95/advisor/mo (annual commitment) | 14 days | Salesforce, Redtail, most custodians |
+| **Nitrogen** | Risk Assessment | $99-$495/mo (annual term) | 14 days | Orion, Morningstar, Envestnet |
 | **YCharts** | Investment Research | $500-1,500/mo | 7 days | White-label feeds, PDF export |
-| **Jump** | Client Communication | $600-1,200/mo | Free lite version | Zoom, Google Workspace, Slack |
+| **Jump** | Client Communication | $100/advisor/mo billed yearly, $120 monthly (Meet plan) | Free trial | Zoom, Google Workspace, Slack |
 | **Knudge** | Behavioral Engagement | $400-900/mo | 30 days | Envestnet, Tamarac, API webhooks |
 | **RegAlytics** | Compliance Monitoring | $200-450/mo | 14 days | Email alerts, compliance reports |
 

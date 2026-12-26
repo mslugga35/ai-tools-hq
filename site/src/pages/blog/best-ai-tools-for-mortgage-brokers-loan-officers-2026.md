@@ -32,10 +32,10 @@ AI tools solve this by automating the mechanical work: extracting data from docu
 | ICE Mortgage Technology (Encompass) | Enterprise LOS + underwriting | $3,500-7,000/month | 30 days | Moderate (8-12 weeks) |
 | Capacity | Help desk + document automation | $1,200-3,000/month | 14 days | Easy (1-2 weeks) |
 | Optimal Blue | Pricing & lock automation | Custom quote | 30 days | Moderate (3-4 weeks) |
-| Floify | Digital POS + doc collection | $500-2,000/month | Free tier available | Easy (1 week) |
-| SimpleNexus (nCino) | Mobile POS + relationship mgmt | $2,000-5,000/month | Yes | Moderate (4-8 weeks) |
+| Floify | Digital POS + doc collection | $99/user/month; Team plan $299/month | Not listed | Easy (1 week) |
+| nCino Mortgage Suite (formerly SimpleNexus) | Mobile POS + relationship mgmt | $2,000-5,000/month | Yes | Moderate (4-8 weeks) |
 | LoanLogics | QC & compliance audit | Custom quote | Demo available | Moderate (2-3 weeks) |
-| Mortgage Coach | Borrower presentations & analysis | $200-600/month per user | 14 days | Very easy (<1 week) |
+| Mortgage Coach | Borrower presentations & analysis | $150/month per user (Individual plan, billed monthly) | 14 days | Very easy (<1 week) |
 
 ---
 
@@ -220,7 +220,7 @@ Floify is a mobile-first Point of Sale (POS) platform that captures borrower inf
 - **Application analytics** — Tracks form completion rates, drop-off points, time-to-completion
 
 ### Pricing
-$500-$2,000/month depending on monthly application volume; free tier available for <10 applications/month.
+$99 per user per month, or $299 per month for the Team plan (1 loan officer + 4 support users).
 
 ### Pros
 - Easiest implementation on this list (1-2 weeks to go live)
@@ -246,10 +246,10 @@ Floify is the fastest way to modernize your borrower experience. If your current
 
 ---
 
-## 6. SimpleNexus (nCino): Mobile POS & Relationship Management
+## 6. nCino Mortgage Suite (formerly SimpleNexus): Mobile POS & Relationship Management
 
 ### What It Does
-SimpleNexus is nCino's mobile-first loan origination and CRM platform. It captures applications on mobile, manages borrower relationships, tracks pipeline, and coordinates with the back office. The platform is particularly strong for loan officers who spend time in the field and need access to borrower data and underwriting status on their phone.
+nCino Mortgage Suite (formerly SimpleNexus) is nCino's mobile-first loan origination and CRM platform. It captures applications on mobile, manages borrower relationships, tracks pipeline, and coordinates with the back office. The platform is particularly strong for loan officers who spend time in the field and need access to borrower data and underwriting status on their phone.
 
 ### Key Features
 - **Mobile loan origination** — Full application capture on iPhone/Android (no WiFi required)
@@ -283,7 +283,7 @@ $2,000-$5,000/month depending on user count and feature tier; per-seat licensing
 - Brokers managing relationship-heavy pipelines (referral sources, repeat customers)
 
 ### Our Verdict
-SimpleNexus shines in field scenarios. If your loan officers spend time with borrowers (pre-approvals, rate locks, application reviews) SimpleNexus keeps them productive and connected. The CRM features are a bonus; the mobile POS is the real value.
+nCino Mortgage shines in field scenarios. If your loan officers spend time with borrowers (pre-approvals, rate locks, application reviews) it keeps them productive and connected. The CRM features are a bonus; the mobile POS is the real value.
 
 ---
 
@@ -342,7 +342,7 @@ Mortgage Coach is a borrower-facing and loan officer-facing software that automa
 - **Integration with popular LOS** — Data syncs to Encompass, nCino, Mortgage Cadence
 
 ### Pricing
-$200-$600/month per loan officer; some plans charge per-borrower instead.
+$150 per user per month, billed monthly, for the Individual plan; the Enterprise plan for teams of 5 or more users is custom-priced.
 
 ### Pros
 - Increases loan closing rates by helping borrowers see the "why" behind your recommendation
@@ -365,7 +365,7 @@ $200-$600/month per loan officer; some plans charge per-borrower instead.
 - Brokers losing deals to lack of clarity on loan choice
 
 ### Our Verdict
-Mortgage Coach is the easiest tool on this list to justify. For $200-600/month per officer, you get a professional presentation deck that borrowers actually understand. Closing rates improve, and loan officers spend less time explaining the same concepts. Highly recommended for any shop dealing with multiple loan products.
+Mortgage Coach is the easiest tool on this list to justify. For $150/month per officer, you get a professional presentation deck that borrowers actually understand. Closing rates improve, and loan officers spend less time explaining the same concepts. Highly recommended for any shop dealing with multiple loan products.
 
 ---
 
@@ -377,7 +377,7 @@ Mortgage Coach is the easiest tool on this list to justify. For $200-600/month p
 2. **Underwriting/QC bottleneck?** → ICE Mortgage Technology (LOS) or LoanLogics (QC only)
 3. **Pricing/lock desk chaos?** → Optimal Blue
 4. **Internal communication chaos?** → Capacity
-5. **Loan officer productivity?** → SimpleNexus (mobile) or Mortgage Coach (presentations)
+5. **Loan officer productivity?** → nCino Mortgage (mobile) or Mortgage Coach (presentations)
 
 **Evaluate on three dimensions:**
 - **Scope:** Point solution (one problem solved) vs. platform (end-to-end)

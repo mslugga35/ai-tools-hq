@@ -119,8 +119,8 @@ The structured video interview workflow is designed to cut first-round screening
 
 ## 5. SeekOut — Best AI Sourcing for Technical, Healthcare, and Diversity Hiring
 
-**Price:** Custom (typically $10K-$40K/year per seat bundle)
-**Free Trial:** Demo only
+**Price:** Self-Serve $179/month billed monthly / Standalone $8,500 per license per year / Integrated custom
+**Free Trial:** 14-day free trial on Self-Serve, no credit card required
 **Best AI Feature:** AI-powered deep search across 800M+ profiles with filters for GitHub, patents, clearances, and diversity signals
 
 SeekOut is the sourcing tool to consider when a req has a hard technical or credential filter — security clearances, specific patents, GitHub activity, medical specialties, board certifications. Their deep search pulls signal from public sources that LinkedIn simply does not surface, which matters when you are trying to hire the only 200 people in the country who have shipped production code against a specific framework or who hold a specific clinical license.
@@ -283,7 +283,7 @@ Every tool on this list was researched using public information such as vendor w
 | Gem | Custom | Sourcing and CRM |
 | Eightfold AI | Custom | Enterprise talent intelligence |
 | HireVue | Custom | Structured video interviews |
-| SeekOut | Custom | Technical and specialized sourcing |
+| SeekOut | From $179/month (Self-Serve) | Technical and specialized sourcing |
 | Workday AI | Included in HCM | Existing Workday customers |
 | Textio | Custom | Inclusive job descriptions |
 | Phenom | Custom | Career-site-driven hiring |

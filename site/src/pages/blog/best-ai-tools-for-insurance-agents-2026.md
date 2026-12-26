@@ -7,7 +7,7 @@ author: "AI Tools HQ"
 tags: ["insurance", "AI tools", "automation", "agency management", "2026"]
 faqs:
   - question: "What is the most affordable AI tool for small insurance agencies?"
-    answer: "Jenni AI offers the best entry point for solo agents and small teams, starting at $20/month. It excels at proposal generation and policy explanation tasks without enterprise pricing. For full agency management, Zywave begins around $50/month with strong ROI for <5 agent teams."
+    answer: "Jenni AI offers the best entry point for solo agents and small teams, starting at $12/month billed yearly ($30 billed monthly). It excels at proposal generation and policy explanation tasks without enterprise pricing. For full agency management, Zywave begins around $50/month with strong ROI for <5 agent teams."
   - question: "Can AI tools integrate with my existing AMS (Agency Management System)?"
     answer: "Most modern AI tools support integration with major AMS platforms. EZLynx, HawkSoft, and AgentSync have native connectors. Lemonade and Canopy Connect work via API. Always verify specific integration availability with your current system before adopting new tools."
   - question: "How much time can AI actually save me per week?"
@@ -214,7 +214,7 @@ Salesforce FSC uses AI to create comprehensive client 360-degree views, integrat
 Large agencies report 15-25% improvement in policy management efficiency, 20% reduction in client acquisition costs through better targeting, and significant improvement in compliance adherence. One 15-agent group in California improved productivity per agent by 22% and identified $2.3M in previously overlooked upsell opportunities using FSC's analytics.
 
 **Pricing:** 
-$165-500/user/month depending on licenses purchased; typical setup $5,000-15,000. Minimum typically 5-10 users.
+$325-700/user/month billed annually depending on edition; typical setup $5,000-15,000. Minimum typically 5-10 users.
 
 **Pros:**
 - Unmatched analytics and reporting capabilities
@@ -245,7 +245,7 @@ Jenni works as a collaborative writing tool. Start a proposal outline, and Jenni
 Agents report 45-60 minutes daily time savings on writing and communication tasks. Proposal quality scores improve measurably when using Jenni's suggestions. One solo agent in Pennsylvania used Jenni to generate 3x more personalized client communications weekly without additional stress.
 
 **Pricing:** 
-Free tier for limited use; $20/month for Pro (best for most agents); $100/month for Business (agencies with 3+ users).
+Free tier for limited use; $12/month for Plus and $29/month for Pro billed yearly ($30 and $73 billed monthly).
 
 **Pros:**
 - Lowest cost entry point of all tools on this list
@@ -274,8 +274,8 @@ Free tier for limited use; $20/month for Pro (best for most agents); $100/month 
 | **HawkSoft** | Solo agents & partnerships | $99/mo | 1-10 | 1-3 agents |
 | **AgentSync** | Compliance & licensing | $49/agent/mo | 5-50+ | Multi-state |
 | **Canopy Connect** | Client engagement | $199/mo | 5-50 | 200+ clients |
-| **Salesforce FSC** | Enterprise analytics | $165+/user/mo | 15-500+ | 10+ agents |
-| **Jenni AI** | Proposal & writing assist | $20/mo | 1-50+ | Any |
+| **Salesforce FSC** | Enterprise analytics | $325+/user/mo (billed annually) | 15-500+ | 10+ agents |
+| **Jenni AI** | Proposal & writing assist | $12/mo billed yearly | 1-50+ | Any |
 
 ---
 
@@ -284,7 +284,7 @@ Free tier for limited use; $20/month for Pro (best for most agents); $100/month 
 The best agencies in 2026 aren't using one miracle tool—they're layering 2-3 complementary solutions that address their biggest pain points.
 
 **For Solo Agents ($150-250/month budget):**
-1. HawkSoft ($99) + Jenni AI ($20) + Lemonade integration (commission-only)
+1. HawkSoft ($99) + Jenni AI ($12 billed yearly) + Lemonade integration (commission-only)
 2. Time savings: 8-10 hours/week; Cost per hour: $3-4
 
 **For 3-Agent Teams ($300-500/month):**

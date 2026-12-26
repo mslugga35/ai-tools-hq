@@ -8,7 +8,7 @@ tags: ["journalism", "ai-tools", "newsrooms", "transcription", "research-tools"]
 image: "/images/blog/journalism-ai-tools-2026.jpg"
 faqs:
   - question: "What's the cheapest AI tool for journalists?"
-    answer: "OpenAI Whisper is free and open-source for transcription. If you need a managed service, Otter.ai's free tier covers up to 600 minutes/month of transcription."
+    answer: "OpenAI Whisper is free and open-source for transcription. If you need a managed service, Otter.ai's free tier covers up to 300 minutes/month of transcription."
   - question: "Do these tools work for breaking news?"
     answer: "Yes. Dataminr excels at real-time alerts. Otter.ai and Speechmatics process audio in near real-time. For written breaking news, Grammarly ensures accuracy under deadline pressure."
   - question: "Can small newsrooms afford these tools?"
@@ -41,13 +41,13 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 
 | Tool | Best For | Starting Price | Free Tier? | Ease of Setup |
 |------|----------|-----------------|-----------|----------------|
-| **Otter.ai** | Interview transcription | $8.33/mo | Yes (600 min/mo) | ★★★★★ |
-| **Descript** | Audio/video editing | $12/mo | Yes (1 project) | ★★★★☆ |
-| **Grammarly** | Writing polish & accuracy | $12/mo | Yes (basic) | ★★★★★ |
+| **Otter.ai** | Interview transcription | $8.33/mo billed yearly | Yes (300 min/mo) | ★★★★★ |
+| **Descript** | Audio/video editing | $16/mo (billed yearly) | Yes (1 hour/mo) | ★★★★☆ |
+| **Grammarly** | Writing polish & accuracy | $12/mo billed yearly | Yes (basic) | ★★★★★ |
 | **Nota** | Interview analysis | $30/mo | Yes (limited) | ★★★★☆ |
 | **Google Pinpoint** | Research & fact-checking | Free | Yes (fully) | ★★★☆☆ |
 | **Dataminr** | Real-time news alerts | Contact sales | No | ★★★☆☆ |
-| **Speechmatics** | Accuracy-critical transcription | $10/hr | No | ★★★☆☆ |
+| **Speechmatics** | Accuracy-critical transcription | from $0.24/hr | Yes ($100 credits) | ★★★☆☆ |
 | **OpenAI Whisper** | Free self-hosted transcription | Free | Yes (fully) | ★★☆☆☆ |
 
 ---
@@ -73,7 +73,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 - Integration with Zoom, Teams, Google Meet, phone calls
 - Shareable transcripts with team collaboration
 
-**Pricing:** Free (600 min/mo) → Professional $8.33/mo (6,000 min/mo) → Business $30/mo (unlimited)
+**Pricing:** Free (300 min/mo) → Pro $8.33/mo billed yearly, $16.99 monthly (1,200 min/mo) → Business $30/mo billed monthly, $19.99 billed yearly (unlimited meeting minutes)
 
 **Pros:**
 - Speaker ID reduces manual labeling
@@ -84,7 +84,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 **Cons:**
 - May struggle with heavy accents and overlapping speakers
 - Proper nouns and technical terms need manual review
-- 6,000 min/mo cap on Professional plan can be tight
+- 1,200 min/mo cap on Pro plan can be tight
 - Limited customization for industry jargon
 
 **Best For:** Solo reporters, small newsrooms, freelancers doing 5–20 interviews/month
@@ -105,7 +105,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 - Filler word detection and removal
 - Multi-editor collaboration with comments
 
-**Pricing:** Free (1 project) → Creator $12/mo (50 hrs/mo) → Pro $24/mo (unlimited)
+**Pricing:** Free (1 hour/mo) → Hobbyist $16/mo billed yearly (10 hrs/mo) → Creator $24/mo billed yearly (30 hrs/mo) → Business $50/mo billed yearly (40 hrs/mo)
 
 **Pros:**
 - Text-based editing workflow
@@ -116,7 +116,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 
 **Cons:**
 - Overdub output may sound robotic on some speakers
-- Creator plan caps at 50 hours/month
+- Creator plan caps at 30 hours/month
 - Learning curve steeper than pure transcription tools
 
 **Best For:** Podcast journalists, video reporters, multimedia newsrooms that edit interviews before publication
@@ -137,7 +137,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 - Browser extension works in Gmail, Google Docs, CMS editors
 - Style guide enforcement for publication consistency
 
-**Pricing:** Free (basic grammar) → Premium $12/mo (tone, plagiarism, clarity) → Business $15/user/mo (style guides, dashboard)
+**Pricing:** Free (basic grammar) → Pro $12/mo billed yearly, $30 monthly (tone, plagiarism, clarity) → Enterprise custom (style guides, dashboard)
 
 **Pros:**
 - Catches grammar, spelling, and tone issues under deadline pressure
@@ -154,7 +154,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 
 **Best For:** Any journalist who publishes online — essential for teams with multiple writers
 
-**Our Verdict:** A useful accuracy check. On deadline, it can catch typos and tone issues. The $12/mo Premium tier adds plagiarism checks.
+**Our Verdict:** A useful accuracy check. On deadline, it can catch typos and tone issues. The Pro tier ($12/mo billed yearly) adds plagiarism checks.
 
 ---
 
@@ -270,7 +270,7 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 - Real-time streaming for live event coverage
 - On-premise deployment for sensitive stories
 
-**Pricing:** Pay-as-you-go at $10/hr of audio — volume discounts for newsrooms
+**Pricing:** Pay-as-you-go from $0.24/hr of audio ($0.75/hr Enhanced); $100 free credits
 
 **Pros:**
 - Built for accuracy-critical transcription
@@ -280,8 +280,8 @@ We compared 8 AI tools transforming newsrooms in 2026 across 6 key workflows:
 - 34 languages cover global newsrooms
 
 **Cons:**
-- High per-minute cost ($10/hr, about $0.17/min) compared with subscription tools
-- No free tier
+- Billed per hour of audio ($0.24–$0.75/hr) rather than a flat subscription
+- Free tier is $100 in credits, not a permanent plan
 - Requires API integration for easy use
 - Overkill for casual transcription
 - Custom vocabulary setup requires technical work

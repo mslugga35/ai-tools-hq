@@ -11,7 +11,7 @@ faqs:
   - question: "Will AI replace book authors?"
     answer: "No. AI-generated books are immediately recognizable by their lack of authentic voice, lived experience, and narrative surprise. What AI does well is eliminate friction in the writing process: brainstorming plot alternatives when you're stuck, suggesting prose variations for a flat paragraph, catching structural issues across 80,000 words, and handling the business side of publishing. The best-selling indie authors in 2026 use AI as a creative collaborator and business tool — they write faster and market smarter, but the stories remain fundamentally human."
   - question: "How much do writing AI tools cost?"
-    answer: "Basic writing assistants (Sudowrite Hobby plan) start at $10/month. Full-featured writing platforms (NovelCrafter, Sudowrite Pro) run $25-45/month. Professional editing tools (ProWritingAid Premium) cost $30/month or $120/year. Publishing market research (Publisher Rocket) is a one-time $100 purchase. AI editing services (Marlowe) offer per-manuscript pricing at $50-150. Most authors spend $50-100/month total on their AI tool stack."
+    answer: "Basic writing assistants (Sudowrite Hobby plan) start at $10/month billed yearly ($19 billed monthly). Among fuller writing platforms, NovelCrafter runs $20/month and Sudowrite Professional $22/month billed yearly ($29 monthly). Professional editing tools (ProWritingAid Premium) cost $30/month or $120/year. Publishing market research (Publisher Rocket) is a one-time $100 purchase. AI editing services (Marlowe) offer per-report pricing at $29.95. Most authors spend $50-100/month total on their AI tool stack."
   - question: "Which AI writing tool should I start with?"
     answer: "Start with your biggest bottleneck. If you struggle with first drafts or writer's block, Sudowrite's brainstorming and prose generation gets you moving. If your drafts are complete but need polish, ProWritingAid catches style, structure, and readability issues that self-editing misses. If you're ready to publish but don't know your market, Publisher Rocket shows exactly what readers search for and what sells. Most authors implement 2-3 tools — one for drafting, one for editing, one for publishing."
 ---
@@ -35,20 +35,20 @@ But this is also 2026, and the tooling has fundamentally changed. AI isn't here 
 
 | Tool | Best For | Starting Price | Category |
 |------|----------|-----------------|----------|
-| **Sudowrite** | AI-assisted drafting & editing | $10/month | Writing Assistant |
-| **NovelCrafter** | Novel planning & worldbuilding | $39/month | Writing Platform |
+| **Sudowrite** | AI-assisted drafting & editing | $10/month billed yearly | Writing Assistant |
+| **NovelCrafter** | Novel planning & worldbuilding | $20/month | Writing Platform |
 | **ProWritingAid** | Deep structural editing | $30/month | AI Editor |
-| **Marlowe by Authors AI** | Manuscript analysis & feedback | $50-150/manuscript | Editorial Service |
+| **Marlowe by Authors AI** | Manuscript analysis & feedback | $29.95/report | Editorial Service |
 | **Publisher Rocket** | Market research & keywords | $100 one-time | Research Tool |
-| **Atticus** | Book formatting & self-publishing | $199-299 one-time | Publishing Software |
+| **Atticus** | Book formatting & self-publishing | $147 one-time | Publishing Software |
 | **ChatGPT Plus** | Research & brainstorming | $20/month | General AI |
-| **Scrivener + AI Plugins** | Professional writing environment | $49.99 one-time | Writing Software |
+| **Scrivener + AI Plugins** | Professional writing environment | $59.99 one-time | Writing Software |
 
 ---
 
 ## 1. Sudowrite — Best AI Writing Assistant for Authors
 
-**Price:** $10/month (Hobby) | $25/month (Pro) | Free trial available
+**Price:** $10/month (Hobby) | $22/month (Professional), billed yearly ($19 and $29 billed monthly) | Free trial available
 
 **Best for:** Fiction writers who struggle with first drafts, writer's block, and real-time prose revision.
 
@@ -56,7 +56,7 @@ Sudowrite has become the de facto standard for fiction authors in 2026. It sits 
 
 Here's what authors actually use it for: You're writing a tense scene between two characters and the dialogue feels flat. Highlight the lines, click "Rewrite," and Sudowrite generates five variations of that exchange, each with a different emotional temperature. You pick the one that lands, or you use it as a spark for your own version. Or you're three chapters deep and realize your protagonist's motivation is muddled. Use the "Describe" feature to lay out what should happen, and it generates coherent prose you can riff on. The writing stays yours. The friction disappears.
 
-The Pro tier ($25/month) adds "Story Engine"—a structured brainstorming mode that maps character arcs, plot turns, and theme across your entire manuscript. You feed it your premise and midpoint, and it suggests cascading consequences. It is meant to keep you from constantly stopping to figure out what happens next.
+The Pro tier ($22/month billed yearly) adds "Story Engine"—a structured brainstorming mode that maps character arcs, plot turns, and theme across your entire manuscript. You feed it your premise and midpoint, and it suggests cascading consequences. It is meant to keep you from constantly stopping to figure out what happens next.
 
 **Pros:**
 - Works inside your native writing environment (browser, or integrated with Scrivener)
@@ -76,7 +76,7 @@ The Pro tier ($25/month) adds "Story Engine"—a structured brainstorming mode t
 
 ## 2. NovelCrafter — Best for Novel Planning & Worldbuilding
 
-**Price:** $39/month | 7-day free trial
+**Price:** $20/month (Specialist) | 21-day free trial
 
 **Best for:** Epic fantasy, sci-fi, and literary fiction where worldbuilding is half the work.
 
@@ -94,18 +94,18 @@ NovelCrafter is designed to cut down on chasing continuity holes during revision
 - Great for complex multi-POV narratives
 
 **Cons:**
-- $39/month is the steepest subscription of the bunch
+- $20/month is the steepest subscription of the bunch
 - Learning curve is real—this is not lightweight software
 - Best for outline-first writers; pantsers (discovery writers) may find it prescriptive
 - Limited export options compared to Scrivener
 
-**Bottom line:** If you're writing epic fantasy, sci-fi, or anything with intricate worldbuilding, NovelCrafter pays for itself in sanity and revision time. The free trial is longer (7 days) because the learning curve is real. Commit to it if you're serious about your novel.
+**Bottom line:** If you're writing epic fantasy, sci-fi, or anything with intricate worldbuilding, NovelCrafter pays for itself in sanity and revision time. The free trial is longer (21 days) because the learning curve is real. Commit to it if you're serious about your novel.
 
 ---
 
 ## 3. ProWritingAid — Best AI Editing Tool
 
-**Price:** $30/month | $120/year | Premium is $60 one-time
+**Price:** $30/month | $120/year | Premium is $399 one-time (lifetime)
 
 **Best for:** Authors who've completed a draft and need to catch structural, style, and readability issues that beta readers miss.
 
@@ -115,7 +115,7 @@ ProWritingAid reads your entire 80,000-word manuscript and generates a diagnosti
 
 Here's an illustrative example: You use the word "beautiful" 34 times in your novel. ProWritingAid flags every instance and suggests alternatives based on context. You're not forced to change them all—but you're now aware of the pattern, which is half the battle of self-editing. Same with adverbs. Same with telling instead of showing. The software doesn't rewrite your work. It makes you a better editor of your own work.
 
-The Premium tier ($60 one-time) adds Genre-Specific Goals, where you can say "I'm writing literary fiction" and ProWritingAid calibrates its feedback to what literary fiction readers expect. It also includes detailed live reports as you write, not just post-draft analysis.
+The Premium tier ($399 one-time lifetime) adds Genre-Specific Goals, where you can say "I'm writing literary fiction" and ProWritingAid calibrates its feedback to what literary fiction readers expect. It also includes detailed live reports as you write, not just post-draft analysis.
 
 **Pros:**
 - Works on full manuscripts in one go
@@ -136,7 +136,7 @@ The Premium tier ($60 one-time) adds Genre-Specific Goals, where you can say "I'
 
 ## 4. Marlowe by Authors AI — Best Manuscript Analysis
 
-**Price:** $50-150 per manuscript (tiered by length and turnaround)
+**Price:** $29.95 per report
 
 **Best for:** Authors who want developmental feedback before querying agents or self-publishing.
 
@@ -155,7 +155,7 @@ This is for authors who've been rejected by agents and don't know why, or who've
 
 **Cons:**
 - 7-10 day turnaround (not for writers on urgent deadlines)
-- $50-150 per manuscript adds up if you revise multiple times
+- $29.95 per report adds up if you revise multiple times
 - Less useful for early drafts (you need to be at draft 2 minimum)
 - Feedback is less granular than sentence-by-sentence beta reading
 
@@ -194,7 +194,7 @@ This is pure business intelligence. Authors who use it before writing adjust the
 
 ## 6. Atticus — Best for Book Formatting & Publishing
 
-**Price:** $199 (standard) | $299 (premium with design templates)
+**Price:** $147 one-time
 
 **Best for:** Self-published authors handling cover design, formatting, and distribution simultaneously.
 
@@ -212,7 +212,7 @@ Atticus is meant to shorten the publishing timeline by replacing three separate 
 - Replaces separate formatting, cover, and upload vendors
 
 **Cons:**
-- $199-299 is a bigger upfront cost than monthly subscriptions
+- $147 is a bigger upfront cost than monthly subscriptions
 - Cover design is template-based (limited for non-standard aesthetics)
 - Formatting is good but less flexible than professional formatters
 - Primarily built for fiction; less effective for heavily formatted nonfiction
@@ -252,7 +252,7 @@ The key limitation: it's not specialized for writers, so you don't get the flow 
 
 ## 8. Scrivener + AI Plugins — Best Writing Environment
 
-**Price:** $49.99 one-time (Scrivener) | Plugin costs vary ($0-20/month)
+**Price:** $59.99 one-time (Scrivener) | Plugin costs vary ($0-20/month)
 
 **Best for:** Professional and serious amateur writers who want a structured writing environment with full manuscript management.
 
@@ -263,7 +263,7 @@ In 2026, Scrivener's advantage is compatibility with AI plugins. You keep your e
 For authors who are already fluent in Scrivener (professional novelists, academics writing long-form nonfiction), adding AI plugins is a natural extension. For new writers, the learning curve is steeper than, say, NovelCrafter, but the flexibility is unmatched.
 
 **Pros:**
-- One-time $49.99 purchase (industry standard since 2000s)
+- One-time $59.99 purchase (industry standard since 2000s)
 - Exceptional organization and structure tools
 - Compatible with AI plugins for modern functionality
 - Exports to any format (ePub, MOBI, Word, PDF)

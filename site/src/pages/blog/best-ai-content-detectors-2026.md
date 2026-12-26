@@ -19,10 +19,10 @@ We researched 12 AI detection tools using vendor pages, published benchmarks, an
 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
-| **Best Overall** | GPTZero | Free / $14.99/mo | 95.7% RAID benchmark, publishes false positive data, now backed by Superhuman |
+| **Best Overall** | GPTZero | Free / $12.99/mo billed annually | 95.7% RAID benchmark, publishes false positive data, now backed by Superhuman |
 | **SEO & Content Teams** | Originality.ai | $0.01/100 words (min $30) | Site-wide scanning, paraphrase resistance, built for publishers |
-| **Enterprise & Multilingual** | Copyleaks | ~$11/mo individual | 30+ language AI detection, ISO 27001/SOC 2, text + image + video |
-| **Highest Claimed Accuracy** | Winston AI | $16/mo (200K words) | 99.98% claimed, HUMN-1 certified, deepfake image detection |
+| **Enterprise & Multilingual** | Copyleaks | $13.99/mo billed yearly individual | 30+ language AI detection, ISO 27001/SOC 2, text + image + video |
+| **Highest Claimed Accuracy** | Winston AI | $10/mo billed annually, $18 monthly (300K words) | 99.98% claimed, HUMN-1 certified, deepfake image detection |
 | **Best Free Option** | Scribbr | Free (no account) | Unlimited free scans, no sign-up required, student-friendly |
 | **Developer API** | Sapling AI | Free / $25/mo | Best API docs, enterprise security, named-model retraining |
 | **Education Standard** | Turnitin | Institutional pricing | LMS integration — but disabled by several top universities |
@@ -56,7 +56,7 @@ We compared each tool across five criteria:
 
 ## 1. GPTZero — Best Overall AI Detector
 
-**Price:** Free (5,000 words/month) / Essential $14.99/mo (150,000 words) / Custom enterprise plans
+**Price:** Free / Premium $12.99/mo billed annually (300,000 words) / Custom enterprise plans
 **Accuracy:** 95.7% on RAID benchmark, 6% false positive rate, 6% false negative rate
 **Best for:** Educators, editors, and content teams who need detection with a documented false positive rate
 
@@ -72,8 +72,7 @@ What matters for users: GPTZero publishes its false positive rate. Its RAID benc
 - Published methodology and benchmark data — no black-box claims
 
 **Limitations:**
-- Free tier at 5,000 words/month is tight for regular use — roughly 2-3 essays
-- $14.99/mo Essential plan is reasonable but more expensive than some competitors
+- $12.99/mo Premium plan (billed annually) is reasonable but more expensive than some competitors
 - Shorter texts (under 250 words) produce less reliable results — common across all detectors
 - Superhuman acquisition raises questions about long-term product independence
 
@@ -115,7 +114,7 @@ The lack of a free tier is intentional. Originality.ai positions itself as a pro
 
 ## 3. Copyleaks — Best for Enterprise & Multilingual Teams
 
-**Price:** ~$11/mo individual / Enterprise volume pricing
+**Price:** $13.99/mo billed yearly, $16.99 monthly (individual) / Enterprise volume pricing
 **Accuracy:** Not independently verified by us; check Copyleaks' published methodology
 **Best for:** Global organizations that need AI detection across 30+ languages with enterprise compliance
 
@@ -132,7 +131,7 @@ The enterprise positioning shows in its compliance certifications (ISO 27001, SO
 - Plagiarism detection bundled
 
 **Limitations:**
-- Individual pricing at ~$11/mo is competitive, but enterprise pricing requires a sales conversation
+- Individual pricing at $13.99/mo billed yearly is competitive, but enterprise pricing requires a sales conversation
 - No independent accuracy benchmark that we could point to; compare its published data with GPTZero's before relying on it for English-only work
 - Interface is enterprise-grade (read: complex) — steeper learning curve than simpler tools
 - Free tier is minimal — limited to a few scans for evaluation
@@ -145,7 +144,7 @@ The enterprise positioning shows in its compliance certifications (ISO 27001, SO
 
 ## 4. Winston AI — Highest Accuracy Claims
 
-**Price:** Advanced $16/mo (200,000 words, billed annually) / Elite $26/mo (500,000 words, billed annually)
+**Price:** Individual $10/mo billed annually, $18/mo billed monthly (300,000 words) / Professional $26/mo billed annually, $49/mo billed monthly (1,000,000 words, shared by the team)
 **Accuracy:** Claims 99.98% — the highest claim of any detector, which we have not verified
 **Best for:** Users who want comprehensive detection (AI text + plagiarism + AI images) in one dashboard
 
@@ -163,7 +162,7 @@ The 99.98% claim deserves scrutiny. Vendor-claimed accuracy and independently me
 
 **Limitations:**
 - The 99.98% accuracy claim is the vendor's own and has not been verified by us — temper expectations
-- No free tier — lowest entry is $16/mo
+- No free tier beyond a 14-day trial (2,000 credits) — lowest entry is $10/mo billed annually
 - Annual billing required for advertised prices — monthly billing is higher
 - Plagiarism detection is adequate but not as thorough as dedicated tools like Turnitin's plagiarism engine
 - Relatively newer entrant — smaller user base than GPTZero or Copyleaks
@@ -176,11 +175,11 @@ The 99.98% claim deserves scrutiny. Vendor-claimed accuracy and independently me
 
 ## 5. Scribbr — Best Free AI Detector
 
-**Price:** Free (unlimited scans, no account required) / Premium $8.33/mo via QuillBot
+**Price:** Free (unlimited scans, no account required) / Premium $8.33/mo billed yearly via QuillBot
 **Accuracy:** Not independently benchmarked at the same rigor as GPTZero/Originality.ai
 **Best for:** Students, casual users, and anyone who wants a quick check without creating an account
 
-[Scribbr](/tools/scribbr)'s AI detector is the most accessible tool on this list. No account, no credit card, no word limits on the free tier — paste your text, click detect, get a result. It's powered by the same detection engine as QuillBot (they share a parent company), and the premium tier at $8.33/mo adds more detailed analysis.
+[Scribbr](/tools/scribbr)'s AI detector is the most accessible tool on this list. No account, no credit card, no word limits on the free tier — paste your text, click detect, get a result. It's powered by the same detection engine as QuillBot (they share a parent company), and the premium tier at $8.33/mo billed yearly adds more detailed analysis.
 
 The trade-off for that accessibility: Scribbr doesn't publish independent benchmark data or detailed accuracy breakdowns. For quick triage — "is this essay likely AI-generated?" — it is a convenient option. For high-stakes decisions (academic integrity hearings, content team terminations), pair it with a more rigorously tested tool.
 
@@ -189,7 +188,7 @@ The trade-off for that accessibility: Scribbr doesn't publish independent benchm
 - No word limits on free scans
 - Clean, student-friendly interface
 - Part of the Scribbr academic tools ecosystem (citation generators, plagiarism checker)
-- Premium tier at $8.33/mo is the cheapest paid option on this list
+- Premium tier at $8.33/mo billed yearly is the cheapest paid option on this list
 
 **Limitations:**
 - No published independent accuracy benchmarks
@@ -206,7 +205,7 @@ The trade-off for that accessibility: Scribbr doesn't publish independent benchm
 
 ## 6. Sapling AI — Best Developer API
 
-**Price:** Free (2,000 characters per check) / Pro $25/mo (100,000 characters)
+**Price:** Free (5,000 characters per check, 10 checks/day) / Pro $25/mo billed monthly, $12/mo billed annually (100,000 characters)
 **Accuracy:** Not independently verified by us
 **Best for:** Developers building AI detection into their own products, and teams needing enterprise-grade API access
 
@@ -222,7 +221,7 @@ What "named-model retraining" means: Sapling tells you which specific AI models 
 - Sentence-level detection granularity via API
 
 **Limitations:**
-- Free tier at 2,000 characters is minimal — roughly 300 words, enough for one paragraph
+- Free tier at 5,000 characters is minimal — roughly 800 words, enough for a few paragraphs
 - Pro at $25/mo is the most expensive per-word option if you're not using the API
 - Web interface is functional but basic compared to GPTZero or Originality.ai
 - Smaller brand presence — less community support and fewer tutorials available
@@ -259,7 +258,7 @@ The caveat is serious. By mid-2026, several major universities — including UC 
 - Cannot be evaluated independently — requires institutional access
 - Accuracy claims are not broken down by model, text type, or demographic group
 
-**Who it's for:** Institutions already using Turnitin that want AI detection added to their existing workflow — and that are willing to accept the false positive risk. If you're an instructor choosing a detector independently, GPTZero offers better accuracy documentation at $14.99/mo.
+**Who it's for:** Institutions already using Turnitin that want AI detection added to their existing workflow — and that are willing to accept the false positive risk. If you're an instructor choosing a detector independently, GPTZero offers better accuracy documentation at $12.99/mo billed annually.
 
 **[Try Turnitin →](/tools/turnitin)**
 
@@ -296,7 +295,7 @@ The significant caveat: ZeroGPT does not publish accuracy benchmarks, false posi
 
 ## How to Choose: Decision Framework
 
-**Choose GPTZero if:** You need one detector with documented accuracy and false positive rates. The free tier is good enough for occasional use; Essential at $14.99/mo covers most professional needs.
+**Choose GPTZero if:** You need one detector with documented accuracy and false positive rates. The free tier is good enough for occasional use; Premium at $12.99/mo billed annually covers most professional needs.
 
 **Choose Originality.ai if:** You manage a content team or website and need to scan at scale. Site-wide crawling, team dashboards, and paraphrase resistance are designed for publishers, not classrooms.
 

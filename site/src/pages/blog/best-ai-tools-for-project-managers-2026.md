@@ -14,7 +14,7 @@ faqs:
   - question: "Can I integrate these with my existing tools?"
     answer: "All 8 integrate with Slack, Google Workspace, and Microsoft 365. ClickUp and Monday.com have the broadest third-party integrations (300+). Notion and Linear have more limited but growing ecosystems."
   - question: "What's the typical cost for a team of 10?"
-    answer: "Budget $50–150/month for a team of 10 depending on tool. ClickUp and Notion AI are cheapest ($5–10/user/month). Smartsheet and Wrike are most expensive ($15–25/user/month). Most offer 14–30 day free trials."
+    answer: "Budget $85–250/month for a team of 10 depending on tool. Shortcut, ClickUp and Notion AI are cheapest ($8.50–10/user/month, billed yearly). Asana, Wrike and Smartsheet Business plans are most expensive ($19–25/user/month). Most offer 14–30 day free trials."
   - question: "How long does it take to implement?"
     answer: "Setup time depends on team size and how much you customize. Tools with guided setup (Monday.com, ClickUp) tend to be quicker to start. Linear and Shortcut have a stricter structure, which can mean more setup but easier adoption once configured."
 ---
@@ -29,18 +29,18 @@ This guide compares eight production-grade tools across real-world workflows: sp
 
 | Tool | Best For | Starting Price | Free Trial |
 |------|----------|-----------------|------------|
-| **ClickUp** | Mid-market teams, feature depth | $5/user/mo | 30 days |
-| **Monday.com** | Visual teams, asynchronous work | $8/user/mo | 14 days |
-| **Asana** | Cross-functional projects, UX polish | $10/user/mo | 30 days |
-| **Notion AI** | Documentation-first teams | $10/workspace/mo | 30 days |
-| **Linear** | Software engineering teams | $9/user/mo | 14 days |
-| **Shortcut** | Agile teams, sprints | $8/user/mo | 30 days |
-| **Wrike** | Enterprise, complex workflows | $11/user/mo | 14 days |
-| **Smartsheet** | Grid-based, Gantt-heavy workflows | $15/user/mo | 30 days |
+| **ClickUp** | Mid-market teams, feature depth | $9/user/mo (billed yearly) | 30 days |
+| **Monday.com** | Visual teams, asynchronous work | $9/user/mo (billed yearly) | 14 days |
+| **Asana** | Cross-functional projects, UX polish | $10.99/user/mo (billed yearly) | 30 days |
+| **Notion AI** | Documentation-first teams | $10 per user/month billed yearly (Plus) | 30 days |
+| **Linear** | Software engineering teams | $10/user/mo (billed yearly) | 14 days |
+| **Shortcut** | Agile teams, sprints | $8.50/user/mo (billed yearly) | 30 days |
+| **Wrike** | Enterprise, complex workflows | $10/user/mo (billed yearly) | 14 days |
+| **Smartsheet** | Grid-based, Gantt-heavy workflows | $9/user/mo (billed yearly) | 30 days |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 24px; border-radius: 8px; margin: 24px 0; border-left: 4px solid #ffffff;">
   <strong style="font-size: 18px;">⭐ Best Overall: ClickUp</strong>
-  <p style="margin: 12px 0 0 0; font-size: 15px;">ClickUp combines the lowest entry price ($5/user/month), deepest AI feature set (task auto-generation, smart summaries, workload balancing), and guided onboarding. Best for teams scaling from 5 to 50+ people who need flexibility without constant tool switching.</p>
+  <p style="margin: 12px 0 0 0; font-size: 15px;">ClickUp combines the lowest entry price ($9/user/month billed yearly), deepest AI feature set (task auto-generation, smart summaries, workload balancing), and guided onboarding. Best for teams scaling from 5 to 50+ people who need flexibility without constant tool switching.</p>
 </div>
 
 ## 1. ClickUp
@@ -55,7 +55,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Custom Views:** Kanban, Gantt, calendar, timeline, table—switch between 15+ views for same dataset
 - **Automation Studio:** 100+ no-code triggers and actions; native Zapier integration for edge cases
 
-**Pricing:** $5/user/month (Team), $9/user/month (Business, adds advanced reporting), $19/user/month (Business Plus, adds portfolios). Free plan covers 1 team, unlimited tasks.
+**Pricing:** $9/user/month billed yearly (Core), $17/user/month billed yearly (Business). Free Forever plan covers 1 team, unlimited tasks.
 
 **Pros:**
 - Lowest cost per user of all enterprise-grade PMs; AI features included in base plan
@@ -87,7 +87,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Reporting Dashboards:** Executive dashboards auto-update from board data; AI highlights anomalies
 - **Mobile App:** Full feature parity; teams manage work from anywhere
 
-**Pricing:** $8/user/month (Team), $16/user/month (Business), $24/user/month (Enterprise). Free plan covers 1 team, 2 weeks of task history.
+**Pricing:** $9/seat/month (Basic), $12/seat/month (Standard), $19/seat/month (Pro), all billed yearly, 3-seat minimum; Enterprise custom. Free plan covers up to 2 seats.
 
 **Pros:**
 - Simple onboarding aimed at non-technical stakeholders
@@ -119,7 +119,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Integrations Hub:** 200+ integrations including Slack, Google Workspace, Jira, GitHub
 - **Mobile App:** Full task management and status updates on iOS/Android
 
-**Pricing:** $10/user/month (Team, includes basic portfolio), $24/user/month (Business, unlimited portfolios, advanced reporting), $31/user/month (Enterprise, custom).
+**Pricing:** $10.99/user/month billed annually or $13.49 billed monthly (Starter), $24.99/user/month billed annually or $30.49 billed monthly (Advanced), Enterprise custom.
 
 **Pros:**
 - Best-in-class portfolio and cross-project visibility for large organizations
@@ -130,7 +130,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 
 **Cons:**
 - Per-user cost is higher than ClickUp or Monday.com
-- Advanced features require Business tier ($24/user); base plan is limited
+- Advanced features require the Advanced tier ($24.99/user billed annually); base plan is limited
 - Steeper learning curve than Monday.com; teams often over-customize
 
 **Best For:** Enterprise teams (50+ people), complex cross-functional projects, and distributed organizations that need AI-driven risk management and portfolio visibility.
@@ -151,7 +151,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Table Relations Intelligence:** AI suggests database connections and reduces manual linking
 - **Integration Connectors:** Slack, email, forms, Google Drive embeds for unified workspace
 
-**Pricing:** $10/user/month (Pro, includes AI for individual workspaces), $25/user/month (Business, team-wide AI). Free plan has limited AI usage (20 queries/month).
+**Pricing:** $10 per user/month billed yearly ($12 billed monthly) for Plus, which includes a trial of Notion AI; $20 per user/month billed yearly ($24 billed monthly) for Business, which includes 1,500 Standard AI credits per seat per month. Free plan includes only a trial of Notion AI.
 
 **Pros:**
 - Lowest adoption barrier if team already uses Notion (lightweight change)
@@ -184,7 +184,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Integrations:** Native Slack, GitHub, Google Workspace; GitHub PR auto-linking
 - **Timeline View:** Sprint forecasting and feature roadmap in one pane
 
-**Pricing:** $9/user/month (Pro), $25/user/month (Enterprise). Limited free tier (1 team, 5 projects, basic features).
+**Pricing:** $10/user/month billed yearly (Basic), $16/user/month billed yearly (Business), Enterprise custom. Free plan covers 2 teams and 250 issues.
 
 **Pros:**
 - Fast, keyboard-first UX built for engineers
@@ -218,7 +218,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **GitHub Integration:** Native PR linking; auto-closes issues on merge
 - **Roadmap Planning:** Quarterly roadmap with AI-powered sequencing recommendations
 
-**Pricing:** $8/user/month (annual), $12/user/month (monthly). Free plan covers 1 team, unlimited issues.
+**Pricing:** $8.50/user/month (Team), $12/user/month (Business), both prepaid annually; Enterprise custom. Free plan covers up to 10 users and 1 team.
 
 **Pros:**
 - Lightweight, purpose-built for agile—no feature bloat
@@ -251,7 +251,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Integrations:** 400+ integrations including Salesforce, Jira, Microsoft Project, Slack
 - **Executive Dashboards:** AI-summarized portfolio health, risk status, budget variance
 
-**Pricing:** $11/user/month (Team), $19/user/month (Business), custom (Enterprise, 100+ users). Free plan is limited to 1 team, 15 users.
+**Pricing:** $10/user/month (Team, 2 to 15 users), $25/user/month (Business, 5 to 200 users), both billed annually; custom (Pinnacle and Apex). Free plan available.
 
 **Pros:**
 - Best portfolio-level AI for large organizations (100+ users)
@@ -284,7 +284,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - **Resource Leveling:** AI-powered capacity balancing across teams and portfolios
 - **Mobile App:** Full spreadsheet editing and task management on iOS/Android
 
-**Pricing:** $15/user/month (Pro, recommended for PMs), $25/user/month (Business), custom (Enterprise). Free plan limited to 1 team, 5 projects.
+**Pricing:** $12/user/month billed monthly or $9 billed yearly (Pro, recommended for PMs, new customers only), $24 billed monthly or $19 billed yearly (Business), custom (Enterprise). No free plan; 30-day free trial.
 
 **Pros:**
 - Familiar to teams coming from Excel or Google Sheets
@@ -294,7 +294,7 @@ This guide compares eight production-grade tools across real-world workflows: sp
 - Smartsheet Experts program offers on-site consulting if needed
 
 **Cons:**
-- Higher per-user cost than most competitors ($15/user/month minimum)
+- Higher per-user cost than most competitors ($12/user/month billed monthly minimum)
 - Grid interface feels dated compared to visual tools like Monday.com or Asana
 - Customization requires learning Smartsheet's formula and automation language
 

@@ -30,14 +30,14 @@ The best tools don't just store knowledge — they surface the right information
 
 | Tool | Best For | Starting Price | Free Tier | Category |
 |------|----------|-----------------|-----------|----------|
-| Notion | Small-to-mid teams, startups | Free / $10/user/mo | Yes | Wiki + Workspace |
-| Confluence | Enterprise teams, Jira users | $6.05/user/mo | Free (10 users) | Enterprise Wiki |
-| Guru | Customer-facing teams | $15/user/mo | Free (3 users) | Knowledge Cards |
-| Slite | Remote-first teams | Free / $10/user/mo | Yes | Team Wiki |
-| Tettra | Internal Q&A teams | $8.33/user/mo | Free (10 users) | Wiki + Q&A |
+| Notion | Small-to-mid teams, startups | Free / $10 per user/month (Plus, billed yearly) | Yes | Wiki + Workspace |
+| Confluence | Enterprise teams, Jira users | $5.78/user/mo | Free (10 users) | Enterprise Wiki |
+| Guru | Customer-facing teams | Custom pricing (not listed) | Not listed | Knowledge Cards |
+| Slite | Remote-first teams | $10/user/mo (billed yearly) | No (14-day trial) | Team Wiki |
+| Tettra | Internal Q&A teams | $8/user/mo (10-user minimum) | No (30-day trial) | Wiki + Q&A |
 | Glean | Enterprise search | Custom pricing | No | AI Search |
-| Slab | Engineering teams | Free / $8/user/mo | Yes (10 users) | Team Wiki |
-| Outline | Self-hosted / privacy-first | Free (OSS) / $10/user/mo | Open source | Wiki |
+| Slab | Engineering teams | Free / $6.67/user/mo (billed annually) | Yes (10 users) | Team Wiki |
+| Outline | Self-hosted / privacy-first | Free (OSS) / $3/user/mo (cloud, monthly) | Open source (self-hosted) | Wiki |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why Notion is Our Top Pick</h3>
@@ -46,7 +46,7 @@ The best tools don't just store knowledge — they surface the right information
 
 ### 1. Notion — Best All-in-One Wiki + Workspace
 
-**Price:** Free (personal) / $10/user/mo (Plus) / $18/user/mo (Business) / Custom (Enterprise)
+**Price:** Free (personal) / $10 per user/month (Plus) / $20 per user/month (Business), billed yearly ($12 and $24 billed monthly) / Custom (Enterprise)
 **Best for:** Teams that want wiki, project management, and databases in one platform with strong AI features
 
 Notion has evolved from a note-taking app into a genuine knowledge management platform. The wiki features — nested pages, databases, templates, and permissions — are table stakes. What makes Notion a top pick in 2026 is the AI layer: natural language Q&A across your entire workspace, AI writing assistance, automated content summaries, and translation.
@@ -62,7 +62,7 @@ The Q&A feature is the standout. Ask "what's the process for requesting PTO?" an
 - **Integrations** — 100+ integrations including Slack, GitHub, Jira, Google Drive, and Figma
 
 #### Pricing
-Free for personal use. Plus at $10/user/month adds unlimited file uploads and 30-day version history. Business at $18/user/month adds advanced permissions, SAML SSO, and bulk export. Enterprise pricing is custom.
+Free for personal use. Plus at $10 per user/month billed yearly ($12 billed monthly) adds unlimited file uploads and 30-day version history. Business at $20 per user/month billed yearly ($24 billed monthly) adds advanced permissions, SAML SSO, and bulk export. Enterprise pricing is custom.
 
 #### Pros
 - One platform replaces wiki + project management + simple databases
@@ -82,7 +82,7 @@ Free for personal use. Plus at $10/user/month adds unlimited file uploads and 30
 
 ### 2. Confluence — Best for Enterprise & Jira Teams
 
-**Price:** Free (10 users) / $6.05/user/mo (Standard) / $11.55/user/mo (Premium) / Custom (Enterprise)
+**Price:** Free (10 users) / $5.78/user/mo (Standard) / $11.16/user/mo (Premium) / Custom (Enterprise)
 **Best for:** Large organizations, especially those already using Jira and the Atlassian ecosystem
 
 Confluence is the enterprise wiki standard. It's not the prettiest or most innovative, but it handles the hard problems that matter at scale: granular permissions, compliance controls, structured content hierarchies, and deep integration with Jira for linking documentation to tickets and projects.
@@ -98,7 +98,7 @@ Atlassian Intelligence (the AI layer) adds natural language search, content summ
 - **Compliance Controls** — Audit logging, data residency controls, and retention policies for regulated industries
 
 #### Pricing
-Free for up to 10 users. Standard at $6.05/user/month. Premium at $11.55/user/month adds analytics, AI features, and advanced admin controls. Enterprise pricing is custom with dedicated support.
+Free for up to 10 users. Standard at $5.78/user/month. Premium at $11.16/user/month adds analytics, AI features, and advanced admin controls. Enterprise pricing is custom with dedicated support.
 
 #### Pros
 - Industry standard with massive ecosystem of extensions
@@ -118,7 +118,7 @@ Free for up to 10 users. Standard at $6.05/user/month. Premium at $11.55/user/mo
 
 ### 3. Guru — Best for Customer-Facing Teams
 
-**Price:** Free (3 users) / $15/user/mo (Builder) / $25/user/mo (Enterprise)
+**Price:** Custom pricing (per-user prices and free plan not listed)
 **Best for:** Support, sales, and success teams who need verified knowledge at the point of work
 
 Guru's differentiator is verified knowledge cards. Instead of long wiki pages, Guru organizes information as cards — each with an owner, verification date, and expiration. When a card hasn't been verified in its cycle (30, 60, or 90 days), the owner gets pinged to review and update it. This mechanism directly combats documentation rot, which is the #1 failure mode of wikis.
@@ -134,7 +134,7 @@ The AI layer surfaces relevant cards based on context: when a support rep is in 
 - **Analytics** — Track which cards are most viewed, which are overdue for verification, and which searches return no results
 
 #### Pricing
-Free for up to 3 users with basic features. Builder at $15/user/month adds AI features and advanced verification workflows. Enterprise at $25/user/month adds SSO, custom roles, and advanced analytics.
+Guru does not list per-user prices or a free plan; pricing is custom and quoted through its sales team.
 
 #### Pros
 - Verification workflow is unique and genuinely prevents stale docs
@@ -148,13 +148,13 @@ Free for up to 3 users with basic features. Builder at $15/user/month adds AI fe
 - Not designed for engineering wikis or technical documentation
 - Limited hierarchical organization compared to wiki-style tools
 - Pricing is premium relative to general wiki tools
-- Free tier is very limited (3 users)
+- No public per-user pricing or free plan listed
 
 ---
 
 ### 4. Slite — Best for Remote-First Teams
 
-**Price:** Free / $10/user/mo (Standard) / $15/user/mo (Premium)
+**Price:** $10/user/mo (Basic, billed yearly) / $20/user/mo (Pro, billed yearly) / Custom (Enterprise) / 14-day free trial
 **Best for:** Distributed teams that need async-first knowledge management with strong AI search
 
 Slite is a clean, focused team wiki designed for remote and async-first teams. It's less feature-rich than Notion but more focused: it does knowledge management well and doesn't try to replace your project management or database tool.
@@ -170,14 +170,14 @@ The AI assistant (Ask) answers questions from your entire knowledge base, genera
 - **Version History** — Full change history with the ability to restore previous versions
 
 #### Pricing
-Free plan for up to 50 docs. Standard at $10/user/month adds unlimited docs and AI features. Premium at $15/user/month adds advanced permissions, SSO, and priority support.
+There is no permanent free plan; a 14-day free trial is available. Basic is $10/user/month (billed yearly) and Pro is $20/user/month (billed yearly). Enterprise pricing is custom.
 
 #### Pros
 - Cleanest, most focused wiki interface on the market
 - Content gap detection is a unique and valuable feature
 - AI search quality is strong relative to the price point
 - Excellent Slack integration for distributed teams
-- Generous free tier for small teams
+- 14-day free trial with no credit card required
 
 #### Cons
 - Feature set is narrower than Notion or Confluence
@@ -226,7 +226,7 @@ Enterprise pricing is custom and typically ranges from $15-30 per user per month
 
 ### 6. Slab — Best for Engineering Teams
 
-**Price:** Free (10 users) / $8/user/mo (Startup) / $15/user/mo (Business)
+**Price:** Free (10 users) / $6.67/user/mo (Startup, billed annually) / $12.50/user/mo (Business, billed annually)
 **Best for:** Engineering and product teams who want a clean, fast wiki without the bloat of enterprise platforms
 
 Slab is a minimal, fast wiki that appeals to engineering teams who find Confluence too slow and Notion too noisy. It focuses on writing, organizing, and finding documentation — with just enough AI to make search smart and content creation fast.
@@ -242,7 +242,7 @@ The standout: Slab's unified search indexes not just Slab content but also integ
 - **Clean Editor** — Markdown-based editor with formatting shortcuts that engineers appreciate
 
 #### Pricing
-Free for up to 10 users. Startup at $8/user/month adds unlimited integrations and advanced search. Business at $15/user/month adds SSO, analytics, and priority support.
+Free for up to 10 users. Startup at $6.67/user/month (billed annually) adds unlimited integrations and advanced search. Business at $12.50/user/month (billed annually) adds SSO, analytics, and priority support.
 
 #### Pros
 - Fastest wiki editor in the category — minimal latency
@@ -262,7 +262,7 @@ Free for up to 10 users. Startup at $8/user/month adds unlimited integrations an
 
 ### 7. Outline — Best Self-Hosted / Privacy-First Wiki
 
-**Price:** Free (open source, self-hosted) / $10/user/mo (cloud-hosted)
+**Price:** Free (open source, self-hosted) / $3/user/mo Standard or $4/user/mo Business (cloud-hosted, monthly billing)
 **Best for:** Organizations that need full control over their knowledge base data, or teams that prefer open-source tools
 
 Outline is an open-source wiki that you can self-host on your own infrastructure or use as a cloud service. It provides a clean writing experience with real-time collaboration, nested document structure, and API access for custom integrations.
@@ -278,7 +278,7 @@ For privacy-conscious organizations, regulated industries, or teams in jurisdict
 - **Nested Collections** — Hierarchical document organization with drag-and-drop reordering
 
 #### Pricing
-Free and open source for self-hosted deployments (you pay for hosting infrastructure). Cloud-hosted at $10/user/month with managed hosting and automatic updates.
+Free and open source for self-hosted deployments (you pay for hosting infrastructure). Cloud-hosted from $3/user/month (Standard, monthly billing) with managed hosting and automatic updates.
 
 #### Pros
 - Full data sovereignty with self-hosted deployment
@@ -298,7 +298,7 @@ Free and open source for self-hosted deployments (you pay for hosting infrastruc
 
 ## How to Choose the Right Knowledge Management Tool
 
-**For small teams (under 20 people):** Start with Notion (if you want an all-in-one workspace) or Slite (if you want a focused wiki). Both have generous free tiers.
+**For small teams (under 20 people):** Start with Notion (if you want an all-in-one workspace) or Slite (if you want a focused wiki). Notion has a free plan, and Slite offers a 14-day free trial.
 
 **For engineering teams:** Slab or Outline. Engineers prefer fast, clean editors with Markdown support and GitHub integration. Don't force Confluence on engineers — adoption will be low.
 
