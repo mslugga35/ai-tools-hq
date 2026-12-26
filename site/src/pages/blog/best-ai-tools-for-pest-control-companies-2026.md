@@ -28,21 +28,23 @@ There's also a compliance angle. Pesticide application logging, state-specific r
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|------------|---------------|
-| PestRoutes | Mid-to-large pest control ops | $199/mo | Demo only | Moderate |
+| PestRoutes (now FieldRoutes) | Mid-to-large pest control ops | Custom pricing | Demo only | Moderate |
 | FieldRoutes | Enterprise pest control | Custom pricing | Demo only | Complex |
-| GorillaDesk | Small pest control companies | $49/mo | 14 days | Easy |
-| Briostack | Growing pest control teams | $149/mo | Demo only | Moderate |
-| Jobber | Multi-trade with pest control | $149/mo (base) | 7 days | Easy |
-| Housecall Pro | Small home service teams | $99/mo | 14 days | Easy |
+| GorillaDesk | Small pest control companies | $49/mo (billed monthly, 1 route) | 14 days | Easy |
+| Briostack | Growing pest control teams | Custom pricing | Demo only | Moderate |
+| Jobber | Multi-trade with pest control | $49/mo (Core, billed monthly) | 14 days | Easy |
+| Housecall Pro | Small home service teams | $79/mo (Basic, billed monthly) | 14 days | Easy |
 | PestPac by WorkWave | Full-suite pest management | Custom pricing | Demo only | Moderate |
-| ServiceTitan | Large multi-trade operations | $149/user/mo | 14 days | Moderate |
+| ServiceTitan | Large multi-trade operations | Custom pricing | Demo only | Moderate |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
-  <h3 style="margin-top: 0; color: white;">Why PestRoutes is Our Top Pick</h3>
-  <p>PestRoutes was built specifically for pest control — not adapted from a generic field service platform. Its route optimization is calibrated for high-stop-count days, the recurring service management handles quarterly and monthly plans natively, and the built-in chemical usage tracking satisfies state compliance requirements. For pest control companies running 5+ trucks, the route optimization alone pays for the entire platform.</p>
+  <h3 style="margin-top: 0; color: white;">Why FieldRoutes (formerly PestRoutes) is Our Top Pick</h3>
+  <p>PestRoutes, now FieldRoutes, was built specifically for pest control — not adapted from a generic field service platform. Its route optimization is calibrated for high-stop-count days, the recurring service management handles quarterly and monthly plans natively, and the built-in chemical usage tracking satisfies state compliance requirements. For pest control companies running 5+ trucks, the route optimization alone pays for the entire platform.</p>
 </div>
 
 ### 1. PestRoutes
+
+PestRoutes was renamed FieldRoutes in September 2021, so it is no longer sold under the PestRoutes name; see section 2.
 
 #### What It Does
 PestRoutes is a pest-control-specific operations platform covering scheduling, routing, billing, customer management, and chemical tracking. It's designed around the unique operational patterns of pest control — high daily stop counts, recurring service plans, seasonal demand spikes, and pesticide compliance requirements.
@@ -56,7 +58,7 @@ PestRoutes is a pest-control-specific operations platform covering scheduling, r
 - **Sales Pipeline** — Tracks leads from initial inquiry through inspection to signed contract with automated follow-up sequences
 
 #### Pricing
-Starts at $199/month for the base platform. Pricing scales with number of active routes and optional add-on modules. Annual contracts available with discount.
+No price is published under the PestRoutes name; FieldRoutes bases its monthly subscription on the number of active customers and gives pricing on request.
 
 #### Pros
 - Purpose-built for pest control workflows
@@ -88,7 +90,7 @@ FieldRoutes (by ServiceTitan) is an enterprise-grade pest control and lawn care 
 - **Termite Inspection Workflow** — Specific workflow for WDO (Wood Destroying Organism) inspections with diagram tools and state-compliant report generation
 
 #### Pricing
-Custom pricing based on company size, number of routes, and module selection. Enterprise deployments typically start at $500+/month.
+Custom pricing, given on request. The monthly subscription is based on the number of active customers.
 
 #### Pros
 - Scales to 100+ routes without performance issues
@@ -120,7 +122,7 @@ GorillaDesk is a lightweight field service platform designed for small pest cont
 - **Chemical Tracking** — Basic pesticide usage logging with report generation
 
 #### Pricing
-Starter plan at $49/month includes basic features for 1 route. Professional plan at $99/month adds route optimization, automation, and advanced reporting. Growth plan at $149/month includes CRM and marketing features.
+Plans are priced per route. For 1 route, Basic is $49/month, billed monthly, with scheduling, invoicing, automations and routing. Pro is $99/month and adds a customer portal, online booking, subscriptions and GPS tracking. Growth is $149/month and adds a sales pipeline and advanced scheduling. Extra routes cost more.
 
 #### Pros
 - Most affordable pest-control-specific platform
@@ -129,7 +131,7 @@ Starter plan at $49/month includes basic features for 1 route. Professional plan
 - Service diagram tool is simple but effective
 
 #### Cons
-- Route optimization is basic compared to PestRoutes
+- Route optimization is basic compared to FieldRoutes (formerly PestRoutes)
 - Limited scalability past 10-15 routes
 - Chemical tracking lacks state-specific report templates
 - No built-in payment processing (integrates with Stripe/Square)
@@ -152,7 +154,7 @@ Briostack is a growing pest control operations platform that sits between the si
 - **Two-Way SMS** — Customers text your business number and conversations sync to their account record
 
 #### Pricing
-Starts at $149/month for the core platform. Scales with route count and optional modules. Annual discounts available.
+Custom pricing based on company size and needs, given through a demo. Core features are in the base price, with optional add-ons.
 
 #### Pros
 - Good balance of features and usability for growing companies
@@ -161,7 +163,7 @@ Starts at $149/month for the core platform. Scales with route count and optional
 - Growing feature set with regular updates
 
 #### Cons
-- Smaller company — fewer integration partners than PestRoutes
+- Smaller company — fewer integration partners than FieldRoutes (formerly PestRoutes)
 - Mobile app is functional but less polished than competitors
 - Documentation and training resources are limited
 - Some advanced features require higher-tier plans
@@ -184,7 +186,7 @@ PestPac is one of the longest-standing pest control software platforms, now enha
 - **WorkWave Route Manager** — Separate route optimization engine that integrates with PestPac for advanced multi-stop routing
 
 #### Pricing
-Custom pricing based on company size and modules. Base platform typically starts at $200-300/month for small operations. Enterprise pricing available.
+Custom pricing based on company size and modules, given on request. Enterprise pricing available.
 
 #### Pros
 - Deepest compliance and chemical tracking in the industry
@@ -216,7 +218,7 @@ Housecall Pro is a general-purpose field service platform used by many pest cont
 - **Payment Processing** — Accept payments in the field with next-day deposits
 
 #### Pricing
-Basic plan at $99/month. Essentials at $149/month adds automation features. Max at $249/month includes advanced reporting and marketing.
+Basic plan at $79/month, billed monthly. Essentials at $189/month, billed monthly, adds automation features. Max at $329/month, billed monthly, includes advanced reporting and marketing.
 
 #### Pros
 - Excellent price-to-value ratio for small teams
@@ -236,7 +238,7 @@ Basic plan at $99/month. Essentials at $149/month adds automation features. Max 
 
 ## How to Choose the Right Software for Your Pest Control Business
 
-**Route count is the deciding factor.** Companies running 1-5 routes should start with GorillaDesk or Housecall Pro. Companies running 5-20 routes need PestRoutes or Briostack. Companies running 20+ routes should evaluate FieldRoutes or PestPac.
+**Route count is the deciding factor.** Companies running 1-5 routes should start with GorillaDesk or Housecall Pro. Companies running 5-20 routes need FieldRoutes (formerly PestRoutes) or Briostack. Companies running 20+ routes should evaluate FieldRoutes or PestPac.
 
 **Don't underweight compliance.** If you operate in California, New York, Florida, or other heavily regulated states, chemical tracking and reporting capabilities should be a top-3 selection criterion. A state audit with missing application records is far more expensive than the monthly software cost.
 

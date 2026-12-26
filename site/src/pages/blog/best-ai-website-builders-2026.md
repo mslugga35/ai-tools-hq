@@ -23,9 +23,9 @@ We've compared the 10 leading AI website builders across startup viability, ente
 
 | Tool | Best For | Starting Price |
 |------|----------|-----------------|
-| **v0.dev** | Developers building custom, component-based sites | Free (with Vercel account) |
+| **v0.dev** | Developers building custom, component-based sites | Free (7 messages/day) |
 | **Bolt.new** | Launching full-stack prototypes in minutes | Free tier available |
-| **Lovable** | Non-technical founders wanting production-ready quality | $25/month |
+| **Lovable** | Non-technical founders wanting production-ready quality | $25/month (Pro) |
 
 ---
 
@@ -33,9 +33,9 @@ We've compared the 10 leading AI website builders across startup viability, ente
 
 **What it's best for:** Developers and technical founders building customizable, modern web applications with reusable component libraries.
 
-**Pricing:** Free (requires Vercel account). Optional paid integrations through Vercel.
+**Pricing:** Free; Plus $30 per user/month; Business $100 per user/month.
 
-**Free trial:** Unlimited free generation; comes with Vercel's free tier ($0/month for hobby projects).
+**Free trial:** Free plan limited to 7 messages per day.
 
 **Best AI feature:** V0 generates entire React component libraries from natural language descriptions. You describe a "payment form with Stripe integration and dark mode toggle," and it produces production-ready code using shadcn/ui components, Tailwind CSS, and modern React patterns. The tool understands design systems and ships code that works immediately without debugging.
 
@@ -65,9 +65,9 @@ Integration with Vercel is seamless. Generated projects deploy directly to Verce
 
 **What it's best for:** Building complete, runnable web applications (frontend + backend) that work immediately without server setup.
 
-**Pricing:** Free tier covers basic projects; Pro at $20/month for advanced features.
+**Pricing:** Free tier covers basic projects; Pro at $25/month for advanced features.
 
-**Free trial:** Full free tier with unlimited projects.
+**Free trial:** Free plan with 1M tokens per month and a 300K daily token limit.
 
 **Best AI feature:** Bolt generates complete, runnable web applications that include backend logic, database queries, and API endpoints—not just frontend markup. You can request "a todo app with persistent storage and user authentication," and within seconds, you have a fully working application that syncs data and handles logins.
 
@@ -97,9 +97,9 @@ The backend generation is surprisingly accurate. Bolt generates Node.js/Express 
 
 **What it's best for:** Non-technical founders and small teams building professional, conversion-optimized websites with no code knowledge required.
 
-**Pricing:** $25/month for unlimited projects; $99/month for teams.
+**Pricing:** Pro at $25/month; Business at $50/month.
 
-**Free trial:** 7-day free trial, no credit card required.
+**Free trial:** Free plan with 5 build credits per day (up to 30 per month).
 
 **Best AI feature:** Lovable combines natural language site generation with a conversational AI that refines your design through dialogue. You describe what you want, and Lovable doesn't just generate it once—it asks clarifying questions, makes suggestions based on your industry, and iterates based on feedback. It feels less like using a template tool and more like collaborating with a thoughtful designer who asks smart questions about your target audience and business goals.
 
@@ -129,7 +129,7 @@ Lovable aims to ship designs production-ready: responsive across devices, fast-l
 
 **What it's best for:** Designers and teams building visually sophisticated, interactive websites with complex animations and microinteractions.
 
-**Pricing:** Free tier for basic projects; $12/month for hosting and exports.
+**Pricing:** Free tier for basic projects; Basic at $10/month billed yearly for a custom domain and more.
 
 **Free trial:** Full free tier; premium features on paid plan.
 
@@ -161,7 +161,7 @@ The learning curve is real if you've never used motion design tools, but Framer'
 
 **What it's best for:** Freelancers, contractors, and service-based businesses that need professional sites quickly without design complexity.
 
-**Pricing:** Free site (limited); Premium at $20/month.
+**Pricing:** Free site (limited); Launch at $25/month.
 
 **Free trial:** Free tier available indefinitely.
 
@@ -193,9 +193,9 @@ The weakness is design originality. Durable sites follow predictable templates o
 
 **What it's best for:** Businesses wanting WordPress's flexibility and plugin ecosystem with AI-powered site building, hosting, and optimization bundled together.
 
-**Pricing:** $10/month (starter) to $240/month (enterprise); includes hosting.
+**Pricing:** $14/month billed yearly (AI Starter) to $70/month billed yearly (AI Ultimate); paid plans include hosting.
 
-**Free trial:** 7-day free trial with credit card.
+**Free trial:** Free plan with no time limit and no card needed; paid plans have a 30-day money-back guarantee.
 
 **Best AI feature:** 10Web's AI site builder generates entire WordPress sites with plugins pre-selected and configured. You describe your business, and the AI not only creates the design but recommends and installs relevant plugins (e-commerce, booking systems, SEO tools) pre-configured for your industry. The platform then runs automated performance optimization: image compression, caching, CDN delivery, and database optimization—tasks that typically require manual setup or paid services.
 
@@ -225,7 +225,7 @@ The managed WordPress hosting is solid: automatic backups, security scanning, st
 
 **What it's best for:** Small e-commerce stores, content creators, and multimedia-heavy businesses wanting AI assistance within a mature platform.
 
-**Pricing:** Ecommerce starter $27/month to $42/month; includes hosting.
+**Pricing:** Core $29/month billed yearly to Business $39/month billed yearly; includes hosting.
 
 **Free trial:** Free tier (with limitations); paid plans required for e-commerce.
 
@@ -257,7 +257,7 @@ The limitation is that Wix is still a hosted platform with walled-in architectur
 
 **What it's best for:** Creatives, designers, artists, and luxury brands prioritizing aesthetic excellence and cohesive branding.
 
-**Pricing:** $15/month (personal) to $44/month (commerce); includes hosting.
+**Pricing:** $25/month billed monthly (Basic) to $139/month billed monthly (Advanced); includes hosting.
 
 **Free trial:** 14-day free trial.
 
@@ -289,25 +289,25 @@ The trade-off is sophistication for simplicity. Squarespace prioritizes design b
 
 **What it's best for:** Bootstrap startups, small businesses, and individuals needing an affordable all-in-one solution.
 
-**Pricing:** $2.99/month (heavily discounted first year); $8.99/month renewal. Hosting included.
+**Pricing:** $10.99/month regular renewal price. A promotional $2.99/month applies to a 48-month term paid upfront. Hosting included.
 
-**Free trial:** 30-day free trial with money-back guarantee.
+**Free trial:** No free trial; 30-day money-back guarantee.
 
-**Best AI feature:** Hostinger's AI builder generates complete sites from simple text prompts and handles hosting, email, and SSL automatically. The AI isn't as sophisticated as premium builders but is effective for straightforward business sites, blogs, and portfolios. The value proposition is simplicity and price: $2.99/month for hosting + builder + SSL + email is aggressively cheap.
+**Best AI feature:** Hostinger's AI builder generates complete sites from simple text prompts and handles hosting, email, and SSL automatically. The AI isn't as sophisticated as premium builders but is effective for straightforward business sites, blogs, and portfolios. The value proposition is simplicity and price: A promotional $2.99/month on the 48-month term for hosting + builder + SSL + email is aggressively cheap, but it renews at $10.99/month.
 
 Hostinger is the budget option, but doesn't feel cheap in execution. The platform generates serviceable sites quickly; security is included, and the hosting is aimed at small-to-medium traffic sites.
 
 Basic customization (colors, fonts, images) is meant to be simple. For a solo consultant or small business unwilling to spend $25+/month on a website, Hostinger represents excellent value. The limitation is design sophistication—sites look good but not distinctive, and the feature set is deliberately simplified compared to Wix or Squarespace.
 
 **Pros:**
-- Extremely affordable, especially first year
+- Extremely affordable, especially at the introductory price
 - All-in-one solution (hosting, email, SSL, site builder)
 - Fast site generation
 - Adequate performance and reliability for small sites
 - Easy migration to other hosts if needed later
 
 **Cons:**
-- Renewal pricing increases significantly (3x first-year price)
+- Renewal pricing increases significantly (nearly 4x the introductory price)
 - Limited design customization compared to premium builders
 - Fewer features and integrations
 - Customer support variable in quality
@@ -320,7 +320,7 @@ Basic customization (colors, fonts, images) is meant to be simple. For a solo co
 
 **What it's best for:** Startups building landing pages for idea validation, pre-launch signups, and rapidly testing market demand without full site complexity.
 
-**Pricing:** Free tier available; Pro at $8/month.
+**Pricing:** Free tier available; check Mixo's site for current paid prices.
 
 **Free trial:** Full free tier indefinitely.
 
@@ -359,7 +359,7 @@ The simplicity is both strength and weakness. Mixo sites look simple because the
 | **Hosting Included** | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Custom Code Access** | ✓ | ✓ | Limited | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | **Learning Curve** | High | Medium | Low | Medium | Low | High | Low | Low | Low | Very Low |
-| **Starting Price** | Free | Free | $25/mo | Free | Free | $10/mo | $27/mo | $15/mo | $2.99/mo | Free |
+| **Starting Price** | Free | Free | $25/mo | Free / $10/mo billed yearly | Free | $14/mo billed yearly | $29/mo billed yearly | $25/mo billed monthly | $10.99/mo ($2.99 promo, 48-month term) | Free |
 
 *Stars are our editorial judgment from public information, not test results.*
 
@@ -386,7 +386,7 @@ A: v0.dev, Bolt.new, and Framer allow code access or exports. 10Web (WordPress) 
 A: It depends on the project. Mixo and Bolt.new are built for the fastest starts; Lovable, v0.dev, and Durable take longer; Wix, Squarespace, Hostinger, and 10Web take longer still for a polished site; and Framer depends on animation complexity.
 
 **Q: Which builder has the lowest total cost?**
-A: Hostinger ($2.99/month first year, $8.99/month renewal, includes hosting) is the absolute cheapest for full sites. Mixo free tier works for landing pages. v0.dev is free if you use Vercel's free hosting. For long-term budgets beyond first year, factor in Hostinger's renewal pricing; it becomes less cheap.
+A: Among paid plans here, Hostinger is one of the cheapest at first: a promotional $2.99/month on the 48-month term, then $10.99/month at renewal, with hosting. Framer's Basic plan is $10/month billed yearly. Mixo free tier works for landing pages. v0.dev has a free plan limited to 7 messages per day. For long-term budgets beyond the introductory term, factor in Hostinger's renewal pricing; it becomes less cheap.
 
 **Q: Can AI builders handle complex business logic (bookings, subscriptions, etc.)?**
 A: Bolt.new handles impressive backend logic. Wix and 10Web have mature booking/subscription features. Lovable can scaffold these but may require manual refinement. Simpler builders (Mixo, Durable, Hostinger) are limited to basic forms and static content.
