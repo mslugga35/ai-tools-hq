@@ -99,7 +99,7 @@ NovelCrafter is designed to cut down on chasing continuity holes during revision
 - Best for outline-first writers; pantsers (discovery writers) may find it prescriptive
 - Limited export options compared to Scrivener
 
-**Bottom line:** If you're writing epic fantasy, sci-fi, or anything with intricate worldbuilding, NovelCrafter can pay for itself in saved sanity and revision time. The free trial is longer (21 days) because the learning curve is real. Commit to it if you're serious about your novel.
+**Bottom line:** If you're writing epic fantasy, sci-fi, or anything with intricate worldbuilding, NovelCrafter is built to keep that detail straight while you draft and revise. The free trial is longer (21 days) because the learning curve is real. Commit to it if you're serious about your novel.
 
 ---
 
@@ -215,7 +215,7 @@ Atticus is meant to shorten the publishing timeline by letting you format the bo
 - Formatting is good but less flexible than professional formatters
 - Primarily built for fiction; less effective for heavily formatted nonfiction
 
-**Bottom line:** If you're self-publishing and want to avoid hiring a formatter, Atticus can pay for itself quickly. The learning curve is mild because the interface is straightforward.
+**Bottom line:** If you're self-publishing and want to avoid hiring a formatter, compare Atticus with what a formatter would charge you. The learning curve is mild because the interface is straightforward.
 
 ---
 

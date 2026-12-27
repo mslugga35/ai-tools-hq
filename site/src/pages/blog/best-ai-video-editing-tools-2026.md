@@ -228,6 +228,6 @@ The most efficient creators don't use just one tool. They chain them together:
 - **Interview/documentary:** DaVinci Resolve for color grading → Topaz for upscaling if needed → Zubtitle for captions.
 - **Short-form social:** CapCut with auto-captions → Opus Clip for platform-specific crops → review and publish.
 
-Start with whichever tool solves your biggest bottleneck. If you're spending 5 hours captioning, start with Captions or Zubtitle. If you're clipping podcasts weekly, Opus Clip pays for itself immediately.
+Start with whichever tool solves your biggest bottleneck. If you're spending 5 hours captioning, start with Captions or Zubtitle. If you're clipping podcasts weekly, try Opus Clip first.
 
 The tools in this list will keep evolving. What won't change is the fundamental trade-off: more automation means less control. Pick the right balance for your workflow, and you'll reclaim hours every week that you can spend on the creative work that actually matters—writing, ideation, and storytelling.

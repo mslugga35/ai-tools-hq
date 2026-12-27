@@ -7,7 +7,7 @@ author: "AI Tools HQ"
 tags: ["AI homework help", "best AI math solver 2026", "AI tutor", "Khanmigo review", "Photomath review", "Wolfram Alpha review", "Mathway review", "Gauth review", "AI study tools", "math homework app"]
 ---
 
-Two of the most popular math solver apps from the last decade are dead. Microsoft Math Solver shut down in July 2025. Socratic by Google was retired and folded into Google Lens. Meanwhile, Chegg — which owns Mathway — has lost 99% of its stock value since 2021, cut 45% of its workforce in October 2025, and is suing Google for allegedly killing its business with AI Overviews. The homework help market is being rebuilt from the ground up.
+Two of the most popular math solver apps from the last decade are dead. Microsoft Math Solver shut down in July 2025. Socratic by Google was retired and folded into Google Lens. Meanwhile, Chegg — which owns Mathway — has lost more than 90% of its stock value since 2021, cut 45% of its workforce in October 2025, and is suing Google for allegedly killing its business with AI Overviews. The homework help market is being rebuilt from the ground up.
 
 What's replacing these tools isn't just a better calculator. The new generation of AI homework helpers can scan a handwritten equation with your phone camera, walk you through the solution step by step using Socratic questioning (asking you guiding questions instead of dumping the answer), generate practice problems calibrated to your weak spots, and explain concepts in multiple ways until one clicks. The best ones refuse to just give you the answer — they teach you how to solve it yourself, which is the difference between passing tomorrow's test and actually understanding the material.
 
@@ -140,7 +140,7 @@ Mathway covers more math subject areas than any other dedicated solver on this l
 
 **What could be better:**
 - The free tier only shows final answers — no steps, no explanations. This makes the free version nearly useless for learning. It's essentially a $10/month tool with a demo mode
-- Owned by Chegg, which is in serious financial trouble. Stock down 99% from its 2021 peak, 45% workforce reduction in October 2025, and an active antitrust lawsuit against Google. Mathway is still available, but the parent company's instability is a legitimate long-term concern
+- Owned by Chegg, which is in serious financial trouble. Stock down more than 90% from its 2021 peak, 45% workforce reduction in October 2025, and an active antitrust lawsuit against Google. Mathway is still available, but the parent company's instability is a legitimate long-term concern
 - No Socratic/teaching mode — Mathway shows you the solution, start to finish. It doesn't ask what you think or guide you through the reasoning. It's a reference tool
 - The step-by-step explanations, while accurate, tend to be terse. They show *what* happens at each step but rarely explain *why* that step works — less useful for building mathematical intuition than Wolfram Alpha or Khanmigo
 
@@ -316,7 +316,7 @@ Both are gone. Microsoft officially discontinued Math Solver in July 2025, shutt
 
 ### Should I worry about Chegg's financial troubles affecting Mathway?
 
-It's worth monitoring. Chegg's stock has fallen 99% from its 2021 peak, the company cut 45% of its workforce in October 2025, and it's actively suing Google. Mathway is still available (Symbolab is not a Chegg product; it belongs to Learneo). But Chegg's revenue dropped more than a third year-over-year, and the company's long-term viability is an open question. Practical advice: if you're a paying Mathway subscriber, export or screenshot any saved solution history periodically. If Chegg restructures or sells the product, your data may not transfer. For new subscribers, Mathway is still worth using — just be aware of the corporate context and have a backup plan (ChatGPT Study Mode + Wolfram Alpha covers most of what it does).
+It's worth monitoring. Chegg's stock has fallen more than 90% from its 2021 peak, the company cut 45% of its workforce in October 2025, and it's actively suing Google. Mathway is still available (Symbolab is not a Chegg product; it belongs to Learneo). But Chegg's revenue dropped more than a third year-over-year, and the company's long-term viability is an open question. Practical advice: if you're a paying Mathway subscriber, export or screenshot any saved solution history periodically. If Chegg restructures or sells the product, your data may not transfer. For new subscribers, Mathway is still worth using — just be aware of the corporate context and have a backup plan (ChatGPT Study Mode + Wolfram Alpha covers most of what it does).
 
 **[Try Google Gemini Study Tools →](/tools/google-gemini-study-tools)**
 

@@ -63,7 +63,7 @@ The user experience is designed for speed. You upload documents (or link Quicken
 - Tax strategy recommendations lean conservative; doesn't surface aggressive strategies without user override
 - Pricing can feel steep for practices with primarily simple returns (1099 income, standard deduction)
 
-**Bottom Line:** Holistiplan is the standard-setter for tax planning automation in 2026. If your practice works with business owners, W-2s plus investment income, or rental properties, this tool can pay for itself through recovered hours and identified planning opportunities. Start with the 7-day free trial and run your most complex 2025 returns through it.
+**Bottom Line:** Holistiplan is the standard-setter for tax planning automation in 2026. If your practice works with business owners, W-2s plus investment income, or rental properties, this tool is worth testing for hours recovered and planning opportunities found. Start with the 7-day free trial and run your most complex 2025 returns through it.
 
 ---
 

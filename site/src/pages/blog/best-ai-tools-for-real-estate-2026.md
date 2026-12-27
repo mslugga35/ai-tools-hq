@@ -301,6 +301,6 @@ Start free. Claude (free tier) for writing and analysis, EmailOctopus (free) for
 Add Jasper for listing descriptions, SignWell for contracts, and Motion for scheduling. Total cost: ~$155/month (monthly billing) — roughly the cost of one transaction coordinator hour.
 
 **If you're a top producer (20+ deals/year):**
-The full stack pays for itself. Synthesia and ElevenLabs for listing videos, Outseta for CRM and billing, and premium tiers across the board. Total cost: ~$300/month (monthly billing) — less than a single professional listing video shoot.
+Synthesia and ElevenLabs for listing videos, Outseta for CRM and billing, and premium tiers across the board. Total cost: ~$300/month (monthly billing) — less than a single professional listing video shoot.
 
-The agents who will thrive in 2026 aren't the ones who resist AI — they're the ones who use it to handle the 60% of their day that isn't about relationships and negotiations. Every hour an AI tool saves you is an hour you can spend with clients, at showings, or building the referral network that actually grows your business.
+The agents who will thrive in 2026 aren't the ones who resist AI — they're the ones who use it to handle the parts of their day that aren't about relationships and negotiations. Every hour an AI tool saves you is an hour you can spend with clients, at showings, or building the referral network that actually grows your business.

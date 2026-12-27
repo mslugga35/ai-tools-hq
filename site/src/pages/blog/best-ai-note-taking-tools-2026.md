@@ -236,7 +236,7 @@ Granola is laser-focused on one problem: turn your calls into searchable, action
 
 The action item extraction is the killer feature: "John will send the proposal by Friday" gets automatically tagged as an action item assigned to John, due Friday. You can connect action items to Slack, Jira, or your note-taking app.
 
-The limitation: Granola is exclusively for meetings. If you take notes elsewhere or need voice capture on the go, you're out of luck. The free tier is limiting (30 days of meeting history), and the Business plan at $14/month assumes heavy meeting usage. But if you're a consultant, project manager, or sales professional swimming in calls, Granola pays for itself in time saved transcribing and writing summaries.
+The limitation: Granola is exclusively for meetings. If you take notes elsewhere or need voice capture on the go, you're out of luck. The free tier is limiting (30 days of meeting history), and the Business plan at $14/month assumes heavy meeting usage. But if you're a consultant, project manager, or sales professional swimming in calls, compare the price with the time you now spend writing up calls.
 
 **Pros:**
 - Real-time transcription with high accuracy

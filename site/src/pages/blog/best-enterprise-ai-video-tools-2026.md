@@ -243,7 +243,7 @@ Before committing to a platform, verify these enterprise requirements:
 
 ## What Enterprises Are Getting Wrong About AI Video
 
-**Mistake 1: Treating it as a cost center.** The right frame is ROI, not cost. One compliance training video updated quarterly costs $8,000–12,000/year with an agency. Synthesia Pro is $1,068/year at $89 billed monthly. The tool pays for itself in the first video.
+**Mistake 1: Treating it as a cost center.** The right frame is ROI, not cost. Compare what one compliance training video, updated quarterly, costs you today. Synthesia Pro is $1,068/year at $89 billed monthly.
 
 **Mistake 2: Starting with custom avatars.** Custom branded avatars are compelling, but they require coordination and approval cycles that slow adoption. Start with Synthesia's stock avatars, prove the workflow internally, then add custom avatars once teams are producing video regularly.
 

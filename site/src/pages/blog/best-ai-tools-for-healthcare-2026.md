@@ -82,7 +82,7 @@ Caveats: ambient listening raises privacy and consent questions that some patien
 
 Paige, part of Tempus since August 2025, focuses on pathology—the microscopic analysis of tissue samples—where AI is arguably more mature than in radiology. The company's core products detect cancer in tissue slides (breast, prostate, colorectal) and predict which tumors are likely to be aggressive. For pathologists, Paige's tools work like a second pair of eyes: the AI highlights areas of concern on a digital slide, saving time on low-risk cases and flagging high-risk cases for deeper review.
 
-Paige has FDA clearance for several use cases and real adoption among major academic medical centers and reference labs. The economics are interesting: labs can process more slides per pathologist per day, which directly improves throughput without hiring more staff. Some labs have cut case turnaround time by 20-30%.
+Paige has FDA clearance for several use cases and real adoption among major academic medical centers and reference labs. The economics are interesting: labs can process more slides per pathologist per day, which directly improves throughput without hiring more staff.
 
 The catch: Paige requires digitization of slides (whole-slide imaging), which isn't universally available yet. Many pathology labs still use glass slides and microscopes. Integration and training can take months. Pathologists, like radiologists, need to trust the algorithm before they'll use it confidently, and some experienced pathologists initially feel threatened by the tool.
 
@@ -120,7 +120,7 @@ Olive was a back-office automation company for prior authorization and claims wo
 
 Waystar is a revenue cycle management platform that uses AI to identify denied claims, predict denials before they happen, and automate appeal workflows. Most hospitals leave 3-5% of eligible revenue on the table due to poor denial management. Waystar's algorithms learn from your historical denials and flag claims with a high risk of rejection before submission, so you can fix them preemptively.
 
-The platform integrates with billing systems and EHRs, and customers report 5-15% improvements in net revenue within 6-12 months of implementation. Waystar also offers cash flow optimization: better visibility into which payers are slow, which claims are stuck, and where bottlenecks exist.
+The platform integrates with billing systems and EHRs. Waystar also offers cash flow optimization: better visibility into which payers are slow, which claims are stuck, and where bottlenecks exist.
 
 Downsides: implementation is non-trivial (4-6 months for larger systems), and you need a competent revenue cycle team to interpret and act on Waystar's recommendations. The tool is not a substitute for good billing practices; it's a force multiplier. Also, Waystar's pricing can be opaque—you'll hear different quotes depending on your payer mix and claim volume.
 

@@ -224,7 +224,7 @@ Notion's template gallery includes freelance-specific setups: CRM databases, pro
 **Pros:**
 - All-in-one workspace eliminates tool sprawl
 - AI summarizes briefs, meetings, and feedback into actionable items
-- Client portals reduce status update emails by 80%
+- Client portals give clients a place to check status without emailing you
 - Template gallery includes freelance-specific workflows
 
 **Cons:**

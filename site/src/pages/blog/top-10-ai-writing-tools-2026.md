@@ -13,7 +13,7 @@ faqs:
   - question: "Which AI writing tool is best for SEO content?"
     answer: "Frase is the standout for SEO-focused writing. It analyzes the top-ranking pages for your target keyword, builds a content brief with recommended headings and topics to cover, and then generates content optimized against those competitors. Writesonic is a strong second choice with its Article Writer 6.0, which produces SEO-optimized long-form content with automatic keyword placement. For pure SEO research paired with AI writing, Frase wins on depth."
   - question: "How much do AI writing tools cost per month?"
-    answer: "Paid options start at $4.89/month (Wordtune Advanced, billed annually). Mid-range tools like Jasper and Frase run $55-59/month billed annually. Enterprise tools like Writer.com start at $29/user/month. Grammarly and Wordtune have usable free tiers. A typical content creator spends $40-70/month on AI writing tools, which pays for itself if you publish even 2-3 more articles per month than you would manually."
+    answer: "Paid options start at $4.89/month (Wordtune Advanced, billed annually). Mid-range tools like Jasper and Frase run $55-59/month billed annually. Enterprise tools like Writer.com start at $29/user/month. Grammarly and Wordtune have usable free tiers."
   - question: "What's the difference between Jasper and Copy.ai?"
     answer: "Jasper focuses on brand-consistent long-form content with a strong emphasis on maintaining your brand voice across all outputs. It excels at marketing content, blog posts, and multi-channel campaigns. Copy.ai has shifted toward workflow automation — it connects to your CRM, generates personalized outreach at scale, and automates repetitive writing tasks. Choose Jasper if you're a content team producing blog posts and marketing materials. Choose Copy.ai if you're in sales or need automated writing workflows."
 ---
@@ -92,7 +92,7 @@ Copy.ai has pivoted from being "another AI copywriter" to a go-to-market (GTM) a
 
 For e-commerce, the product description generator remains strong. Feed it a product name, key features, and target audience, and Copy.ai generates descriptions optimized for your sales channel — Amazon listing style, Shopify product page style, or social ad style. The LinkedIn profile lookup feature enriches lead data automatically before generating outreach.
 
-The Chat plan at $24/month (annual) includes 5 seats and unlimited words — making it the best per-seat value for small teams. For sales teams doing high-volume outreach, the ROI calculation is simple: if automated personalization increases reply rates by even 15%, the tool pays for itself in the first week.
+The Chat plan at $24/month (annual) includes 5 seats and unlimited words — making it the best per-seat value for small teams. For sales teams doing high-volume outreach, track reply rates before and after to see whether automated personalization earns its price.
 
 **Pros:**
 - Chat plan includes 5 seats and unlimited words ($24/month annual)

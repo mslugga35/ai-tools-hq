@@ -13,14 +13,14 @@ faqs:
   - question: "How do AI knowledge tools handle sensitive or confidential information?"
     answer: "Enterprise-grade tools (Guru, Glean, Confluence) enforce permission-based access — AI search only returns results the user is authorized to see. This is critical: a tool that indexes your HR policies and engineering docs must not surface salary data to engineers. Always verify permission enforcement before deploying any AI search tool across your organization."
   - question: "What's the ROI of investing in knowledge management?"
-    answer: "Studies consistently show knowledge workers spend 20-30% of their time searching for information. A well-implemented KM platform with AI search reduces this to 5-10%, recovering 1-2 hours per employee per day. For a 50-person team at $60/hour average loaded cost, that's $150K-300K in annual productivity recovered — making the software cost negligible."
+    answer: "It depends on how much time your team spends looking for information today, and we have no sourced figure to offer. Have a few people log their search time for a week, run a trial, log it again, then multiply the hours saved by your loaded hourly cost and compare that with the software cost."
   - question: "Should we build our own knowledge base or use an existing platform?"
-    answer: "Use an existing platform. Building custom knowledge management sounds attractive but consistently underestimates the maintenance burden — search indexing, permissions, content freshness, integrations, and mobile access all require ongoing engineering investment. Commercial platforms solve these problems at scale for less than the cost of one engineer maintaining a custom solution."
+    answer: "Use an existing platform. Building custom knowledge management sounds attractive, but it is easy to underestimate the maintenance burden — search indexing, permissions, content freshness, integrations, and mobile access all require ongoing engineering investment. Commercial platforms handle much of this for you; compare their price with the engineering time a custom solution would take."
 ---
 
 ## Why AI Knowledge Management Tools Matter in 2026
 
-Every organization has a knowledge problem. Information is scattered across Google Docs, Slack threads, Notion pages, Confluence spaces, email chains, and people's heads. New hires spend weeks figuring out where things are. Senior employees answer the same questions repeatedly. Decisions get re-made because the context from the last time lives in a channel nobody checks anymore.
+Every organization has a knowledge problem. Information is scattered across Google Docs, Slack threads, Notion pages, Confluence spaces, email chains, and people's heads. New hires can spend weeks figuring out where things are. Senior employees answer the same questions repeatedly. Decisions get re-made because the context from the last time lives in a channel nobody checks anymore.
 
 AI-powered knowledge management tools attack this from multiple angles: intelligent search that understands questions (not just keywords), automatic content suggestions when you're writing, freshness monitoring that flags stale docs, and integrations that pull knowledge from wherever it lives instead of requiring everyone to write in one place.
 
@@ -41,7 +41,7 @@ The best tools don't just store knowledge — they surface the right information
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why Notion is Our Top Pick</h3>
-  <p>Notion combines wiki, project management, and database capabilities in one platform — with AI features that make finding and creating knowledge genuinely fast. The AI search understands natural language questions ("what's our refund policy for enterprise customers?"), the AI writing assistant drafts docs from bullet points, and the recently shipped Q&A feature answers questions by synthesizing information across your entire workspace. For most teams, Notion eliminates the need for 2-3 separate tools.</p>
+  <p>Notion combines wiki, project management, and database capabilities in one platform — with AI features that make finding and creating knowledge genuinely fast. The AI search understands natural language questions ("what's our refund policy for enterprise customers?"), the AI writing assistant drafts docs from bullet points, and the recently shipped Q&A feature answers questions by synthesizing information across your entire workspace. For many teams, Notion can replace separate tools.</p>
 </div>
 
 ### 1. Notion — Best All-in-One Wiki + Workspace
@@ -51,7 +51,7 @@ The best tools don't just store knowledge — they surface the right information
 
 Notion has evolved from a note-taking app into a genuine knowledge management platform. The wiki features — nested pages, databases, templates, and permissions — are table stakes. What makes Notion a top pick in 2026 is the AI layer: natural language Q&A across your entire workspace, AI writing assistance, automated content summaries, and translation.
 
-The Q&A feature is the standout. Ask "what's the process for requesting PTO?" and Notion synthesizes an answer from your HR pages, links to the relevant doc, and cites its sources. For teams drowning in documentation, this alone justifies the subscription.
+The Q&A feature is the standout. Ask "what's the process for requesting PTO?" and Notion synthesizes an answer from your HR pages, links to the relevant doc, and cites its sources. For teams drowning in documentation, this is the main reason to try it.
 
 #### Key Features
 - **AI Q&A** — Ask questions in natural language and get answers synthesized from your entire workspace with source citations
@@ -121,7 +121,7 @@ Free for up to 10 users. Standard at $5.78/user/month. Premium at $11.16/user/mo
 **Price:** Custom pricing (per-user prices and free plan not listed)
 **Best for:** Support, sales, and success teams who need verified knowledge at the point of work
 
-Guru's differentiator is verified knowledge cards. Instead of long wiki pages, Guru organizes information as cards — each with an owner, verification date, and expiration. When a card hasn't been verified in its cycle (30, 60, or 90 days), the owner gets pinged to review and update it. This mechanism directly combats documentation rot, which is the #1 failure mode of wikis.
+Guru's differentiator is verified knowledge cards. Instead of long wiki pages, Guru organizes information as cards — each with an owner, verification date, and expiration. When a card hasn't been verified in its cycle (30, 60, or 90 days), the owner gets pinged to review and update it. This mechanism directly combats documentation rot, a common way wikis fail.
 
 The AI layer surfaces relevant cards based on context: when a support rep is in a Zendesk ticket about billing, Guru proactively shows billing-related knowledge cards in a browser sidebar. No searching required.
 
@@ -137,10 +137,10 @@ The AI layer surfaces relevant cards based on context: when a support rep is in 
 Guru does not list per-user prices or a free plan; pricing is custom and quoted through its sales team.
 
 #### Pros
-- Verification workflow is unique and genuinely prevents stale docs
+- Verification workflow is unique and built to catch stale docs
 - Browser extension brings knowledge to where people work
-- AI Suggest reduces time spent searching to near-zero for common queries
-- Strong adoption in support and sales teams
+- AI Suggest aims to cut time spent searching for common queries
+- Built for support and sales teams
 - Clean, card-based format encourages concise, actionable content
 
 #### Cons
@@ -212,7 +212,7 @@ Enterprise pricing is custom and typically ranges from $15-30 per user per month
 - Best-in-class enterprise search across disparate tools
 - Permission-aware results prevent unauthorized access
 - People knowledge feature is unique and genuinely helpful
-- Reduces "which tool has this info?" problem to zero
+- Addresses the "which tool has this info?" problem
 - Strong security and compliance posture
 
 #### Cons
@@ -246,8 +246,8 @@ Free for up to 10 users. Startup at $6.67/user/month (billed annually) adds unli
 
 #### Pros
 - Fastest wiki editor in the category — minimal latency
-- Unified search across integrations reduces context switching
-- Clean, opinionated design that engineers adopt willingly
+- Fast, lightweight wiki editor
+- Clean, opinionated design aimed at engineers
 - Affordable relative to enterprise competitors
 - Content freshness monitoring built in
 
@@ -300,7 +300,7 @@ Free and open source for self-hosted deployments (you pay for hosting infrastruc
 
 **For small teams (under 20 people):** Start with Notion (if you want an all-in-one workspace) or Slite (if you want a focused wiki). Notion has a free plan, and Slite offers a 14-day free trial.
 
-**For engineering teams:** Slab or Outline. Engineers prefer fast, clean editors with Markdown support and GitHub integration. Don't force Confluence on engineers — adoption will be low.
+**For engineering teams:** Slab or Outline. Engineers prefer fast, clean editors with Markdown support and GitHub integration. Don't force Confluence on engineers — adoption may suffer.
 
 **For customer-facing teams (support, sales):** Guru. The verification workflow and contextual surfacing are designed for exactly this use case.
 

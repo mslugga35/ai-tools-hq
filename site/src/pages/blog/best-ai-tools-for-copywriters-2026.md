@@ -225,7 +225,7 @@ Frase is the research powerhouse. Input a topic and Frase crawls the top 30 Goog
 **Pros:**
 - SERP-based research automation; massive time saver
 - Identifies content gaps and trending questions in real time
-- Brief generation saves 2–4 hours of research per piece
+- Brief generation cuts down manual research for each piece
 - Question databases built-in for FAQ optimization
 - Team collaboration and content calendar features
 
