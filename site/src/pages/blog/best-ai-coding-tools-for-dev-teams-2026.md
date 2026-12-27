@@ -9,7 +9,7 @@ tags: ["ai coding", "developer tools", "enterprise", "team tools", "github copil
 
 Individual AI coding tools have matured. The new question for engineering leaders isn't "should we adopt AI coding assistants?" — it's "which team plan is actually worth the per-seat cost at our scale?"
 
-We evaluated every major team and enterprise AI coding offering on pricing, security controls, admin tooling, and real-world productivity impact. Here's what engineering managers and CTOs need to know in 2026.
+We compared the major team and enterprise AI coding offerings using public information on pricing, security controls, and admin tooling. Here's what engineering managers and CTOs need to know in 2026.
 
 ## Quick Summary: Top 3 for Teams
 
@@ -25,7 +25,7 @@ Before diving into product specifics, the math matters.
 
 A 10-person engineering team on GitHub Copilot Business: **$190/month recurring**. A 50-person org: **$950/month**. At Grok Build Teams: 10 seats = $300/month, 50 seats = $1,500/month.
 
-From the buyer's side, AI coding assistants consistently return 30–60 minutes of developer time per day per engineer. At a blended engineering cost of $75/hour, a 10-person team saves $375–750/day. The tools pay for themselves inside a week.
+Whether that pays off depends on how much time your developers actually save. We don't have verified figures, so run a trial with a few developers and measure before you roll out.
 
 That's the pitch. Here's which tools actually deliver it.
 
@@ -47,7 +47,7 @@ The Business plan includes:
 
 The Enterprise plan adds knowledge bases (train Copilot on your internal codebase and docs), custom fine-tuning, and Copilot Workspace — an agentic mode that plans and executes multi-file changes. It also includes IP indemnity at $39/user/month.
 
-**For regulated industries:** GitHub Copilot complies with SOC 2 Type II and is FedRAMP authorized at the Moderate level for GitHub Enterprise Cloud.
+**For regulated industries:** Ask GitHub for its current compliance reports and authorizations, and check that they cover the Copilot features you plan to use.
 
 **The honest limitation:** Multi-file agentic capabilities are still behind Grok Build. If your team's primary workflow is deep refactoring or large autonomous tasks, pay the premium for Grok Build Teams.
 
@@ -116,17 +116,17 @@ Pro plan includes:
 
 ## 5. Tabnine Enterprise — Best for Air-Gapped Compliance
 
-**Team price:** $59/user/month (annual)
-**Minimum seats:** Typically 10+
+**Team price:** about $59/user/month, billed annually (not confirmed on the maker's site)
+**Minimum seats:** Ask Tabnine
 
-Tabnine is the only tool on this list with true air-gapped, on-premises deployment. If your organization handles regulated data under HIPAA, FedRAMP High, PCI-DSS, or classified government requirements — and standard cloud SaaS doesn't meet your compliance bar — Tabnine is your only viable option.
+Tabnine markets true air-gapped, on-premises deployment. If your organization handles regulated data or has government requirements that standard cloud SaaS doesn't meet, put Tabnine on your shortlist and confirm the current deployment options and compliance documents with the vendor. Its pricing page now redirects to a Tricentis contact page.
 
-The price reflects the deployment flexibility. At $59/user/month, a 50-developer team is $35,400/year. Compare to GitHub Copilot Enterprise at $23,400/year or Grok Build Teams at $18,000/year. You're paying a 50–100% premium for air-gapped deployment, zero code retention, and guaranteed data sovereignty.
+The price reflects the deployment flexibility. At about $59/user/month (not confirmed on the maker's site), a 50-developer team would be about $35,400/year. Compare to GitHub Copilot Enterprise at $23,400/year or Grok Build Teams at $18,000/year. You'd be paying a premium for air-gapped deployment, zero code retention, and data sovereignty.
 
 Enterprise includes:
 - **SaaS, VPC, on-premises, or fully air-gapped** deployment
 - **Zero code retention** — code never leaves your infrastructure
-- **SOC 2 Type II, ISO 27001, GDPR** compliance
+- **Security and compliance documents:** ask for current SOC 2, ISO 27001, and GDPR materials
 - **Context Engine** — learns your team's coding standards, APIs, and internal patterns
 - **MCP integrations** with JIRA, Confluence, Docker, CI/CD systems
 - **Multiple LLM support** (Anthropic, OpenAI, Google, Meta, Mistral, local models)
@@ -148,8 +148,8 @@ Enterprise includes:
 | **Grok Build Teams** | $30 | Yes (limited) | ❌ | ❌ | Agentic coding, complex refactors |
 | **Replit Teams** (closed; Pro is $100/mo flat) | n/a | n/a | ❌ | ❌ | Prototyping, zero-setup dev |
 | **Amazon Q Developer Pro** | $19 | Yes (50 req/mo) | ✅ | ❌ | AWS-heavy teams |
-| **Tabnine Enterprise** | $59 | ❌ | ✅ | ✅ | Regulated/air-gapped environments |
-| **Cody Enterprise (Sourcegraph)** | From $16K/year (minimum contract) | ❌ | ❌ | ✅ | Check availability: Sourcegraph's pricing page no longer mentions Cody |
+| **Tabnine Enterprise** | ~$59 (unconfirmed) | ❌ | ✅ | ✅ | Regulated/air-gapped environments |
+| **Cody Enterprise (Sourcegraph)** | From $16K/year (minimum contract) | ❌ | ❌ | ✅ | Not for new buyers: Cody ends January 31, 2027 |
 
 ---
 
@@ -160,7 +160,7 @@ Enterprise includes:
 - Any other → evaluate Grok Build Teams vs Copilot based on how much your team needs agentic features.
 
 **Does your security team require air-gapped deployment?**
-- Yes → **Tabnine Enterprise** (only option)
+- Yes → shortlist **Tabnine Enterprise**
 - No → standard SaaS tools are fine
 
 **What's your team's primary workflow?**
@@ -174,7 +174,7 @@ Enterprise includes:
 - Grok Build Teams: $3,600/year
 - Replit Teams: closed (Pro is $1,200/year at $100/month)
 - Amazon Q Developer: $2,280/year
-- Tabnine Enterprise: $7,080/year
+- Tabnine Enterprise: about $7,080/year (at the unconfirmed $59 price)
 
 ---
 
@@ -190,7 +190,7 @@ Yes, most providers allow this. With GitHub Copilot, you can assign Business sea
 
 ### What ROI can we realistically expect?
 
-The most rigorous study (McKinsey, 2024) found developers completed tasks 35–45% faster with AI coding assistance on well-defined, scoped tasks. For complex architectural work, the gains were lower (15–25%). Plan for 30–45 minutes saved per developer per day as a conservative baseline. At $75/hour blended engineering cost, a 10-person team saves $375–560/day — payback in under 2 days at any price on this list.
+It depends on your codebase, your team, and the kind of work. We don't have verified figures. Run a trial with a few developers, record how long common tasks take before and after, and weigh that against the seat cost.
 
 ### Is there a trial available before committing?
 

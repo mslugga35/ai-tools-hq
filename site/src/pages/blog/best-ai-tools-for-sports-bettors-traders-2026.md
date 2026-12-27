@@ -11,9 +11,9 @@ Sports bettors and day traders are the same person with different tabs open.
 
 Both are making probabilistic decisions under uncertainty. Both live and die by edge — finding situations where your expected value exceeds the implied probability. Both use data, models, and pattern recognition to find mispricings before the market corrects them. And both are increasingly using AI to do it faster.
 
-The audience overlap is real: research consistently shows 60-70% of active sports bettors also hold investment accounts. The tools that win in one domain often translate directly to the other.
+Plenty of people do both. The tools that help in one domain often translate to the other.
 
-Here's the AI stack serious bettors and traders are running in 2026.
+Here's an AI stack for serious bettors and traders to consider in 2026.
 
 ---
 
@@ -22,7 +22,7 @@ Here's the AI stack serious bettors and traders are running in 2026.
 | Tool | Best For | Price | Category |
 |------|----------|-------|----------|
 | **TrendSpider** | Chart analysis, automated alerts, backtesting | $82-321/mo billed monthly (less billed yearly) | Trading |
-| **Kalshi** | Event-based prediction markets (sports/politics/macro) | Free to use | Betting/Trading |
+| **Kalshi** | Event-based prediction markets (sports/politics/macro) | Per-trade fees | Betting/Trading |
 | **The Hidden Bag** | AI-powered sports picks with capper consensus | $9.99 day pass to $99/mo | Sports Betting |
 | **ChatGPT / Claude** | Research, EV calculation, bankroll modeling | $20/mo (Claude Pro billed monthly) | Both |
 | **Trade Ideas** | AI stock scanner, Holly AI for trade signals | $127-254/mo (billed monthly) | Trading |
@@ -64,7 +64,7 @@ TrendSpider automates chart analysis that would take a human analyst hours. It i
 **Price:** $127/mo billed monthly (Standard) to $254/mo billed monthly (Premium with Holly AI); yearly billing is $1,068 or $2,136  
 **Best For:** Active day traders who want AI-generated trade ideas with a live track record
 
-Trade Ideas scans the entire US market in real time for patterns, unusual volume, momentum breaks, and statistical setups. Holly AI — their flagship model — generates ranked trade candidates each morning based on backtested setups with documented edge.
+Trade Ideas scans the US market in real time for patterns, unusual volume, momentum breaks, and statistical setups. Holly AI, its flagship model, generates ranked trade candidates based on backtested setups.
 
 **The transparency that matters:** Holly AI shows its backtested win rate and average R for each pattern. That's the same information a bettor wants: historical edge, not just gut feel.
 
@@ -74,7 +74,7 @@ Trade Ideas scans the entire US market in real time for patterns, unusual volume
 
 ### 3. Kalshi — Best Prediction Market for Trader/Bettor Crossover
 
-**Price:** Free to use; Kalshi takes a small transaction fee  
+**Price:** No subscription; Kalshi charges per-trade fees  
 **Best For:** Anyone who wants to bet on macro events, election outcomes, economic data, or sports results through a regulated market structure
 
 Kalshi is a CFTC-regulated prediction market that treats event outcomes as tradeable contracts. You can bet on whether the Fed raises rates, whether inflation hits a certain number, whether a specific team wins a championship — all as binary contracts.
@@ -160,7 +160,7 @@ If your trading spans crypto and DeFi (not just equities), one tool deserves a s
 
 **[Fere AI](https://www.fereai.xyz)** is an autonomous crypto portfolio agent that monitors positions across multiple chains (Ethereum, Solana, Base, Arbitrum), surfaces AI-driven market signals with reasoning explanations, and can execute DeFi strategies autonomously within parameters you define.
 
-Where TrendSpider and Trade Ideas excel for equities, Fere AI fills the same role for crypto — except it also handles DeFi positions (LP tokens, lending, yield farming) that traditional trading tools can't touch. The signal quality is notably better than simple price alerts: Fere explains *why* a signal fired, not just that it did.
+Where TrendSpider and Trade Ideas excel for equities, Fere AI fills the same role for crypto — except it also handles DeFi positions (LP tokens, lending, yield farming) that traditional trading tools can't touch. Unlike a simple price alert, it is designed to explain *why* a signal fired.
 
 Read our full [Fere AI review →](/blog/fere-ai-review-2026)
 

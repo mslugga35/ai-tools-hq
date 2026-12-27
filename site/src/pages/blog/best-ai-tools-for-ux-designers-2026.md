@@ -42,9 +42,9 @@ But not all AI design tools are created equal. Some are feature-bloat hype (with
 | **Attention Insight** | Eye-Tracking Prediction | Heatmap predictions without eye-tracking hardware | €29-299/mo | 14-day trial |
 | **Uizard** | Wireframing & Prototyping | Text-to-design, sketch-to-wireframe | Free (paid $12-39/mo billed yearly) | Yes |
 | **UXCam** | Session Analytics | Automated user behavior analysis | Custom quote | 14-day trial |
-| **Locofy** | Design-to-Code | Converting Figma designs to production code | $30-200/mo | Free (basic) |
+| **Locofy** | Design-to-Code | Converting Figma designs to production code | Check Locofy | Check Locofy |
 | **Galileo AI** | Generative UI | — | Now Google Stitch | No longer offered |
-| **UserTesting AI** | Research Analysis | Auto-transcribed and AI-analyzed user research | $500-2000/mo | No |
+| **UserTesting AI** | Research Analysis | Auto-transcribed and AI-analyzed user research | Quote only | Trial on request |
 
 ## 1. Figma AI — Best for Collaborative Design & Layout Generation
 
@@ -173,7 +173,7 @@ UXCam records user sessions (with consent) and its AI auto-transcribes spoken fe
 
 ## 6. Locofy — Best for Design-to-Code Conversion
 
-**Price:** $30-200/month (based on exports/month).
+**Price:** We could not read a current price on Locofy's site; check its pricing page before you plan a budget.
 
 **Best for:** Eliminating design-to-development handoff friction and staying DRY.
 
@@ -188,7 +188,7 @@ Locofy connects directly to Figma and generates production-ready code (React, Vu
 
 **Cons:**
 - Exported code requires some refinement (edge cases, complex logic)
-- Pricing can add up if you're iterating rapidly (pay-per-export)
+- Check how usage limits are priced before you iterate heavily
 - Setup requires some design discipline (proper naming, organization in Figma)
 - Best results with component-based design (won't work well for chaotic Figma files)
 
@@ -204,7 +204,7 @@ Locofy connects directly to Figma and generates production-ready code (React, Vu
 
 ## 8. UserTesting AI — Best for Automated User Research Analysis
 
-**Price:** $500-2000+/month (enterprise-focused).
+**Price:** UserTesting doesn't publish prices; ask for a quote. A free trial can be requested.
 
 **Best for:** Companies running dedicated user research programs and need AI to scale analysis.
 
@@ -218,7 +218,7 @@ UserTesting collects user feedback at scale (send links to your target audience,
 - Sentiment and confidence scoring built-in
 
 **Cons:**
-- Expensive (from $500/mo)
+- No public price, and aimed at enterprise budgets
 - Best value at scale (20+ responses); awkward for small tests
 - AI analysis requires some manual review (not fully automated)
 - Limited to UserTesting's participant pool for recruiting

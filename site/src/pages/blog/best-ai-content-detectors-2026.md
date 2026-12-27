@@ -11,7 +11,7 @@ AI-generated text is everywhere — blog posts, student essays, marketing copy, 
 
 The problem: most AI detectors claim 95%+ accuracy but don't tell you about false positives — real human writing flagged as AI. A tool that catches every AI essay but also accuses your best writer of cheating is worse than useless.
 
-We researched 12 AI detection tools using vendor pages, published benchmarks, and independent studies. Below are the 8 worth using — ranked by how well they balance published detection accuracy against false positive rates. Every price and feature listed here is current as of August 2026.
+We researched 12 AI detection tools using vendor pages, published benchmarks, and independent studies. Below are the 8 worth using — ranked by how well they balance published detection accuracy against false positive rates. Prices were checked in December 2026 against the makers' own pages where possible; accuracy figures are the makers' or benchmark reports, and we did not test them.
 
 ---
 
@@ -19,14 +19,14 @@ We researched 12 AI detection tools using vendor pages, published benchmarks, an
 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
-| **Best Overall** | GPTZero | Free / $12.99/mo billed annually | 95.7% RAID benchmark, publishes false positive data, now backed by Superhuman |
+| **Best Overall** | GPTZero | Free / $12.99/mo billed annually | 95.7% on RAID (reported by GPTZero), now backed by Superhuman |
 | **SEO & Content Teams** | Originality.ai | $0.01/100 words (min $30) | Site-wide scanning, paraphrase resistance, built for publishers |
 | **Enterprise & Multilingual** | Copyleaks | $13.99/mo billed yearly individual | 30+ language AI detection, ISO 27001/SOC 2, text + image + video |
-| **Highest Claimed Accuracy** | Winston AI | $10/mo billed annually, $18 monthly (300K words) | 99.98% claimed, HUMN-1 certified, deepfake image detection |
-| **Best Free Option** | Scribbr | Free (no account) | Unlimited free scans, no sign-up required, student-friendly |
+| **Highest Claimed Accuracy** | Winston AI | $10/mo billed annually, $18 monthly (300K words) | 99.98% claimed, deepfake image detection |
+| **Best Free Option** | Scribbr | Free (no account) | Free scans, no sign-up required, student-friendly |
 | **Developer API** | Sapling AI | Free / $25/mo | Best API docs, enterprise security, named-model retraining |
 | **Education Standard** | Turnitin | Institutional pricing | LMS integration — but disabled by several top universities |
-| **Budget Scanner** | ZeroGPT | Free / $9.99/mo | Quick triage scans, lightweight, easy interface |
+| **Budget Scanner** | ZeroGPT | Free / $14.99/mo, or $8.99/mo billed yearly | Quick triage scans, lightweight, easy interface |
 
 ---
 
@@ -34,7 +34,7 @@ We researched 12 AI detection tools using vendor pages, published benchmarks, an
 
 Before the reviews: every AI detector will miss some AI text. That's expected. The real danger is **false positives** — human writing incorrectly flagged as AI-generated.
 
-A Stanford-affiliated study found that Turnitin flagged **61.3% of essays by non-native English speakers** as AI-generated. GPTZero's own published benchmarks show a 6% false positive rate.
+A 2023 Stanford study (Liang and others) tested seven AI detectors, including GPTZero, ZeroGPT, Originality.AI and Sapling, and found an average false positive rate of **61% on TOEFL essays by non-native English writers**. Turnitin was not one of the detectors tested.
 
 What this means in practice: if you run 100 genuinely human-written pieces through most detectors, some will be flagged as AI. For a teacher grading a class of 30, that could mean one or more false accusations per assignment.
 
@@ -57,12 +57,12 @@ We compared each tool across five criteria:
 ## 1. GPTZero — Best Overall AI Detector
 
 **Price:** Free / Premium $12.99/mo billed annually (300,000 words) / Custom enterprise plans
-**Accuracy:** 95.7% on RAID benchmark, 6% false positive rate, 6% false negative rate
+**Accuracy:** GPTZero reports 95.7% on the RAID benchmark; we have not verified it
 **Best for:** Educators, editors, and content teams who need detection with a documented false positive rate
 
-[GPTZero](/tools/gptzero) was the first standalone AI detector to gain mainstream traction, launched as a Princeton senior thesis project by Edward Tian. In June 2026, it was acquired by Superhuman (Grammarly's parent company), bringing its 19 million registered users and $30 million ARR into the Grammarly ecosystem. The tool continues operating as a standalone product.
+[GPTZero](/tools/gptzero) was the first standalone AI detector to gain mainstream traction, launched as a Princeton senior thesis project by Edward Tian. In June 2026, it was acquired by Superhuman (Grammarly's parent company), joining the Grammarly ecosystem. The tool continues operating as a standalone product.
 
-What matters for users: GPTZero publishes its false positive rate. Its RAID benchmark score of 95.7% is strong, but more importantly, it's one of the few tools that publishes detailed breakdowns of where it fails — which models it struggles with, which text lengths produce unreliable results.
+What matters for users: GPTZero publishes information about its accuracy and false positives. Its reported RAID benchmark score of 95.7% is strong, but check the current figures and limits yourself.
 
 **What makes it stand out:**
 - Sentence-level highlighting shows exactly which passages triggered detection
@@ -148,14 +148,13 @@ The enterprise positioning shows in its compliance certifications (ISO 27001, SO
 **Accuracy:** Claims 99.98% — the highest claim of any detector, which we have not verified
 **Best for:** Users who want comprehensive detection (AI text + plagiarism + AI images) in one dashboard
 
-[Winston AI](/tools/winston-ai) makes the boldest accuracy claim in the industry: 99.98%. It also holds HUMN-1 certification (Human Understanding and Machine Narration), which is the closest thing to an independent standard in this space. The tool bundles AI text detection, plagiarism checking, readability scoring, and AI-generated image/deepfake detection into a single dashboard.
+[Winston AI](/tools/winston-ai) makes the boldest accuracy claim in the industry: 99.98%. The tool bundles AI text detection, plagiarism checking, readability scoring, and AI-generated image/deepfake detection into a single dashboard.
 
 The 99.98% claim deserves scrutiny. Vendor-claimed accuracy and independently measured accuracy can differ across the industry, so treat any vendor figure with caution; we have not measured Winston's ourselves.
 
 **What makes it stand out:**
 - Color-coded heat maps showing AI probability per sentence — visually intuitive
 - AI-generated image and deepfake detection (not just text)
-- HUMN-1 certified — the only widely-available certified detector
 - Readability scoring alongside detection
 - Plagiarism detection built in
 - Multi-language support (though not as comprehensive as Copyleaks)
@@ -179,13 +178,13 @@ The 99.98% claim deserves scrutiny. Vendor-claimed accuracy and independently me
 **Accuracy:** Not independently benchmarked at the same rigor as GPTZero/Originality.ai
 **Best for:** Students, casual users, and anyone who wants a quick check without creating an account
 
-[Scribbr](/tools/scribbr)'s AI detector is the most accessible tool on this list. No account, no credit card, no word limits on the free tier — paste your text, click detect, get a result. It's powered by the same detection engine as QuillBot (they share a parent company), and the premium tier at $8.33/mo billed yearly adds more detailed analysis.
+[Scribbr](/tools/scribbr)'s AI detector is the most accessible tool on this list. No account and no credit card: paste your text, click detect, get a result. It's powered by the same detection engine as QuillBot (they share a parent company), and the premium tier at $8.33/mo billed yearly adds more detailed analysis.
 
 The trade-off for that accessibility: Scribbr doesn't publish independent benchmark data or detailed accuracy breakdowns. For quick triage — "is this essay likely AI-generated?" — it is a convenient option. For high-stakes decisions (academic integrity hearings, content team terminations), pair it with a more rigorously tested tool.
 
 **What makes it stand out:**
-- Truly free with no account creation — lowest barrier to entry of any detector
-- No word limits on free scans
+- Free with no account creation — lowest barrier to entry of any detector
+- Free scans with no sign-up
 - Clean, student-friendly interface
 - Part of the Scribbr academic tools ecosystem (citation generators, plagiarism checker)
 - Premium tier at $8.33/mo billed yearly is the cheapest paid option on this list
@@ -241,7 +240,7 @@ What "named-model retraining" means: Sapling tells you which specific AI models 
 
 [Turnitin](/tools/turnitin) is the 800-pound gorilla of academic integrity, and in 2024 it added AI detection to its existing plagiarism checking platform. The appeal is clear: most universities already have Turnitin integrated into their LMS (Canvas, Blackboard, Moodle), so AI detection becomes a checkbox, not a new procurement.
 
-The caveat is serious. By mid-2026, several major universities — including UC Berkeley, Vanderbilt, Johns Hopkins, Michigan State, and Northwestern — have disabled Turnitin's AI detection feature over false positive concerns. A Stanford-affiliated study found it flagged 61.3% of essays by non-native English speakers as AI-generated. That's not a marginal error rate; it's a systemic bias against international students and multilingual writers.
+The caveat is serious. Some universities, Vanderbilt among them, have turned off Turnitin's AI detection over false positive concerns. Research on other AI detectors has also found bias against non-native English writers, so check any flag carefully.
 
 **What makes it stand out:**
 - Already integrated into most university LMS platforms — zero setup for institutions
@@ -251,8 +250,8 @@ The caveat is serious. By mid-2026, several major universities — including UC 
 - Detailed similarity reports that instructors already know how to read
 
 **Limitations:**
-- **61.3% false positive rate on non-native English writing** — documented bias that disproportionately affects international students
-- Disabled by multiple top universities (UC Berkeley, Vanderbilt, Johns Hopkins, Michigan State, Northwestern)
+- **False positive risk** — detectors in general can misjudge non-native English writing
+- Some universities, including Vanderbilt, have turned it off
 - No individual pricing — useless if your institution doesn't subscribe
 - AI detection accuracy not publicly benchmarked against standard datasets (RAID)
 - Cannot be evaluated independently — requires institutional access
@@ -266,30 +265,27 @@ The caveat is serious. By mid-2026, several major universities — including UC 
 
 ## 8. ZeroGPT — Budget-Friendly Quick Scanner
 
-**Price:** Free (limited daily checks) / Pro $9.99/mo
-**Accuracy:** Not published — no public benchmark data or methodology disclosure
+**Price:** Free (15,000 characters per check) / Pro $14.99/mo billed monthly, or $8.99/mo billed yearly ($107.88)
+**Accuracy:** ZeroGPT's site claims 98.92%; we have not verified it
 **Best for:** Quick triage checks where you need a directional signal, not a definitive answer
 
-[ZeroGPT](/tools/zerogpt) offers one of the simplest AI detection experiences: paste text, click check, see a percentage. The interface is clean, the free tier allows daily checks, and the Pro plan at $9.99/mo is among the cheapest paid options.
+[ZeroGPT](/tools/zerogpt) offers one of the simplest AI detection experiences: paste text, click check, see a percentage. The interface is clean, there is a free tier, and the Pro plan is $14.99/mo billed monthly or $8.99/mo billed yearly.
 
-The significant caveat: ZeroGPT does not publish accuracy benchmarks, false positive rates, or methodology details. In an industry where even the best tools have meaningful error rates, the absence of transparency is a red flag. We include ZeroGPT because it's widely used and reasonably priced, but we can't recommend it for any decision with consequences.
+The significant caveat: ZeroGPT's accuracy figures are its own claims. The 2023 Stanford study above included ZeroGPT among detectors that misjudged non-native English essays. We include it because it's widely used and low-priced, but we can't recommend it for any decision with consequences.
 
 **What makes it stand out:**
 - Simple interface — paste and scan
-- Low price point at $9.99/mo
+- Lower price on yearly billing ($8.99/mo)
 - Free tier for occasional checks
 - Batch text checking available on paid plans
-- DeepAnalyze mode for more detailed scanning
+- DeepAnalyse mode for more detailed scanning
 
 **Limitations:**
-- **No published accuracy benchmarks or methodology** — impossible to evaluate reliability
-- No false positive rate data — you're trusting a black box
-- No API access for integration
-- No plagiarism detection or multimodal capability
-- Limited language support compared to Copyleaks
-- No sentence-level highlighting on the free tier
+- **Accuracy is self-reported** — we have not verified it
+- False positives remain a real risk
+- Higher limits need a paid plan
 
-**Who it's for:** Bloggers or content creators who want a quick directional check — "does this freelancer's article feel AI-generated?" — and don't need defensible evidence. For anything higher-stakes (academic integrity, employment decisions, content team management), use a tool with published accuracy data.
+**Who it's for:** Bloggers or content creators who want a quick directional check — "does this freelancer's article feel AI-generated?" — and don't need defensible evidence. For anything higher-stakes (academic integrity, employment decisions, content team management), use more than one tool and human review.
 
 ---
 
@@ -309,7 +305,7 @@ The significant caveat: ZeroGPT does not publish accuracy benchmarks, false posi
 
 **Choose Turnitin if:** Your institution already pays for it and you accept the false positive risk — but pair it with GPTZero for flagged submissions.
 
-**Choose ZeroGPT if:** You need the cheapest paid option for quick, low-stakes triage.
+**Choose ZeroGPT if:** You want a simple scanner for quick, low-stakes triage.
 
 ---
 
@@ -332,7 +328,7 @@ No AI detector is a lie detector. These tools estimate the probability that text
 ## FAQ
 
 **Which AI content detector is most accurate?**
-Based on the RAID benchmark (the most widely-cited independent test), GPTZero leads at 95.7% accuracy with a 6% false positive rate. Originality.ai publishes its own accuracy figures separately. Winston AI claims 99.98%, which we have not verified. No single tool is definitively "most accurate" — results vary by AI model, text length, and writing style.
+Based on the RAID benchmark (the most widely-cited independent test), GPTZero reports 95.7% accuracy. Originality.ai publishes its own accuracy figures separately. Winston AI claims 99.98%, which we have not verified. No single tool is definitively "most accurate" — results vary by AI model, text length, and writing style.
 
 **Are free AI detectors reliable?**
 For quick screening, yes. Scribbr and GPTZero's free tiers provide useful directional signals. However, free tiers typically have word limits, less detailed analysis, and no API access. For professional or institutional use, paid tools offer better accuracy documentation and higher volume limits.
@@ -341,10 +337,9 @@ For quick screening, yes. Scribbr and GPTZero's free tiers provide useful direct
 Current detectors are designed to catch unmodified GPT-4o and Claude 3.5 output, though accuracy varies by tool. Detection drops significantly for paraphrased or heavily edited AI text. Newer models like GPT-5 and Claude 4 may evade older detector versions until retraining occurs.
 
 **Why did universities disable Turnitin's AI detection?**
-UC Berkeley, Vanderbilt, Johns Hopkins, Michigan State, Northwestern, and others disabled Turnitin's AI detection feature after a Stanford-affiliated study found it flagged 61.3% of non-native English speaker essays as AI-generated. The concern is that AI detection disproportionately penalizes international students and multilingual writers.
+Some universities, Vanderbilt among them, turned it off over false positive concerns, including the risk that AI detection penalizes international students and multilingual writers.
 
 **Should I use multiple AI detectors?**
 Yes, for important decisions. Running text through 2-3 different detectors reduces the risk of acting on a false positive from any single tool. If GPTZero, Originality.ai, and Copyleaks all flag the same text, you can be more confident in the result than if only one does.
 
 **[Try ZeroGPT →](/tools/zerogpt)**
-

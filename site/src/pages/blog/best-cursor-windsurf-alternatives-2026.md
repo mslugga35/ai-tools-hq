@@ -140,7 +140,7 @@ If your team is on IntelliJ IDEA, PyCharm, or WebStorm, JetBrains AI Assistant i
 
 **Where it beats Cursor:** Java/Kotlin-specific features (understanding Spring Boot conventions, Maven/Gradle project structure, JUnit patterns). Native IDE integration beats VS Code extensions for these workflows.
 
-**Where it loses:** Raw LLM capability — JetBrains AI is powered by its own models plus Grazie, which trails Claude/GPT-4o on complex reasoning.
+**Where it loses:** Check which models JetBrains AI currently offers and compare them on your own code; model choice may be narrower than in tools that let you pick any provider.
 
 ---
 

@@ -13,16 +13,16 @@ faqs:
   - question: "What's the best AI tool for Etsy product photography?"
     answer: "Photoroom is the best all-around choice — it removes backgrounds instantly and places products on professional-looking staged scenes. Flair.ai is better for lifestyle-style photography where you want your product in a realistic setting like a kitchen counter or desk."
   - question: "Are AI tools worth the cost for small Etsy shops?"
-    answer: "Most Etsy AI tools offer free tiers that cover basic needs. eRank's free plan includes a few keyword lookups and listing audits each day. Photoroom's free plan has an export limit. Start free, upgrade only when you're consistently selling 20+ items per month."
+    answer: "Most Etsy AI tools offer free tiers that cover basic needs. eRank's free plan includes a few keyword lookups and listing audits each day. Photoroom's pricing page lists no free plan, only a free trial on Pro and Max. Start free where you can, upgrade only when you're consistently selling 20+ items per month."
   - question: "Can I use AI-generated images for Etsy listings?"
     answer: "You can use AI for background replacement, image enhancement, and mockup generation. However, Etsy requires that your listing photos accurately represent the actual product. AI-generated product images that don't match what the buyer receives violate Etsy's policies and lead to bad reviews and account issues."
 ---
 
 ## Selling on Etsy in 2026 Is a Search Engine Problem
 
-Most Etsy sellers treat the platform like a craft fair — make something beautiful, photograph it, write a description, and wait. But Etsy is a search engine first. Buyers type keywords, Etsy's algorithm ranks listings, and the top results get 80% of the clicks. If your listing isn't optimized for the right keywords, your product is invisible regardless of how good it is.
+Most Etsy sellers treat the platform like a craft fair — make something beautiful, photograph it, write a description, and wait. But Etsy is a search engine first. Buyers type keywords, Etsy's algorithm ranks listings, and the top results get much of the attention. If your listing isn't optimized for the right keywords, your product is invisible regardless of how good it is.
 
-This is where AI tools have changed the game for Etsy sellers. The platform has over 9 million active sellers competing for roughly 96 million active buyers. Standing out requires getting three things right: SEO (so buyers find your listing), photography (so they click on it), and copy (so they add to cart). AI tools now handle all three faster and more consistently than doing it manually.
+This is where AI tools have changed the game for Etsy sellers. The platform has a very large number of sellers competing for the same buyers. Standing out requires getting three things right: SEO (so buyers find your listing), photography (so they click on it), and copy (so they add to cart). AI tools now handle all three faster and more consistently than doing it manually.
 
 The tools in this guide fall into four categories: keyword research and SEO optimization, product photography and image editing, listing copy generation, and marketing automation. We researched each one for handmade goods, vintage items, and print-on-demand stores. Here are the ten we think are worth considering.
 
@@ -44,10 +44,10 @@ The tools in this guide fall into four categories: keyword research and SEO opti
 |------|----------|----------|----------------|-----------|
 | eRank | SEO & Analytics | Keyword research, listing audits | Free / $5.99/mo | Yes (robust) |
 | Marmalead | SEO | Visual keyword grading | $19/mo (billed monthly) | No |
-| Photoroom | Photography | Background removal, AI staging | Free / $12.99/mo (billed monthly) | Yes (limited exports) |
+| Photoroom | Photography | Background removal, AI staging | $12.99/mo (billed monthly) | No (free trial) |
 | Flair.ai | Photography | Lifestyle product scenes | Free / $8/mo (billed monthly) | 5 images |
 | ChatGPT | Copywriting | Titles, descriptions, tags | Free / $20/mo (billed monthly) | Yes |
-| Canva Magic Studio | Design | Listing images, social graphics | Free / $18/mo (billed monthly) | Yes |
+| Canva Magic Studio | Design | Listing images, social graphics | Free / ~$18/mo billed monthly (unconfirmed) | Yes |
 | Sale Samurai | SEO | Long-tail keyword mining | $19.99/mo (billed monthly) | Limited free plan, 3-day trial |
 | Kittl | Design | Print-on-demand designs | Free / $19/mo (billed monthly) | Yes |
 | Tailwind | Marketing | Pinterest scheduling, AI captions | Free / $14.99/mo (billed monthly) | Yes (limited) |
@@ -63,9 +63,9 @@ The tools in this guide fall into four categories: keyword research and SEO opti
 
 **Best AI feature:** Listing audit that scores your titles, tags, descriptions, and images against Etsy's ranking factors and tells you exactly what to fix — not vague suggestions, but specific keyword swaps and title restructures.
 
-eRank is the tool that most successful Etsy sellers eventually find, and the one they wish they'd started with. It connects directly to your Etsy shop through the API, pulls your listing data, and shows you where you're leaving money on the table.
+eRank is a popular choice among Etsy sellers. It connects directly to your Etsy shop through the API, pulls your listing data, and shows you where you're leaving money on the table.
 
-The keyword explorer is where most sellers start. Type in what your product is — "handmade leather wallet" — and eRank shows you monthly search volume on Etsy, competition level (how many listings use that term), click rate, and related keywords you might not have considered. The data comes from Etsy's own search analytics, not Google, which matters because Etsy buyers search differently than Google users. "Personalized gift for dad" has completely different volume and competition on Etsy versus Google.
+The keyword explorer is where most sellers start. Type in what your product is — "handmade leather wallet" — and eRank shows you monthly search volume on Etsy, competition level (how many listings use that term), click rate, and related keywords you might not have considered. The figures are estimates for Etsy search, not Google, which matters because Etsy buyers search differently than Google users. "Personalized gift for dad" has completely different volume and competition on Etsy versus Google.
 
 The listing audit runs your existing listings through a scoring algorithm that checks title keyword placement, tag diversity, description length, image count, and dozens of other signals. The free tier is genuinely useful — most solo sellers won't need to upgrade until they're managing 50+ listings and want trend tracking, competitor monitoring, and bulk audit tools.
 
@@ -89,15 +89,15 @@ The listing audit runs your existing listings through a scoring algorithm that c
 
 **What it's best for:** Turning amateur phone photos into professional listing images — background removal, AI-powered scene staging, and batch processing for shops with large inventories.
 
-**Pricing:** Free plan with limited exports; Pro $12.99/mo (billed monthly); Max $34.99/mo (billed monthly).
+**Pricing:** No free plan is listed (free trial on Pro and Max); Pro $12.99/mo (billed monthly); Max $34.99/mo (billed monthly).
 
 **Best AI feature:** Instant Backgrounds generates photorealistic studio scenes around your product. Take a photo of your handmade candle on your kitchen table, and Photoroom places it on a marble surface with soft lighting and bokeh background — all generated by AI in seconds.
 
-Product photography is the single biggest factor in Etsy click-through rates. Buyers scrolling search results make split-second decisions based on the thumbnail image. A product on a clean white background outperforms the same product photographed on a wrinkled bedsheet every time. Photoroom eliminates the gap between sellers with professional photo setups and sellers shooting on their phones.
+Product photography strongly affects Etsy click-through rates. Buyers scrolling search results make split-second decisions based on the thumbnail image. A product on a clean white background usually looks far better than the same product photographed on a wrinkled bedsheet. Photoroom eliminates the gap between sellers with professional photo setups and sellers shooting on their phones.
 
 The background removal is the core feature of Photoroom.
 
-Instant Backgrounds is where the real value kicks in. Instead of just a white background, you can place your product in contextual scenes. A handmade mug appears on a cozy breakfast table. A knitted scarf drapes over a chair in a sunlit room. These lifestyle-style images are what top Etsy shops use in their secondary listing photos, and they used to require hiring a photographer or building elaborate staging setups.
+Instant Backgrounds is where the real value kicks in. Instead of just a white background, you can place your product in contextual scenes. A handmade mug appears on a cozy breakfast table. A knitted scarf drapes over a chair in a sunlit room. These lifestyle-style images work well as secondary listing photos, and they used to require hiring a photographer or building elaborate staging setups.
 
 Batch processing on the paid tiers handles many images at once — critical for sellers who list new products weekly or run print-on-demand shops with hundreds of designs.
 
@@ -107,10 +107,10 @@ Batch processing on the paid tiers handles many images at once — critical for 
 - Batch processing for high-volume shops
 - Mobile app for on-the-go editing — shoot and process from your phone
 - Templates for Etsy's specific image dimensions and ratios
-- Free plan is useful for trying it out
+- Free trial is useful for trying it out
 
 **Cons:**
-- Free plan has an export limit, and extra exports are watermarked
+- No free plan is listed, and paid plans have monthly export limits
 - Limited manual editing tools compared to Photoshop
 
 ---
@@ -123,7 +123,7 @@ Batch processing on the paid tiers handles many images at once — critical for 
 
 **Best AI feature:** Custom instructions let you set your brand voice, target keywords, and Etsy formatting rules once, then every product description follows the same style without repeating yourself.
 
-Writing Etsy listings is tedious because Etsy's SEO system has specific requirements that don't match how you'd naturally describe a product. Titles should front-load the most important keyword. Tags should not repeat words that are already in the title. Descriptions need natural keyword usage without stuffing. You have exactly 13 tag slots, each up to 20 characters. Writing one listing well takes 15-20 minutes. Writing 50 listings well takes a full week.
+Writing Etsy listings is tedious because Etsy's SEO system has specific requirements that don't match how you'd naturally describe a product. Titles should front-load the most important keyword. Tags should not repeat words that are already in the title. Descriptions need natural keyword usage without stuffing. You have exactly 13 tag slots, each up to 20 characters. Writing many listings well takes a lot of time.
 
 ChatGPT can speed this up when you give it the right prompt. The key is combining it with keyword data from eRank or Marmalead. Feed ChatGPT your product details plus the top 20 keywords by search volume, and ask it to generate a title, description, and 13 tags that use those keywords without repetition. ChatGPT doesn't understand Etsy's algorithm, but it is good at following formatting constraints.
 
@@ -186,7 +186,7 @@ The $19/mo price with no free tier is the main barrier. For sellers just startin
 
 **Best AI feature:** Scene generation places your product into photorealistic environments using AI. Upload a product photo, describe the scene you want ("rustic wooden table, morning light, coffee cup nearby"), and Flair generates it.
 
-Flair.ai is the tool that closes the gap between Etsy shops that hire product photographers and shops that do everything themselves. Top-performing Etsy listings typically have 5-10 photos: a clean product shot on white, several lifestyle images showing the product in context, a size reference photo, and detail shots. The lifestyle images are the hardest to create without a studio.
+Flair.ai is the tool that closes the gap between Etsy shops that hire product photographers and shops that do everything themselves. A strong Etsy listing usually has several photos: a clean product shot on white, several lifestyle images showing the product in context, a size reference photo, and detail shots. The lifestyle images are the hardest to create without a studio.
 
 Where Photoroom excels at clean backgrounds and simple staging, Flair specializes in creating scenes that look like a photographer spent an hour arranging props and lighting. Upload a photo of your handmade soap, tell Flair to place it on a spa-like marble surface with lavender sprigs and soft morning light, and Flair generates the scene.
 
@@ -209,11 +209,11 @@ The free tier's 5 images is enough to create lifestyle shots for 1-2 new listing
 
 **What it's best for:** Creating listing image graphics (size charts, feature callouts, comparison images), social media posts to drive traffic to your shop, and branded packaging inserts — all with AI-powered design assistance.
 
-**Pricing:** Free (limited AI features); Pro $18/mo billed monthly ($144/yr billed yearly); Business $25/user/mo billed monthly ($250/yr). Teams is no longer sold.
+**Pricing:** Free (limited AI features); Pro about $18/mo billed monthly, or about $144/yr billed yearly (not confirmed on the maker's site); Business about $25/user/mo billed monthly, or about $250/yr (not confirmed on the maker's site). Teams is no longer sold.
 
 **Best AI feature:** Magic Design generates complete designs from a text description or uploaded product photo — social posts, story templates, and promotional graphics customized to your brand colors and style.
 
-Canva isn't Etsy-specific, but it's become essential for most Etsy sellers because Etsy listings need more than just product photos. The most successful listings include infographics showing product dimensions, comparison charts ("before and after"), feature callout images with text overlays, and seasonal promotional banners. These are graphic design tasks, not photography tasks, and Canva handles them better than photo editing tools.
+Canva isn't Etsy-specific, but it's become essential for most Etsy sellers because Etsy listings need more than just product photos. Strong listings often include infographics showing product dimensions, comparison charts ("before and after"), feature callout images with text overlays, and seasonal promotional banners. These are graphic design tasks, not photography tasks, and Canva handles them better than photo editing tools.
 
 Magic Studio's AI features accelerated significantly in 2025-2026. Magic Eraser removes unwanted elements from product photos. Magic Expand extends image backgrounds when your photo doesn't match Etsy's aspect ratio. Magic Write generates text for promotional graphics. Background Remover competes with Photoroom for simple background removal.
 
@@ -308,7 +308,7 @@ AI image generation on Kittl creates illustrations and design elements for print
 
 **Best AI feature:** Ghostwriter generates Pinterest pin titles and descriptions optimized for Pinterest's search algorithm — which is different from Etsy's. Getting found on both platforms doubles your visibility.
 
-Pinterest is the most effective external traffic source for Etsy sellers because the audiences overlap heavily — Pinterest users are already in discovery and shopping mode. But maintaining an active Pinterest presence on top of running an Etsy shop is time-consuming. Tailwind automates the repetitive parts.
+Pinterest is a strong external traffic source for many Etsy sellers because Pinterest users are already in discovery and shopping mode. But maintaining an active Pinterest presence on top of running an Etsy shop is time-consuming. Tailwind automates the repetitive parts.
 
 SmartSchedule analyzes your audience's Pinterest activity and posts your pins at the times they're most likely to be seen. Tailwind Create generates pin designs from your product photos — multiple layout variations from one image, each sized correctly for Pinterest's format. Communities (formerly Tribes) let you share pins with other sellers in your niche for mutual distribution.
 
@@ -324,7 +324,7 @@ The AI writing feature, Ghostwriter, generates pin descriptions that incorporate
 
 **Cons:**
 - Free start has tight limits
-- Pinterest traffic takes 30-60 days to build — not instant results
+- Pinterest traffic takes time to build, not instant results
 - Pin creation still requires decent product photos as input
 - Communities require active participation to get value
 - ROI is harder to track than Etsy's built-in analytics
@@ -367,19 +367,19 @@ The free tier includes limited shop lookups and basic keyword data — enough to
 ## When to Use Which Tool
 
 **You're just starting on Etsy and need to learn SEO:**
-eRank. The free tier teaches you more about Etsy SEO than most paid courses. Start with the listing audit on your first 10 listings and fix what it flags.
+eRank. The free tier is a good way to learn Etsy SEO. Start with the listing audit on your first 10 listings and fix what it flags.
 
 **Your products are good but your photos look amateur:**
-Photoroom for clean backgrounds and product shots. Add Flair.ai for lifestyle images that show your product in context. These two tools together replace a product photographer for most Etsy categories.
+Photoroom for clean backgrounds and product shots. Add Flair.ai for lifestyle images that show your product in context. Together they can reduce the need for a product photographer.
 
 **You need to write or refresh listings for a large shop:**
-ChatGPT plus eRank keyword data. Pull keyword volumes from eRank, feed them to ChatGPT with your product details, and generate titles, descriptions, and tags in bulk. One afternoon can refresh an entire shop.
+ChatGPT plus eRank keyword data. Pull keyword volumes from eRank, feed them to ChatGPT with your product details, and generate titles, descriptions, and tags in bulk. This makes refreshing a whole shop much faster.
 
 **You sell print-on-demand products:**
 Kittl for design creation (better typography than Canva for print products). Canva for everything else — social media posts, listing infographics, packaging inserts.
 
 **You want traffic from outside Etsy:**
-Tailwind for Pinterest automation. Pinterest is the single best external traffic source for Etsy sellers, and Tailwind makes it passive once set up.
+Tailwind for Pinterest automation. Tailwind can automate much of the scheduling once set up.
 
 **You're researching whether to enter a new product category:**
 Alura for competitive analysis and revenue estimation. Validate demand and competition before you invest in materials and production time.
@@ -393,9 +393,9 @@ One practical tool combination for Etsy sellers looks like this:
 1. **eRank** (free or $5.99/mo) for keyword research and listing audits
 2. **Photoroom** ($12.99/mo billed monthly) for product photography
 3. **ChatGPT** (free or $20/mo) for listing copy generation
-4. **Canva** (free or $18/mo billed monthly) for graphics and social media
+4. **Canva** (free, or about $18/mo billed monthly, not confirmed on the maker's site) for graphics and social media
 
-Total cost: $0-57/month (the low end uses Photoroom's free plan). That's less than a single product photo session with a local photographer, and it covers SEO, photography, copywriting, and design for unlimited listings.
+Total cost: about $13-57/month (the low end is Photoroom Pro plus the free plans of the other three). It covers SEO, photography, copywriting, and design, within each plan's limits.
 
 Add Tailwind ($14.99/mo billed monthly for Pinterest SEO, $29.99/mo for scheduling) once you're ready to build Pinterest traffic, and Alura ($11.99/mo billed monthly) once you're scaling and need competitive intelligence. Sale Samurai ($19.99/mo) and Marmalead ($19/mo) are worth testing if keyword research is your primary growth lever and eRank isn't surfacing enough long-tail opportunities.
 

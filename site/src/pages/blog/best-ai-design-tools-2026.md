@@ -21,7 +21,7 @@ We researched AI-powered design tools across common workflows: social media grap
 
 ## 1. Canva Magic Studio — Best All-Around AI Design Platform
 
-**Price:** Free / Pro $18/mo billed monthly ($12/mo billed yearly) / Business $25/user/mo billed monthly or $250/user/yr billed yearly (replaces Teams)
+**Price:** Free / Pro about $18/mo billed monthly (about $12/mo billed yearly) / Business about $25/user/mo billed monthly or $250/user/yr billed yearly (replaces Teams). We could not open Canva's price page, so none of these are confirmed there
 **Free Plan:** Yes (limited AI credits)
 **Free Trial:** 30 days (Pro)
 
@@ -34,13 +34,13 @@ The Magic Media image generator uses a mix of models (including Stable Diffusion
 **Pros:**
 - Everything in one platform: design, image gen, video, presentations, docs
 - Text-to-design produces usable layouts instantly
-- Massive template library (250M+ templates) enhanced by AI suggestions
+- Very large template library enhanced by AI suggestions
 - Brand Kit keeps colors, fonts, and logos consistent across all designs
 
 **Cons:**
 - AI image generation quality trails dedicated tools like Midjourney
 - Free plan AI credits are limited
-- Pro plan is $18/mo billed monthly — adds up for teams
+- Pro plan is about $18/mo billed monthly (unconfirmed) — adds up for teams
 - Advanced AI features like Magic Animate feel gimmicky
 
 **Best for:** Marketing teams, content creators, and small businesses that need a single platform for all their visual content — not the best at any one thing, but the best at everything combined.
@@ -53,7 +53,7 @@ The Magic Media image generator uses a mix of models (including Stable Diffusion
 **Free Plan:** No
 **Free Trial:** No (removed in 2024)
 
-Midjourney remains the gold standard for AI-generated images in 2026. Version 6.1 produces images that regularly fool professional photographers and illustrators — the detail, lighting, and composition are consistently a tier above competitors. If your use case demands the highest possible image quality, Midjourney is still the answer.
+Midjourney remains the gold standard for AI-generated images in 2026. Its images are known for strong detail, lighting and composition. If your use case demands the highest possible image quality, Midjourney is still the answer.
 
 The workflow has improved significantly. While the Discord-based interface used to be a dealbreaker, Midjourney's web app (now the primary interface) offers a clean, professional experience with image editing, upscaling, and variation tools built in. You can still use Discord if you prefer, but you no longer have to.
 
@@ -245,19 +245,19 @@ What sets Kittl apart is the design-to-product pipeline. Export directly in form
 
 ## 9. Looka — Best for Logo & Brand Identity
 
-**Price:** Basic Logo $20 (one-time) / Premium Logo $65 (one-time) / Brand Kit $96/yr (billed annually)
+**Price:** Basic Logo about $20 (one-time) / Premium Logo about $65 (one-time) / Brand Kit about $96/yr (billed annually). None of these are confirmed on Looka's site
 **Free Plan:** Generate logos free, pay to download
 **Free Trial:** N/A
 
-Looka does one thing — AI-powered brand identity — and does it well enough to replace a $2,000-$5,000 agency engagement for early-stage businesses. The process starts with a style quiz (pick logos you like, choose colors and symbols), then the AI generates dozens of logo concepts. Pick one, refine it, and Looka builds out an entire brand kit: business cards, social media profiles, letterheads, and brand guidelines.
+Looka does one thing — AI-powered brand identity — and can stand in for an agency engagement at many early-stage businesses. The process starts with a style quiz (pick logos you like, choose colors and symbols), then the AI generates dozens of logo concepts. Pick one, refine it, and Looka builds out an entire brand kit: business cards, social media profiles, letterheads, and brand guidelines.
 
 The best results should come from giving the AI strong direction through the style quiz and iterating through a few rounds of refinement. The output is unlikely to win design awards, but it's professional enough for a startup's first 1-2 years — leagues better than what most founders produce in PowerPoint or with generic logo makers.
 
-The logo packages are one-time purchases: $65 gets you the Premium Logo with high-res files. The Brand Kit, with 300+ branded assets, is $96 billed annually. No credit limits. For a bootstrapped startup, that's an easy yes.
+The logo packages are one-time purchases: about $65 gets you the Premium Logo with high-res files. The Brand Kit, with 300+ branded assets, is about $96 billed annually. No credit limits. For a bootstrapped startup, that's an easy yes.
 
 **Pros:**
 - Complete brand identity in hours, not weeks
-- One-time logo packages ($20-65); Brand Kit is $96 billed annually
+- One-time logo packages (about $20-65); Brand Kit is about $96 billed annually
 - 300+ branded assets generated from your logo
 - Full ownership and commercial rights
 
@@ -267,7 +267,7 @@ The logo packages are one-time purchases: $65 gets you the Premium Logo with hig
 - Can't handle complex brand strategy or positioning
 - Not suitable for established brands needing a rebrand
 
-**Best for:** Startups, side projects, and small businesses that need a professional brand identity fast and cheap — not a replacement for a design agency, but a solid starting point for 90% of new businesses.
+**Best for:** Startups, side projects, and small businesses that need a professional brand identity fast and cheap — not a replacement for a design agency, but a solid starting point for many new businesses.
 
 ---
 
@@ -303,7 +303,7 @@ The mixed-editing mode is worth mentioning. You can upload a photo, use AI to ex
 
 | Tool | Best For | Starting Price | Free Tier | AI Image Gen | Vector Output | Text in Images |
 |------|----------|---------------|-----------|-------------|---------------|----------------|
-| Canva | All-around design | $18/mo billed monthly | Yes | Good | No | Limited |
+| Canva | All-around design | ~$18/mo billed monthly (unconfirmed) | Yes | Good | No | Limited |
 | Midjourney | Image quality | $10/mo | No | Excellent | No | Fair |
 | Recraft | Brand & vectors | $12/mo billed monthly | Yes | Great | **Yes** | Good |
 | Adobe Firefly | Creative Cloud users | $9.99/mo billed monthly | Yes | Good | No | Fair |
@@ -311,7 +311,7 @@ The mixed-editing mode is worth mentioning. You can upload a photo, use AI to ex
 | Microsoft Designer | Free design | Free | **Yes** | Good | No | Fair |
 | Ideogram | Text-heavy graphics | $20/mo billed monthly | No | Good | No | **Excellent** |
 | Kittl | Print & merch | $19/mo billed monthly | Yes | Good | Some | Good |
-| Looka | Logo & branding | $20 one-time | Generate free | N/A | Yes | N/A |
+| Looka | Logo & branding | ~$20 one-time (unconfirmed) | Generate free | N/A | Yes | N/A |
 | Playground | Volume generation | $15/mo billed monthly | **Yes (5 per 3 hrs)** | Decent | No | Limited |
 
 ---
@@ -332,7 +332,7 @@ We did not run our own hands-on tests, so treat the quality comparisons as our r
 
 ## Which AI Design Tool Should You Choose?
 
-**For most people:** Start with **Canva Magic Studio**. It handles 80% of design needs in one platform, has a generous free tier, and the learning curve is minimal. You can always add a specialized tool later.
+**For most people:** Start with **Canva Magic Studio**. It handles most everyday design needs in one platform, has a free tier, and the learning curve is minimal. You can always add a specialized tool later.
 
 **For image quality:** **Midjourney** if you need the best possible AI images. **Recraft** if you need vectors or brand-consistent assets.
 

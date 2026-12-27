@@ -73,7 +73,7 @@ Khan Academy spent 18 years building the most comprehensive free education platf
 
 ## 2. Photomath — Best Camera-Based Problem Solver
 
-**Price:** Free (step-by-step solutions for standard problems, no ads) · Plus: $9.99/mo or $69.99/yr
+**Price:** Free (step-by-step solutions for standard problems, no ads) · Plus: $9.99/mo, or about $69.99/yr (yearly price not confirmed on the maker's site)
 **Best for:** Students who want to scan handwritten or textbook problems and see animated solutions
 **Platforms:** iOS, Android, Web
 
@@ -87,7 +87,7 @@ Google acquired [Photomath](/tools/photomath) in 2023, and the investment has be
 
 **What could be better:**
 - Math-only — no science, no writing, no history. If you need help across subjects, you'll need a second tool
-- The free tier covers standard problem types (arithmetic, algebra, basic calculus) but locks advanced topics and textbook-specific solutions behind Plus at $10/month
+- The free tier covers standard problem types (arithmetic, algebra, basic calculus) but locks advanced topics and textbook-specific solutions behind the paid Plus plan
 - The "teaching" component is weaker than Khanmigo or ChatGPT Study Mode. Photomath shows you how to solve the problem — it doesn't ask what you think or identify misconceptions. It's a reference tool, not a tutor
 - Google has signaled integration into Search and Workspace for Education, but the standalone app's long-term roadmap is unclear. No features have been removed, but the acquisition creates some uncertainty about whether Photomath stays independent
 
@@ -156,7 +156,7 @@ Mathway covers more math subject areas than any other dedicated solver on this l
 **Best for:** Students who do most of their homework on their phones and want fast answers
 **Platforms:** iOS, Android, Web
 
-[Gauth](/tools/gauth) (formerly Gauthmath) has quietly become one of the most-used homework apps globally — 50 million+ installs on Google Play, 16.7 million monthly website visits, and support for 14 languages. The app is mobile-first in a way that the other tools on this list aren't: the camera scanning, solution display, and navigation are all designed for a phone screen, not adapted from a desktop experience.
+[Gauth](/tools/gauth) (formerly Gauthmath) has quietly become one of the most-used homework apps globally — 50 million+ installs on Google Play and support for 14 languages. The app is mobile-first in a way that the other tools on this list aren't: the camera scanning, solution display, and navigation are all designed for a phone screen, not adapted from a desktop experience.
 
 **What makes it stand out:**
 - **Speed** — Gauth is built for fast camera scanning. Point, scan, answer. When you're working through a 40-problem worksheet, speed matters
@@ -187,14 +187,13 @@ Mathway covers more math subject areas than any other dedicated solver on this l
 **What makes it stand out:**
 - **Hybrid AI + human model** — AI gives you an immediate answer. Humans provide alternative explanations, catch AI errors, and offer perspectives that a language model can't. For subjective questions (essay feedback, historical analysis), the human element is especially valuable
 - **All subjects** — Math, science, English, social studies, history, foreign languages, arts, health, business, computers, geography, SAT prep. The broadest subject coverage on this list
-- **Community-driven** — Over 350 million users globally. For popular subjects and common problems, someone has already asked and answered your exact question. The archive is searchable
+- **Community-driven** — A large global user base. For popular subjects and common problems, someone has already asked and answered your exact question. The archive is searchable
 - **Paid Plus plan:** removes ads, unlocks unlimited AI answers, and adds expert-verified solutions
 
 **What could be better:**
 - Community answer quality varies widely. Expert-verified answers are reliable, but unverified community responses can be wrong — and there's no obvious quality indicator at a glance
 - The AI answers sometimes disagree with the community answers, which is confusing rather than helpful. The tool doesn't always reconcile the conflict
 - Math-solving capabilities are weaker than dedicated math tools. Brainly's strength is breadth across subjects, not depth in any one of them
-- The company appears to be contracting (headcount reportedly down from ~656 in 2024 to ~500 in 2026), though no major service disruptions have been reported
 
 **Who it's for:** Students who need help across many subjects and want the safety net of human verification. Best for middle and high school students working on homework that spans subjects. For math-specific help, use a dedicated math solver — Brainly is wider but shallower.
 

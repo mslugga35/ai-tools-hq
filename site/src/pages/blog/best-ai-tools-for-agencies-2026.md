@@ -35,11 +35,11 @@ I've researched and compared AI tools for agency workflows—from pitch decks to
 |----------|-----------|-------|------------------|
 | Strategy, briefs, research | [Claude](/tools/claude) | Free–$20/mo | Senior strategist research time |
 | Marketing copy at scale | [Jasper](/tools/jasper) | From $59/mo (billed yearly) | Junior copywriter (4–6 weeks) |
-| Social graphics & design | [Canva AI](/tools/canva-ai) | $13/mo | Graphic designer (20+ hours/mo) |
+| Social graphics & design | [Canva AI](/tools/canva-ai) | ~$12/mo billed yearly (unconfirmed) | Graphic designer (20+ hours/mo) |
 | Concept art & moodboards | [Midjourney](/tools/midjourney) | $10–$120/mo | Art director + mood research |
 | Client-facing video | [Synthesia](https://synthesia.io?via=matt-morales) | $19–$89/mo | Video producer (3–5 days/project) |
 | Personalized outreach video | [HeyGen](/tools/heygen) | $29–$149/mo | Video shoot + talent (2–3 weeks) |
-| Ad creative testing | [AdCreative AI](/tools/adcreative-ai) | $29–$99/mo | Creative director + designer |
+| Ad creative testing | [AdCreative AI](/tools/adcreative-ai) | From $39/mo billed monthly | Creative director + designer |
 | SEO content optimization | [Surfer SEO](/tools/surfer-seo) | $49–$359/mo | SEO specialist (4–6 hours/article) |
 | Meeting notes & summaries | [Fireflies AI](/tools/fireflies-ai) | Free–$18/mo | Intern/assistant (3–4 hours/week) |
 | Project management & docs | [Notion AI](/tools/notion-ai) | $20/seat/mo (Business) | Project coordinator overhead |
@@ -52,25 +52,25 @@ I've researched and compared AI tools for agency workflows—from pitch decks to
 
 If your agency lives in Google Docs and Figma, Claude is where strategy happens. Not the flashy, tweet-ready responses—the deep thinking that separates strategic agencies from execution-only shops.
 
-Claude handles the work that directly impacts your hourly rate: competitive analysis, brand positioning arguments, campaign strategy, client research summaries, and the kind of structured thinking that usually takes a strategist 3–4 hours and generates a $2,000 deliverable. The biggest advantage over ChatGPT? Claude doesn't hallucinate when analyzing documents. Feed it a 50-page client annual report and it will surface three real insights without making things up.
+Claude handles the work that directly impacts your hourly rate: competitive analysis, brand positioning arguments, campaign strategy, client research summaries, and the kind of structured thinking that usually takes a strategist hours. It can work through long documents such as a client annual report, but it can still make mistakes, so check the claims it pulls out before they reach a client.
 
 Example workflow: Your team lands a new D2C e-comm client. Instead of one strategist spending 8 hours researching the market, you dump 10 competitor websites + 3 industry reports into Claude with a prompt like "Analyze these 10 competitors' positioning statements. What 3 positioning angles are *not* being used? For a [client type], what would resonate?" You get back a structured brief with real gaps and angles. Your strategist uses that as a starting point, adds judgment and client history, and builds a positioning recommendation faster.
 
-Price-wise, Claude's free tier covers most small agencies. The paid tier ($20/month) raises the usage limits and gets you access to better reasoning. For an agency billing $150+ per hour, a $20/month tool paying for itself 10x over is a no-brainer.
+Price-wise, Claude's free tier covers light use. The paid tier ($20/month) raises the usage limits and gets you access to better reasoning. For an agency billing $150+ per hour, the subscription only has to save a few minutes a month to cover itself.
 
 **Price:** Free, or $20/month for Pro
 
 **Free Tier:** Limited usage, capped every 5 hours and every week
 
 **Pros:**
-- No hallucinations on document analysis (critical for client research)
+- Strong at summarizing and comparing long documents (verify the details before sharing)
 - Handles long-form outputs (full campaign decks, positioning docs)
 - Integrates into your workflow via web, API, or desktop
 - Strong reasoning for strategic decisions, not just surface-level answers
 
 **Cons:**
 - Slower response time than ChatGPT (not suitable for real-time client conversations)
-- Pricing isn't per-seat, so it's harder to scale across a 20-person team without overpaying
+- Individual plans are per person, so check team plan pricing before rolling it out to 20 people
 - Not trained as heavily on real-time news (research needs verification for recent events)
 
 ---
@@ -83,7 +83,7 @@ The real win: agency clients who need weekly blog content, monthly email sequenc
 
 The template system is where Jasper shines—it learns your client's voice, automatically applies tone, and generates output that's closer to final-draft than ChatGPT's cold takes. It's built for marketing teams, not general writing.
 
-Real scenario: You're launching three simultaneous client campaigns (SaaS, e-comm, agency services). That's 15 different ad angles, email sequences, and landing page headlines. A copywriter doing this manually: 6–8 hours. Jasper with setup: 90 minutes for first drafts, 2–3 hours for editing and refinement.
+Real scenario: You're launching three simultaneous client campaigns (SaaS, e-comm, agency services). That's 15 different ad angles, email sequences, and landing page headlines. Jasper can produce first drafts of those so your copywriter spends the time on editing and refinement.
 
 **Price:** Pro $69/month billed monthly or $59 billed yearly; Business is custom
 
@@ -106,11 +106,11 @@ Real scenario: You're launching three simultaneous client campaigns (SaaS, e-com
 
 Your social media person is drowning. Five clients, each needing 3 posts per week, each post needs a custom design. That's 75 graphics per month, and you either have a designer working weekends or you're using templates that look like everyone else's.
 
-Canva AI cuts that in half. Describe what you want ("social post for a fitness app showing a person crushing a workout, energetic colors, quote overlay"), and Canva generates a design template you can edit in 30 seconds. No Figma skills required. Your social coordinator spends 10 minutes instead of 2 hours per graphic.
+Canva AI can cut much of that work. Describe what you want ("social post for a fitness app showing a person crushing a workout, energetic colors, quote overlay"), and Canva generates a design template you can edit. No Figma skills required.
 
-For agencies with multiple clients, this is where Canva earns its $13/month fee. It's especially powerful for clients who want monthly presentation updates, social assets, or quick promotional graphics.
+For agencies with multiple clients, this is where Canva earns its fee. It's especially powerful for clients who want monthly presentation updates, social assets, or quick promotional graphics.
 
-**Price:** $13/month (Canva Pro with AI features)
+**Price:** about $12/month billed yearly for Canva Pro (not confirmed on the maker's site)
 
 **Free Tier:** Limited AI features, Canva Free ($0) works for simple designs
 
@@ -139,12 +139,12 @@ The consistency mode in Midjourney keeps your campaign visuals cohesive across 2
 
 **Price:** $10–$120/month (team plan available)
 
-**Free Tier:** 25 trial images (limited, but enough to test)
+**Free Tier:** Don't count on one; Midjourney's documentation lists paid plans
 
 **Pros:**
 - Exceptional for visual ideation and mood boards
 - Consistency mode locks in a visual direction across dozens of images
-- Fast iteration (5 variations in 60 seconds)
+- Fast iteration on variations
 - Team collaboration available at higher tiers
 
 **Cons:**
@@ -162,7 +162,7 @@ Synthesia is AI video generation—you write a script, pick a presenter avatar, 
 
 Agencies can use this for: client onboarding videos, SaaS product explainers, training modules, and case study walkthroughs.
 
-Script-to-video turnaround: 30 minutes. Revisions: 5 minutes (change text, regenerate).
+Script changes don't need a reshoot: edit the text and regenerate.
 
 **Price:** Starter $19/month or Pro $89/month billed monthly ($14 and $59 billed yearly); Team $99/month billed monthly ($79 billed yearly); Enterprise is custom
 
@@ -172,7 +172,7 @@ Script-to-video turnaround: 30 minutes. Revisions: 5 minutes (change text, regen
 
 **Pros:**
 - Client-ready video quality (not obviously AI)
-- Fastest turnaround for explainer videos (script to final, 30 min)
+- Fast turnaround for explainer videos
 - Multilingual (60+ languages, great for global clients)
 - Revisions are instant (update script, regenerate)
 
@@ -185,7 +185,7 @@ Script-to-video turnaround: 30 minutes. Revisions: 5 minutes (change text, regen
 
 ## 6. HeyGen — Best for Personalized Video Outreach at Scale
 
-If you're running a performance agency, personalized video outreach is a conversion lever your sales team is sleeping on. HeyGen lets you create 100 personalized videos (different names, details, talking points—same script structure) in the time it takes to write one email.
+If you're running a performance agency, personalized video outreach is a conversion lever your sales team may be sleeping on. HeyGen lets you create personalized videos in bulk (different names, details, talking points, same script structure).
 
 Your BDR writes a script, HeyGen pulls prospect names and details from a CSV, and generates customized videos in bulk. Each prospect sees their name, company, and custom details mentioned by the AI avatar.
 
@@ -196,8 +196,8 @@ For agencies selling to other agencies, this is how you differentiate outreach.
 **Free Tier:** 3 videos a month, watermarked, up to 1 minute each
 
 **Pros:**
-- Mass personalization without mass effort (100 videos in hours)
-- Higher engagement than email or LinkedIn (video is harder to ignore)
+- Mass personalization without mass effort
+- Video can stand out more than a plain email
 - CSV import means no manual editing per video
 - API available for automating outreach sequences
 
@@ -210,15 +210,15 @@ For agencies selling to other agencies, this is how you differentiate outreach.
 
 ## 7. AdCreative AI — Best for Ad Creative Generation & Testing
 
-Your performance marketing team is launching a $20K ad campaign and needs 30 creative variations. Normally, that's 2–3 designers spending 3–4 days. AdCreative AI generates 30 variations in 10 minutes.
+Your performance marketing team is launching a $20K ad campaign and needs 30 creative variations. Normally that ties up designers for days. AdCreative AI is built to generate variations quickly.
 
 The tool specifically understands Facebook/Instagram/TikTok creative best practices: color psychology, text overlay placement, face/eye tracking for attention. It's not just "make 30 ads," it's "make 30 ads that follow high-converting patterns for this platform and audience."
 
 You generate variations, run them through A/B testing, kill the losers, and double down on winners. For agencies billing performance work, this is margin expansion—do the same campaign with less design time.
 
-**Price:** $29–$99/month
+**Price:** Starter $39/month billed monthly (about $20/month on yearly billing); Professional $249/month
 
-**Free Tier:** Limited generation (enough to test on one campaign)
+**Free Tier:** No free plan; 7-day trial
 
 **Pros:**
 - Platform-specific templates (Facebook, TikTok, LinkedIn, Google)
@@ -260,15 +260,15 @@ For agencies managing content for multiple clients, Surfer is built to cut down 
 
 ## 9. Fireflies AI — Best for Meeting Notes & Client Call Summaries
 
-Your account manager just finished a 90-minute client strategy call. Three decisions were made, two action items assigned, one concern raised about timeline. Instead of manually transcribing and summarizing, Fireflies captures the call, transcribes it, and generates a summary in 3 minutes.
+Your account manager just finished a 90-minute client strategy call. Three decisions were made, two action items assigned, one concern raised about timeline. Instead of manually transcribing and summarizing, Fireflies captures the call, transcribes it, and generates a summary.
 
-Automatically, Fireflies extracts action items, detects sentiment, and flags topics discussed. Your AE spends 2 minutes reviewing and sharing instead of 30 minutes writing notes.
+Automatically, Fireflies extracts action items, detects sentiment, and flags topics discussed. Your AE reviews and shares the notes instead of writing them from scratch.
 
 For agencies tracking client communication, this is institutional memory. Every call is searchable, quotable, and available for the team—no more "what did we agree on?" arguments.
 
-**Price:** Free–$18/month (team plans available)
+**Price:** Free; Pro $18/month billed monthly ($10 billed yearly); Business $29 monthly ($19 yearly), per seat
 
-**Free Tier:** Full transcription for all calls (limited storage)
+**Free Tier:** 400 minutes of meeting storage per team
 
 **Pros:**
 - Fully automated (works across Zoom, Teams, Google Meet—your choice)
@@ -335,7 +335,7 @@ For agencies, this is the unsung hero of client satisfaction. Clients notice whe
 
 ## 12. Descript — Best for Podcast & Video Editing (Client Content)
 
-Your client just recorded a 45-minute podcast episode. Your editor's normal turnaround: 2–3 days. Descript: 90 minutes, mostly automated.
+Your client just recorded a 45-minute podcast episode that needs editing. Descript automates much of the first pass.
 
 Descript transcribes the full episode, converts the transcript into an editable document, and lets you cut sections by literally deleting text. Remove a "um," remove the "um" from the audio. Split sentences, split the video clip. It's the closest thing to text editing for video/audio.
 
@@ -363,33 +363,33 @@ For agencies producing client content (podcasts, YouTube shows, training videos)
 ### Tier 1: Lean Startup ($0–$50/month)
 - [Claude](/tools/claude) — Free tier handles most strategy work
 - [Jasper](/tools/jasper) — Free trial for copy testing
-- [Canva AI](/tools/canva-ai) — $13/mo for graphics
+- [Canva AI](/tools/canva-ai) — about $12/mo billed yearly (unconfirmed) for graphics
 - [Grammarly](/tools/grammarly) — Free or $12/mo for voice consistency
-- **Total:** $25/month, covers strategy, copy, design, writing
+- **Total:** about $24/month, covers strategy, copy, design, writing
 
 This tier is for agencies bootstrapping or testing before bigger investment. You're lean on tooling, heavy on process. Claude + Jasper + Canva give you a lean starting stack.
 
 ### Tier 2: Growing Agency ($200–$350/month)
 - [Claude](/tools/claude) — $20/mo (Pro)
 - [Jasper](/tools/jasper) — $69/mo (Pro, one seat)
-- [Canva AI](/tools/canva-ai) — $13/mo
+- [Canva AI](/tools/canva-ai) — about $12/mo (unconfirmed)
 - [Midjourney](/tools/midjourney) — $30/mo (Standard)
 - [Synthesia](https://synthesia.io?via=matt-morales) — $89/mo (Pro)
 - [Fireflies AI](/tools/fireflies-ai) — $10/mo
 - [Notion AI](/tools/notion-ai) — $20/mo (Business, per seat)
 - [Grammarly](/tools/grammarly) — $12/mo (Pro, billed annually)
-- **Total:** $263/month, covers strategy, copy, design, video, calls, operations
+- **Total:** about $262/month, covers strategy, copy, design, video, calls, operations
 
-This is where you start seeing ROI. You've got video production in-house, your calls are documented automatically, and your team moves 2–3x faster on deliverables. You can handle 3–4x client projects without adding headcount.
+This is where you should start seeing whether the stack pays off. You've got video production in-house and your calls are documented automatically. Measure delivery time before and after to see how much it helps.
 
 ### Tier 3: Full-Service Shop ($500–$800/month)
 - All Tier 2 tools, plus:
-- [AdCreative AI](/tools/adcreative-ai) — $50/mo
+- [AdCreative AI](/tools/adcreative-ai) — $39/mo (Starter, billed monthly)
 - [Surfer SEO](/tools/surfer-seo) — $119/mo (Standard)
 - [HeyGen](/tools/heygen) — $49/mo (Pro, for outreach-heavy agencies)
 - [Descript](/tools/descript) — $24/mo (Creator, billed yearly)
 - Additional seats on Jasper, Synthesia, Midjourney — $100–$200/mo
-- **Total:** $600–$800/month, 10–15 person team supported
+- **Total:** about $600–$700/month, 10–15 person team supported
 
 This tier is for established agencies with multiple service lines (strategy, performance, content, creative). You have tools for every workflow. One senior person manages the AI stack, everyone else just uses templates and outputs. You're not adding headcount, you're multiplying output per person.
 
@@ -409,7 +409,7 @@ The mistake most agencies make: buying all 12 tools at once, overwhelming the te
 
 ## The Real ROI
 
-A 5-person creative agency billing $120/hour gross usually has margins around 35–40%. That means $42 of every $120 is profit. Adding $300/month in AI tools means you need just 7 billable hours per month to break even—in profit.
+To work out your own break-even, divide the monthly tool cost by the profit you make on one billable hour. For example, $300 a month at $40 of profit per hour is 7.5 hours.
 
 If the tools above save your team even a few billable hours per month, that is new margin on top of the cost.
 

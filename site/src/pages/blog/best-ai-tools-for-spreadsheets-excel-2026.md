@@ -7,7 +7,7 @@ author: "AI Tools HQ"
 tags: ["ai spreadsheets", "excel", "google sheets", "data analysis", "productivity", "2026"]
 ---
 
-Spreadsheets are the unsung heroes of modern work. You're probably spending 5–10 hours a week wrestling with formulas, copy-pasting data, and manually updating reports. Most of that time is pure drudgery.
+Spreadsheets are the unsung heroes of modern work. You may be spending hours each week wrestling with formulas, copy-pasting data, and manually updating reports. Most of that time is pure drudgery.
 
 AI spreadsheet tools have finally caught up. In 2026, you can write a prompt like "give me the top 10 customers by quarterly revenue" and get a working formula in seconds. No more Googling SUMPRODUCT syntax at 2 PM on a Friday.
 
@@ -15,7 +15,7 @@ We researched AI spreadsheet tools using public information about their features
 
 ## Why AI Spreadsheet Tools Matter (And Why You're Probably Wasting Time)
 
-The spreadsheet skills gap is real. According to a 2025 McKinsey report, the average knowledge worker spends **24% of their workday** on spreadsheet-related tasks. That's 10 hours a week. Most of that is:
+The spreadsheet skills gap is real. Much spreadsheet time goes to:
 
 - Writing formulas (VLOOKUP, SUMIFS, INDEX-MATCH hell)
 - Cleaning messy data (removing blanks, standardizing formats, deduping)
@@ -43,7 +43,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 | **Formula Bot** (now Better Analyst) | Quick one-off formulas | Free + $20/mo (billed monthly) | Web-based | OpenAI |
 | **PromptLoop** | Bulk data extraction + enrichment | Free (500 credits/mo) + credit-based plans | Google Sheets add-on | OpenAI |
 | **Coefficient** | Live Salesforce/HubSpot sync to Sheets | Free + $49/mo or $99/user/mo | Add-on | Proprietary |
-| **Julius AI** | Data analysis + visualization | Free + $20/mo (billed monthly) | Web-based | OpenAI + Claude |
+| **Julius AI** | Data analysis + visualization | Free + ~$20/mo (unconfirmed) | Web-based | OpenAI + Claude |
 
 ---
 
@@ -63,7 +63,7 @@ Heavy spreadsheet users stand to save time on routine formula and cleanup work.
 - Inline prompts in cells (`=SHEETAI("generate a LinkedIn headline for a senior product manager")`)
 - Bulk generation (fill a column in seconds)
 - Custom model training on your own data
-- Works offline; syncs when you reconnect
+- Runs inside Google Sheets
 
 **Pricing:** Free with your own API key (unlimited use, you pay your provider); Starter $12/month billed monthly (up to 500 AI calls a month); Pro $29/month billed monthly.
 
@@ -189,7 +189,7 @@ Rows joined Superhuman, and the company announced that Rows.com would wind down 
 - Exports insights as charts or PDF reports
 - Remembers context across conversations
 
-**Pricing:** Free; Plus $20/month; Pro $45/month billed monthly ($16 and $37 per month billed yearly).
+**Pricing:** Free; Plus about $20/month; Pro about $45/month billed monthly, or about $16 and $37 per month billed yearly (not confirmed on Julius's site).
 
 **Honest cons:** Not for formula writing (it returns charts, not formulas); requires uploading data (no live connections); export options are limited.
 

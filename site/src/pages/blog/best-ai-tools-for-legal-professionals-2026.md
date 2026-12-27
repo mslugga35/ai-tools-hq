@@ -15,10 +15,10 @@ We researched the tools that law firms are adopting, from solo practitioners to 
 
 | Use Case | Best Pick | Starting Price |
 |---|---|---|
-| **BigLaw / Enterprise** | Harvey AI | Custom quote (several hundred dollars/user/mo on average) |
+| **BigLaw / Enterprise** | Harvey AI | Quote only |
 | **Legal Research** | CoCounsel (Westlaw) | From $735.25/mo (Westlaw Advantage with CoCounsel) |
 | **Contract Drafting** | Spellbook | Custom pricing |
-| **Practice Management** | Clio | From $49/user/mo |
+| **Practice Management** | Clio | From ~$49/user/mo (unconfirmed) |
 | **Document Signing** | [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=legal) | Free – $30/mo billed yearly |
 | **General AI Assistant** | Claude | $20/mo billed monthly |
 | **Contract Lifecycle** | Ironclad | Custom (enterprise) |
@@ -27,25 +27,23 @@ We researched the tools that law firms are adopting, from solo practitioners to 
 
 ## 1. Harvey AI — Best for Enterprise Law Firms
 
-**Price:** Custom quote; on average several hundred dollars per user per month
+**Price:** Harvey doesn't publish prices; ask for a quote
 **Free Tier:** No — enterprise sales only
 
-Harvey is where serious BigLaw is. Used by over 100,000 lawyers across A&O Shearman, Latham & Watkins, O'Melveny, and roughly half of the AmLaw 100, Harvey is purpose-built for the highest-stakes legal work: M&A due diligence, complex regulatory analysis, litigation strategy, and cross-border deal structuring.
-
-Harvey reached $190 million in annual recurring revenue by end of 2025. That growth reflects genuine adoption, not hype: firms using Harvey report 30–50% reductions in time spent on first-pass document review and research memos.
+Harvey is where serious BigLaw is. Harvey is purpose-built for the highest-stakes legal work: M&A due diligence, complex regulatory analysis, litigation strategy, and cross-border deal structuring.
 
 The differentiator is legal specificity. Harvey is trained on legal data, not general internet text. It understands jurisdictional nuance, clause hierarchy in contracts, and the citation structure of case law. When it produces a research memo, it doesn't just cite cases — it explains why those cases are relevant and flags circuit splits.
 
 **Pros:**
 - Purpose-built for legal; trained on legal data rather than general text
-- Used by a majority of AmLaw 100 firms — proven at scale
+- Aimed at large firms and in-house teams
 - Handles complex multi-jurisdiction work (M&A, regulatory, litigation)
 - Deep document review: summarizes large data rooms in hours vs. weeks
 - Integrates with existing firm workflows (DMS, email, document management)
 
 **Cons:**
 - Sold to organizations through sales, which makes it a poor fit for solo practitioners
-- Per-seat pricing averaging several hundred dollars per user per month is prohibitive for most practices
+- No published price, and likely too costly for small practices
 - No self-service signup — enterprise sales cycle required
 - Overkill for routine work (wills, simple contracts, traffic cases)
 
@@ -116,7 +114,7 @@ Spellbook uses GPT-4o and other frontier models fine-tuned for contract work. It
 
 ## 4. Clio — Best Practice Management Platform
 
-**Price:** From $49/user/month; higher tiers cost more (see Clio's pricing page for current plans)
+**Price:** From about $49/user/month (not confirmed on Clio's site); higher tiers cost more (see Clio's pricing page for current plans)
 **Free Tier:** 7-day trial, no credit card required
 
 Clio is the practice management layer that ties everything together: case management, billing, time tracking, client portal, intake, and documents — all in one platform. The AI layer (Clio Duo) automates the admin work: summarizing case notes, extracting deadlines from court documents to create calendar events, drafting client communications, and flagging billing opportunities in time entries.
@@ -238,10 +236,10 @@ The repository analysis feature is powerful for mature legal operations: natural
 
 | Tool | Best For | Price | Legal Research | Contract AI | Practice Mgmt |
 |---|---|---|---|---|---|
-| **Harvey AI** | BigLaw / Enterprise | Custom quote (several hundred $/user/mo avg) | ✅ | ✅ | ❌ |
+| **Harvey AI** | BigLaw / Enterprise | Quote only | ✅ | ✅ | ❌ |
 | **CoCounsel** | Legal Research | From $735.25/mo | ✅ Verified | ❌ | ❌ |
 | **Spellbook** | Contract Drafting | Custom pricing | ❌ | ✅ | ❌ |
-| **Clio** | Practice Management | $49–$149/user/mo | ❌ | ❌ | ✅ |
+| **Clio** | Practice Management | From ~$49/user/mo (unconfirmed) | ❌ | ❌ | ✅ |
 | **[SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=legal)** | Document Signing | Free–$30/mo billed yearly | ❌ | ❌ | Partial |
 | **Claude** | General AI Writing | Free–$25/user/mo billed monthly | ❌ | Partial | ❌ |
 | **Ironclad** | CLM (Enterprise) | Custom | ❌ | ✅ | Partial |
@@ -254,7 +252,7 @@ For most small-to-mid-size law firms, the practical AI stack is:
 
 **Solo Practitioner:**
 - Claude Pro ($20/month billed monthly) — writing, analysis, document drafting
-- Clio entry plan (from $49/user/month) — practice management
+- Clio entry plan (from about $49/user/month) — practice management
 - SignWell Business ($30/month billed yearly) — e-signature for engagement letters and contracts
 - CoCounsel (quote-based, from $735.25/month) — when you need citeable legal research (skip if research volume is low)
 

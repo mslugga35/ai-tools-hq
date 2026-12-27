@@ -11,7 +11,7 @@ Your browser is where you do most of your work — reading, writing, researching
 
 The wrong one bogs down your browser, overlaps with tools you already have, and burns through a free tier before you figure out if it's useful.
 
-We researched over 20 AI Chrome extensions across writing, research, automation, and general productivity. Below are the 10 that stood out — ranked by how much time they look likely to save, not how impressive their feature list reads. Every price, limitation, and trade-off listed here is current as of August 2026.
+We researched AI Chrome extensions across writing, research, automation, and general productivity. Below are the 10 that stood out — ranked by how much time they look likely to save, not how impressive their feature list reads. Prices and limits change often, and some could not be confirmed on the maker's site, so check before you pay.
 
 ---
 
@@ -19,10 +19,10 @@ We researched over 20 AI Chrome extensions across writing, research, automation,
 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
-| **All-in-One Assistant** | Monica AI | Free / $9.90/mo | Multi-model sidebar that reads any page — GPT-4o, Claude, Gemini |
-| **Research & Search** | Perplexity | Free / $20/mo (Pro) | Context-aware search with real citations, not hallucinated links |
+| **All-in-One Assistant** | Monica AI | Free / ~$9.90/mo (unconfirmed) | Multi-model sidebar that reads any page — GPT-4o, Claude, Gemini |
+| **Research & Search** | Perplexity | Free / ~$20/mo Pro (unconfirmed) | Context-aware search with real citations, not hallucinated links |
 | **Writing** | Grammarly | Free / $12/mo billed yearly ($30 monthly) | Still the most reliable real-time grammar + AI rewriting |
-| **Multi-Model Comparison** | Sider | Free / from $10/mo | Query multiple models simultaneously, compare answers side-by-side |
+| **Multi-Model Comparison** | Sider | Free / paid (see vendor) | Query multiple models simultaneously, compare answers side-by-side |
 | **Browser Automation** | HARPA AI | Free (BYOK) / $14/mo | Page-aware commands, web scraping, price monitoring |
 | **Web Research + Docs** | Merlin AI | Free / paid (see vendor) | Live web search, document analysis, YouTube summaries |
 | **No-Code Workflows** | Bardeen | Free (100 credits) / Paid | Natural-language playbooks that connect browser actions to apps |
@@ -34,7 +34,7 @@ We researched over 20 AI Chrome extensions across writing, research, automation,
 
 ## How We Picked These
 
-We filtered by five criteria — tools that passed all five made the list:
+We used five criteria to choose the list:
 
 1. **Browser-native value** — Does it do something meaningful *inside* the browser, or is it just a shortcut to a website?
 2. **Performance** — Does it have a reputation for slowing down page loads or spiking memory usage?
@@ -42,13 +42,13 @@ We filtered by five criteria — tools that passed all five made the list:
 4. **Distinct category** — Does it solve a specific problem without duplicating another tool on this list?
 5. **Active development** — Has the extension been updated in the last 90 days?
 
-We excluded extensions that are essentially wrappers around a single API with no added UX value, and extensions that require enterprise contracts to test.
+We excluded extensions that are essentially wrappers around a single API with no added UX value, and extensions that require enterprise contracts to try.
 
 ---
 
 ## 1. Monica AI — Best All-in-One AI Assistant
 
-**Price:** Free (limited daily queries) / Pro $9.90/mo / Unlimited $19.90/mo
+**Price:** Free (limited daily queries) / Pro about $9.90/mo (not confirmed on the maker's site) / a higher Unlimited plan
 **Category:** AI Assistant
 **Best for:** People who want one extension instead of five — writing, research, translation, and image generation in a single sidebar
 
@@ -65,7 +65,7 @@ What sets Monica apart from similar extensions: it supports multiple AI models (
 
 **Limitations:**
 - Free tier query limits are tight — active users will hit the cap quickly
-- Pro at $9.90/mo is reasonable, but Unlimited at $19.90/mo competes with standalone subscriptions
+- Pro, at about $9.90/mo, looks reasonable, but check the higher plan's price against standalone subscriptions
 - Response quality depends on which model you select — defaulting to the wrong one wastes queries
 - Extension popup can occasionally block page content on narrow screens
 
@@ -77,7 +77,7 @@ What sets Monica apart from similar extensions: it supports multiple AI models (
 
 ## 2. Perplexity AI — Best for Research & Search
 
-**Price:** Free (unlimited basic searches) / Pro $20/mo (unlimited Pro searches, file uploads, advanced models)
+**Price:** Free (practically unlimited basic searches) / Pro about $20/mo (not confirmed on the maker's site), with more Pro searches, file uploads and advanced models
 **Category:** AI Search
 **Best for:** Researchers, analysts, and anyone who needs answers with sources — not just AI-generated text
 
@@ -93,12 +93,12 @@ The real differentiator: Perplexity cites its sources with actual links that you
 - Thread-based conversations maintain context across follow-ups
 
 **Limitations:**
-- Pro at $20/mo is steep if you already subscribe to ChatGPT or Claude
+- Pro, at about $20/mo, is steep if you already subscribe to ChatGPT or Claude
 - Some citations link to paywalled content you can't access
 - Occasionally cites sources that don't fully support the claim — always verify
 - Extension sidebar can feel slow on complex multi-source queries
 
-**Who it's for:** Knowledge workers who need verified answers, not just plausible-sounding text. Students writing papers, analysts building reports, journalists fact-checking. If your work requires citing sources, Perplexity saves hours of manual source-hunting.
+**Who it's for:** Knowledge workers who need verified answers, not just plausible-sounding text. Students writing papers, analysts building reports, journalists fact-checking. If your work requires citing sources, Perplexity can cut down manual source-hunting.
 
 ---
 
@@ -114,9 +114,9 @@ What separates Grammarly from AI writing tools like Monica or Merlin: it's purpo
 
 **What makes it stand out:**
 - Works in every text field across every website — Gmail, Docs, Slack, LinkedIn, CMS editors
-- Free tier is genuinely useful for grammar and spelling (no query limits)
+- Free tier is genuinely useful for grammar and spelling (AI prompts are capped at 100 a month)
 - Tone detection helps match formality to context (casual email vs. client proposal)
-- Brand voice feature (Business tier) enforces consistent style across teams
+- Brand voice features for teams help keep a consistent style
 
 **Limitations:**
 - AI writing suggestions on Pro sometimes feel generic — it rewrites for "clarity" at the expense of personality
@@ -130,7 +130,7 @@ What separates Grammarly from AI writing tools like Monica or Merlin: it's purpo
 
 ## 4. Sider — Best for Multi-Model Comparison
 
-**Price:** Free (limited) / paid plans from $10/mo billed monthly, or $7.50/mo billed yearly
+**Price:** Free (limited) / paid plans (see Sider's site for current prices)
 **Category:** AI Assistant / Model Comparison
 **Best for:** Power users who want to query GPT-4o, Claude, and Gemini simultaneously and compare answers
 
@@ -283,7 +283,7 @@ The transcript quality is strong across English and 100+ languages, with speaker
 
 [SciSpace](/tools/scispace) (formerly Typeset) is purpose-built for academic papers. The Chrome extension activates when you're reading a paper on any website — arXiv, PubMed, Google Scholar, publisher sites — and lets you highlight any section for AI explanation. It interprets equations, explains statistical tables, summarizes methodology sections, and finds related papers.
 
-The standout feature: equation and table interpretation. Highlight a complex equation, and SciSpace explains it in plain language with the context of the surrounding paper. This alone saves hours for students reading papers outside their specialty.
+The standout feature: equation and table interpretation. Highlight a complex equation, and SciSpace explains it in plain language with the context of the surrounding paper. This can save real time for students reading papers outside their specialty.
 
 **What makes it stand out:**
 - Equation explanation: highlight any formula for a plain-language breakdown
@@ -343,11 +343,11 @@ Our recommended combos by role:
 
 | Your Role | Extension 1 | Extension 2 | Cost (billed monthly) |
 |-----------|-------------|-------------|--------------|
-| **Writer** | Grammarly (free or Pro) | Monica AI | $0 – $40/mo |
-| **Researcher** | Perplexity | Glasp | $0 – $20/mo |
-| **Developer** | Sider (model comparison) | HARPA AI (automation) | $0 – $24/mo |
+| **Writer** | Grammarly (free or Pro) | Monica AI | $0 – about $40/mo |
+| **Researcher** | Perplexity | Glasp | $0 – about $35/mo |
+| **Developer** | Sider (model comparison) | HARPA AI (automation) | $0 – $14/mo plus Sider's price |
 | **Sales / Marketing** | Bardeen | Merlin AI | $10/mo plus Merlin's price |
-| **Student** | SciSpace | Perplexity | $0 – $40/mo |
+| **Student** | SciSpace | Perplexity | $0 – about $40/mo |
 | **Manager** | Fireflies.ai | Grammarly | $0 – $48/mo |
 
 ---

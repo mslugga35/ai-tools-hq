@@ -26,7 +26,7 @@ Wedding planning is exhilarating—client calls, vendor coordination, timeline m
 
 This is where AI tools step in. In 2026, the right combination of AI platforms can cut administrative time while improving client communication and creative output.
 
-I've researched eight AI tools that wedding and event planners are using. Here's what each one offers, where it falls short, and how to integrate these tools into your planning business.
+Below are eight AI tools that fit wedding and event planning. Here's what each one offers, where it falls short, and how to integrate these tools into your planning business.
 
 ---
 
@@ -41,10 +41,6 @@ The platform's AI features include automated timeline generation (input date and
 **How It Could Fit Your Workflow**
 
 Instead of manually creating a 12-month timeline, a planner can enter the wedding date and preferences and let Aisle Planner generate one. When vendors are added, the platform can adjust deadlines. The AI guest management tool is meant to catch duplicate entries across imported spreadsheets, and for events like a rehearsal dinner the seating suggestions are designed to minimize awkward pairings. You still make the final decisions, but the AI is meant to take over the tedious initial sorting work.
-
-**Key Details**
-
-- User satisfaction: 4.6/5 stars across 2,100+ reviews
 
 **Pricing**
 
@@ -89,7 +85,6 @@ Client questionnaire analysis is a useful feature. When a bride submits her ques
 **Key Details**
 
 - Contracts can be generated automatically
-- User satisfaction: 4.8/5 stars (1,800+ reviews)
 
 **Pricing**
 
@@ -178,7 +173,7 @@ ChatGPT can also draft vendor emails. Instead of staring at a blank screen, desc
 **Pricing**
 
 - Free: Basic ChatGPT, limited usage
-- ChatGPT Plus: $20/month (unlimited usage, faster responses, access to advanced models)
+- ChatGPT Plus: $20/month (higher usage limits, faster responses, access to advanced models)
 - ChatGPT Pro: from $100/month (more advanced reasoning, vision analysis)
 
 **Pros**
@@ -198,7 +193,6 @@ ChatGPT can also draft vendor emails. Instead of staring at a blank screen, desc
 - No integration with planning software (copy-paste workflow)
 - Less specialized than purpose-built tools (doesn't understand wedding-specific nuances)
 - Occasionally produces generic output that lacks personality
-- No mobile app (web browser only for most features)
 
 ---
 
@@ -219,7 +213,6 @@ Flodesk also offers send-time optimization, which aims to send emails when each 
 **Key Details**
 
 - Monthly cost: free, or $38-$79/month billed yearly (unlimited subscribers)
-- User satisfaction: 4.7/5 stars (950+ reviews)
 
 **Pricing**
 
@@ -263,13 +256,11 @@ With Moxo, each event can have a branded client portal. Clients see a clear chec
 
 **Key Details**
 
-- Monthly cost: $99-$299/month depending on plan
+- Cost: Moxo doesn't publish prices; ask for a quote
 
 **Pricing**
 
-- Starter: $99/month (up to 25 active projects)
-- Professional: $199/month (unlimited projects, advanced approval workflows)
-- Enterprise: $299/month (team features, custom integrations, priority support)
+- Moxo doesn't publish prices; ask for a quote (its pricing page offers a free trial request and a demo)
 
 **Pros**
 
@@ -283,7 +274,7 @@ With Moxo, each event can have a branded client portal. Clients see a clear chec
 
 **Cons**
 
-- Pricing is steep ($99/month minimum for small planners)
+- No public pricing, so you have to talk to sales before you can budget for it
 - Learning curve for teams transitioning from email
 - Limited native integrations with planning-specific tools
 - AI workflow automation is basic (more task automation than true AI intelligence)
@@ -326,7 +317,7 @@ For Instagram, Jasper's "Captions" template can generate caption options from an
 
 **Cons**
 
-- Requires brand voice training (takes 30-60 minutes upfront)
+- Requires brand voice setup upfront
 - Expensive for solo planners ($59/month billed yearly is significant)
 - Output quality varies depending on prompts (requires skill to get great results)
 - Limited customization of templates
@@ -352,7 +343,6 @@ A client onboarding template can include a set of questions about the event, and
 **Key Details**
 
 - Monthly cost: $10-$20/month billed yearly (Notion Plus or Business)
-- User satisfaction: 4.8/5 stars (4,200+ reviews)
 
 **Pricing**
 
@@ -372,11 +362,11 @@ A client onboarding template can include a set of questions about the event, and
 
 **Cons**
 
-- Steep learning curve (takes 5-10 hours to master)
+- Steep learning curve (takes time to master)
 - Database and formula setup is complex (requires patience)
 - AI features are basic compared to specialized tools (no brand voice training)
 - Offline functionality is limited
-- Performance can slow with large databases (100,000+ records)
+- Performance can slow with large databases (very large record counts)
 - No built-in client portal (you can create one, but it's manual setup)
 
 ---
@@ -390,7 +380,7 @@ A client onboarding template can include a set of questions about the event, and
 | **Canva** | Visual design (invites, mood boards) | $18/mo | Low |
 | **ChatGPT** | Timelines, copy, brainstorming | $20/mo | Low |
 | **Flodesk** | Client email automation | $38-79/mo (billed yearly) | Low |
-| **Moxo** | Client portal & collaboration | $99-299/mo | Medium |
+| **Moxo** | Client portal & collaboration | Quote only | Medium |
 | **Jasper** | Marketing & social copy | From $59/mo (billed yearly) | Medium |
 | **Notion AI** | Project management & databases | $10-20/mo (billed yearly) | High |
 
@@ -458,4 +448,4 @@ The best tool is the one you'll actually use. Start with one or two, master them
 
 ---
 
-*Last updated: May 2026. These tools and features evolve rapidly. Test free versions and trials before committing to paid plans. All pricing verified as of publication.*
+*Last updated: May 2026. These tools and features evolve rapidly. Test free versions and trials before committing to paid plans. Check each vendor's pricing page before you buy.*

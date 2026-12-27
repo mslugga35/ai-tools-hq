@@ -27,7 +27,7 @@ The tools that dominate now fall into clear tiers: enterprise-grade solutions fo
 
 **What it's best for:** Professional photographers and designers who need enterprise-grade AI integrated into their existing Creative Cloud workflow.
 
-**Pricing:** Photoshop subscription $22.99/month (single app, annual plan billed monthly) or included in Creative Cloud Pro ($69.99/month regular price for all apps). Firefly uses monthly generative credits; free tier gets 100 credits/month.
+**Pricing:** Photoshop subscription $22.99/month (single app, annual plan billed monthly) or included in Creative Cloud Pro ($69.99/month regular price for all apps). Firefly uses monthly generative credits; the free tier has limited daily generations.
 
 **Free trial:** Yes—7 days of full Photoshop access.
 
@@ -37,7 +37,7 @@ Adobe's integration of Firefly into Photoshop represents the most mature AI edit
 
 The neural filters suite has expanded dramatically. Super Resolution, powered by Topaz technology, offers up to 4x upscaling. Portrait-specific tools like Skin Smoothing and Eye Enhancement use contextual AI to avoid the plastic look that plagued earlier tools. Batch processing via Actions lets you apply AI edits to 100+ photos automatically, critical for e-commerce and professional photographers.
 
-One caveat: the generative credit system caps heavy users. 100 free credits/month vanishes fast if you're running Generative Fill on multiple images daily. Paid tiers offer higher limits, but costs escalate quickly for production workflows. Adobe's ecosystem lock-in is real—if you're already in Creative Cloud, Firefly is a no-brainer. If you're not, the subscription cost creates friction.
+One caveat: the generative credit system caps heavy users. The free allowance runs out fast if you're running Generative Fill on multiple images daily. Paid tiers offer higher limits, but costs escalate quickly for production workflows. Adobe's ecosystem lock-in is real—if you're already in Creative Cloud, Firefly is a no-brainer. If you're not, the subscription cost creates friction.
 
 **Pros:**
 - Generative Fill and Expand are a generation ahead of competitors
@@ -104,7 +104,7 @@ Pixlr's strength is accessibility. The cloud-based editor loads instantly, works
 
 The Premium tier ($7.99/month, billed yearly) unlocks serious features: 1,000 monthly AI credits, batch processing for up to 50 photos, and Remove Objects without watermarks. For the price, it's a steal. Upscale function bumps images 2x or 4x; quality depends on source resolution. The AI Enhance tool auto-adjusts brightness, contrast, and saturation—basic but effective for quick fixes.
 
-Pixlr's limitations are clear: generative fill is basic, portrait retouching is rudimentary compared to Luminar or Adobe, and batch processing maxes out at 50 images. The free tier includes watermarks. But for a creator editing 5-10 photos weekly for Instagram or TikTok, Pixlr Premium at $60/year is hard to beat.
+Pixlr's limitations are clear: generative fill is basic, portrait retouching is rudimentary compared to Luminar or Adobe, and batch processing maxes out at 50 images. The free tier includes watermarks. But for a creator editing 5-10 photos weekly for Instagram or TikTok, Pixlr Premium at $7.99/month billed yearly is good value.
 
 **Pros:**
 - Free tier is genuinely useful for basic edits
@@ -129,9 +129,9 @@ Pixlr's limitations are clear: generative fill is basic, portrait retouching is 
 
 **What it's best for:** E-commerce sellers, product photographers, and anyone creating consistent product shots for online stores.
 
-**Pricing:** Free tier with limited edits; Pro $12.99/month or $89.99/year; Max $34.99/month or $250/year.
+**Pricing:** Pro $12.99/month or $89.99/year; Max $34.99/month or $250/year.
 
-**Free trial:** Full free tier available; $0 forever if light use.
+**Free trial:** Yes, on Pro and Max. We did not find a permanent free plan on the pricing page.
 
 **Best AI feature:** AI Background Removal is industry-leading for product photos. Auto-crop and background generation create store-ready images in one step.
 
@@ -153,7 +153,7 @@ The Pro tier ($12.99/month) adds unlimited edits, HD export, and mobile app acce
 - Specialized for product photography only
 - No advanced retouching or generative fill
 - Portrait and landscape editing inferior to competitors
-- Free tier limits edits significantly
+- No permanent free plan listed
 - Requires internet connection (cloud-based)
 
 **Best for:** E-commerce sellers, Shopify store owners, and anyone selling products that need consistent professional backgrounds.
@@ -204,7 +204,7 @@ Remove.bg has closed as a standalone service; its site now redirects to Canva, s
 
 **What it's best for:** Anyone wanting to enhance portrait photos, touch skin, improve eyes, and apply professional-level retouching without Photoshop skills.
 
-**Pricing:** Free tier with limited edits; paid Premium plan (check Lensa for the current price).
+**Pricing:** Lensa doesn't show a price on its site; check the app.
 
 **Free trial:** Full free tier available.
 
@@ -216,13 +216,13 @@ The Eye Enhance tool sharpens eyes, increases catchlights (reflections), and dee
 
 The free tier includes basic edits with watermarks. Premium removes watermarks and unlocks Lensa's full suite: Advanced Portrait Enhance (multiple intensity levels), Face Swap (fun but not for serious work), and Reenact (animate still photos). The mobile app is polished, making it ideal for influencers and content creators editing on phones.
 
-Lensa is lighter-weight than Photoshop but heavier than a basic filter app. It's purpose-built for the "portrait selfie editing" niche where Instagram influencers, LinkedIn professionals, and dating app users congregate. For landscape photography or product editing, look elsewhere. For making people photogenic, it's a killer $3.99/month.
+Lensa is lighter-weight than Photoshop but heavier than a basic filter app. It's purpose-built for the "portrait selfie editing" niche where Instagram influencers, LinkedIn professionals, and dating app users congregate. For landscape photography or product editing, look elsewhere. It is aimed at making people look good in photos.
 
 **Pros:**
 - Portrait retouching preserves natural likeness
 - Eye and lip enhancement is subtle and professional
 - Mobile app is polished and fast
-- Premium tier is a low-cost add-on (check Lensa for the current price)
+- Premium tier is a low-cost add-on (check the app for the current price)
 - Great for selfies, headshots, and Instagram photos
 - AI adjusts to skin tone, age, and face shape
 
@@ -241,7 +241,7 @@ Lensa is lighter-weight than Photoshop but heavier than a basic filter app. It's
 
 **What it's best for:** Non-designers, small business owners, and marketing teams creating social media graphics, flyers, and branded content.
 
-**Pricing:** Free tier with basic AI; Pro $18/month or $144 billed yearly; Business $25 per person per month.
+**Pricing:** Free tier with basic AI; Pro about $18/month or $144 billed yearly; Business about $25 per person per month (not confirmed on Canva's site).
 
 **Free trial:** Full free tier; 7-day free trial for Pro features.
 
@@ -251,7 +251,7 @@ Canva's genius is accessibility. Most users aren't photographers; they're market
 
 The AI features integrate seamlessly into templates. Start with a Canva-designed social media post, upload a background image, and Magic Edit removes logo watermarks or unwanted people. Magic Expand lets you resize a 1200x630 Facebook image to 1200x900 for Pinterest, and AI fills the extra space intelligently. This isn't Photoshop-grade control, but it is much quicker for simple edits.
 
-The Pro tier ($18/month) includes unlimited AI edit requests, higher resolution exports, and brand kit tools. For small teams, it's the efficiency tool that pays for itself through time savings. Templates, Magic Edit, and Magic Expand keep simple social graphics quick, which is a big part of Canva's appeal.
+The Pro tier (about $18/month, unconfirmed) includes unlimited AI edit requests, higher resolution exports, and brand kit tools. For small teams, it's the efficiency tool that pays for itself through time savings. Templates, Magic Edit, and Magic Expand keep simple social graphics quick, which is a big part of Canva's appeal.
 
 The tradeoff is control. You get smart defaults, not pixel-perfect precision. Professional designers might find Canva's AI simplistic. For brand consistency and team collaboration, though, Canva beats Figma and Adobe's team offerings.
 
@@ -259,7 +259,7 @@ The tradeoff is control. You get smart defaults, not pixel-perfect precision. Pr
 - Integrated design + AI editing in one platform
 - Templates accelerate project start
 - Magic Edit and Magic Expand are intuitive
-- Pro tier affordable at $18/month
+- Pro tier affordable at about $18/month (unconfirmed)
 - Excellent for team collaboration
 - Mobile app works well for quick edits
 
@@ -278,7 +278,7 @@ The tradeoff is control. You get smart defaults, not pixel-perfect precision. Pr
 
 **What it's best for:** Users editing 10-100 photos at once who need consistent style and speed over precision.
 
-**Pricing:** Free tier with limited features; Premium $9.99/month or $99.99/year.
+**Pricing:** Free tier with limited features; Pro is $8.33/month at the regular price when billed yearly (Fotor often shows a discount).
 
 **Free trial:** Full free tier available.
 
@@ -290,13 +290,13 @@ The AI Background Remove feature works on batches too. Upload 20 product photos,
 
 Preset styles are extensive. The AI learns your preferred editing style from one photo and applies it across a batch—useful for consistency. Collage and template creation features round out the platform. It's not a comprehensive design tool like Canva, but for photo-focused workflows, Fotor excels.
 
-The free tier is limited but functional. Premium ($9.99/month) unlocks unlimited AI edits, batch processing, and premium presets. Given that batch processing is the standout feature, Premium is worth it for photographers or sellers managing 50+ photos weekly.
+The free tier is limited but functional. The paid Pro plan adds credits and batch tools, so it is worth checking for photographers or sellers who edit many photos.
 
 **Pros:**
 - Batch processing handles 100+ photos efficiently
 - AI Enhance works across mixed lighting conditions
 - Background removal on batches is faster than single-photo tools
-- Affordable Premium tier ($9.99/month)
+- Low-cost Pro tier ($8.33/month billed yearly)
 - Cloud-based; accessible anywhere
 - Style consistency across large photo sets
 
@@ -317,7 +317,7 @@ The free tier is limited but functional. Premium ($9.99/month) unlocks unlimited
 
 **Pricing:** Free tier with limited generations; paid Pro plan (see Clipdrop's site for the current price).
 
-**Free trial:** Full free tier with 15 generations/month.
+**Free trial:** Free tier with usage limits.
 
 **Best AI feature:** Generative Fill creates new image content from text prompts. Uncrop extends images beyond original boundaries.
 
@@ -325,7 +325,7 @@ Clipdrop is built on Stability AI's models, giving it powerful generative capabi
 
 Uncrop extends your image—useful for social media where you need specific aspect ratios. A 1000x1000 portrait becomes 1200x800 for Instagram Stories, with AI generating context on the sides. Relight adjusts lighting direction and intensity without affecting composition. These tools work in Clipdrop's web editor, which is fast and responsive.
 
-The Pro tier removes generation limits and unlocks the API for automation. The free tier grants 15 generations monthly—enough for casual experimentation but tight for production work. For freelancers and agencies, Pro is essential.
+The Pro tier removes generation limits and unlocks the API for automation. The free tier has usage limits, enough for casual experimentation but tight for production work. For freelancers and agencies, Pro is essential.
 
 Clipdrop feels experimental in the best way. It's where designers go to try wild ideas before finalizing in Photoshop. The upside is creative flexibility; the downside is less control than Adobe's tools. If you want to paint with AI rather than precisely mask and fill, Clipdrop wins.
 
@@ -338,7 +338,7 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 - Great for experimental, creative work
 
 **Cons:**
-- Limited generations on free tier (15/month)
+- Limited generations on the free tier
 - Less control than Photoshop's masking
 - Web-based means dependent on internet speed
 - No batch processing
@@ -355,12 +355,12 @@ Clipdrop feels experimental in the best way. It's where designers go to try wild
 | Adobe Firefly | Pros | $22.99-$69.99/mo |
 | Luminar Neo | Photographers | One-time purchase |
 | Pixlr | Budget | Free-$9.99/mo |
-| Photoroom | E-Commerce | Free-$34.99/mo |
+| Photoroom | E-Commerce | $12.99-$34.99/mo |
 | Topaz Photo | Upscaling | $199/yr |
 | Remove.bg | — | Closed (now Canva) |
 | Lensa | Portraits | Free; paid (see Lensa) |
-| Canva | Non-Designers | Free-$144/yr |
-| Fotor | Batch Edits | Free-$99.99/yr |
+| Canva | Non-Designers | Free; ~$144/yr Pro (unconfirmed) |
+| Fotor | Batch Edits | Free; Pro $8.33/mo billed yearly |
 | Clipdrop | Generative | Free; paid Pro |
 
 ---

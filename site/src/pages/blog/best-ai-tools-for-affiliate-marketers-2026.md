@@ -11,7 +11,7 @@ faqs:
   - question: "Can AI-written content rank in Google for affiliate keywords?"
     answer: "Yes, if you do it right. Google doesn't penalize AI content — it penalizes low-quality content regardless of how it was made. The affiliates ranking with AI content in 2026 are using AI for first drafts, then adding genuine expertise, personal testing results, and unique comparisons. Surfer SEO helps ensure your AI content hits the right topical depth and keyword coverage. The key is treating AI as a speed multiplier on YOUR expertise, not a replacement for it."
   - question: "How much should I invest in AI tools as an affiliate marketer?"
-    answer: "Start with about $145-180/month: Surfer SEO ($119/mo Standard) for content optimization and Koala AI ($25/mo) or Jasper ($59/mo billed yearly) for content generation. That combination covers the two highest-impact activities — finding what to write about and writing it faster. Free tools cover the rest initially: ChatGPT free for research, Canva free for graphics, Google Search Console for tracking. Scale up to $350-450/month as revenue grows, adding Ahrefs for competitive research and Link Whisper for internal linking."
+    answer: "Start with about $145-180/month: Surfer SEO ($119/mo Standard) for content optimization and Koala AI ($25/mo) or Jasper ($59/mo billed yearly) for content generation. That combination covers the two highest-impact activities — finding what to write about and writing it faster. Free tools cover the rest initially: ChatGPT free for research, Canva free for graphics, Google Search Console for tracking. Scale up to about $400/month as revenue grows, adding Ahrefs for competitive research and Link Whisper for internal linking."
   - question: "What's the fastest way to scale affiliate content with AI?"
     answer: "A suggested workflow is: Ahrefs or Surfer SEO to find low-competition affiliate keywords, Koala AI or Jasper to generate first drafts, manual editing to add expertise and E-E-A-T signals, then Surfer SEO to optimize before publishing. The bottleneck shifts from writing to editing and adding genuine value — which is exactly where humans should be spending time."
   - question: "Do I need different AI tools for different affiliate niches?"
@@ -20,7 +20,7 @@ faqs:
 
 ## The AI Affiliate Marketer's Toolkit for 2026
 
-Affiliate marketing has always been a game of leverage: write once, earn forever. In 2026, AI tools have fundamentally changed how fast you can research, write, optimize, and promote affiliate content. The affiliates scaling to five-figure monthly earnings are no longer competing on writing speed — they're competing on content strategy, niche selection, and E-E-A-T signals. AI handles the first draft and optimization; you focus on expertise and unique angles.
+Affiliate marketing has always been a game of leverage: write once, earn forever. In 2026, AI tools have fundamentally changed how fast you can research, write, optimize, and promote affiliate content. Affiliates who grow are no longer competing on writing speed — they're competing on content strategy, niche selection, and E-E-A-T signals. AI handles the first draft and optimization; you focus on expertise and unique angles.
 
 This guide covers 10 tools worth a look for affiliate sites. Not every tool in this list is new, but each one has become essential as affiliate SEO has matured. We researched these tools using public information and left out tools that look like hype.
 
@@ -41,11 +41,11 @@ This guide covers 10 tools worth a look for affiliate sites. Not every tool in t
 | ChatGPT / Claude | Research & free drafts | Free | AI Chat | No |
 | Koala AI | Budget affiliate content | $25/mo | AI Writer | Yes |
 | Ahrefs | Competitive research & backlinks | $129/mo | SEO Platform | No |
-| Canva AI | Affiliate graphics & banners | $14.99/mo | Design | No |
+| Canva AI | Affiliate graphics & banners | ~$18/mo (unconfirmed) | Design | No |
 | Frase | Content briefs & SERP analysis | $55/mo (yearly) | SEO Tool | Yes (affiliate template) |
-| Link Whisper | Internal linking automation | $57/mo | WordPress Plugin | No |
+| Link Whisper | Internal linking automation | $97/yr | WordPress Plugin | No |
 | Lasso | Affiliate link management | Free; paid from $19/mo | Link Manager | Yes |
-| Predis.ai | Social media promotion | $32/mo | Social Content | No |
+| Predis.ai | Social media promotion | $32/mo list | Social Content | No |
 
 ---
 
@@ -198,7 +198,7 @@ Most affiliates use Ahrefs for competitive research once per month (finding keyw
 
 **What it's best for:** Generating Pinterest pins, blog header images, product comparison graphics, and ad creatives in minutes.
 
-**Pricing:** $14.99/month (Canva Pro) or $119.99/year.
+**Pricing:** Canva Pro is about $18/month or $144/year (not confirmed on Canva's site).
 
 **Best AI feature:** Magic Design, which generates entire templates from a text prompt. Type "product comparison infographic" and Canva generates several layouts ready to edit.
 
@@ -213,7 +213,7 @@ Canva's AI isn't as "intelligent" as Jasper's (it's more about automating templa
 - Huge template library (most affiliate use cases covered)
 - One-click export to Pinterest, Instagram, Facebook dimensions
 - No design skills required
-- $14.99/month is reasonable for scale
+- About $18/month (unconfirmed) is reasonable for scale
 
 **Cons:**
 - Generated designs can feel generic (you're picking templates, not creating original art)
@@ -257,7 +257,7 @@ Many affiliates run a hybrid stack: Frase for briefs ($55/month billed yearly), 
 
 **What it's best for:** Automatically adding internal links to your affiliate posts without creating link bloat. Prevents the "I have 300 posts but linking is too tedious" problem.
 
-**Pricing:** $57/month (or $5.25/month billed annually).
+**Pricing:** $97/year (Starter, 1 site), $197/year (Growth, 3 sites), $297/year (Pro, 10 sites) or $497/year (Agency, 50 sites).
 
 **Best AI feature:** Automatic link suggestions that show relevant internal pages and recommended anchor text. Scans your published content and suggests links during editing.
 
@@ -272,12 +272,12 @@ The workflow is simple: finish drafting a post in WordPress, run Link Whisper, r
 - Prevents link bloat (smart anchor text suggestions)
 - WordPress integration
 - Improves crawl path and ranking for existing posts
-- Annual billing is very cheap ($63/year billed upfront)
+- One-site plan is $97/year
 
 **Cons:**
 - WordPress-only (no Webflow, Astro, or static site support)
 - Suggestions may miss topical context (needs manual review)
-- Can't bulk-apply suggestions (one-by-one clicking)
+- Licenses renew yearly unless you cancel first
 - Older posts don't auto-relink if you delete a target post
 
 ---
@@ -292,7 +292,7 @@ The workflow is simple: finish drafting a post in WordPress, run Link Whisper, r
 
 Affiliate marketers with 50+ posts across multiple programs face a management nightmare: update a Shareasale link, miss a Commission Junction link, and some of your content has stale links. Lasso centralizes affiliate link management. Store all your links in one dashboard, then insert them into posts as shortcodes. Update a link once, and it updates across all 30 posts using it.
 
-The real value is link health monitoring. Lasso periodically checks if affiliate links are still valid. If a program changes its domain or shuts down, you're notified immediately instead of discovering it months later when Google flags too many broken links. This is critical for affiliate SEO — broken affiliate links trigger "outdated content" penalties.
+The real value is link health monitoring. Lasso periodically checks if affiliate links are still valid. If a program changes its domain or shuts down, you're notified immediately instead of discovering it months later when Google flags too many broken links. Broken affiliate links also frustrate readers and lose sales.
 
 The $29/month Pro plan adds per-link and per-page click tracking, so you know which affiliate links drive most clicks. This is valuable for deciding which products to recommend more heavily.
 
@@ -317,7 +317,7 @@ Solo affiliates can start on the Free plan, step up to Creator ($19/month) and m
 
 **What it's best for:** Generating social media content, scheduling posts, and repurposing blog posts into TikTok, Instagram, and YouTube Shorts.
 
-**Pricing:** $19/month (Core) or $40/month (Rise), billed yearly ($230 and $474 a year).
+**Pricing:** List prices are $32/month (Core) and $79/month (Rise). A sale was running on yearly billing when we checked, so compare the renewal price.
 
 **Best AI feature:** Auto-repurposing blog posts into short-form video scripts. Paste a blog URL, and Predis generates 3-5 TikTok or YouTube Shorts scripts ready to film.
 
@@ -331,7 +331,7 @@ Predis is designed to cut the time it takes to convert one blog post into 3-5 so
 - Auto-repurposing blog posts to short-form video scripts
 - Built-in design templates (basic but functional)
 - Scheduling to TikTok, Instagram, YouTube (requires account connection)
-- Core is $19/month billed yearly
+- Core has a $32/month list price
 - Helps you build a social presence
 
 **Cons:**
@@ -357,18 +357,18 @@ This is a low-cost way to start, with more manual editing.
 **Lean Stack ($210/month):**
 - Surfer SEO ($119/month) for keyword research and content optimization
 - Koala AI ($25/month) for generation
-- Canva Pro ($14.99/month) for graphics
+- Canva Pro (about $18/month, unconfirmed) for graphics
 - Lasso Creator ($19/month) for link management
 - Predis.ai ($32/month list price) for social repurposing
 
 This is the sweet spot. You're researching properly, generating at scale, managing links, and building social presence.
 
-**Growth Stack ($450/month):**
+**Growth Stack (about $405/month):**
 - Surfer SEO ($119/month)
 - Jasper ($69/month) for higher-quality generation
 - Ahrefs ($129/month) for competitive research
-- Canva Pro ($14.99/month)
-- Link Whisper ($57/month) for WordPress sites
+- Canva Pro (about $18/month, unconfirmed)
+- Link Whisper Starter ($97/year, about $8/month) for a WordPress site
 - Lasso Pro ($29/month)
 - Predis.ai ($32/month list price)
 
@@ -378,7 +378,7 @@ The progression matters more than the specific tools. Start with Lean, prove the
 
 ### Final Thoughts
 
-The affiliate marketers scaling to five-figure monthly income in 2026 share one thing: they treat AI as a speed multiplier on strategy, not a replacement for strategy. The tools on this list accelerate research, writing, and optimization. But you still need to pick the right niche, identify gaps competitors are missing, and add genuine expertise and testing.
+Affiliate marketers who grow tend to share one habit: they treat AI as a speed multiplier on strategy, not a replacement for strategy. The tools on this list accelerate research, writing, and optimization. But you still need to pick the right niche, identify gaps competitors are missing, and add genuine expertise and testing.
 
 AI handles the commodity work (first drafts, headline variations, graphics, internal linking). You handle the non-commodity work (competitive angles, personal testing, unique positioning, conversion optimization). This division of labor is what separates affiliates who scale from those who stall.
 
