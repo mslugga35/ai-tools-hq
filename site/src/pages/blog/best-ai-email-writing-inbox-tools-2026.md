@@ -7,13 +7,13 @@ author: "AI Tools HQ"
 tags: ["AI email writer", "best AI email assistant 2026", "AI inbox management", "Superhuman review", "Shortwave review", "Spark Mail review", "SaneBox review", "AI email tools", "AI email productivity", "Gemini Gmail"]
 ---
 
-The average knowledge worker receives 126 emails per day and spends 2.6 hours managing them. Only 24% of those emails are relevant and important. The rest is noise — CC chains nobody asked for, newsletters you subscribed to in 2019, and reply-all threads that should have been a Slack message.
+Email eats a large part of many working days. Much of it is noise: CC chains nobody asked for, newsletters you subscribed to in 2019, and reply-all threads that should have been a Slack message.
 
-AI email tools promise to fix this. The pitch: let AI write your replies, summarize long threads, prioritize what matters, and quietly archive the rest. Some of them look promising. The AI email assistant market hit $1.13 billion in 2026 and is projected to reach $8.9 billion by 2035 — a 25.8% CAGR that tells you the demand is real.
+AI email tools promise to fix this. The pitch: let AI write your replies, summarize long threads, prioritize what matters, and quietly archive the rest. Some of them look promising.
 
 But "AI email tool" now covers everything from a $3/month plugin that drafts replies to a $30/month email client that rebuilds your entire inbox around AI. Some are standalone email apps (you switch from Gmail). Some are layers that sit on top of your existing inbox. Some are sales-specific coaching tools that grade your outbound emails. They solve different problems, and picking the wrong one means paying for AI features you'll never use.
 
-Below are the 9 AI email tools worth using in 2026 — compared on AI writing features, inbox management features, and whether the price looks justified. Every price listed is current as of August 2026.
+Below are the 9 AI email tools worth a look in 2026, compared on AI writing features, inbox management features, and whether the price looks justified. Prices change, so check each vendor's pricing page before you buy.
 
 ---
 
@@ -23,13 +23,13 @@ Below are the 9 AI email tools worth using in 2026 — compared on AI writing fe
 |----------|----------|-------|-------------|
 | **Best Overall** | Superhuman | $25/mo (annual) | Speed-focused email client + AI drafts, split inbox, read receipts, calendar — the full package |
 | **Best AI-Native** | Shortwave | $30/user/mo | Built by ex-Google Inbox team, Ghostwriter learns your tone, Tasklet AI agents automate workflows |
-| **Best Budget** | Spark Mail | $5/mo | AI compose, summarize, translate at a fraction of Superhuman's price — works across Gmail, Outlook, iCloud |
-| **Best for Filtering** | SaneBox | $7/mo | AI email triage without changing your email client — works with any provider, sorts automatically |
+| **Best Budget** | Spark Mail | $10/mo ($99/yr) | AI compose, summarize, translate at a fraction of Superhuman's price — works across Gmail, Outlook, iCloud |
+| **Best for Filtering** | SaneBox | $5.42/mo (billed yearly) | AI email triage without changing your email client — works with any provider, sorts automatically |
 | **Best Free** | Gemini for Gmail | Free (Workspace) | Built into Gmail, Help Me Write, thread summaries, smart replies — no extra app needed |
-| **Best for Sales** | Lavender | $29/mo | Real-time email scoring, coaching on subject lines and reading level, 27% higher reply rates on A-graded emails |
+| **Sales Email Coach (Retiring)** | Lavender | $29/mo | Real-time email scoring and coaching; the email coach retires December 31, 2026 |
 | **Best for Teams** | Missive | $14/user/mo | Shared inboxes, internal comments, team assignments — BYO AI model (Claude, GPT, Gemini) |
 | **Best for Privacy** | Canary Mail | $3/mo | End-to-end PGP encryption + AI writing, phishing detection, works across Gmail/Outlook/iCloud |
-| **Best for Outlook** | Mailbutler | $15/user/mo | AI Smart Assistant for Outlook and Apple Mail — the only strong AI option for non-Gmail users |
+| **Best for Outlook** | Mailbutler | $14/user/mo | AI Smart Assistant for Outlook and Apple Mail — the only strong AI option for non-Gmail users |
 
 ---
 
@@ -39,8 +39,8 @@ Before the reviews, five things separate AI email tools that actually save time 
 
 1. **AI writing quality vs. generic templates** — Every tool claims AI-powered email writing. The real test: can it draft a reply that sounds like you, not like a press release? Tools like Shortwave's Ghostwriter and Superhuman's Auto Drafts train on your sent mail history. Tools that use generic GPT wrappers produce text you'll rewrite every time — which defeats the purpose
 2. **Inbox intelligence vs. inbox rearranging** — SaneBox and Gemini for Gmail learn which emails matter to *you* based on your behavior (what you open, reply to, archive). Tools that just sort by sender or apply keyword rules are glorified filters, not AI. Real AI triage is meant to get better over time, while rules-based sorting stays static
-3. **Integration depth** — Does the tool work with your email provider (Gmail, Outlook, iCloud), your calendar, your CRM? An AI email client that only works with Gmail excludes 400 million Outlook users. A sales coaching tool that doesn't integrate with your outreach platform creates more work, not less
-4. **Data privacy and where AI processing happens** — Your email contains contracts, financial data, personal conversations, and confidential business information. Some tools process everything through third-party AI APIs. Others (Canary Mail, Superhuman) keep data within their own infrastructure or offer on-device processing. If you're in a regulated industry, this isn't optional
+3. **Integration depth** — Does the tool work with your email provider (Gmail, Outlook, iCloud), your calendar, your CRM? An AI email client that only works with Gmail excludes Outlook users. A sales coaching tool that doesn't integrate with your outreach platform creates more work, not less
+4. **Data privacy and where AI processing happens** — Your email contains contracts, financial data, personal conversations, and confidential business information. Some tools process content through third-party AI APIs; others advertise their own infrastructure or on-device processing. Check the vendor's privacy policy. If you're in a regulated industry, this isn't optional
 5. **Standalone app vs. plugin** — Standalone AI email clients (Superhuman, Shortwave, Spark) replace your current app entirely. Plugins and layers (SaneBox, Mailbutler, Lavender) work alongside Gmail or Outlook. Switching email clients is high-friction — if you're not ready for that, a plugin that improves your existing setup may deliver more value per dollar
 
 ---
@@ -51,7 +51,7 @@ Before the reviews, five things separate AI email tools that actually save time 
 **Best for:** Professionals who live in email and want speed + AI in one app
 **Platforms:** Web, Mac, Windows, iOS, Android
 
-[Superhuman](/tools/superhuman) — acquired by Grammarly in October 2025 and still run as a standalone product — built its reputation on speed — every interaction is designed to complete in under 100ms — and the AI features layer on top of that foundation rather than replacing it. The result is an email client where keyboard shortcuts, split inbox, read receipts, and AI drafting work together as a single system rather than as a collection of bolt-on features.
+[Superhuman](/tools/superhuman) — acquired by Grammarly in October 2025 and still run as a standalone product — built its reputation on speed — every interaction is designed to feel instant — and the AI features layer on top of that foundation rather than replacing it. The result is an email client where keyboard shortcuts, split inbox, read receipts, and AI drafting work together as a single system rather than as a collection of bolt-on features.
 
 **What makes it stand out:**
 - **Auto Drafts** — Superhuman pre-writes replies for incoming emails based on your writing style and conversation context. When you open a thread, a draft is already waiting. On the Business plan, the model has access to more of your email history
@@ -97,11 +97,11 @@ Before the reviews, five things separate AI email tools that actually save time 
 
 ## 3. Spark Mail — Best Budget AI Email App
 
-**Price:** Free / Premium: $5/mo / Plus: $8.25/mo (annual) / Pro: $16.58/mo (annual)
+**Price:** Free / Plus: $10/mo billed monthly or $8.25/mo billed yearly / Pro: $20/mo monthly or $16.58/mo yearly
 **Best for:** People who want capable AI email features without a $30/month commitment
 **Platforms:** Web, Mac, Windows, iOS, Android (Gmail, Outlook, iCloud, Yahoo, IMAP)
 
-Spark proves that AI email features don't require a premium price tag. The free tier includes basic inbox management, and the $5/month Premium plan unlocks AI Compose (draft emails from prompts), AI Rephrase (adjust tone — professional, friendly, concise), AI Summarize (condense threads), and AI Translate (reply in different languages). It costs a fraction of Superhuman's price.
+Spark proves that AI email features don't require a premium price tag. The free tier includes basic inbox management, and the Plus plan ($10/month billed monthly, or $99 a year) unlocks AI Compose (draft emails from prompts), AI Rephrase (adjust tone — professional, friendly, concise), AI Summarize (condense threads), and AI Translate (reply in different languages). It costs a fraction of Superhuman's price.
 
 **What makes it stand out:**
 - **Multi-account, multi-provider** — Connect Gmail, Outlook, iCloud, Yahoo, and any IMAP account in one app. No other AI email client supports this many providers at this price point
@@ -122,7 +122,7 @@ Spark proves that AI email features don't require a premium price tag. The free 
 
 ## 4. SaneBox — Best Email Filtering & Triage
 
-**Price:** Snack: $7/mo · Lunch: $12/mo · Dinner: $36/mo (14-day free trial)
+**Price:** Snack: $5.42/mo · Lunch: $9.08/mo · Lunch AI Pro: $13.25/mo · Dinner AI Pro: $26.58/mo, billed yearly (7-day free trial)
 **Best for:** People who want AI inbox management without switching email clients
 **Platforms:** Works with any email client (Gmail, Outlook, Apple Mail, Yahoo, IMAP)
 
@@ -130,13 +130,13 @@ Spark proves that AI email features don't require a premium price tag. The free 
 
 **What makes it stand out:**
 - **Works everywhere** — SaneBox connects at the server level, which means it works with Gmail, Outlook, Apple Mail, Thunderbird, or any email client on any device. No app to install, no extension to manage. Your filtered emails just appear in the right folders
-- **SaneBlackHole** — Drag an email into this folder and you'll never hear from that sender again. Not "unsubscribe and hope they stop." Actually never again. This single feature justifies the $7/month for many users
+- **SaneBlackHole** — Drag an email into this folder and you'll never hear from that sender again. Not "unsubscribe and hope they stop." Actually never again. For many users this feature alone justifies the subscription
 - **SaneRemindMe** — If you send an email and don't get a reply within a timeframe you set, SaneBox nudges you. Simple, but useful for anyone who sends emails that require follow-up
 - **Training by behavior** — SaneBox learns from what you move between folders. Move a newsletter from SaneLater to your inbox, and future emails from that sender go straight to your inbox. The AI adapts without you configuring rules
 
 **What could be better:**
-- No AI writing features — SaneBox filters and sorts, but it won't draft replies, summarize threads, or compose emails. If you need AI writing, you'll need a second tool
-- Per-account pricing can add up — the Snack plan covers one email account. If you manage multiple accounts, you're looking at $12-36/month
+- AI writing features come only with the AI Pro plans (Lunch AI Pro and Dinner AI Pro). Snack and Lunch filter and sort but won't draft replies or summarize threads
+- Account limits differ by plan: Snack covers one email account, Lunch and Lunch AI Pro two, and Dinner AI Pro four
 - The web dashboard for managing settings is functional
 - Initial training takes time to learn your preferences, and during that period some important emails may land in SaneLater
 
@@ -159,7 +159,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 - **Thread Summaries** — Long email chains get a one-paragraph summary at the top showing key decisions, action items, and the current status. Particularly useful for threads you were CC'd on and need to catch up on quickly
 - **AI Inbox Highlights** — Gemini surfaces the emails that need your attention based on content analysis, not just sender or subject line. It identifies messages with deadlines, questions directed at you, or action items requiring response
 - **Suggested Replies** — Context-aware reply suggestions that go beyond "Thanks!" and "Sounds good." The suggestions reference specific details from the email thread, meant to make them usable without editing
-- **Zero additional cost** — If you're already on Google Workspace Business or Enterprise, Gemini is included. No add-on, no per-seat AI charge, no usage limits for standard features
+- **Zero additional cost** — If you're already on Google Workspace Business or Enterprise, Gemini is included. No add-on and no separate per-seat AI charge
 
 **What could be better:**
 - Tied to Gmail — if you use Outlook or Apple Mail, none of this applies
@@ -168,22 +168,24 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 - Advanced features like complex multi-step email automation require the AI Expanded Access add-on with Gemini 3 Pro, which adds cost
 - Personal Gmail accounts have limited and inconsistent access to AI features compared to Workspace accounts
 
-**Who it's for:** The 3 billion Gmail users who want productivity improvements without adding another tool to their stack. If Gmail is already your email client and your company pays for Workspace, activating Gemini features is the lowest-cost move on this list — it costs nothing extra.
+**Who it's for:** Gmail users who want productivity improvements without adding another tool to their stack. If Gmail is already your email client and your company pays for Workspace, activating Gemini features is the lowest-cost move on this list — it costs nothing extra.
 
 **[Try Gemini for Gmail →](/tools/gemini-for-gmail)**
 
 ---
 
-## 6. Lavender — Best AI Email Coach for Sales
+## 6. Lavender (Email Coach Retiring)
 
 **Price:** Free (5 emails/mo) · Starter: $29/mo · Individual Pro: $49/mo · Teams: $69/user/mo
 **Best for:** Sales professionals and SDRs who need higher reply rates on cold outreach
 **Platforms:** Chrome extension (works with Gmail, Outlook web, HubSpot, Salesloft, Outreach)
 
-[Lavender](/tools/lavender) is not an email client — it's a coaching layer that sits on top of your existing email workflow and grades every outbound email in real time. Write a cold email, and Lavender scores it on a 0-100 scale, flagging issues with reading level (too complex = lower reply rates), subject line length, personalization depth, mobile formatting, and spam trigger words. Their benchmark across 231,818 cold emails shows A-graded emails achieve a 27% higher reply rate.
+[Lavender](/tools/lavender) is not an email client — it's a coaching layer that sits on top of your existing email workflow and grades every outbound email in real time. Write a cold email, and Lavender scores it on a 0-100 scale, flagging issues with reading level, subject line length, personalization depth, mobile formatting, and spam trigger words. Lavender reports that A-graded emails in its benchmark of 231,818 cold emails got a 27% higher reply rate.
+
+**Update:** Lavender's site says the email coach retires on December 31, 2026. Don't sign up for it now; look for another way to review your outreach.
 
 **What makes it stand out:**
-- **Real-time email scoring** — Every email gets an instant grade with specific suggestions: "Your reading level is 12th grade — drop to 5th grade for 31% higher reply rates", "Subject line is 9 words — 1-3 words get 62% more opens", "No personalization detected — add a company or role reference"
+- **Real-time email scoring** — Every email gets an instant grade with specific suggestions, such as simplifying the reading level, shortening the subject line, or adding a company or role reference
 - **Prospect intelligence** — Lavender pulls LinkedIn, company news, and tech stack data for your recipient directly into the compose window. Instead of researching in a separate tab, you see relevant personalization hooks next to the email you're writing
 - **Tone and pattern analysis** — The AI analyzes your recipient's communication style from their LinkedIn posts, articles, and online presence, then suggests matching your tone. If they write casually, your email should too
 - **Team analytics** — On the Teams plan, managers see aggregate email performance across the team: who's improving, which templates perform best, where coaching is needed. This turns email from an individual skill into a team-measurable metric
@@ -196,13 +198,11 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 
 **Who it's for:** SDRs, AEs, and sales teams who send 20+ prospecting emails per day and care about reply rates. If your cold outreach reply rate is under 3%, Lavender's coaching is designed to move that number. If you're a PM replying to internal threads, this isn't your tool.
 
-**[Try Lavender →](/tools/lavender)**
-
 ---
 
 ## 7. Missive — Best for Team Email Collaboration
 
-**Price:** Free (up to 3 users) · Starter: $14/user/mo · Productive: $24/user/mo · Business: $36/user/mo
+**Price:** 30-day free trial, no free plan · Starter: $14/user/mo · Productive: $24/user/mo · Business: $36/user/mo (billed yearly)
 **Best for:** Teams that manage shared inboxes (support@, sales@, info@) and need internal collaboration on email threads
 **Platforms:** Web, Mac, Windows, iOS, Android (Gmail, Outlook, IMAP)
 
@@ -217,7 +217,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 
 **What could be better:**
 - AI features require bringing your own API key on the Productive plan — Missive doesn't include AI credits or a built-in AI model. If you don't have an OpenAI or Anthropic API key, the AI features are inaccessible
-- The free plan is limited to 3 users, which is too small for most teams
+- There is no permanent free plan, only a 30-day trial
 - The interface may feel overwhelming at first — combining email, messaging, task management, and internal comments in one view creates a learning curve
 - Individual users without a team don't benefit from Missive's core value proposition — the collaboration features are what justify the price
 
@@ -247,7 +247,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 - The free tier is heavily limited and functions more as a trial
 - Market presence is smaller than competitors
 
-**Who it's for:** Lawyers, healthcare workers, financial advisors, journalists, or anyone handling sensitive email content who doesn't want to choose between AI productivity and data privacy. If HIPAA, SOC 2, or GDPR compliance matters for your email, Canary deserves a look.
+**Who it's for:** Lawyers, healthcare workers, financial advisors, journalists, or anyone handling sensitive email content who doesn't want to choose between AI productivity and data privacy. If HIPAA, SOC 2, or GDPR compliance matters for your email, ask Canary for its current documentation.
 
 **[Try Canary Mail →](/tools/canary-mail)**
 
@@ -255,7 +255,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 
 ## 9. Mailbutler — Best AI Email for Outlook & Apple Mail Users
 
-**Price:** Tracking: $5/user/mo · Professional: $9/user/mo · Smart: $15/user/mo · Business: $33/user/mo
+**Price:** Starter: $5/user/mo · Professional: $9/user/mo · Smart: $14/user/mo · Business: $32/user/mo, billed monthly ($4, $7, $11 and $24 billed yearly) · 14-day free trial, no free plan
 **Best for:** Outlook and Apple Mail users who want AI email assistance (not just Gmail users)
 **Platforms:** Outlook (Mac/Windows), Apple Mail, Gmail (browser extension)
 
@@ -269,7 +269,7 @@ The AI email market is overwhelmingly focused on Gmail. If you use Outlook or Ap
 - **Signature management** — Create, manage, and A/B test email signatures across your team. A small feature that most AI email tools ignore entirely
 
 **What could be better:**
-- AI features require the $15/month Smart plan — the cheaper tiers are tracking and scheduling only
+- AI features require the $14/month Smart plan — the cheaper tiers are tracking and scheduling only
 - Drafts should be reviewed and edited before sending, as with any AI writing tool
 - The web/Gmail extension is secondary to the Outlook/Apple Mail plugins
 - Limited AI customization — you can't bring your own model or fine-tune the AI's writing style
@@ -284,13 +284,13 @@ The AI email market is overwhelmingly focused on Gmail. If you use Outlook or Ap
 |------|-----------|---------------|------------|-----------|------------|-------------|
 | Superhuman | No | $25/mo | Yes (Auto Drafts) | Yes (Split Inbox) | Gmail, Outlook | Speed + AI drafts |
 | Shortwave | No (14-day trial) | $24/user/mo | Yes (Ghostwriter) | Yes | Gmail only | Tone-matched writing |
-| Spark Mail | Yes | $5/mo | Yes | Yes (Smart Inbox) | Gmail, Outlook, iCloud, IMAP | Multi-provider + cheap AI |
-| SaneBox | No (14-day trial) | $7/mo | No | Yes | Any email client | Zero-friction filtering |
+| Spark Mail | Yes | $10/mo ($8.25 yearly) | Yes | Yes (Smart Inbox) | Gmail, Outlook, iCloud, IMAP | Multi-provider + cheap AI |
+| SaneBox | No (7-day trial) | $5.42/mo (billed yearly) | AI Pro plans only | Yes | Any email client | Zero-friction filtering |
 | Gemini for Gmail | Yes (Workspace) | $0 (with Workspace) | Yes (Help Me Write) | Yes | Gmail only | Already included |
 | Lavender | Yes (5/mo) | $29/mo | Yes (coaching) | No | Gmail, Outlook, CRMs | Reply rate optimization |
-| Missive | Yes (3 users) | $14/user/mo | BYO API key | Yes | Gmail, Outlook, IMAP | Team collaboration |
+| Missive | No (30-day trial) | $14/user/mo | BYO API key | Yes | Gmail, Outlook, IMAP | Team collaboration |
 | Canary Mail | Yes | $3/mo | Yes | Yes | Gmail, Outlook, iCloud, IMAP | PGP encryption + AI |
-| Mailbutler | Yes (limited) | $5/user/mo | Yes ($15 plan) | No | Outlook, Apple Mail, Gmail | Outlook/Apple Mail support |
+| Mailbutler | No (14-day trial) | $5/user/mo | Yes ($14 plan) | No | Outlook, Apple Mail, Gmail | Outlook/Apple Mail support |
 
 ---
 
@@ -300,17 +300,17 @@ The "best" AI email tool depends entirely on your situation. Here's the decision
 
 **If you send 30+ emails daily and email is your job:** Superhuman ($25/mo) or Shortwave ($24/mo). The speed and AI writing features can justify the price when email is your primary work tool.
 
-**If you want AI email on a budget:** Spark Mail ($5/mo) gives you AI compose, rephrase, summarize, and translate at a fraction of the price. Canary Mail ($3/mo) if privacy is also a concern.
+**If you want AI email on a budget:** Spark Mail Plus ($10/mo, or $99 a year) gives you AI compose, rephrase, summarize, and translate at a fraction of the price. Canary Mail ($3/mo) if privacy is also a concern.
 
 **If you're already on Gmail and don't want another app:** Gemini for Gmail. It's free with Workspace and a reasonable starting point for most people.
 
-**If your problem is volume, not writing:** SaneBox ($7/mo). It won't help you write better emails, but it's meant to cut your inbox noise without changing anything else about your workflow.
+**If your problem is volume, not writing:** SaneBox (from $5.42/mo, billed yearly). The entry plans won't help you write better emails, but SaneBox is meant to cut your inbox noise without changing anything else about your workflow.
 
-**If you're in sales:** Lavender ($29/mo) is the only tool here designed specifically to improve outbound email performance with data-backed coaching.
+**If you're in sales:** Lavender was built to improve outbound email performance, but its email coach retires on December 31, 2026, so don't start on it now.
 
-**If your team shares inboxes:** Missive ($14/user/mo) is purpose-built for collaborative email management.
+**If your team shares inboxes:** Missive ($14/user/mo, billed yearly) is purpose-built for collaborative email management.
 
-**If you use Outlook or Apple Mail:** Mailbutler ($15/user/mo) is your best — and nearly only — option for native AI integration.
+**If you use Outlook or Apple Mail:** Mailbutler ($14/user/mo) is your best — and nearly only — option for native AI integration.
 
 ---
 
@@ -318,7 +318,7 @@ The "best" AI email tool depends entirely on your situation. Here's the decision
 
 ### Are AI email tools safe for sensitive business communication?
 
-It depends on the tool and your security requirements. Canary Mail offers end-to-end PGP encryption and on-device AI processing. Superhuman processes data within its own infrastructure with SOC 2 compliance. Tools that rely on third-party AI APIs (OpenAI, Anthropic) send email content to external servers for processing — check each tool's privacy policy against your compliance requirements. If you're in healthcare, legal, or finance, Canary Mail's encryption or your existing enterprise Outlook with Mailbutler are safer bets than sending email data to consumer AI APIs.
+It depends on the tool and your security requirements. Canary Mail advertises end-to-end PGP encryption and on-device AI processing. Tools that rely on third-party AI APIs (OpenAI, Anthropic) send email content to external servers for processing. Check each tool's privacy policy and current certifications against your compliance requirements. If you're in healthcare, legal, or finance, get your compliance team's approval before connecting any AI tool to your email.
 
 ### Can AI email tools actually write emails that sound like me?
 
@@ -326,11 +326,11 @@ The best ones can. Shortwave's Ghostwriter explicitly trains on your sent email 
 
 ### Should I use an AI email client or a plugin?
 
-If you're willing to switch email apps entirely, standalone clients like Superhuman, Shortwave, and Spark offer deeper AI integration and a more cohesive experience. If switching apps is too disruptive — or your company mandates a specific client — plugins like SaneBox, Mailbutler, and Lavender layer AI onto your existing setup. Generally: plugin first (lower risk, immediate value), standalone client if the plugin's limitations become a bottleneck.
+If you're willing to switch email apps entirely, standalone clients like Superhuman, Shortwave, and Spark offer deeper AI integration and a more cohesive experience. If switching apps is too disruptive — or your company mandates a specific client — plugins like SaneBox and Mailbutler layer onto your existing setup. Generally: plugin first (lower risk, immediate value), standalone client if the plugin's limitations become a bottleneck.
 
 ### What's the ROI on a $25-30/month AI email tool?
 
-At the average US salary, email consumes 2.6 hours per day — roughly $21,000/year in time cost. We haven't measured how much time these tools save, so check it against your own usage: estimate the time you would realistically save per day, multiply by your hourly cost, and compare that with a $300-360/year subscription cost. For people who send fewer than 5, the free tier of Gemini for Gmail or the $5/month Spark plan is sufficient.
+We haven't measured how much time these tools save, so check it against your own usage: estimate the time you would realistically save per day, multiply by your hourly cost, and compare that with a $300-360/year subscription cost. If you send only a few emails a day, the free tier of Gemini for Gmail or the $10/month Spark Plus plan is sufficient.
 
 ### Do AI email tools work with multiple email accounts?
 

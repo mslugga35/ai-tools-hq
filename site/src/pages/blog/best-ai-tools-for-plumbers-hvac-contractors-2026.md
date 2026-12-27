@@ -7,15 +7,15 @@ author: "AI Tools HQ"
 tags: ["plumbing", "hvac", "ai-tools", "field-service", "contractors"]
 faqs:
   - question: "What AI features are most important for plumbing contractors?"
-    answer: "The most impactful features are predictive scheduling (preventing no-shows), AI-assisted pricing (margin optimization), real-time dispatch optimization, and automated customer follow-up. These directly impact revenue and operational efficiency."
+    answer: "The most impactful features are predictive scheduling (preventing no-shows), AI-assisted pricing (margin optimization), real-time dispatch optimization, and automated customer follow-up. These are worth checking first because they touch revenue and daily operations."
   - question: "Can I integrate multiple AI tools into my existing business system?"
-    answer: "Yes, most modern field service platforms offer API integrations and Zapier compatibility. However, consolidating onto one unified platform typically reduces integration overhead and training costs. Always verify integration compatibility before purchasing."
+    answer: "Yes, most modern field service platforms offer API integrations and Zapier compatibility. However, consolidating onto one unified platform means fewer integrations to maintain and fewer systems to learn. Always verify integration compatibility before purchasing."
   - question: "How much time and money can AI tools save for my HVAC business?"
-    answer: "Typical HVAC contractors save 3-5 hours per week on scheduling and dispatching, and improve first-time fix rates by 12-18%. At $150/hour loaded labor cost, that's $450-750 per week or $23k-39k annually in labor savings alone."
+    answer: "It depends on your call volume and how you schedule today. We have not measured savings. Track your dispatch hours, no-shows and repeat visits for a month before and after a trial, then compare."
   - question: "Do I need separate tools for quoting and invoicing?"
-    answer: "No—modern field service platforms combine quoting, invoicing, and payment processing. A unified platform reduces data re-entry errors, accelerates cash flow, and provides better financial visibility. Most include mobile invoicing with digital signatures."
+    answer: "No—modern field service platforms combine quoting, invoicing, and payment processing. A unified platform means less data re-entry and keeps jobs, invoices and payments in one place. Most include mobile invoicing with digital signatures."
   - question: "What's the typical ROI timeline for field service AI software?"
-    answer: "Most contractors see positive ROI within 60-90 days. Quick wins come from reduced scheduling time and fewer missed appointments. Longer-term gains (6-12 months) come from improved pricing accuracy and customer retention through better follow-up."
+    answer: "We found no independent figure. Scheduling time and missed appointments are the first things to measure; pricing accuracy and repeat business take longer to show."
 ---
 
 ## Why AI Tools Matter for Plumbers & HVAC Contractors in 2026
@@ -26,18 +26,18 @@ The skilled trades are under unprecedented pressure. Labor shortages mean you're
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|-----------------|------------|---------------|
-| ServiceTitan | Full-suite plumbing/HVAC ops | $149/user/mo | 14 days | Moderate |
-| Housecall Pro | Solo and small team shops | $99/mo | 14 days | Easy |
-| FieldEdge | Existing Comtech users | $199/user/mo | 14 days | Moderate |
-| Jobber | All trades + field service | $149/mo (base) | 7 days | Easy |
-| XOi Technologies | Diagnostics and documentation | $500+/mo | On request | Moderate |
-| CompanyCam | Photo/video job documentation | $50/mo | 7 days | Easy |
-| Successware | Successware HVAC-specific | $250+/mo | 14 days | Moderate |
-| BuildOps | Job costing and profitability | $199/mo | 14 days | Moderate |
+| ServiceTitan | Full-suite plumbing/HVAC ops | Quote-based (not published) | Demo only | Moderate |
+| Housecall Pro | Solo and small team shops | $79/mo billed monthly (1 user) | 14 days | Easy |
+| FieldEdge | Existing Comtech users | Quote-based (not published) | None | Moderate |
+| Jobber | All trades + field service | $49/mo billed monthly or $29 billed yearly (Core, 1 user) | 14 days | Easy |
+| XOi Technologies | Diagnostics and documentation | Quote-based (not published) | Demo only | Moderate |
+| CompanyCam | Photo/video job documentation | $63/mo billed yearly (Core, 1 user) | Yes (length not stated) | Easy |
+| Successware | Successware HVAC-specific | Quote-based (not published) | Demo only | Moderate |
+| BuildOps | Job costing and profitability | Quote-based (not published) | Demo only | Moderate |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why ServiceTitan is Our Top Pick</h3>
-  <p>ServiceTitan dominates the market because it combines AI-powered dispatch optimization, intelligent pricing recommendations, and deep integrations with accounting software—all in one platform. For mid-sized plumbing and HVAC teams (10-30 technicians), the time savings and revenue lift pay for themselves in weeks. The learning curve is real, but the ROI is undeniable.</p>
+  <p>ServiceTitan is our pick because it combines AI-powered dispatch optimization, intelligent pricing recommendations, and deep integrations with accounting software—all in one platform. For mid-sized plumbing and HVAC teams (10-30 technicians), it is the most complete option here. The learning curve is real, so measure dispatch time and revenue per job before and after to see whether it earns its price.</p>
 </div>
 
 ### 1. ServiceTitan
@@ -54,17 +54,17 @@ ServiceTitan is an enterprise-grade field service management platform designed s
 - **Integrated Payments** — Accept credit, ACH, and digital wallet payments directly through invoices
 
 #### Pricing
-ServiceTitan starts at $149 per technician per month for the base platform, with additional fees for advanced modules (Financials, Marketing Automation). Most shops with 15 technicians pay $3,500-4,500 per month.
+ServiceTitan does not publish its prices; pricing is quoted through a "Get Pricing" request and a demo.
 
 #### Pros
-- Most powerful dispatch engine in the industry; proven to reduce drive time 8-12%
+- The most detailed dispatch features in this comparison, factoring in traffic, skills and drive times
 - Deep integration with QuickBooks and Xero for seamless accounting
 - Dedicated support team; responsive implementation for mid-market customers
-- Proven ROI for HVAC and plumbing shops; over 10,000 customers
+- Built for HVAC and plumbing shops
 - Advanced reporting and business intelligence built in
 
 #### Cons
-- Higher price point; can cost $50k+ annually for growing teams
+- Higher price point for growing teams (ask for a quote)
 - Steeper learning curve; typically requires 2-4 weeks of full setup and training
 - Overkill for solo contractors or small teams under 5 technicians
 - Customization sometimes requires consulting fees
@@ -77,7 +77,7 @@ ServiceTitan starts at $149 per technician per month for the base platform, with
 - Teams prioritizing premium support and long-term vendor stability
 
 #### Our Verdict
-ServiceTitan is the market leader for a reason. The dispatch optimization alone saves most shops 3-5 hours per week in scheduling time. For mid-sized contractors willing to invest in proper implementation, ServiceTitan pays for itself within 90 days through labor savings and margin improvement. The barrier is price and setup effort—not right for bootstrapped solopreneurs, but essential for ambitious operators scaling to 50+ technicians.
+ServiceTitan is the market leader for a reason. Dispatch optimization is the main draw. For mid-sized contractors willing to invest in proper implementation, track scheduling time, labor cost and margin before and after to see what it is worth to you. The barrier is price and setup effort—not right for bootstrapped solopreneurs, but essential for ambitious operators scaling to 50+ technicians.
 
 ---
 
@@ -95,12 +95,12 @@ Housecall Pro is a mobile-first field service platform built for contractors who
 - **Job Costing Reports** — Track labor, materials, and profitability per job and per technician
 
 #### Pricing
-Housecall Pro starts at $99 per month for the base platform, plus per-technician fees ($29-39/month). A team of 5 technicians typically pays $200-250/month total.
+Housecall Pro's Basic plan (1 user) is $79 per month billed monthly or $59 per month billed yearly. Essentials (5 users) is $189 per month billed monthly or $149 per month billed yearly. Max (8 users) is $329 per month billed monthly or $299 per month billed yearly, plus $35 per month for each additional user.
 
 #### Pros
-- Easiest onboarding of any platform; most contractors are productive within 1 week
-- Lowest total cost of ownership for small teams (1-10 technicians)
-- Excellent mobile experience; technicians actually like using it
+- Easiest onboarding of the platforms here
+- Aimed at small teams (1-10 technicians)
+- Excellent mobile experience for technicians
 - No long-term contracts; can cancel monthly
 - Strong integrations with PayPal, Stripe, QuickBooks
 - Responsive customer support and active user community
@@ -120,7 +120,7 @@ Housecall Pro starts at $99 per month for the base platform, plus per-technician
 - Shops wanting a fast MVP before committing to a larger platform
 
 #### Our Verdict
-Housecall Pro is the best choice for contractors who need 80% of ServiceTitan's features at 30% of the cost. The mobile experience is genuinely excellent, and onboarding is fast. You give up some advanced dispatch logic and financial reporting, but for most small plumbing shops, that trade-off is worthwhile. After 2-3 years of scaling, you'll likely outgrow it—but that's success, not a weakness.
+Housecall Pro is a strong choice for contractors who want most core features with published prices. The mobile experience is genuinely excellent, and onboarding is fast. You give up some advanced dispatch logic and financial reporting, but for most small plumbing shops, that trade-off is worthwhile. After 2-3 years of scaling, you'll likely outgrow it—but that's success, not a weakness.
 
 ---
 
@@ -138,13 +138,13 @@ FieldEdge is the cloud-based successor to Comtech, offering end-to-end field ser
 - **Customer Portal** — Clients track job progress and pay invoices online
 
 #### Pricing
-FieldEdge starts at $199 per technician per month, with setup and implementation fees. Mid-sized teams (10-15 technicians) typically pay $2,500-4,000 per month total.
+FieldEdge does not publish its prices; pricing is quoted on request and varies with team size and add-ons. FieldEdge does not offer a free trial.
 
 #### Pros
 - Excellent for Comtech legacy users with existing workflows and data
 - Strong integration with supplier networks (Rexel, Johnstone, HD Supply); pricing syncs automatically
 - Advanced analytics and job costing; helps identify profitability by technician and service type
-- Proven in HVAC market; over 2,500 contractors use it
+- Focused on the HVAC market
 - Outstanding training and implementation support
 
 #### Cons
@@ -180,12 +180,12 @@ Jobber is a modern field service platform serving all trades—plumbing, HVAC, e
 - **Team Messaging** — Built-in chat for dispatchers and field teams to coordinate throughout the day
 
 #### Pricing
-Jobber starts at $149 per month for the base platform (up to 2 technicians), with per-technician fees ($29/month) above that. A 5-technician shop typically pays $295-350/month.
+Jobber's Core plan (1 user) is $49 per month billed monthly or $29 per month billed yearly (lower in the first year), and its Grow plan is $199 billed monthly or $149 billed yearly. Each additional user costs $29 per month. Jobber offers a 14-day free trial.
 
 #### Pros
 - Modern, intuitive interface; no steep learning curve
 - Excellent mobile experience for technicians and dispatchers
-- Strong customer communication features; reduces no-shows through automated reminders
+- Strong customer communication features; automated reminders to help cut no-shows
 - Very flexible; works well for diverse trade types
 - Competitive pricing with no long-term contracts
 - Good API and Zapier integrations for custom workflows
@@ -205,7 +205,7 @@ Jobber starts at $149 per month for the base platform (up to 2 technicians), wit
 - Companies that value design and user experience over advanced analytics
 
 #### Our Verdict
-Jobber is the Goldilocks option: not as powerful as ServiceTitan, but more modern and easier to use than FieldEdge. It's an excellent choice if you're scaling beyond Housecall Pro but want to avoid enterprise software overhead. The real win is the customer experience—automated reminders and real-time tracking significantly reduce no-shows. For plumbing shops with straightforward service calls, Jobber's simplicity is a strength.
+Jobber is the Goldilocks option: not as powerful as ServiceTitan, but more modern and easier to use than FieldEdge. It's an excellent choice if you're scaling beyond Housecall Pro but want to avoid enterprise software overhead. The real win is the customer experience—automated reminders and real-time tracking are built to cut no-shows, so count yours before and after. For plumbing shops with straightforward service calls, Jobber's simplicity is a strength.
 
 ---
 
@@ -223,13 +223,13 @@ XOi is a specialist platform focused on visual job documentation and technician 
 - **Video Inspection Support** — Integrates with borescope cameras for HVAC and plumbing diagnostics
 
 #### Pricing
-XOi Technologies starts at $500-800 per month depending on team size and feature selection. Typically used alongside a primary field service platform, not as a replacement.
+XOi Technologies does not publish its prices; pricing is available through a demo or sales. Typically used alongside a primary field service platform, not as a replacement.
 
 #### Pros
-- Genuinely innovative AI that saves significant documentation time
+- Genuinely innovative AI that automates much of the documentation work
 - Exceptional for building visual proof-of-work and customer trust
-- Powerful upsell detection; contractors report 8-12% revenue lift from recommendations
-- Strong for technician training; video library speeds onboarding
+- Upsell detection that flags recommendations and follow-up work
+- Strong for technician training; video library can be used for onboarding
 - Integrates cleanly with major field service platforms (ServiceTitan, Housecall Pro, Jobber)
 
 #### Cons
@@ -265,7 +265,7 @@ CompanyCam is a mobile-first photo and video documentation platform designed for
 - **Job Documentation Export** — Download photo sets for invoices, insurance claims, or portfolio building
 
 #### Pricing
-CompanyCam starts at $50 per month for up to 5 technicians, with additional tiers at $150/mo (15 technicians) and $400+/mo (unlimited). Most small HVAC teams pay $50-150/month.
+CompanyCam's Core plan is $63 per month billed yearly (1 user), Crew is $129 per month billed yearly (3 users), and Scale is $199 per month billed yearly (3 users). Each additional user costs $29.
 
 #### Pros
 - Extremely simple to use; technicians start capturing on day one with minimal training
@@ -308,13 +308,13 @@ Successware is an HVAC-specific field service and accounting platform that integ
 - **Integrated Accounting** — Fully integrated accounting with QuickBooks; automates invoicing and revenue recognition
 
 #### Pricing
-Successware starts at $250 per month plus per-user licensing fees ($50-75/user/month). Typical HVAC shop with 8-10 technicians pays $600-1,200 per month.
+Successware does not publish its prices; pricing is available through a demo.
 
 #### Pros
 - Purpose-built for HVAC; deep understanding of service agreements and seasonal demand patterns
 - Excellent service agreement and maintenance scheduling; drives recurring revenue
 - Strong accounting integration; reduces double-entry and reconciliation
-- Proven platform with 30+ years of HVAC contractor use
+- Long-established HVAC platform
 - Responsive support team familiar with HVAC business challenges
 - Predictive maintenance features help upsell maintenance plans
 
@@ -323,7 +323,7 @@ Successware starts at $250 per month plus per-user licensing fees ($50-75/user/m
 - Older interface design; feels dated compared to Jobber or Housecall Pro
 - Smaller user community than ServiceTitan; fewer online resources and third-party integrations
 - Implementation timelines typically 6-12 weeks; not a quick deployment
-- Less mobile-focused than newer platforms; technicians report slower field apps
+- Less mobile-focused than newer platforms; field apps may feel slower
 
 #### Best For
 - HVAC-specific contractors with 15+ technicians
@@ -333,7 +333,7 @@ Successware starts at $250 per month plus per-user licensing fees ($50-75/user/m
 - Established companies willing to invest in implementation for long-term ROI
 
 #### Our Verdict
-Successware is the choice if HVAC service agreements and maintenance revenue are your bread and butter. The service agreement automation and maintenance prediction features genuinely drive recurring revenue. However, the higher price and longer implementation make it a commitment. Best for mature HVAC shops that have already optimized basic scheduling and are ready to focus on profitability and service contract management.
+Successware is the choice if HVAC service agreements and maintenance revenue are your bread and butter. The service agreement automation and maintenance prediction features are built around recurring revenue. However, the higher price and longer implementation make it a commitment. Best for mature HVAC shops that have already optimized basic scheduling and are ready to focus on profitability and service contract management.
 
 ---
 
@@ -351,12 +351,11 @@ BuildOps is a job costing and financial management platform built on top of your
 - **Dashboard & Reporting** — Visual profitability dashboards; customizable reports by service type, technician, or customer
 
 #### Pricing
-BuildOps starts at $199 per month for integration with your existing field service platform. Most contractors pay $199-400/month depending on team size and customization.
+BuildOps does not publish its prices; pricing is available through a demo.
 
 #### Pros
 - Integrates seamlessly with ServiceTitan, Jobber, Housecall Pro, and others
-- Genuinely innovative AI for pricing recommendations; contractors report 5-8% margin improvement
-- Quick ROI; most shops recoup cost within 60 days through better pricing
+- Genuinely innovative AI for pricing recommendations; suggestions draw on your job history
 - Doesn't replace your existing system; adds intelligence without forcing migration
 - Exceptional data visualization; dashboards make profitability trends obvious
 - Strong for identifying technician productivity issues and training needs
@@ -376,7 +375,7 @@ BuildOps starts at $199 per month for integration with your existing field servi
 - Contractors willing to trust AI recommendations after initial calibration
 
 #### Our Verdict
-BuildOps is a precision tool for contractors who've already mastered the basics and want to squeeze more margin from every job. The pricing recommendations are compelling, and the profitability dashboards reveal blind spots in most shops' operations. However, it requires discipline in data entry and 12+ months of history to be truly valuable. Best paired with a mature field service platform as your second tool, not your first.
+BuildOps is a precision tool for contractors who've already mastered the basics and want to squeeze more margin from every job. The pricing recommendations are compelling, and the profitability dashboards can show blind spots in a shop's operations. However, it requires discipline in data entry and 12+ months of history to be truly valuable. Best paired with a mature field service platform as your second tool, not your first.
 
 ---
 
@@ -384,7 +383,7 @@ BuildOps is a precision tool for contractors who've already mastered the basics 
 
 Start by mapping your biggest operational pain point to a solution category. Most contractors face one of four problems:
 
-**Problem: Scheduling takes 2+ hours daily. Solution:** Housecall Pro, Jobber, or ServiceTitan (dispatch optimization is the primary ROI lever).
+**Problem: Scheduling takes 2+ hours daily. Solution:** Housecall Pro, Jobber, or ServiceTitan (start with dispatch optimization).
 
 **Problem: Technicians miss upsells and customer follow-up happens randomly. Solution:** XOi (automatic upsell detection) or CompanyCam (visual documentation that drives conversations).
 
@@ -404,9 +403,9 @@ Before committing, ask vendors: What's the typical ROI timeline? Can we do a 14-
 
 ## The Bottom Line
 
-The best AI tool for your plumbing or HVAC business depends on your current maturity and growth stage. Solo contractors or teams under 10 technicians should start with Housecall Pro (fastest ROI with minimal overhead). Mid-sized teams (10-30 technicians) building systematic operations should evaluate ServiceTitan or Jobber depending on whether you prioritize dispatch optimization (ServiceTitan) or ease of use (Jobber). Established HVAC shops with strong service agreement revenue should consider Successware. Teams already on a solid platform looking for the next level should layer in XOi (diagnostics), BuildOps (profitability), or CompanyCam (customer communication).
+The best AI tool for your plumbing or HVAC business depends on your current maturity and growth stage. Solo contractors or teams under 10 technicians should start with Housecall Pro (simple to start, with minimal overhead). Mid-sized teams (10-30 technicians) building systematic operations should evaluate ServiceTitan or Jobber depending on whether you prioritize dispatch optimization (ServiceTitan) or ease of use (Jobber). Established HVAC shops with strong service agreement revenue should consider Successware. Teams already on a solid platform looking for the next level should layer in XOi (diagnostics), BuildOps (profitability), or CompanyCam (customer communication).
 
-The data is clear: contractors using modern field service software save 3-5 hours per week, reduce no-shows by 15-25%, and improve margins by 5-8% within 90 days. The question isn't whether to invest in AI tools—it's which one to start with. Pick the one that solves your biggest pain point first, implement it properly, then scale.
+The question is which tool to start with. Pick the one that solves your biggest pain point first, implement it properly, then scale.
 
 ## Sources
 
@@ -414,7 +413,7 @@ The data is clear: contractors using modern field service software save 3-5 hour
 - [Housecall Pro Official](https://www.housecallpro.com)
 - [FieldEdge Official](https://www.fieldedge.com)
 - [Jobber Official](https://www.getjobber.com)
-- [XOi Technologies Official](https://www.xoitechnologies.com)
+- [XOi Technologies Official](https://xoi.io)
 - [CompanyCam Official](https://www.companycam.com)
 - [Successware Official](https://www.successware.net)
 - [BuildOps Official](https://www.buildops.com)

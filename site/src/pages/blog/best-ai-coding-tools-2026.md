@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "10 Best AI Coding Tools 2026: Compared and Ranked"
-description: "We compared AI coding assistants for Next.js, Python, and React Native work using public information. Cursor, GitHub Copilot, Claude Code ranked — with free trials, honest pros/cons, pricing."
+description: "We compared AI coding assistants for Next.js, Python, and React Native work using public information. Cursor (now Grok Build), GitHub Copilot, Claude Code ranked — with free trials, honest pros/cons, pricing."
 pubDate: 2026-02-09
 author: "AI Tools HQ"
 tags: ["ai coding", "code assistant", "developer tools", "best of", "2026"]
@@ -12,7 +12,7 @@ We researched AI coding assistants by comparing their public documentation, feat
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Editor's Pick</p>
-  <p style="color:#e2e8f0;font-weight:700;font-size:1.1rem;margin:0 0 1rem;">Cursor — Best AI Code Editor for 2026</p>
+  <p style="color:#e2e8f0;font-weight:700;font-size:1.1rem;margin:0 0 1rem;">Cursor (now Grok Build) — Best AI Code Editor for 2026</p>
   <a href="/tools/cursor" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Try Cursor Free →</a>
   <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Free tier available &nbsp;·&nbsp; No credit card required</p>
 </div>
@@ -21,22 +21,24 @@ The AI coding market has gotten crowded. GitHub Copilot added a free tier, Curso
 
 ## Quick Summary: Our Top 3 Picks
 
-1. **[Cursor](/tools/cursor)** — Best overall AI code editor for developers who want deep codebase understanding and agentic features.
+1. **[Cursor, now Grok Build](/tools/cursor)** — Best overall AI code editor for developers who want deep codebase understanding and agentic features.
 2. **[GitHub Copilot](/tools/github-copilot)** — Best value at $10/month with unlimited completions and tight GitHub integration.
 3. **[Claude Code](/tools/claude)** — Best for complex reasoning, multi-file refactoring, and autonomous terminal-based workflows.
 
 ---
 
-## 1. Cursor — Best Overall AI Code Editor
+## 1. Cursor (now Grok Build) — Best Overall AI Code Editor
 
-**Price:** Free (Hobby) / $20/mo (Pro) / $60/mo (Pro+) / $200/mo (Ultra) / $40/user/mo (Business)
-**Free Tier:** Yes, with limited completions and agent requests
+**Update:** Cursor was renamed Grok Build on November 30, 2026. Where this article still says Cursor, it means the same editor.
+
+**Price:** Free / $8/mo (Plus) / $30/mo (Premium) / $100/mo (Super) / $200/mo (Ultra), billed monthly. The old Pro and Pro+ plans are closed to new customers.
+**Free Tier:** Yes, with limited usage
 
 Cursor isn't just another VS Code extension. It's a full code editor (forked from VS Code) rebuilt from the ground up with AI at its core. That distinction matters. Instead of bolting AI suggestions onto an existing editor, Cursor indexes your entire codebase and keeps that context alive as you work. When you ask it to refactor a function, it understands how that function connects to everything else in your project.
 
 The real magic is in Cursor's agentic mode. You can describe what you want in natural language ("add error handling to all API routes and write tests for each one"), and the agent will plan, execute across multiple files, and show you exactly what changed. Multi-file editing is a core strength of Cursor. It is designed to maintain type safety, import paths, and project conventions across changes that span many files.
 
-Background Agents, available on Pro and above, let you kick off a task and keep coding while Cursor works in the background. For teams, the $40/user/month Business plan adds admin controls, audit logs, and SCIM provisioning. The one catch is model usage: Pro gives you generous limits, but heavy users will bump against caps and may want Pro+ ($60/mo) or Ultra ($200/mo) for 3x or 20x the capacity.
+Background Agents, available on paid plans, let you kick off a task and keep coding while Cursor works in the background. For teams, the team plan adds admin controls, audit logs, and SCIM provisioning. The one catch is model usage: heavy users will bump against caps and may want Super ($100/mo) or Ultra ($200/mo), which include 15x and 50x the usage of Plus.
 
 **Pros:**
 - Full-codebase indexing means the AI actually understands your project structure
@@ -45,7 +47,7 @@ Background Agents, available on Pro and above, let you kick off a task and keep 
 - Feels like VS Code, so the learning curve is minimal
 
 **Cons:**
-- Heavy agent users will hit Pro limits and need to upgrade to Pro+ or Ultra
+- Heavy agent users will hit plan limits and need to upgrade to Super or Ultra
 - Not a true VS Code extension, so your existing extension ecosystem may have gaps
 - $200/month Ultra tier is steep for individual developers who aren't billing hourly
 
@@ -58,24 +60,24 @@ Background Agents, available on Pro and above, let you kick off a task and keep 
 ## 2. GitHub Copilot — Best for GitHub-Centric Workflows
 
 **Price:** Free / $10/mo (Pro) / $39/mo (Pro+) / $19/user/mo (Business) / $39/user/mo (Enterprise)
-**Free Tier:** Yes, 2,000 completions and 50 chat messages per month
+**Free Tier:** Yes, 2,000 completions per month plus limited chat and agent use
 
 GitHub Copilot is the default choice for a reason. At $10/month for Pro, you get unlimited code completions, 300 premium model requests per month, and access to multiple AI models including GPT-4o and Claude. It works in VS Code, JetBrains, Neovim, and Xcode. And because it's built by GitHub, the integration with pull requests, issues, and Actions is tighter than anything else on the market.
 
-Where Copilot shines brightest is inline autocomplete. Its suggestions appear inline as you type, and developers can Tab-accept their way through boilerplate. The free tier (2,000 completions/month) is the most generous we've seen, making it a solid entry point for developers who want to try AI-assisted coding without spending a cent.
+Where Copilot shines brightest is inline autocomplete. Its suggestions appear inline as you type, and developers can Tab-accept their way through boilerplate. The free tier (2,000 completions/month) makes it a solid entry point for developers who want to try AI-assisted coding without spending a cent.
 
 Copilot's agent mode and code review features have matured significantly. You can now ask Copilot to review a PR and get specific, actionable feedback. The Pro+ tier at $39/month adds higher limits and access to more powerful models. Enterprise at $39/user/month includes IP indemnity, knowledge bases, and fine-tuning on your organization's codebase. The main gap compared to Cursor is codebase-wide context: Copilot works best at the file or function level, and multi-file operations still feel less polished.
 
 **Pros:**
 - Best value at $10/month with unlimited completions
 - Fast inline suggestions
-- Most generous free tier in the market (2,000 completions/month)
+- Free tier with 2,000 completions/month
 - Native GitHub integration for PRs, issues, and Actions
 
 **Cons:**
 - Multi-file context lags behind Cursor; it doesn't index your full codebase the same way
 - Agent mode is improving but still less capable than Cursor's for complex refactors
-- Model selection in Free tier is limited to GPT-4o-mini
+- The Free tier picks the model for you (auto selection only)
 
 **Best for:** Developers already embedded in the GitHub ecosystem who want fast, affordable inline completions and don't need heavy agentic features.
 
@@ -86,13 +88,13 @@ Copilot's agent mode and code review features have matured significantly. You ca
 ## 3. Claude Code — Best for Complex Reasoning and Autonomous Tasks
 
 **Price:** Included with Claude Pro ($20/mo) / Max ($100/mo or $200/mo) / API usage-based
-**Free Tier:** Limited access with free Claude account
+**Free Tier:** No — the Free plan does not include Claude Code
 
 Claude Code takes a fundamentally different approach from Cursor and Copilot. It's a terminal-based coding agent, not an IDE extension. You run it in your terminal, point it at your repo, and give it tasks in natural language. It reads your code, makes a plan, edits files, runs tests, and commits changes. Think of it as having a senior developer you can hand tasks to while you focus on architecture.
 
 Claude Code is built for tasks that need multi-step reasoning, such as refactoring a monolithic Express API into a modular service architecture. It is designed to read your code, plan the change, and update files across the repo. Claude's Opus and Sonnet models power this.
 
-The tradeoff is workflow integration. Because Claude Code runs in the terminal, you won't get inline autocomplete or the polished in-editor experience of Cursor. Many developers use Claude Code alongside their regular editor: [Cursor](/tools/cursor) for inline work and quick edits, Claude Code for the heavy lifting. Pricing ties to your Claude subscription. Pro ($20/mo) gives you solid limits, while Max 5x ($100/mo) or Max 20x ($200/mo) removes most usage caps. If you're building through the API, codex-mini-latest runs at $1.50 per 1M input tokens.
+The tradeoff is workflow integration. Because Claude Code runs in the terminal, you won't get inline autocomplete or the polished in-editor experience of Cursor. Many developers use Claude Code alongside their regular editor: [Cursor](/tools/cursor) for inline work and quick edits, Claude Code for the heavy lifting. Pricing ties to your Claude subscription. Pro ($20/mo) gives you solid limits, while Max 5x ($100/mo) or Max 20x ($200/mo) removes most usage caps.
 
 **Pros:**
 - Built for multi-step reasoning, especially complex refactors
@@ -113,27 +115,29 @@ The tradeoff is workflow integration. Because Claude Code runs in the terminal, 
 
 ## 4. Windsurf (Codeium) — Best Free Option for Getting Started
 
-**Price:** Free / $15/mo (Pro) / $30/user/mo (Teams) / Custom (Enterprise)
-**Free Tier:** Yes, 25 credits/month with access to premium models
+**Update:** Windsurf is now called Devin Desktop.
 
-Windsurf, formerly known as Codeium, rebranded in late 2024 and launched a standalone AI code editor to compete directly with Cursor. The editor is built around Cascade, an agentic AI assistant that can plan and execute multi-step coding tasks. What makes Windsurf notable is that even the free tier gives you access to the same premium models paid users get. The 25 monthly credits last longer than you'd expect because basic completions don't consume credits.
+**Price:** Free / $20/mo (Pro) / $200/mo (Max) / $80/mo flat (Teams, up to 100 members) / Custom (Enterprise), billed monthly
+**Free Tier:** Yes, a light agent quota with unlimited Tab completions and inline edits
 
-In practice, Windsurf sits in an interesting middle ground. It's more capable than a simple autocomplete tool but less polished than Cursor for complex agentic work. Cascade can handle file creation, refactoring, and debugging workflows, but it may lose context on very large projects. The $15/month Pro tier is competitively priced and bumps you to 500 credits with the option to buy additional packs ($10 for 250 credits).
+Windsurf, formerly known as Codeium, rebranded in late 2024 and launched a standalone AI code editor to compete directly with Cursor. The editor is built around Cascade, an agentic AI assistant that can plan and execute multi-step coding tasks. The free tier has limited model availability, but Tab completions and inline edits are unlimited.
 
-The editor supports over 70 programming languages and integrates with VS Code, JetBrains, and Jupyter Notebooks. For teams, the $30/user/month plan includes hybrid deployment options and volume discounts. If you're on a budget and want more than GitHub Copilot's free tier without paying $20/month for Cursor, Windsurf Pro at $15 is a smart middle option.
+In practice, Windsurf sits in an interesting middle ground. It's more capable than a simple autocomplete tool but less polished than Cursor for complex agentic work. Cascade can handle file creation, refactoring, and debugging workflows, but it may lose context on very large projects. The $20/month Pro tier has daily and weekly usage allowances in place of the old credits, and you can buy extra usage at API prices.
+
+The editor supports over 70 programming languages and integrates with VS Code, JetBrains, and Jupyter Notebooks. For teams, the Teams plan is a flat $80/month for up to 100 members. If you want more than GitHub Copilot's free tier, compare Devin Desktop Pro ($20/month) with Copilot Pro ($10/month).
 
 **Pros:**
-- Free tier includes access to premium AI models, not just a stripped-down version
-- $15/month Pro plan undercuts Cursor by $5 with solid agentic features
+- Free tier includes unlimited Tab completions and inline edits
+- $20/month Pro plan with solid agentic features
 - 70+ language support and works across VS Code, JetBrains, and Jupyter
 - Cascade agent handles multi-step tasks without constant hand-holding
 
 **Cons:**
-- Credit-based pricing makes it hard to predict monthly costs with heavy usage
+- Usage allowances plus extra usage at API prices make heavy-use costs hard to predict
 - Context may be limited on very large codebases
 - The rebrand from Codeium created confusion; documentation and community resources are still catching up
 
-**Best for:** Budget-conscious developers who want agentic AI coding features without paying Cursor prices, and students or hobbyists who need more than basic autocomplete.
+**Best for:** Budget-conscious developers who want agentic AI coding features with a free starting tier, and students or hobbyists who need more than basic autocomplete.
 
 [Try Windsurf →](/tools/windsurf)
 
@@ -169,23 +173,23 @@ Where Q Developer falls short is outside the AWS ecosystem. If you're building o
 
 ## 6. Tabnine — Best for Enterprise Privacy and Security
 
-**Price:** $59/user/mo (annual subscription)
+**Price:** about $59/user/mo on an annual subscription (not confirmed on the maker's site; Tabnine's pricing page now redirects to a Tricentis contact page)
 **Free Tier:** No (free tier was discontinued)
 
-Tabnine occupies a unique position in this list: it's the only tool that offers true air-gapped deployment. If your organization has strict "no cloud" policies, handles regulated data, or needs to run AI coding assistance entirely on-premises, Tabnine is essentially your only option. The platform supports SaaS, VPC, on-premises, and fully air-gapped deployments with zero code retention. Your code never leaves your infrastructure.
+Tabnine's selling point is deployment choice. If your organization has strict "no cloud" policies, handles regulated data, or needs to run AI coding assistance on-premises, Tabnine markets SaaS, VPC, on-premises, and fully air-gapped deployments with zero code retention. Confirm the current options with the vendor before you plan around them.
 
 Beyond security, Tabnine's Context Engine connects to your organization's codebase across Bitbucket, GitHub, GitLab, and Perforce. It learns your team's coding standards, APIs, and patterns, then applies them consistently across suggestions. The platform supports autonomous agents with optional user-in-the-loop oversight, AI chat in the IDE, and full CLI access. MCP support means it integrates with Git operations, testing frameworks, JIRA, Confluence, Docker, and CI/CD systems.
 
-At $59/user/month, Tabnine is the most expensive tool on this list by a wide margin. That price only makes sense for enterprises where compliance and data sovereignty aren't optional. For a 50-developer team, you're looking at $35,400/year. Compare that to GitHub Copilot Enterprise at $23,400/year or Cursor Business at $24,000/year. The premium buys you deployment flexibility and privacy guarantees that no other tool matches. But if you don't need air-gapped deployment, you're overpaying for code completion that may not be as strong as Cursor or Copilot.
+At about $59/user/month (not confirmed on the maker's site), Tabnine is among the more expensive tools on this list per seat. That price only makes sense for enterprises where compliance and data sovereignty aren't optional. For a 50-developer team, that would be about $35,400/year, compared with $23,400/year for GitHub Copilot Enterprise. But if you don't need air-gapped deployment, you're likely overpaying for code completion that may not be as strong as Cursor or Copilot.
 
 **Pros:**
-- Only tool with true air-gapped, on-premises deployment for regulated environments
-- Zero code retention with enterprise compliance (SOC 2, ISO 27001, GDPR)
+- Offers air-gapped, on-premises deployment for regulated environments
+- Advertises zero code retention; ask for current security and compliance documents
 - Context Engine adapts to your organization's coding standards and internal APIs
 - Works with all major IDEs and LLM providers (Anthropic, OpenAI, Google, Meta, Mistral)
 
 **Cons:**
-- $59/user/month is 3-6x more expensive than competitors with no free tier
+- About $59/user/month (unconfirmed) is well above most competitors here, with no free tier
 - Code completion quality may not match Cursor or Copilot
 - Setup complexity for on-premises deployment requires dedicated DevOps resources
 
@@ -195,44 +199,46 @@ At $59/user/month, Tabnine is the most expensive tool on this list by a wide mar
 
 ---
 
-## 7. Cody by Sourcegraph — Best for Large Codebases
+## 7. Cody by Sourcegraph — Ending January 31, 2027
 
-**Price:** Enterprise only at $49/user/mo (includes Sourcegraph Code Search)
-**Free Tier:** No (Free and Pro individual plans were discontinued in 2025)
+**Price:** Sourcegraph's pricing page shows an Enterprise plan starting at $16K a year (minimum annual contract). It shows no per-user price and doesn't mention Cody.
+**Free Tier:** No free plan is listed
+
+**Update:** Sourcegraph will end Cody on January 31, 2027. New buyers should not start on it.
 
 Cody is Sourcegraph's AI coding assistant, and its biggest advantage comes from Sourcegraph's code intelligence platform. If your organization has millions of lines of code spread across dozens of repositories, Cody can search, understand, and reference all of it. This isn't just keyword matching. Sourcegraph's Code Search uses semantic understanding to find relevant code across your entire organization, and Cody leverages that context when generating suggestions.
 
-The tool has proven itself at scale with companies like Qualtrics (1,000+ developers) and Palo Alto Networks (2,000+ developers). Cody is built to pull in relevant context from other repositories, which sets it apart from most competitors. If you ask Cody how a particular API endpoint works, it can trace the implementation across services and show you the full picture.
+Cody is built to pull in relevant context from other repositories, which sets it apart from many competitors. If you ask Cody how a particular API endpoint works, it can trace the implementation across services and show you the full picture.
 
-The major caveat: Sourcegraph discontinued Cody's Free and Pro individual plans in 2025. It's now enterprise-only at $49/user/month, which includes the full Sourcegraph Code Search platform. That means individual developers and small teams are out of luck unless they can justify enterprise pricing. For organizations already using Sourcegraph for code search, adding Cody is a natural extension. For everyone else, the entry barrier is steep. Former Cody Pro users were offered $40 in Amp credits as a transition path.
+The major caveat: Sourcegraph has announced that Cody reaches end of life on January 31, 2027. Its pricing page now lists only an Enterprise plan starting at $16K a year. If you want Sourcegraph's code search for your developers and coding agents, look at the Sourcegraph platform itself; if you already use Cody, ask your Sourcegraph account team about the transition.
 
 **Pros:**
 - Multi-repository context powered by Sourcegraph's code intelligence
-- Proven at enterprise scale with 1,000+ developer organizations
+- Built for large, multi-repository codebases
 - Deep code search integration lets the AI trace implementations across services
 - Single-tenant cloud deployment for security-conscious organizations
 
 **Cons:**
-- No individual plans; enterprise-only at $49/user/month minimum
+- Cody ends January 31, 2027, and Sourcegraph's Enterprise plan starts at $16K a year
 - Requires Sourcegraph infrastructure, which is another system to manage
 - Overkill for small teams or single-repo projects where simpler tools work fine
 
 **Best for:** Large engineering organizations with massive, multi-repository codebases that need AI assistance with deep cross-repo context and code search.
 
-[Try Cody →](/tools/sourcegraph-cody)
+[About Cody →](/tools/sourcegraph-cody)
 
 ---
 
 ## 8. Replit AI — Best for Beginners and Quick Prototyping
 
-**Price:** Free (Starter) / $20/mo (Core) / $35/user/mo (Teams) / Custom (Enterprise)
+**Price:** Free (Starter) / $20/mo (Core) / $100/mo (Pro, up to 15 collaborators) / Custom (Enterprise), billed monthly; $18 and $90 billed annually
 **Free Tier:** Yes, with trial Agent access, 10 dev apps, and 1,200 minutes of dev time
 
 Replit AI is the most beginner-friendly option on this list because it eliminates the biggest barrier to coding: setup. There's nothing to install. You open a browser, describe what you want to build, and Replit's Agent creates the project, writes the code, sets up the database, and deploys it. Replit is designed to take you from a prompt like "I want a task management app with user auth" to a live, deployed application. No other tool on this list is built around that zero-to-deployed workflow as directly.
 
 The Agent (now on version 3) handles full-stack application building: frontend, backend, databases, and deployment. It supports 50+ programming languages and includes built-in PostgreSQL, real-time collaboration, and one-click deployment. The free Starter plan gives you trial Agent access and 1,200 minutes of development time. The Core plan at $20/month includes full Agent access, $25 in monthly usage credits, private apps, and live deployments.
 
-The catch is Replit's effort-based pricing. Complex Agent tasks consume credits faster than simple ones, and costs can spike unpredictably. We've seen reports of users burning through $350 in a single day on heavy Agent usage. The cloud-only nature also limits you: there's no offline mode, no way to use your local tools, and the development environment (4 vCPUs, 8 GiB RAM on Core) can feel sluggish for larger projects. For experienced developers, Replit feels restrictive. But for beginners building their first app or anyone who needs a quick prototype, nothing else comes close.
+The catch is Replit's effort-based pricing. Complex Agent tasks consume credits faster than simple ones, and costs can spike unpredictably. The cloud-only nature also limits you: there's no offline mode, no way to use your local tools, and the development environment (4 vCPUs, 8 GiB RAM on Core) can feel sluggish for larger projects. For experienced developers, Replit feels restrictive. But for beginners building their first app or anyone who needs a quick prototype, it is a strong choice.
 
 **Pros:**
 - Zero setup: go from idea to deployed app in minutes, entirely in the browser
@@ -260,7 +266,7 @@ Aider is the gold standard for developers who want an open-source, terminal-base
 
 In practice, Aider works best with Claude 3.7 Sonnet and GPT-4o, though it connects to almost any LLM through standard API interfaces, including local models running on Ollama. You describe what you want, and Aider edits the relevant files, stages the changes, and commits. You can also add special comments in your code (like `# AI: refactor this function`) that Aider picks up and acts on. Voice-to-text input is supported for developers who prefer talking over typing.
 
-Because Aider is open-source, your total cost depends entirely on which LLM you use. Connecting to Claude Sonnet via the Anthropic API might cost $5-15/month for moderate usage. Running a local model with Ollama costs nothing beyond your hardware. This flexibility makes Aider the most customizable tool on the list, but it also means more setup work. You need to configure API keys, choose your model, and get comfortable with terminal workflows. There's no GUI, no one-click install, and no customer support team. The active GitHub community (18,000+ stars) fills that gap for most issues.
+Because Aider is open-source, your total cost depends entirely on which LLM you use. API usage is billed by your model provider. Running a local model with Ollama costs nothing beyond your hardware. This flexibility makes Aider the most customizable tool on the list, but it also means more setup work. You need to configure API keys, choose your model, and get comfortable with terminal workflows. There's no GUI, no one-click install, and no customer support team. The GitHub community fills that gap for many issues.
 
 **Pros:**
 - Completely free and open-source with Apache 2.0 license
@@ -281,18 +287,18 @@ Because Aider is open-source, your total cost depends entirely on which LLM you 
 
 ## 10. OpenAI Codex — Best for API Integration
 
-**Price:** Included with ChatGPT Plus ($20/mo) / Pro ($200/mo) / API: $1.50/1M input tokens, $6/1M output tokens
+**Price:** Included with ChatGPT Plus ($20/mo) / Pro (from $100/mo) / API: usage-based
 **Free Tier:** Limited access with free ChatGPT account
 
 OpenAI Codex is the latest iteration of OpenAI's coding AI, available both as a web-based agent in ChatGPT and as a CLI tool. The web version lets you describe coding tasks and Codex spins up a cloud sandbox, writes the code, runs tests, and delivers the result. The CLI version (Codex CLI) works locally in your terminal, similar to Claude Code. But where Codex really stands out is the API. If you're building developer tools, CI/CD pipelines, or automated code review systems, Codex's API gives you programmatic access to one of the most capable coding models available.
 
-The codex-mini-latest model on the Responses API runs at $1.50 per 1M input tokens and $6 per 1M output tokens, with a 75% prompt caching discount that makes repeat operations significantly cheaper. For individual developers, the easiest path is through a ChatGPT Plus subscription ($20/month), which includes both Codex Web and CLI access with usage limits. Power users can upgrade to ChatGPT Pro ($200/month) for higher capacity. Codex is aimed at isolated coding tasks such as generating boilerplate, writing tests, and creating API clients from documentation.
+API access is billed by usage; check OpenAI's pricing page for current model rates. For individual developers, the easiest path is through a ChatGPT Plus subscription ($20/month), which includes both Codex Web and CLI access with usage limits. Power users can upgrade to ChatGPT Pro (from $100/month, with $200 and $500 options) for higher capacity. Codex is aimed at isolated coding tasks such as generating boilerplate, writing tests, and creating API clients from documentation.
 
 The weakness is deep codebase understanding. Unlike Cursor, which indexes your entire project, Codex works best when you give it specific, well-scoped tasks with clear context. It's less effective for large-scale refactoring across dozens of files. The sandbox approach (spinning up a fresh environment for each task) means it doesn't accumulate project knowledge over a session. For API-driven automation, though, nothing else offers this combination of capability, pricing, and flexibility.
 
 **Pros:**
 - API access enables automated coding workflows, CI/CD integration, and custom tooling
-- Competitive API pricing with 75% prompt caching discount for repeat operations
+- Usage-based API pricing for automation
 - Available through ChatGPT subscription ($20/mo) or direct API, offering flexibility
 - Cloud sandbox approach means tasks run in isolated, clean environments
 
@@ -311,13 +317,13 @@ The weakness is deep codebase understanding. Unlike Cursor, which indexes your e
 
 | Tool | Price (Individual) | Free Tier | Best For | IDE Support | Key Feature |
 |------|-------------------|-----------|----------|-------------|-------------|
-| **Cursor** | $20/mo | Yes (limited) | Overall best AI editor | Standalone (VS Code fork) | Full-codebase indexing + agentic editing |
+| **Cursor (now Grok Build)** | $8/mo Plus; $30/mo Premium | Yes (limited) | Overall best AI editor | Standalone (VS Code fork) | Full-codebase indexing + agentic editing |
 | **GitHub Copilot** | $10/mo | Yes (2,000 completions) | GitHub workflows | VS Code, JetBrains, Neovim, Xcode | Fast inline completions |
-| **Claude Code** | $20/mo (Claude Pro) | Limited | Complex reasoning | Terminal (any editor) | Multi-step reasoning |
-| **Windsurf** | $15/mo | Yes (25 credits) | Budget-friendly AI editor | Standalone + VS Code, JetBrains | Cascade agentic assistant |
+| **Claude Code** | $20/mo (Claude Pro) | No | Complex reasoning | Terminal (any editor) | Multi-step reasoning |
+| **Windsurf (now Devin Desktop)** | $20/mo | Yes (light quota) | Budget-friendly AI editor | Standalone + VS Code, JetBrains | Cascade agentic assistant |
 | **Amazon Q Developer** | $19/user/mo | Yes (50 requests) | AWS development | VS Code, JetBrains, Eclipse | AWS cloud integration |
-| **Tabnine** | $59/user/mo | No | Enterprise privacy | All major IDEs | Air-gapped on-prem deployment |
-| **Cody (Sourcegraph)** | $49/user/mo | No | Large codebases | VS Code, JetBrains | Cross-repo code intelligence |
+| **Tabnine** | ~$59/user/mo (unconfirmed) | No | Enterprise privacy | All major IDEs | Air-gapped on-prem deployment |
+| **Cody (Sourcegraph)** | From $16K/year; ends Jan 31, 2027 | No | Large codebases | VS Code, JetBrains | Cross-repo code intelligence |
 | **Replit AI** | $20/mo | Yes (trial) | Beginners/prototyping | Browser-based | Zero-setup app building |
 | **Aider** | Free (open-source) | N/A (it's free) | Open-source enthusiasts | Terminal (any editor) | Git-native AI pair programming |
 | **OpenAI Codex** | $20/mo (ChatGPT Plus) | Limited | API integration | Terminal + web | Programmatic API access |
@@ -337,7 +343,7 @@ For each tool, we compared:
 - **Context understanding:** How the tool is designed to handle project structure beyond the current file
 - **Cost:** Published pricing for a full-time developer workflow
 
-Pricing was verified directly from official pricing pages in January 2026.
+Pricing was first checked in January 2026; several prices were updated in December 2026.
 
 ## FAQ
 
@@ -351,11 +357,11 @@ Yes, and many developers do. A popular combination is using [Cursor](/tools/curs
 
 ### Are AI coding tools worth paying for, or should I stick with free tiers?
 
-Free tiers are fine for occasional use and evaluation. But if you code for more than a few hours per day, paid plans pay for themselves quickly. [GitHub Copilot Pro](/tools/github-copilot) at $10/month is the lowest-risk upgrade: unlimited completions can save time every day, which can easily be worth more than $10 of your time. If you need agentic features (multi-file edits, autonomous tasks), [Cursor Pro](/tools/cursor) at $20/month is the sweet spot before you jump to premium tiers.
+Free tiers are fine for occasional use and evaluation. But if you code for more than a few hours per day, paid plans pay for themselves quickly. [GitHub Copilot Pro](/tools/github-copilot) at $10/month is the lowest-risk upgrade: unlimited completions can save time every day, which can easily be worth more than $10 of your time. If you need agentic features (multi-file edits, autonomous tasks), [Grok Build, formerly Cursor](/tools/cursor), starts at $8/month (Plus); Premium at $30/month is the closest match to the old Pro plan.
 
 ### What happened to Codeium? Is Windsurf the same thing?
 
-Codeium rebranded to Windsurf in late 2024 and launched a standalone AI code editor alongside its existing extensions. The core AI technology is the same, but the editor now includes Cascade, an agentic assistant that can handle multi-step tasks. If you were using Codeium's free extensions, those features are still available under the Windsurf name. Check our [coding tools category](/category/coding) for more details on the transition.
+Codeium rebranded to Windsurf in late 2024 and launched a standalone AI code editor alongside its existing extensions. The core AI technology is the same, but the editor now includes Cascade, an agentic assistant that can handle multi-step tasks. Windsurf has since been renamed Devin Desktop, so check its docs if you still use the old Codeium extensions. Check our [coding tools category](/category/coding) for more details on the transition.
 
 ---
 
@@ -366,7 +372,7 @@ Codeium rebranded to Windsurf in late 2024 and launched a standalone AI code edi
 ## Compare AI Coding Tools Head-to-Head
 
 - [Cursor vs GitHub Copilot vs Claude Code vs Codeium](/blog/cursor-vs-copilot-vs-claude-vs-codeium-2026) — the definitive 4-way comparison
-- [Is Cursor Worth $20/mo?](/blog/is-cursor-worth-it-2026) — honest ROI breakdown
+- [Is Cursor Worth It?](/blog/is-cursor-worth-it-2026) — honest ROI breakdown
 - [Cursor vs Windsurf](/blog/cursor-vs-windsurf-2026) — speed vs depth
 - [Best AI Coding Agents 2026](/blog/best-ai-coding-agents-2026) — agentic tools specifically
 - [Compare any two coding tools side by side](/compare)

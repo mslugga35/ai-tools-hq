@@ -29,9 +29,9 @@ We researched ten leading research platforms and compared how they fit common ac
 
 **What it's best for:** Quick literature overviews, competitive intelligence, and understanding the current state of a topic.
 
-**Pricing:** Free (limited), Pro ($20/mo), Pro Max ($200/mo).
+**Pricing:** Free (limited), Pro ($20/mo billed monthly), Max ($200/mo).
 
-**Free trial:** 4 daily searches on free tier; Pro and Pro Max are subscription-based.
+**Free trial:** The free tier includes a limited number of Pro Searches; Pro and Max are subscription-based.
 
 **Best AI feature:** Perplexity's research mode retrieves and synthesizes information from multiple sources, then generates a detailed report with citations. It reads dozens of papers and creates a coherent summary—something that normally takes hours of manual work.
 
@@ -39,7 +39,7 @@ Perplexity Pro is designed to work like a research assistant who reads faster th
 
 Perplexity's research mode is built for requests like "summarize the approaches to zero-shot learning since 2023," returning a synthesis with linked citations that you can check.
 
-The Pro Max tier ($200/mo) adds document upload and collaboration, but for individual researchers, Pro is sufficient. The usual caution with AI synthesizers applies: they can conflate papers or misattribute claims—it's a synthesizer, not a primary source reader. For rapid understanding of a field, it's excellent. For legal or medical research where errors are costly, you need human verification.
+The Max tier ($200/mo) adds higher usage limits and more advanced features, but for individual researchers, Pro is sufficient. The usual caution with AI synthesizers applies: they can conflate papers or misattribute claims—it's a synthesizer, not a primary source reader. For rapid understanding of a field, it's excellent. For legal or medical research where errors are costly, you need human verification.
 
 **Pros:**
 - Fast synthesis across dozens of papers
@@ -52,7 +52,7 @@ The Pro Max tier ($200/mo) adds document upload and collaboration, but for indiv
 **Cons:**
 - Can conflate different papers (a common risk with AI synthesizers)
 - Not suitable for medical/legal research without verification
-- Pro Max pricing is steep
+- Max pricing is steep
 - Limited ability to deeply customize search
 - Citations may lack specificity (such as page numbers)
 
@@ -64,9 +64,9 @@ The Pro Max tier ($200/mo) adds document upload and collaboration, but for indiv
 
 **What it's best for:** Understanding the strength of claims by analyzing how papers are cited by subsequent work.
 
-**Pricing:** Free (limited), Premium ($199/mo), Enterprise (custom).
+**Pricing:** Basic ($12/mo billed yearly), Pro ($40/mo billed yearly, or $50 billed monthly), Enterprise (custom).
 
-**Free trial:** Free tier is permanent; Premium available with trial.
+**Free trial:** 7-day trial; the pricing page lists no free plan.
 
 **Best AI feature:** Scite uses AI to categorize every citation as supporting, contradicting, or simply mentioning the cited work. It then flags papers that make claims unsupported by their citations or that cite contradictory evidence.
 
@@ -74,7 +74,7 @@ Scite solves a specific but critical problem: citation context. In traditional l
 
 The platform is particularly valuable for identifying "citation cascades"—where an incorrect claim spreads through the literature because subsequent papers cite the original without checking it themselves. Scite's AI reads the citations and flags these.
 
-The free tier gives you limited citation analysis. The Premium tier ($199/mo) unlocks unlimited reports and filtering. It's expensive for individual researchers, but for systematic reviews or any research claiming to be comprehensive, Scite is worth the cost. Its purpose is to help teams avoid building findings on shaky evidence.
+The Basic plan covers search and Smart Citation reports; the Pro tier ($40/mo billed yearly) adds larger collections, API credit and patent, clinical trial and grant datasets. It's expensive for individual researchers, but for systematic reviews or any research claiming to be comprehensive, Scite is worth the cost. Its purpose is to help teams avoid building findings on shaky evidence.
 
 **Pros:**
 - Built specifically to analyze citation context
@@ -84,10 +84,10 @@ The free tier gives you limited citation analysis. The Premium tier ($199/mo) un
 - Powerful filtering (supporting vs. contradicting vs. mentioning)
 
 **Cons:**
-- Expensive at $199/mo (though more affordable for teams)
+- Pro is expensive at $50/mo billed monthly ($40 billed yearly)
 - Limited coverage of papers published before 2015
 - AI citation classification occasionally misses nuance
-- Premium features require subscription
+- Requires a subscription after the 7-day trial
 - Best suited to quantitative research (less useful for humanities)
 
 **Best for:** Systematic reviewers, meta-analysts, and researchers who need to verify the strength of claims in the literature.
@@ -98,9 +98,9 @@ The free tier gives you limited citation analysis. The Premium tier ($199/mo) un
 
 **What it's best for:** Accelerating literature reviews by using AI to read abstracts and extract key findings.
 
-**Pricing:** Free (limited), Unlimited ($240/year per user).
+**Pricing:** Free (limited), Pro ($49/mo, billed $588 annually), Scale ($229/mo, billed $2,748 annually).
 
-**Free trial:** 10 paper analyses per month free; Unlimited subscription is monthly commitment.
+**Free trial:** Free plan has unlimited paper search and summaries, with limited Research Agent and Reports usage.
 
 **Best AI feature:** Elicit's highlight system uses AI to extract specific findings from papers and flag whether findings are quantitative or qualitative, whether they're primary results or secondary observations, and how confident the system is in the extraction.
 
@@ -116,12 +116,12 @@ The interface is clean and the workflow is optimized for the literature review p
 - Specifically designed for academic research
 - Handles abstracts and full texts
 - Integrates with Zotero and other reference managers
-- Affordable ($240/year)
+- Free Basic plan includes unlimited paper search and summaries
 
 **Cons:**
 - Accuracy varies by field (better for natural science, weaker for humanities)
 - Still misses nuanced findings occasionally
-- No built-in PDF upload (requires abstracts or full text)
+- Research Agent and Report use is capped on the free plan
 - Small team (slow feature development)
 - Best suited to empirical research with clear findings
 
@@ -133,9 +133,9 @@ The interface is clean and the workflow is optimized for the literature review p
 
 **What it's best for:** Visualizing the relationships between papers and discovering related work through citation networks.
 
-**Pricing:** Free (limited), Unlimited ($9.99/mo).
+**Pricing:** Free (5 graphs per month), Academic ($6/mo, billed $72 annually), Business ($20/mo, billed $240 annually).
 
-**Free trial:** Yes, 5 free analyses per month.
+**Free trial:** Yes, 5 free graphs per month.
 
 **Best AI feature:** Connected Papers builds an interactive graph showing how papers relate through citation patterns. Papers are positioned based on semantic similarity and citation frequency—papers that cite each other or share citations appear closer together.
 
@@ -149,7 +149,7 @@ The weakness is that it doesn't read the papers or evaluate their quality. It ju
 - Visual discovery is intuitive and reveals unexpected connections
 - Works for finding both seminal papers and recent work
 - Clean, intuitive interface
-- Affordable unlimited ($9.99/mo)
+- Affordable unlimited graphs (Academic $6/mo, billed annually)
 - Highlights related papers, prior work, and future directions separately
 
 **Cons:**
@@ -203,7 +203,7 @@ The strength is comprehensiveness and cost (free). The weakness is that it's not
 
 **What it's best for:** Teams working on literature reviews together with shared collections and real-time collaboration.
 
-**Pricing:** Free (basic), Professional ($9.99/mo), Team ($99/mo).
+**Pricing:** Free (basic), RR+ ($12.50/mo billed monthly, or $120/year billed yearly). ResearchRabbit has been owned by Litmaps since 2025.
 
 **Free trial:** Freemium model; upgrade anytime.
 
@@ -213,7 +213,7 @@ Research Rabbit is a collaborative alternative to traditional reference managers
 
 The strength is collaboration. Multiple team members can work on the same collection, comment on papers, and sync their progress.
 
-The weakness is that it's newer and smaller than competitors. The integration with other tools is limited. The free tier is fairly generous, but some advanced features (like the semantic recommendations) require Professional tier.
+The weakness is that it's smaller than the big reference managers. The integration with other tools is limited. The free tier is fairly generous, but larger seed-paper sets and extra filtering require the RR+ tier.
 
 **Pros:**
 - Excellent collaboration features
@@ -238,7 +238,7 @@ The weakness is that it's newer and smaller than competitors. The integration wi
 
 **What it's best for:** Understanding the temporal evolution of a research field and discovering seminal papers.
 
-**Pricing:** Free (with limitations), Pro ($12/mo), Pro+ ($25/mo).
+**Pricing:** Free (with limitations), Pro ($10/mo billed monthly, or $120/year), Team (contact them).
 
 **Free trial:** Free tier is permanent; premium plans with trial available.
 
@@ -255,7 +255,7 @@ The weakness is that it's visualization-first and analysis-second. You see the m
 - Shows field evolution clearly
 - Identifies seminal and influential papers
 - Free tier is genuinely useful
-- Affordable pro plans ($12-25/mo)
+- Affordable Pro plan ($10/mo billed monthly)
 - Great for presentations and teaching
 
 **Cons:**
@@ -273,9 +273,9 @@ The weakness is that it's visualization-first and analysis-second. You see the m
 
 **What it's best for:** Finding what research consensus exists on a specific question across many papers.
 
-**Pricing:** Free (limited), Pro ($20/mo).
+**Pricing:** Free (limited), Pro ($20/mo billed monthly).
 
-**Free trial:** 20 searches free per month.
+**Free trial:** The free plan has limited monthly usage; check Consensus for the current allowance.
 
 **Best AI feature:** Consensus uses AI to extract specific claims from papers and aggregate them. Ask "does caffeine improve cognitive performance?" and it returns citations from multiple studies with the specific finding, and tells you if research agrees or disagrees.
 
@@ -290,7 +290,7 @@ The weakness is that it only reads abstracts (not full papers), so it misses nua
 - Claims are cited with links to papers
 - Distinguishes supporting vs. contradicting evidence
 - Works well for health and science questions
-- Affordable free tier (20/mo) and pro ($20/mo)
+- Limited free tier, and Pro at $20/mo billed monthly
 - Highlights timeline and changing opinions
 
 **Cons:**
@@ -304,39 +304,9 @@ The weakness is that it only reads abstracts (not full papers), so it misses nua
 
 ---
 
-## 9. Iris.ai — Best for AI-Powered Exploration
+## 9. Iris.ai — Now an Enterprise Product
 
-**What it's best for:** Exploring research topics without a specific starting point, discovering unexpected connections.
-
-**Pricing:** Free (limited), Enterprise (custom).
-
-**Free trial:** Free tier is permanent.
-
-**Best AI feature:** Iris's explorer tool lets you start with a concept (e.g., "climate change") and automatically branches into related concepts, papers, and research directions. It's like having a researcher guide you through a field.
-
-Iris.ai takes a different approach: instead of search-based discovery, it uses AI to explore. Start with a concept and Iris suggests related concepts, influential papers, and research questions. The interface is conversational—it feels like discussing the topic with a knowledgeable colleague.
-
-Iris is designed to suggest research threads you might not have considered for a broad topic such as machine learning ethics, and to help structure thinking about a complex space.
-
-The weakness is that Iris is less useful once you know what you're looking for. It's best for initial exploration and topic understanding, not for focused literature work.
-
-**Pros:**
-- Excellent for topic exploration and ideation
-- Suggests unexpected connections
-- Conversational, engaging interface
-- Works across many disciplines
-- Free tier is substantial
-- Good for brainstorming and planning research
-
-**Cons:**
-- Less useful for focused literature review
-- No integration with reference managers
-- Limited paper retrieval (mostly pointers to papers)
-- Accuracy varies by field
-- Best for breadth, not depth
-- Small team (slow feature updates)
-
-**Best for:** Researchers exploring new topics and looking to understand the landscape before diving deep.
+Iris.ai's website now lists only enterprise products (Axion, Neuralith and RSpace) with demo requests. We could not find the free research explorer that individual researchers used, so we no longer recommend it here. For topic exploration, try Connected Papers or Litmaps.
 
 ---
 
@@ -344,9 +314,9 @@ The weakness is that Iris is less useful once you know what you're looking for. 
 
 **What it's best for:** Quickly understanding the key findings, methods, and limitations of individual papers.
 
-**Pricing:** Free (limited), Pro ($9.99/mo), Pro+ ($19.99/mo).
+**Pricing:** Free (limited) and paid plans; see Scholarcy's site for current prices.
 
-**Free trial:** 5 free summaries per month.
+**Free trial:** A limited number of free summaries.
 
 **Best AI feature:** Scholarcy reads a paper and generates a structured summary highlighting objectives, methods, results, limitations, and key figures. It also extracts key findings and creates flashcards for studying.
 
@@ -359,10 +329,10 @@ The weakness is that it's a single-paper tool. It doesn't help with literature r
 **Pros:**
 - Fast paper summarization (seconds)
 - Structured, useful summaries
-- Extracts limitations and limitations without reading full text
+- Surfaces limitations without you reading the full text
 - Flashcard generation for studying
 - Works with PDFs and arXiv links
-- Affordable ($9.99-19.99/mo)
+- Free tier lets you try it first
 
 **Cons:**
 - Only summarizes individual papers
@@ -380,7 +350,7 @@ The weakness is that it's a single-paper tool. It doesn't help with literature r
 
 The best research tool depends on your phase of research and your priorities.
 
-**Starting exploration?** Use Semantic Scholar (free) to discover papers, then Iris.ai or Litmaps to understand the field structure. These tools are great for initial orientation.
+**Starting exploration?** Use Semantic Scholar (free) to discover papers, then Connected Papers or Litmaps to understand the field structure. These tools are great for initial orientation.
 
 **Doing a literature review?** Combine Elicit (to extract findings from papers) with Scite (to verify citation strength). For rapid overviews, Perplexity Pro is excellent.
 
@@ -414,6 +384,6 @@ Research in 2026 is faster and more accessible than ever before. A researcher wi
 
 The tools that work best combine AI efficiency (finding, reading, extracting) with human judgment (validating, synthesizing, integrating into your research narrative). Expect to use 2-3 specialized tools rather than looking for one platform.
 
-The free options (Semantic Scholar, free tier of Elicit, free tier of Research Rabbit) are legitimately useful. If you're starting out or experimenting, you can build a solid workflow for $20-30/month. For comprehensive research with team collaboration, budget $50-100/month.
+The free options (Semantic Scholar, free tier of Elicit, free tier of Research Rabbit) are legitimately useful. If you're starting out or experimenting, you can build a solid workflow for $20-30/month. For comprehensive research with team collaboration, budget roughly $70-120 per person per month (for example Scite Pro, Perplexity Pro and Elicit Pro).
 
 Most importantly: these tools are accelerators, not replacements. They make you faster, but you're still the researcher. Use them to amplify your thinking, not to automate it away.

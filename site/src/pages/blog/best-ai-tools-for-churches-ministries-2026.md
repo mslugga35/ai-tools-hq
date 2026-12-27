@@ -9,9 +9,9 @@ faqs:
   - question: "Can churches use AI tools and still maintain authentic ministry?"
     answer: "Absolutely. AI tools handle administrative overhead—like member communications, volunteer scheduling, and giving tracking—freeing up pastors and staff to focus on pastoral care, spiritual development, and meaningful relationships. The technology amplifies human connection rather than replacing it."
   - question: "Are these tools secure for sensitive member data?"
-    answer: "Most church-specific tools (Planning Center, Tithe.ly, Pushpay, Subsplash) include HIPAA-adjacent compliance, encryption, and role-based access controls. Always verify the vendor's security documentation and ensure backups are enabled before deploying."
+    answer: "Church platforms typically offer account logins and role-based access, but security features differ. Check each vendor's security documentation for encryption, access controls and backups before you upload member data."
   - question: "What's the typical implementation timeline?"
-    answer: "Simple tools like Text In Church can be running in hours. Full church management systems (Planning Center, Breeze) typically require 2–4 weeks for data migration, staff training, and configuration. Budget 10–20 staff hours for setup."
+    answer: "Simple tools like Text In Church can be running quickly. Full church management systems (Planning Center, Breeze) take longer because of data migration, staff training, and configuration. Ask the vendor for a realistic timeline for your size."
   - question: "Do these tools work for small churches with limited budgets?"
     answer: "Yes. Many platforms offer free tiers or discounted nonprofit pricing (Tithe.ly, Subsplash, Breeze). Start with one core tool (giving or communications) and expand as your congregation grows."
   - question: "Can AI really improve volunteer engagement and retention?"
@@ -28,18 +28,18 @@ AI-powered tools are reshaping how ministries operate. They automate repetitive 
 
 | Tool | Best For | Starting Price | Free Trial | Ease of Setup |
 |------|----------|---|---|---|
-| Planning Center | Comprehensive church management | Free–$350+/mo | Yes (full access) | Moderate |
-| Tithe.ly | Digital giving + member app | Free–$200+/mo | Yes (30 days) | Easy |
+| Planning Center | Comprehensive church management | Free tiers; paid plans priced per product | Free tiers | Moderate |
+| Tithe.ly | Digital giving + member app | Free–$119/mo | Yes (30 days) | Easy |
 | Pushpay | Mobile giving + donor insights | Custom quote | Yes (demo) | Moderate |
-| Subsplash | Church app + AI content | Free–$300+/mo | Yes (14 days) | Easy |
-| Breeze ChMS | Simple, intuitive management | Free–$100+/mo | Yes (full access) | Very easy |
-| Faithlife/Proclaim | Worship media + sermon prep | $30–$100+/mo | Yes (free tier) | Easy–Moderate |
+| Subsplash | Church app + AI content | Free giving; app plans quoted | Yes (14 days) | Easy |
+| Breeze ChMS | Simple, intuitive management | $72–$119/mo (giving alone is free) | Yes (30 days) | Very easy |
+| Faithlife/Proclaim | Worship presentation + media | About $27/mo and up (not confirmed on the maker's site) | Ask Logos | Easy–Moderate |
 | Church Community Builder | Discipleship + small groups | Custom quote | Yes (demo) | Moderate |
-| Text In Church | SMS + email communications | $49–$299+/mo | Yes (7 days) | Very easy |
+| Text In Church | SMS + email communications | From $30/mo | Yes (14 days) | Very easy |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why Planning Center is Our Top Pick</h3>
-  <p>Planning Center strikes the best balance of depth, usability, and price for growing churches. Its modular design lets you start with just Services (worship planning) or People (member directory) and expand to Giving, Groups, and Registrations as you scale. The AI-assisted workflow suggestions—like intelligent volunteer assignments based on skill and availability—save hours of administrative overhead each week. Free access for staff and volunteers (you only pay for leaders) keeps costs predictable. And a massive user community means nearly every implementation question has an answer.</p>
+  <p>Planning Center strikes a good balance of depth, usability, and price for growing churches. Its modular design lets you start with just Services (worship planning) or People (member directory) and expand to Giving, Groups, and Registrations as you scale. Its scheduling tools help match volunteers to roles and availability. Products have free tiers and paid levels, so you only pay for what you outgrow.</p>
 </div>
 
 ## 1. Planning Center: The Complete Church Operating System
@@ -60,11 +60,10 @@ Planning Center is a modular suite of tools that churches use to manage every op
 ### Pricing
 
 Planning Center uses a unique "free core + tiered add-ons" model:
-- **Free tier**: Up to 5 staff can access all modules; unlimited members get read-only mobile access
-- **Starter**: $99–$149/month (full staff access, advanced reporting)
-- **Standard & Premium**: $199–$350+/month (larger teams, advanced features like API access)
+- **Free tier**: Set per product. People is free and unlimited; others have small limits (Services 5 team members, Giving 10 donations a month, Groups 15 members)
+- **Paid plans**: Priced per product and by size; check Planning Center's pricing page for your numbers
 
-No setup fees; month-to-month contracts.
+No contracts; cancel anytime.
 
 ### Pros
 
@@ -91,7 +90,7 @@ No setup fees; month-to-month contracts.
 
 ### Our Verdict
 
-Planning Center is the top pick for most churches because it solves the 80/20 problem: you get comprehensive management without overwhelming complexity, you only pay for what you use, and the free tier keeps initial risk low. The AI-assisted volunteer workflows alone save churches 5–10 hours per week in scheduling coordination. If your church is ready to graduate from spreadsheets but isn't ready for a six-month enterprise implementation, Planning Center is the natural choice.
+Planning Center is the top pick for most churches because you get broad management without overwhelming complexity, you only pay for the products you use, and the free tiers keep initial risk low. If your church is ready to graduate from spreadsheets but isn't ready for a long enterprise implementation, Planning Center is a natural choice.
 
 ---
 
@@ -107,16 +106,16 @@ Tithe.ly combines a modern giving platform (web, mobile app, text-to-give) with 
 - **Multiple giving channels**: Online, mobile app, text, QR codes, in-app giving, and even recurring automatic withdrawals
 - **Church app**: Members download your branded app to give, see the calendar, read announcements, and submit prayer requests
 - **AI engagement insights**: Dashboard shows which members are drifting, giving trends, and "at-risk" indicators based on app activity and giving patterns
-- **Payment processing**: Low fees on card transactions (2.2% + 30¢ ACH; custom rates for large donors)
+- **Payment processing**: Processing fees apply to card and ACH gifts; check current rates
 - **Integrated livestreaming**: Host or embed YouTube/Facebook streams directly in the app
 
 ### Pricing
 
-- **Free tier**: Up to 500 members; basic giving + app (limited features)
-- **Starter**: $79–$129/month (priority support, advanced analytics, white-label app)
-- **Growth & Scale**: $179–$299+/month (API access, multiple giving pages, custom branding)
+- **Free tier**: Giving at $0/month plus processing fees
+- **Separate products**: Church Management $72/month, Mobile Church App $89/month, Website $19/month
+- **All Access**: $119/month for all five products
 
-Most churches pay $79–$150/month after free tier.
+Paid plans come with a 30-day free trial.
 
 ### Pros
 
@@ -124,7 +123,7 @@ Most churches pay $79–$150/month after free tier.
 - Giving features are excellent—multiple channels, recurring giving, low fees
 - AI dashboard flags at-risk members and giving patterns to inform pastoral outreach
 - Easy migration from existing giving platforms (data import assistance)
-- Fast implementation—many churches go live in 1–2 weeks
+- Setup is usually simpler than a full church management system
 - Strong support community and frequent feature updates
 
 ### Cons
@@ -151,7 +150,7 @@ Tithe.ly excels at the giving + app combination. If your church's primary pain p
 
 ### What It Does
 
-Pushpay is the go-to platform for churches and nonprofits that need enterprise-grade giving infrastructure coupled with AI-driven donor analytics. It's used by churches ranging from 200 members to 5,000+, and by large nonprofits managing complex fundraising campaigns.
+Pushpay is the go-to platform for churches and nonprofits that need enterprise-grade giving infrastructure coupled with AI-driven donor analytics. It's aimed at churches and large nonprofits managing complex fundraising campaigns.
 
 ### Key Features
 
@@ -165,17 +164,16 @@ Pushpay is the go-to platform for churches and nonprofits that need enterprise-g
 
 ### Pricing
 
-Pushpay doesn't publish standard pricing; all plans are custom quotes based on giving volume and team size. Expect:
-- **Small churches (< $200K annual giving)**: $500–$1500/month
-- **Mid churches ($200K–$1M)**: $1500–$3000/month
-- **Large organizations ($1M+)**: $3000+/month + revenue share on large gifts
+Pushpay doesn't publish prices; ask for a quote.
+- **Have ready**: your annual giving volume and team size
+- **Ask about**: processing fees, setup costs and contract length
 
 ### Pros
 
 - Donor intelligence is unmatched—real AI-powered predictions improve giving strategies
 - Handles complex, multi-channel giving infrastructure at scale
 - Excellent for capital campaigns and major donor tracking
-- Strong compliance and security (PCI-DSS level 1, SOC 2)
+- Security and compliance documentation available on request (check PCI status)
 - Dedicated account management and training included
 - Integrates with major accounting software (QuickBooks, Blackbaud)
 
@@ -183,7 +181,7 @@ Pushpay doesn't publish standard pricing; all plans are custom quotes based on g
 
 - Pricing is opaque and requires a sales call—budget surprises are common
 - Overkill for small churches; the feature set is enterprise-focused
-- Implementation can take 4–8 weeks for complex migrations
+- Migration and setup take planning for complex accounts
 - Learning curve is steep for non-technical finance staff
 - Vendor lock-in due to complexity and data migration costs
 
@@ -220,20 +218,20 @@ Subsplash builds branded church apps that combine giving, streaming, member comm
 
 ### Pricing
 
-- **Starter**: $99–$149/month (basic app, giving, streaming)
-- **Growth**: $199–$299/month (advanced analytics, custom branding, API)
-- **Scale**: $399+/month (white-label, high-volume transactions, dedicated support)
+- **Subsplash Giving**: $0/month (processing fees apply)
+- **Subsplash One**: quoted, based on church size and usage
+- **Enterprise**: quoted
 
-Most churches pay $99–$199/month.
+Subsplash does not publish app plan prices, so ask for a quote before comparing.
 
 ### Pros
 
 - App design is modern and user-friendly—higher adoption rate than legacy church platforms
 - AI-recommended content genuinely increases member engagement and repeat visits
 - Excellent streaming quality and reliability for live services
-- Very fast onboarding—many churches live in 1 week
-- Affordable compared to Planning Center or Pushpay
-- Strong free tier option for very small churches
+- Onboarding is usually quick
+- Giving starts at $0/month
+- Free giving option for very small churches
 
 ### Cons
 
@@ -252,11 +250,11 @@ Most churches pay $99–$199/month.
 
 ### Our Verdict
 
-Subsplash is the Goldilocks option: better-designed than Tithe.ly's app, simpler than Planning Center, more affordable than Pushpay. The AI-recommended content is a clever way to increase member engagement—it's not transformational, but it works. If your church needs a modern app and you're already managing people/volunteers/services elsewhere, Subsplash is an excellent choice. If you need one integrated system to do everything, start with Planning Center instead.
+Subsplash is the Goldilocks option: better-designed than Tithe.ly's app, and simpler than Planning Center. The AI-recommended content is a clever way to increase member engagement—it's not transformational, but it works. If your church needs a modern app and you're already managing people/volunteers/services elsewhere, Subsplash is an excellent choice. If you need one integrated system to do everything, start with Planning Center instead.
 
 ---
 
-## 5. Breeze ChMS: Simple, Free, and Surprisingly Powerful
+## 5. Breeze ChMS: Simple, Flat-Priced, and Surprisingly Powerful
 
 ### What It Does
 
@@ -275,15 +273,15 @@ Breeze is a lightweight church management system focused on simplicity and affor
 
 ### Pricing
 
-- **Free**: Unlimited members, basic giving, directory, attendance (no payment processing)
-- **Giving plan**: $49–$99/month (payment processing, recurring donations, giving analytics)
-- **All-in plan**: $99–$129/month (all features, giving, advanced analytics, priority support)
+- **Giving**: $0/month (processing fees apply)
+- **Church Management + Free Giving**: $72/month flat
+- **Bundle**: $119/month (adds worship tools, church apps and websites)
 
-Most churches with 50–200 members run on the free tier indefinitely or upgrade to Giving plan ($49/mo) only when needed.
+There is no free church management plan; you get a 30-day free trial.
 
 ### Pros
 
-- Genuinely free option doesn't expire—no restrictions except payment processing
+- Giving costs $0/month, and management is one flat price
 - Interface is intuitive; most users need minimal training
 - Excellent value at any price point
 - Smart follow-up suggestions reduce pastor workload ("this person visited 3x and hasn't given; consider reaching out")
@@ -309,7 +307,7 @@ Most churches with 50–200 members run on the free tier indefinitely or upgrade
 
 ### Our Verdict
 
-Breeze is a hidden gem. For under $50/month (or free if you don't process donations), you get a genuinely functional church management system that covers 70% of what most small churches need. The smart follow-up suggestions powered by simple AI rules (member visited 3x, attend dropped, etc.) save pastors real time. If your church is struggling to digitize at all, start with Breeze's free tier. You'll likely stay there for years unless you grow to 300+ members or develop complex operational needs.
+Breeze is a hidden gem. For $72/month flat, you get a functional church management system that covers what many small churches need. The smart follow-up suggestions (member visited 3x, attendance dropped, etc.) can save pastors time. If your church is struggling to digitize at all, try Breeze's 30-day free trial. The flat price does not rise as your church grows.
 
 ---
 
@@ -317,40 +315,39 @@ Breeze is a hidden gem. For under $50/month (or free if you don't process donati
 
 ### What It Does
 
-Faithlife (parent company) offers Proclaim, a worship presentation and media tool designed specifically for churches. It handles the "song + sermon + visuals" layer of a service, with integrated AI tools to help pastors prepare sermons faster.
+Faithlife (now under the Logos name) offers Proclaim, a worship presentation and media tool designed for churches. It handles the "song + sermon + visuals" layer of a service and works alongside Logos Bible software.
 
 ### Key Features
 
 - **Proclaim presenter**: Lyrics, scripture, sermon notes, and countdown timers on one screen; operator controls on another
-- **Sermon prep AI**: AI-powered outline suggestions, commentary summaries, and illustration recommendations based on your text
-- **Song library**: Access to 100K+ church songs with chord charts and CCLI integration
+- **Sermon prep**: Pairs with Logos for study; check what AI help your plan includes
+- **Song library**: Church songs with CCLI reporting support
 - **Scripture integration**: Logos Bible software integration (if you have a Logos account) for instant passage lookup and commentary
 - **Visual themes**: Pre-built templates for slides with music and scripture
 - **Operator app**: Remote control via mobile app for song advancement and timer management
-- **Logos library access**: Entire Logos Bible software library available within Proclaim (optional paid upgrade)
+- **Logos library access**: Available if you also buy Logos Bible software
 
 ### Pricing
 
-- **Proclaim only**: $30/month (standalone presentation tool)
-- **Proclaim + Logos Essential**: $55/month (includes basic Bible software)
-- **Proclaim + Logos Premium**: $100+/month (full commentary library and advanced Bible tools)
+- **Proclaim**: about $27/month and up (not confirmed on the maker's site)
+- **Logos Bible software**: sold separately
 
-Many churches just use Proclaim ($30/mo) without upgrading to Logos.
+Check the current Proclaim plans and media add-ons on its pricing page before you budget.
 
 ### Pros
 
-- Sermon prep AI genuinely saves pastors 5–10 hours per sermon (outline suggestions, commentary summaries)
-- Exceptional song library with real-time lyrics and chord chart integration
+- Keeps slides, lyrics and scripture in one place
+- Song library with lyrics support
 - Mobile operator app makes it easy to hand control to a tech-savvy volunteer
 - Logos integration is unmatched for pastors who study Greek/Hebrew
 - Modern, polished interface compared to older worship software
-- Free tier available (limited to one service per week)
+- Easy for volunteers to learn the basics
 
 ### Cons
 
 - Only handles the presentation layer—doesn't touch member management, giving, or communications
 - Requires separate planning tool (Planning Center Services module, Clover, etc.)
-- Learning curve for first-time users (takes 30–60 minutes)
+- Learning curve for first-time users
 - Logos commentary library is only valuable if you actively do deep Bible study
 - Mobile app for congregation (if you want members to follow along) is a paid add-on
 
@@ -364,7 +361,7 @@ Many churches just use Proclaim ($30/mo) without upgrading to Logos.
 
 ### Our Verdict
 
-Proclaim is best viewed as a specialized worship tool, not a church management system. If your church already uses Planning Center or another ChMS for operations, Proclaim ($30/mo) is an excellent addition for the worship service layer. The sermon prep AI is genuinely useful—it surfaces relevant commentary and illustration ideas automatically. If you're a pastor spending 15+ hours per week on sermon preparation, Proclaim + Logos pays for itself in time savings. However, if you need a single integrated system, Planning Center's Services module is simpler and more unified.
+Proclaim is best viewed as a specialized worship tool, not a church management system. If your church already uses Planning Center or another ChMS for operations, Proclaim is a sensible addition for the worship service layer. Pastors who already study in Logos get the most from it. However, if you need a single integrated system, Planning Center's Services module is simpler and more unified.
 
 ---
 
@@ -387,10 +384,10 @@ Church Community Builder (now owned by Pushpay) specializes in small group manag
 
 ### Pricing
 
-Church Community Builder pricing is custom (owned by Pushpay); most churches don't publish their costs. Expect:
-- **Small to mid (< $500K annual budget)**: $200–$500/month
-- **Larger organizations**: $500–$1500+/month
-- No setup fees; month-to-month or annual contracts available
+Church Community Builder doesn't publish prices; ask for a quote.
+- Ask how pricing scales with church size
+- Ask about setup fees
+- Ask whether contracts are monthly or annual
 
 ### Pros
 
@@ -403,11 +400,11 @@ Church Community Builder pricing is custom (owned by Pushpay); most churches don
 
 ### Cons
 
-- Pricing is high relative to Planning Center or Tithe.ly
+- No published price, so comparing costs takes a sales call
 - Requires sales call to get a quote—often a barrier for smaller churches
 - Overkill for churches that don't have robust small group infrastructure
 - Limited standalone value—best used alongside a main ChMS (Planning Center, Breeze)
-- Implementation timeline is 4–8 weeks due to customization requirements
+- Implementation takes planning because of customization
 
 ### Best For
 
@@ -419,7 +416,7 @@ Church Community Builder pricing is custom (owned by Pushpay); most churches don
 
 ### Our Verdict
 
-Church Community Builder is best paired with another system (Planning Center for operations + CCB for discipleship). If your church runs primarily on small groups and discipleship, CCB is worth the investment. However, for most churches, Planning Center's Groups module covers 80% of what CCB does at 20% of the cost. Only upgrade to CCB if small-group-driven growth is your explicit strategy and you have staff dedicated to discipleship.
+Church Community Builder is best paired with another system (Planning Center for operations + CCB for discipleship). If your church runs primarily on small groups and discipleship, CCB is worth a look. However, for many churches, Planning Center's Groups module covers the basics at lower cost. Only upgrade to CCB if small-group-driven growth is your explicit strategy and you have staff dedicated to discipleship.
 
 ---
 
@@ -443,18 +440,18 @@ Text In Church is a straightforward communications platform for churches that ne
 
 ### Pricing
 
-- **Starter**: $49/month (500 text credits, unlimited emails, basic scheduling)
-- **Growth**: $99/month (1500 text credits)
-- **Scale**: $199+/month (5000+ text credits, priority support, custom automation)
+- **Core**: $30/month for up to 500 text credits; $35 for 501–1,250
+- **Plus**: $45/month (501–1,250 credits)
+- **Suite**: $60/month (501–1,250 credits); bigger credit tiers cost more
 
-Most churches spend $49–$99/month depending on volume.
+Those are month-to-month prices. Paying yearly costs less (Core at 501–1,250 credits is $350 a year).
 
 ### Pros
 
 - Extremely simple setup—go live in hours, not days
-- Text open rates are 95%+ compared to email's 15–20%
+- Texts are usually seen quickly, often sooner than email
 - Two-way SMS enables real conversation (prayer requests, RSVP confirmations)
-- Volunteer reminders dramatically reduce no-shows (our data: 30–40% improvement)
+- Volunteer reminders can reduce no-shows
 - Birthday/anniversary automation feels personal and increases engagement
 - Affordable relative to full ChMS
 - Excellent for emergency communications (weather closures, last-minute info)
@@ -477,7 +474,7 @@ Most churches spend $49–$99/month depending on volume.
 
 ### Our Verdict
 
-Text In Church is a perfect complement tool. Don't expect it to replace your ChMS—it's a specialized communications layer. However, if 30% of your volunteers don't show up to their commitments, Text In Church will pay for itself with reminders alone. The two-way SMS feature is underrated; it turns broadcasts into conversations. Pair it with Planning Center or Breeze for a powerful, affordable tech stack.
+Text In Church is a perfect complement tool. Don't expect it to replace your ChMS: it's a specialized communications layer. However, if volunteers often miss their commitments, reminders are a cheap thing to try. The two-way SMS feature is underrated; it turns broadcasts into conversations. Pair it with Planning Center or Breeze for a powerful, affordable tech stack.
 
 ---
 
@@ -499,8 +496,8 @@ The right combination depends on your church's stage, size, and priorities. Here
 **If you're saying "volunteers keep missing their commitments"**
 → Text In Church (reminders) + Planning Center (smart scheduling)
 
-**If you're saying "our pastor spends 15+ hours prepping sermons"**
-→ Proclaim (sermon prep AI) + whatever your main ChMS is
+**If you're saying "our pastor spends long hours prepping sermons"**
+→ Logos for study, Proclaim for presentation, plus whatever your main ChMS is
 
 **If you're saying "our small group leaders need support and tracking"**
 → Planning Center Groups (basic) or Church Community Builder (advanced)
@@ -508,27 +505,27 @@ The right combination depends on your church's stage, size, and priorities. Here
 ### Budget Tiers
 
 **Tight budget (under $100/mo)**
-- Breeze (free or $49/mo for giving)
-- Text In Church ($49/mo for basics)
-- Proclaim ($30/mo)
+- Breeze ($72/mo; giving alone is free)
+- Text In Church ($30–35/mo for basics)
+- Proclaim (about $27/mo and up, not confirmed on the maker's site)
 
 **Moderate budget ($100–$300/mo)**
-- Planning Center ($99–$149/mo)
-- Tithe.ly ($79–$150/mo)
-- Subsplash ($99–$199/mo)
+- Planning Center (per-product pricing)
+- Tithe.ly ($72–$119/mo)
+- Subsplash (app plans quoted)
 - Text In Church + Planning Center combo
 
 **Enterprise budget ($300+/mo)**
-- Pushpay (custom, likely $500–$3000+/mo)
+- Pushpay (quote only)
 - Church Community Builder (custom)
 - Full multi-system stack (Planning Center + Proclaim + Text In Church + Subsplash)
 
 ### Implementation Timeline
 
-**Go live in 1 week**
-- Breeze, Tithe.ly, Subsplash, Text In Church, Proclaim (all solo)
+**Faster to set up**
+- Often quicker: Breeze, Tithe.ly, Subsplash, Text In Church, Proclaim (on their own)
 
-**Go live in 2–4 weeks**
+**Takes longer**
 - Planning Center (full migration)
 - Church Community Builder (customization)
 - Pushpay (data migration + training)
@@ -541,7 +538,7 @@ The right combination depends on your church's stage, size, and priorities. Here
 
 AI tools are reshaping church operations in 2026—automating the administrative overhead that distracts from spiritual care, surfacing insights from member data that inform pastoral strategy, and enabling volunteers with reminders and smart scheduling that reduce burnout. The best churches aren't using the most expensive tool; they're using the right combination of tools for their specific stage and priorities.
 
-Start with Planning Center if you want one integrated system, or Breeze if you're on a tight budget. Add Proclaim if sermon prep is a bottleneck. Add Text In Church if volunteer coordination is painful. Upgrade to Pushpay only when you're managing six-figure fundraising campaigns. The tools work best when they're focused—specialized tools that do one thing well, integrated together, outperform bloated monoliths every time.
+Start with Planning Center if you want one integrated system, or Breeze if you're on a tight budget. Add Proclaim for worship presentation. Add Text In Church if volunteer coordination is painful. Upgrade to Pushpay only when you're managing large fundraising campaigns. The tools work best when they're focused: specialized tools that do one thing well, integrated together, can outperform bloated all-in-one systems.
 
 Choose based on your church's specific pain points, not on feature lists. Train your team thoroughly. Give it 30 days before deciding. And remember: the goal is to free up your pastors and volunteers to focus on mission, not to digitize every process for its own sake.
 

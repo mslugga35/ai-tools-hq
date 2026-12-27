@@ -29,12 +29,12 @@ We compared the major platforms to find out which ones look strongest.
 
 ## 1. Synthesia - Best for Enterprise
 
-**Price:** $29/month (Starter) | $89/month (Creator) | Enterprise plans available
+**Price:** $19/month billed monthly, $14 billed annually (Starter) | $89/month billed monthly, $59 billed annually (Pro) | Enterprise plans available
 
 Synthesia is the market leader for good reason. It is known for lifelike AI avatars and supports 140+ languages — making it the top choice for corporate training, HR onboarding, and global communications.
 
 **Pros:**
-- 230+ AI avatars (or create a custom avatar of yourself)
+- 180+ AI avatars (or create a custom avatar of yourself)
 - 140+ languages with natural accents
 - Built-in screen recording and slide import
 - SOC 2 certified (enterprise security)
@@ -53,7 +53,7 @@ Synthesia is the market leader for good reason. It is known for lifelike AI avat
 
 ## 2. HeyGen - Best for Marketing
 
-**Price:** Free tier | $29/month (Creator) | $89/month (Business)
+**Price:** Free tier | $29/month billed monthly (Creator) | $149/month plus $20/seat/month billed monthly (Business)
 
 HeyGen has rapidly become the favorite for marketing teams. It competes directly with Synthesia, and it focuses on personalized video outreach — which can be a big time saver for sales teams.
 
@@ -64,7 +64,7 @@ HeyGen has rapidly become the favorite for marketing teams. It competes directly
 - Excellent talking photo feature
 
 **Cons:**
-- Free tier is quite limited (1 minute/month)
+- Free tier is quite limited (3 videos/month, up to 1 minute each)
 - Fewer enterprise compliance certifications than Synthesia
 - Some templates feel generic
 
@@ -76,13 +76,13 @@ HeyGen has rapidly become the favorite for marketing teams. It competes directly
 
 ## 3. Pictory - Best for Repurposing Content
 
-**Price:** $19/month (Starter) | $39/month (Professional) | $99/month (Teams)
+**Price:** $29/month billed monthly, $25 billed annually (Starter) | $59/month billed monthly, $35 billed annually (Professional) | $199/month billed monthly, $119 billed annually (Teams)
 
 Pictory's strength is transforming existing content into videos. Paste in a blog post URL and it automatically creates a narrated video with relevant stock footage. It's the fastest path from written content to publishable video.
 
 **Pros:**
 - Blog-to-video in minutes
-- Huge stock footage library (15M+ clips)
+- Huge stock footage library (18M+ clips on Professional and Teams)
 - Auto-captions and subtitles
 - Hootsuite/social media integration
 - Affordable entry price
@@ -125,7 +125,7 @@ Runway is the darling of the creative community. Its Gen-2 and Gen-3 models gene
 
 ## 5. Colossyan - Best for Training Videos
 
-**Price:** $27/month (Starter) | $99/month (Pro)
+**Price:** Free (Starter) | $59/month billed yearly (Professional) | Enterprise (custom)
 
 Colossyan is purpose-built for learning and development teams. It includes features like branching scenarios, quizzes, and SCORM export — things Synthesia and HeyGen don't natively offer.
 
@@ -133,7 +133,7 @@ Colossyan is purpose-built for learning and development teams. It includes featu
 - Built-in quiz and assessment creation
 - Branching scenarios for interactive training
 - SCORM/AICC export for LMS platforms
-- 70+ languages
+- Voices in 120+ languages
 - Collaborative editing
 
 **Cons:**
@@ -149,7 +149,7 @@ Colossyan is purpose-built for learning and development teams. It includes featu
 
 ## 6. InVideo AI - Best Free Option
 
-**Price:** Free tier | $25/month (Plus) | $60/month (Max)
+**Price:** Free tier | $20/month (Starter) | $60/month (Plus), billed monthly; less if billed yearly
 
 InVideo AI is the most accessible entry point into AI video creation. The free tier allows 10 videos/week with watermark — enough to evaluate if AI video fits your workflow before committing to a paid plan.
 
@@ -173,7 +173,7 @@ InVideo AI is the most accessible entry point into AI video creation. The free t
 
 ## 7. Lumen5 - Best for Social Media
 
-**Price:** Free tier | $29/month (Basic) | $79/month (Starter)
+**Price:** Free tier | $19/month billed yearly (Basic) | $59/month billed yearly (Starter)
 
 Lumen5 is optimized for social media content. It automatically formats videos for different platforms (16:9 for YouTube, 9:16 for TikTok/Reels, 1:1 for Instagram) and includes platform-specific templates.
 
@@ -199,11 +199,11 @@ Lumen5 is optimized for social media content. It automatically formats videos fo
 
 | Tool | Starting Price | Avatars | Languages | Best For |
 |------|---------------|---------|-----------|----------|
-| Synthesia | $29/mo | 230+ | 140+ | Enterprise training |
-| HeyGen | $29/mo | 100+ | 40+ | Marketing/Sales |
-| Pictory | $19/mo | Basic | 29+ | Content repurposing |
+| Synthesia | $19/mo (billed monthly) | 180+ | 140+ | Enterprise training |
+| HeyGen | $29/mo | 700+ | 175+ | Marketing/Sales |
+| Pictory | $29/mo (billed monthly) | Basic | 29+ | Content repurposing |
 | Runway | $15/mo | None | — | Creative/Cinematic |
-| Colossyan | $27/mo | 150+ | 70+ | L&D/e-learning |
+| Colossyan | Free | 150+ | 120+ | L&D/e-learning |
 | InVideo AI | Free | Basic | 50+ | Beginners |
 | Lumen5 | Free | Basic | — | Social media |
 
@@ -230,7 +230,7 @@ We compared each platform using public information on:
 For many use cases, yes. Corporate training, product demos, and explainer videos are now routinely made with AI avatars at Fortune 500 companies. High-stakes human connection (sales calls, keynotes) still benefits from real humans.
 
 ### Is Synthesia or HeyGen better?
-Depends on your use case. **Synthesia** for enterprise/compliance requirements and the largest avatar library. **HeyGen** for marketing personalization and a lower starting price.
+Depends on your use case. **Synthesia** for enterprise/compliance requirements and the largest avatar library. **HeyGen** for marketing personalization.
 
 ### How long does it take to create an AI video?
 Most platforms are designed to take you from script to finished video quickly. How long it takes depends on video length and editing needs.

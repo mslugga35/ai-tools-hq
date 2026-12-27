@@ -23,7 +23,7 @@ We researched 15 AI grammar and proofreading tools using public information such
 
 **Best Overall:** Grammarly offers the widest platform integration — it works everywhere you write without changing your workflow.
 
-**Best Value:** LanguageTool offers the most generous free tier (no registration, 10K characters per check) and premium at $4.99/month — less than half of Grammarly's price.
+**Best Value:** LanguageTool offers a free tier (2,000 characters per text field) and Premium at about $5.83/month billed yearly (not confirmed on the maker's site), less than half of Grammarly's price.
 
 **Best for Long-Form Writers:** ProWritingAid's 20+ analysis reports catch problems that grammar checkers miss entirely — pacing issues, overused words, passive voice density, and sentence variety.
 
@@ -33,7 +33,7 @@ We researched 15 AI grammar and proofreading tools using public information such
 
 **What it's best for:** Everyday writing across email, documents, social media, and team communication — anywhere you want real-time grammar correction without leaving your app.
 
-**Pricing:** Free (basic grammar, tone detection, 100 AI prompts/month); Pro $12/mo (annual) or $30/mo (monthly); Business $15-40/seat/month.
+**Pricing:** Free (basic grammar, tone detection, 100 AI prompts/month); Pro $12/mo (annual) or $30/mo (monthly); Enterprise: contact sales.
 
 **Free trial:** Free tier available permanently.
 
@@ -66,13 +66,13 @@ The pricing structure is the main complaint. Monthly billing at $30/month is exp
 
 **What it's best for:** Budget-conscious writers and multilingual teams who need grammar checking across 30+ languages at a fraction of Grammarly's price.
 
-**Pricing:** Free (10K characters per check, no registration); Premium $4.99/mo (annual) or $19.90/mo (monthly).
+**Pricing:** Free (2,000 characters per text field); Premium about $5.83/mo billed yearly ($69.90) or $24.90/mo billed monthly (not confirmed on the maker's site).
 
 **Free trial:** Free tier with no account required.
 
 **Best AI feature:** Multilingual grammar detection covers 30+ languages natively — not through translation, but with language-specific grammar rules, making it the only serious option for non-English writing.
 
-LanguageTool is the best-kept secret in grammar checking. The free tier requires no registration, handles 10,000 characters per check, and catches the majority of grammar errors. Premium at $4.99/month (annual) costs less than half of Grammarly — and for many users, delivers comparable results.
+LanguageTool is the best-kept secret in grammar checking. The free tier checks 2,000 characters per text field, and Premium raises that to 150,000. At about $5.83/month billed yearly (not confirmed on the maker's site), Premium costs less than half of Grammarly, and for many users delivers comparable results.
 
 LanguageTool is a capable grammar checker for English. Where LanguageTool pulls ahead is multilingual support. It handles German, French, Spanish, Portuguese, Dutch, and 25+ other languages with native grammar rules, not translated English rules applied to another language. For teams writing in multiple languages, it's the only practical option short of buying separate tools for each language.
 
@@ -83,8 +83,8 @@ Privacy is a genuine differentiator. LanguageTool processes text on European ser
 The limitation is rewriting sophistication. LanguageTool suggests fixes but doesn't rewrite entire sentences the way Grammarly and Wordtune do. It's a grammar checker first, not a writing assistant.
 
 **Pros:**
-- Most generous free tier — no registration, 10K characters per check
-- Premium at $4.99/mo is less than half of Grammarly's price
+- Free tier for quick checks (2,000 characters per text field)
+- Premium at about $5.83/mo billed yearly (unconfirmed) is less than half of Grammarly's price
 - 30+ languages with native grammar rules
 - Privacy-focused with European hosting
 - Picky Mode for professional writing
@@ -113,7 +113,7 @@ The 20+ analysis reports are the core differentiator. The Pacing Report visualiz
 
 ProWritingAid's analysis reports are designed to surface issues that grammar checkers can't detect, such as paragraphs that all start with the same word, monotonously uniform sentence length, and accidentally repeated phrases a few paragraphs apart.
 
-The lifetime license at $399 is the most cost-effective option for committed writers. Over three years, it's cheaper than any monthly subscription, and it includes all future updates.
+The lifetime license at $399 suits committed writers who plan to use it for years. Compared with Premium billed yearly at $120, it pays off after a little over three years.
 
 **Pros:**
 - 20+ writing analysis reports unmatched by any competitor
@@ -134,7 +134,7 @@ The lifetime license at $399 is the most cost-effective option for committed wri
 
 **What it's best for:** Making awkward sentences sound natural — particularly valuable for non-native English speakers and anyone who knows what they want to say but struggles with how to say it.
 
-**Pricing:** Free (10 rewrites/day); Advanced $4.89/mo (annual); Unlimited $6.99/mo (annual); Teams $7.99-15.99/seat/month.
+**Pricing:** Free (10 rewrites/day); Advanced $4.89/mo (annual); Unlimited $6.99/mo (annual).
 
 **Free trial:** Free tier with daily limits; 3-day trial for paid plans.
 
@@ -168,7 +168,7 @@ The limitation is clear: Wordtune rewrites, it doesn't check grammar. If your te
 
 **What it's best for:** Rewriting content in different styles without changing the meaning — useful for avoiding repetition, simplifying complex text, or adjusting formality.
 
-**Pricing:** Free (basic, 3 modes, 125-word limit); Premium $8-12/mo (annual) or $20/mo (monthly).
+**Pricing:** Free (basic, 3 modes, 125-word limit); Premium about $8.33/mo (billed annually at $99.95) or $19.95/mo (monthly), not confirmed on the maker's site.
 
 **Free trial:** Free tier with limited features.
 
@@ -185,7 +185,7 @@ Premium tiers unlock plagiarism checking, which scans your text against web sour
 **Pros:**
 - Eight distinct paraphrasing modes with meaningfully different output
 - Free tier includes three modes with no account required
-- Affordable annual pricing ($8-12/month)
+- Affordable annual pricing (about $8.33/month billed annually, unconfirmed)
 - Built-in plagiarism checker on premium
 - Browser extension plus Google Docs and Word integration
 - Useful for simplifying complex technical content
@@ -193,7 +193,7 @@ Premium tiers unlock plagiarism checking, which scans your text against web sour
 **Cons:**
 - Grammar detection is secondary — weaker than dedicated checkers
 - Free tier limited to 125 words per paste
-- Monthly pricing ($20/mo) is nearly 2x the annual rate
+- Monthly pricing (about $19.95/mo, unconfirmed) is about 2.4x the annual rate
 - Less effective for non-English languages
 
 ---
@@ -236,13 +236,13 @@ The free web version has no limits — no word count cap, no registration, no ti
 
 **What it's best for:** Writers whose first language isn't English — DeepL Write draws on the same language intelligence that powers DeepL's translation engine to produce natural, native-sounding corrections.
 
-**Pricing:** Free (character limits); Pro $7.49-10.99/mo (annual billing, bundled with DeepL Translator).
+**Pricing:** Free version available (DeepL's pricing page states no Write limit); DeepL's pricing page showed euro prices when we checked: Individual €7.49/mo billed annually, and a separate DeepL Write Pro add-on at €6.99/mo per user.
 
 **Free trial:** Free tier available.
 
 **Best AI feature:** Grammar correction powered by translation-grade language models — it doesn't just fix errors but restructures sentences the way a native speaker would naturally write them, because it understands how the same idea is expressed across languages.
 
-DeepL Write is an underrated grammar tool that benefits from a unique advantage: it's built by a company that understands language at a deeper level than any pure grammar checker. DeepL's translation engine is consistently rated the most natural-sounding translator for European languages, and that linguistic intelligence carries over to Write.
+DeepL Write is an underrated grammar tool with a useful advantage: it's built by the company behind DeepL's translation engine, and that language technology carries over to Write.
 
 DeepL Write targets sentences with correct grammar but unnatural word order, unusual preposition choices, and idiom near-misses, which are common in writing by non-native English speakers. Tools focused on grammar errors may leave that kind of phrasing alone because it is technically correct.
 
@@ -254,7 +254,7 @@ The limitation is scope. DeepL Write currently supports English, German, French,
 - Built to produce natural-sounding corrections for non-native speakers
 - Leverages DeepL's translation intelligence for language-aware rewriting
 - Privacy-focused with European server processing
-- Bundled with DeepL Translator on Pro plans
+- DeepL also sells a Write Pro add-on for its translator plans
 - Free version handles basic corrections generously
 - Understands register and formality conventions across languages
 
@@ -270,7 +270,7 @@ The limitation is scope. DeepL Write currently supports English, German, French,
 
 **What it's best for:** Researchers, PhD students, and technical writers who need grammar checking tuned to academic conventions — formal tone, citation style, and discipline-specific terminology.
 
-**Pricing:** Free (5,000 words/month); Premium from $5/mo.
+**Pricing:** Free (5,000 words/month); Premium about $80 per year (about $6.67/mo, billed yearly), not confirmed on the maker's site.
 
 **Free trial:** Free tier with monthly word limit.
 
@@ -282,14 +282,14 @@ Trinka understands academic conventions. It knows that passive voice is standard
 
 We compared Trinka's approach with Grammarly's using public information. Trinka is built around academic conventions, while general-purpose tools can apply casual-writing rules to academic text, such as flagging passive voice in methods, suggesting informal alternatives to technical terms, and recommending contractions.
 
-At $5/month for Premium, Trinka is the most affordable dedicated grammar tool. The free tier at 5,000 words/month covers a typical conference paper or journal submission.
+At about $80 a year for Premium (not confirmed on the maker's site), Trinka looks like one of the cheaper dedicated grammar tools. The free tier gives 5,000 words of writing assistance a month.
 
 **Pros:**
 - Trained specifically on academic and scientific writing
 - Understands when passive voice is appropriate
 - Respects discipline-specific terminology
 - Free tier covers most individual paper submissions
-- Affordable premium at $5/month
+- Premium at about $80 a year (unconfirmed)
 - Consistency checks for citations and references
 
 **Cons:**
@@ -304,7 +304,7 @@ At $5/month for Premium, Trinka is the most affordable dedicated grammar tool. T
 
 **What it's best for:** English language learners who want grammar correction paired with personalized practice — a grammar tool that also teaches you to write better over time.
 
-**Pricing:** Free (basic corrections); Premium $7.49-13.99/mo (annual); Lifetime $149 (one-time).
+**Pricing:** Free (basic corrections); paid Premium and lifetime options are offered. We couldn't confirm the prices on Ginger's site, so check there.
 
 **Free trial:** Free tier with limited features.
 
@@ -316,21 +316,20 @@ The text-to-speech feature reads your corrected text aloud, which helps language
 
 Ginger's personal trainer is meant to identify recurring patterns such as preposition misuse, article omission, and tense inconsistency, and to generate exercises targeting each.
 
-The lifetime license at $149 is competitive for long-term users. Over two years, it's cheaper than any monthly subscription from competing tools.
+Ginger also advertises lifetime offers. Compare the current price with a yearly plan from another tool before you buy.
 
 **Pros:**
 - Personal trainer tracks and targets your specific weaknesses
 - Text-to-speech verifies naturalness of corrections
-- 40 languages supported
-- Lifetime license available ($149)
+- Translation into other languages
+- Lifetime license option
 - Catches common ESL errors: tenses, prepositions, articles
-- Translation built in for quick word lookups
 
 **Cons:**
 - Grammar checking is secondary to its learning focus
 - Rewriting less sophisticated than Wordtune
 - Smaller integration ecosystem
-- Premium pricing on the higher end for monthly billing
+- Prices weren't clear on the maker's site when we checked
 
 ---
 
@@ -348,14 +347,14 @@ LLMs have gotten dramatically better at grammar correction. ChatGPT and Claude h
 
 Paste a paragraph into ChatGPT and ask "fix the grammar and explain each change." You get corrected text plus a numbered list of what was wrong and why. Ask "is the semicolon in the second sentence correct?" and you get a targeted explanation. This conversational workflow is genuinely useful for learning, not just fixing.
 
-Claude's strength is long-form editing. Its 200,000-token context window can hold an entire manuscript, maintaining consistent style and terminology corrections across hundreds of pages. For book-length editing where consistency matters, Claude is the only option that doesn't require splitting the document into chunks.
+Claude's strength is long-form editing. Its large context window can take in long documents at once, which helps keep style and terminology corrections consistent across many pages.
 
 The limitation that keeps dedicated tools relevant is integration. ChatGPT and Claude require copy-paste — you can't get real-time grammar checking in Gmail, Google Docs, or Slack the way you can with Grammarly. For people who write across many applications throughout the day, that friction adds up.
 
 **Pros:**
 - Conversational editing with explanations and follow-up
 - Strong grammar correction, without a dedicated tool
-- Long-form consistency (especially Claude with 200K context)
+- Long-form consistency (especially Claude with its large context window)
 - Combine grammar, style, tone, and content editing in one interaction
 - No separate subscription if you already pay for ChatGPT or Claude
 - Flexible instructions ("fix grammar but keep my voice")
@@ -374,11 +373,11 @@ The limitation that keeps dedicated tools relevant is integration. ChatGPT and C
 **You write emails, Slack messages, and social media posts all day:**
 Grammarly. The browser extension means grammar checking happens automatically without changing your workflow. The free tier covers basics; Pro is worth it if you write professionally.
 
-**You need grammar checking but don't want to pay $12/month:**
-LanguageTool. The free tier requires no account and handles 10K characters per check. Premium at $4.99/month is the best value in the category.
+**You need grammar checking but don't want to pay $12/month billed yearly:**
+LanguageTool. The free tier handles 2,000 characters per text field. Premium at about $5.83/month billed yearly (not confirmed on the maker's site) is a strong value.
 
 **You write novels, research papers, or long-form content:**
-ProWritingAid. The 20+ analysis reports catch structural issues that grammar checkers miss. The lifetime license at $399 pays for itself within three years.
+ProWritingAid. The 20+ analysis reports catch structural issues that grammar checkers miss. The $399 lifetime license pays off after a little over three years compared with yearly billing.
 
 **Your sentences are grammatically correct but sound awkward:**
 Wordtune. It specializes in making text sound natural — particularly valuable for non-native speakers or anyone whose first draft reads stiffly.

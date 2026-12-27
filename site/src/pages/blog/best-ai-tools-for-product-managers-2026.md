@@ -9,7 +9,7 @@ faqs:
   - question: "What's the #1 AI tool for product managers in 2026?"
     answer: "Productboard stands out for AI-powered feature prioritization and customer feedback synthesis. Its AI automatically clusters customer requests, identifies themes, and scores features by demand. Linear is a close second for teams prioritizing speed and engineering collaboration."
   - question: "Can I use free AI tools for product management?"
-    answer: "Yes. Notion AI offers powerful documentation and synthesis for free tier users. Loom AI is free for basic async video recording. However, production-grade tools like Productboard and Amplitude require paid plans for their best AI features ($99+/month)."
+    answer: "Yes. Notion AI offers a limited AI trial on the free plan, with full AI credits on the Business plan. Loom's free Starter plan covers basic async video recording (25 recordings, 5 minutes each). However, production-grade tools like Productboard and Amplitude require paid plans for their best AI features (Productboard publishes no prices; Amplitude's Growth and Enterprise pricing is custom)."
   - question: "Which AI tool is best for user research synthesis?"
     answer: "Dovetail specializes in converting raw user interview transcripts, surveys, and feedback into structured insights using AI. It auto-tags, generates themes, and creates synthesis reports in minutes—ideal if you conduct user research regularly."
   - question: "How do I choose between Notion AI and Coda AI for documentation?"
@@ -28,25 +28,25 @@ This guide covers eight AI-powered tools that product teams are shipping with in
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Editor's Pick</p>
   <p style="color:#e2e8f0;font-weight:700;font-size:1.1rem;margin:0 0 1rem;">Productboard — AI-first roadmapping & customer feedback synthesis</p>
   <a href="/tools" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Browse All AI Tools →</a>
-  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Free tier includes 1 user, 1 board</p>
+  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Pricing is based on the number of makers (5-maker minimum)</p>
 </div>
 
 ## Quick Comparison
 
 | Tool | Category | Best For | Starting Price | Free Tier |
 |------|----------|----------|-----------------|-----------|
-| **Productboard** | Roadmapping | Feature prioritization & feedback | $99/mo | Limited (1 user) |
-| **Linear** | Project Management | Engineering-driven sprints | $7/user/mo | Yes (unlimited) |
-| **Dovetail** | User Research | Insight synthesis & tagging | $89/mo | 14-day trial |
-| **Notion AI** | Documentation | Product specs & wikis | +$8/user/mo | No (Notion base is free) |
-| **Amplitude** | Analytics | Behavioral analytics & A/B testing | $995/mo | Limited free dashboard |
-| **Coda AI** | Product Workflows | Dynamic specs & templates | +$10/doc/mo | Limited free tier |
-| **Loom AI** | Async Communication | Video walkthroughs & demos | Free | Yes (full) |
-| **Cycle** | Feedback Management | Customer feedback loops | $99/mo | 14-day trial |
+| **Productboard** | Roadmapping | Feature prioritization & feedback | Not published (per maker, 5 minimum) | No free plan listed |
+| **Linear** | Project Management | Engineering-driven sprints | $10/user/mo (billed yearly) | Yes (250 issues, 2 teams) |
+| **Dovetail** | User Research | Insight synthesis & tagging | Quote (Bronze at $4,800/yr is "coming soon") | 30-day trial (Gold plan) |
+| **Notion AI** | Documentation | Product specs & wikis | Business $20/seat/mo billed yearly (AI included) | Limited AI trial on Free |
+| **Amplitude** | Analytics | Behavioral analytics & A/B testing | Free; Plus starts at $0; higher plans custom | Yes (2M events/month) |
+| **Coda AI** | Product Workflows | Dynamic specs & templates | Pro $12/Doc Maker/mo (billed yearly), AI included | Limited free tier |
+| **Loom AI** | Async Communication | Video walkthroughs & demos | $18/user/mo (Business) | Yes (limited: 25 recordings, 5 min) |
+| **Cycle** | Feedback Management | Closed in October 2025 | Not sold | None |
 
 ## 1. Productboard — Best for Feature Prioritization & Customer Feedback Synthesis
 
-**Price:** $99–299/month (per user or team)
+**Price:** Not published; based on the number of makers (minimum 5)
 
 **Best for:** Product teams that need to centralize customer feedback and build data-backed roadmaps without drowning in request noise.
 
@@ -62,7 +62,7 @@ The AI doesn't stop at clustering. It generates insight summaries from raw feedb
 - Feedback source tracking (knows which customer said what)
 
 **Cons:**
-- Pricing scales per user ($99–299/mo), so teams > 3 people get expensive fast
+- Pricing is based on the number of makers (minimum 5), so larger teams can get expensive fast
 - Learning curve for setting up scoring frameworks correctly
 - Dashboard may get crowded with many feature requests
 
@@ -72,7 +72,7 @@ The AI doesn't stop at clustering. It generates insight summaries from raw feedb
 
 ## 2. Linear — Best for AI-Powered Engineering Project Management
 
-**Price:** $7/user/month (Teams) or $9/user/month (Pro)
+**Price:** Basic $10/user/month billed yearly; Business $16/user/month billed yearly
 
 **Best for:** Product teams embedded with engineering who need speed, AI-assisted sprint planning, and tight issue-to-code-deploy feedback loops.
 
@@ -83,12 +83,12 @@ Linear's AI also suggests priority and effort estimates based on past team veloc
 **Pros:**
 - Speed-focused issue management UX
 - AI issue tagging and summarization
-- Unlimited free tier for single users/small teams
+- Free plan (250 issues, 2 teams, unlimited members)
 - Native GitHub integration (comment in PR, see it auto-link in Linear)
 - Velocity tracking and burndown built in
 
 **Cons:**
-- Free tier has limits; Teams tier ($7/user) is required for shared workspaces
+- Free plan is limited to 250 issues and 2 teams; Basic ($10/user/month billed yearly) lifts the issue limit
 - Less sophisticated than Jira for enterprise process tracking
 - Minimal integration with non-engineering tools (Productboard, Amplitude)
 
@@ -98,7 +98,7 @@ Linear's AI also suggests priority and effort estimates based on past team veloc
 
 ## 3. Dovetail — Best for User Research Synthesis & Insight Generation
 
-**Price:** $89–299/month (per team)
+**Price:** Starts at $4,800/year (Bronze, billed annually, 5 users, "coming soon"); Silver and Gold are "Talk to sales"
 
 **Best for:** Product teams that conduct regular user interviews, surveys, or usability testing and need to extract actionable insights instead of drowning in raw transcripts.
 
@@ -115,7 +115,7 @@ Unlike general note-taking tools, Dovetail is built for research methodology. It
 
 **Cons:**
 - Requires disciplined tagging framework setup (garbage tagging = garbage insights)
-- Monthly pricing applies per project/team, not per user
+- Pricing is annual and per platform (plus credits), not per user
 - Collaboration is not its focus compared to Notion or Coda
 
 **Best for:** Product teams with research programs (10+ interviews/quarter) and PMs who base roadmap decisions on customer evidence.
@@ -124,7 +124,7 @@ Unlike general note-taking tools, Dovetail is built for research methodology. It
 
 ## 4. Notion AI — Best for Product Documentation & Wiki Maintenance
 
-**Price:** $8/user/month (add-on to Notion base, which is free)
+**Price:** Included in Notion Business at $20/seat/month billed yearly; Free and Plus plans get only a trial
 
 **Best for:** Teams that live in Notion and need AI to write product specs, user stories, feature documentation, and keep wikis current without manual updates.
 
@@ -134,7 +134,7 @@ Notion AI's real strength is speed. You don't need a separate tool—just toggle
 
 **Pros:**
 - Seamless within existing Notion workspace (no tool-switching)
-- Cheap ($8/user/month) compared to dedicated tools
+- Included in Notion's Business plan, so no separate tool
 - Fast spec/story generation from bullet points
 - Works across databases, wikis, and templates
 - No learning curve if your team already uses Notion
@@ -150,7 +150,7 @@ Notion AI's real strength is speed. You don't need a separate tool—just toggle
 
 ## 5. Amplitude — Best for Product Analytics & Experimentation
 
-**Price:** $995–5,000+/month (enterprise)
+**Price:** Free plan (2M events/month); Plus starts at $0; Growth and Enterprise are custom, event-based
 
 **Best for:** Product teams that need to understand user behavior at scale, run A/B tests, and validate hypotheses before building features.
 
@@ -166,7 +166,7 @@ Amplitude's AI also recommends experiments based on user behavior patterns—if 
 - Mobile and web tracking
 
 **Cons:**
-- Expensive ($995/mo minimum, $5K+ for production)
+- Growth and Enterprise pricing is custom and event-based, so costs scale with volume
 - Steep learning curve (requires SQL fluency for advanced queries)
 - Implementation overhead (need analytics engineering support)
 - Data pipeline latency (check whether data is real-time for your plan)
@@ -177,7 +177,7 @@ Amplitude's AI also recommends experiments based on user behavior patterns—if 
 
 ## 6. Coda AI — Best for Flexible Product Workflows & Living Specs
 
-**Price:** +$10/doc/month (add-on to Coda Teams workspace)
+**Price:** Coda is now Superhuman Docs. Pro $12/Doc Maker/month billed yearly ($15 billed monthly), AI included
 
 **Best for:** Product teams that need dynamic specs that auto-update with live data, custom templates, and workflows that blend documentation with task management.
 
@@ -194,7 +194,7 @@ Example: build a feature spec that auto-populates user impact numbers from Ampli
 
 **Cons:**
 - Steeper learning curve than Notion
-- Pricing can compound ($10+ per doc × many docs)
+- Pricing can compound ($12+ per Doc Maker × many makers)
 - Less standardized than Notion (teams reinvent wheels)
 
 **Best for:** Larger product orgs that need custom workflows and have resources to build templates.
@@ -203,16 +203,16 @@ Example: build a feature spec that auto-populates user impact numbers from Ampli
 
 ## 7. Loom AI — Best for Async Product Communication
 
-**Price:** Free (with limits) or $12/month (Pro)
+**Price:** Free Starter plan (25 recordings, 5 minutes each); Business $18/user/month; Business + AI $24/user/month (yearly billing saves up to 17%)
 
 **Best for:** Distributed teams that need lightweight async communication and want to eliminate meetings without losing clarity.
 
-Loom AI lets you record screen walkthroughs with automatic transcription and AI-generated summaries. Instead of calling a 30-minute meeting to explain a feature, record a 5-minute Loom, and Loom's AI generates a summary, timestamps, and action items. Stakeholders can watch async, ask questions in comments, and you avoid the synchronous tax.
+Loom AI lets you record screen walkthroughs with automatic transcription; AI-generated summaries need the Business + AI plan. Instead of calling a 30-minute meeting to explain a feature, record a 5-minute Loom, and Loom's AI generates a summary, timestamps, and action items. Stakeholders can watch async, ask questions in comments, and you avoid the synchronous tax.
 
 For PMs, this is game-changing: create a weekly feature update Loom that syncs with Slack, or record a customer research finding and share it instantly. Loom's AI transcribes in real-time and generates a text version for search and accessibility.
 
 **Pros:**
-- Completely free with limits (perfect for starting)
+- Free Starter plan with limits (25 recordings, 5 minutes each)
 - AI transcription included
 - Embeds in any platform (Slack, email, Notion, etc.)
 - Mobile support
@@ -220,36 +220,16 @@ For PMs, this is game-changing: create a weekly feature update Loom that syncs w
 
 **Cons:**
 - AI summaries can miss nuance in complex explanations
-- Transcription is English-only (captions work in other languages)
+- AI summaries and chapters require the higher Business + AI plan
 - Limited collaboration features compared to video editing tools
 
 **Best for:** Distributed teams and PMs who want to reduce meeting time without losing stakeholder alignment.
 
 ---
 
-## 8. Cycle — Best for Closing the Feedback-to-Feature Loop
+## 8. Cycle — Closed
 
-**Price:** $99–249/month (per team)
-
-**Best for:** Product teams that need structured feedback loops from customers and want to track customer requests through to shipped features.
-
-Cycle is a specialized feedback management tool built for PMs. It centralizes customer feedback from multiple sources (email, in-app, surveys, support tickets), lets you prioritize by customer segment and revenue impact, and tracks closure (when a requested feature ships). Unlike a general tool, Cycle is designed specifically for the "customer asks → prioritization → shipping → closure" loop.
-
-Cycle's AI auto-tags feedback and suggests which existing feature requests it duplicates. This deduplication is designed to save time for teams with active user communities. It integrates with Slack and email.
-
-**Pros:**
-- Built specifically for product feedback workflows
-- Deduplication AI
-- Customer segmentation by revenue/segment (not all feedback is equal)
-- Closure tracking (know when you've shipped and told the customer)
-- Lightweight and fast (no feature creep)
-
-**Cons:**
-- Smaller tool (fewer integrations than Productboard)
-- Pricing comparable to Productboard but less feature-rich
-- Requires discipline to keep feedback structure clean
-
-**Best for:** Mid-market teams that receive 50+ feature requests per month and need a lightweight alternative to Productboard.
+Cycle was acquired by Atlassian and its standalone product shut down on October 31, 2025, so we no longer recommend it. If you want a dedicated feedback tool, look at Productboard; Atlassian points this kind of work to Jira Product Discovery.
 
 ---
 
@@ -259,12 +239,12 @@ Start with two questions:
 
 1. **What's your biggest PM pain point right now?** If it's feature prioritization amid customer request noise, start with Productboard. If it's sprint planning velocity, choose Linear. If it's understanding *why* users churn, pick Amplitude. Solving one critical problem is better than spreading yourself across eight tools.
 
-2. **What does your team already use?** If you're a Notion shop, Notion AI saves you money and complexity. If you use Coda, add Coda AI. If you have no tool yet, pick one foundational layer (Productboard for feedback, Linear for projects, or Amplitude for analytics) and build outward.
+2. **What does your team already use?** If you're a Notion shop, Notion AI saves you money and complexity. If you use Coda (now Superhuman Docs), its AI is included in the plan. If you have no tool yet, pick one foundational layer (Productboard for feedback, Linear for projects, or Amplitude for analytics) and build outward.
 
 **The winning combination for most teams in 2026:**
 - **Productboard** for customer feedback + roadmap
 - **Linear** for sprints (covers engineering velocity)
-- **Loom** for async updates (free, eliminates meeting time)
+- **Loom** for async updates (free Starter plan, eliminates meeting time)
 - **Amplitude** (future investment when you have data/budget)
 
 Pick one, ship with it for a quarter, then add the next based on what you learn. Tools multiply in value as teams grow; start lean and expand.

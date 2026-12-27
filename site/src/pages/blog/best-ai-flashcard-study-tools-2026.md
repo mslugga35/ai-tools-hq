@@ -7,13 +7,13 @@ author: "AI Tools HQ"
 tags: ["AI flashcards", "best AI study tools 2026", "AI flashcard generator", "Quizlet review", "StudyFetch review", "Knowt review", "Remnote review", "Anki AI", "AI study app", "spaced repetition AI"]
 ---
 
-The average student forgets 70% of what they learn within 24 hours. That's Ebbinghaus's forgetting curve — published in 1885, and still just as brutal in 2026. The only proven countermeasure is spaced repetition: reviewing material at increasing intervals right before you'd forget it. It works. The problem has always been that building and maintaining flashcard decks takes almost as long as the studying itself.
+People forget much of what they learn soon after learning it. That's Ebbinghaus's forgetting curve, published in 1885. A well-studied countermeasure is spaced repetition: reviewing material at increasing intervals right before you'd forget it. It works. The problem has always been that building and maintaining flashcard decks takes almost as long as the studying itself.
 
 AI flashcard tools fix the bottleneck. Upload a PDF, paste your lecture notes, or record a class — and the AI generates structured flashcards, practice tests, and study guides in seconds. The best ones go further: AI tutors that quiz you conversationally, adaptive algorithms that focus on your weakest areas, and lecture recording features that turn a 90-minute class into a study set before you've left the room.
 
-But "AI flashcard tool" now covers everything from a free browser extension that generates basic Q&A pairs to a $20/month platform with live lecture transcription and AI tutoring. Some are flashcard-first tools that added AI. Others are AI-first tools that happen to make flashcards. The difference matters — a medical student drilling pharmacology needs different features than a high schooler reviewing AP History.
+But "AI flashcard tool" now covers everything from a free browser extension that generates basic Q&A pairs to a paid platform with live lecture transcription and AI tutoring. Some are flashcard-first tools that added AI. Others are AI-first tools that happen to make flashcards. The difference matters — a medical student drilling pharmacology needs different features than a high schooler reviewing AP History.
 
-Below are the 9 AI flashcard and study tools worth using in 2026 — ranked by our research into AI features, study approach, and value for the price. Every price listed is current as of August 2026.
+Below are the 9 AI flashcard and study tools worth using in 2026 — ranked by AI features, study approach, and value for the price. Prices change often, so check each vendor before you subscribe.
 
 ---
 
@@ -22,13 +22,13 @@ Below are the 9 AI flashcard and study tools worth using in 2026 — ranked by o
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
 | **Best Overall** | Quizlet | $2.99/mo (annual) | Market leader, Q-Chat AI tutor, Magic Notes, ChatGPT integration, Google Classroom — the full ecosystem |
-| **Best AI Tutor** | StudyFetch | $7.99/mo | Spark.E AI tutor, Live Lecture Assistant records classes in real-time, 7M+ users |
-| **Best Free Tier** | Knowt | Free / $5/mo | Unlimited AI flashcard generation on free plan, Kai AI chat, one-click Quizlet import |
-| **Best for Knowledge Workers** | Remnote | $18/mo (with AI) | Notes + flashcards + spaced repetition in one app — the closest thing to a second brain |
+| **Best AI Tutor** | StudyFetch | $8/mo billed yearly, $96 (Premium) | Spark.E AI tutor, Live Lecture Assistant records classes in real-time, 9M+ users (StudyFetch's figure) |
+| **Best Free Tier** | Knowt | Free / $7.99/mo (annual) | Unlimited AI flashcard generation on free plan, Kai AI chat, one-click Quizlet import |
+| **Best for Knowledge Workers** | Remnote | $18/mo billed yearly (with AI) | Notes + flashcards + spaced repetition in one app — the closest thing to a second brain |
 | **Best Spaced Repetition** | Brainscape | $7.99/mo (annual) | Confidence-based repetition algorithm backed by cognitive science research |
 | **Best for Power Users** | Anki | Free (+ $24.99 iOS) | Open-source, infinitely extensible, AI plugins for auto-generation — zero recurring cost |
-| **Best for Classrooms** | Kahoot! | $3/mo (students) | PDF-to-quiz generation, live classroom games, 10 million educators already on the platform |
-| **Best Mobile** | Gizmo | $1.99/mo | Mobile-first spaced repetition with AI generation — multi-signal adaptive algorithm on phones |
+| **Best for Classrooms** | Kahoot! | $3/mo billed yearly (students) | PDF-to-quiz generation, live classroom games, widely used by teachers |
+| **Best Mobile** | Gizmo | Paid (see vendor) | Mobile-first spaced repetition with AI generation — multi-signal adaptive algorithm on phones |
 
 ---
 
@@ -50,21 +50,21 @@ Before the reviews, five things separate AI study tools that improve retention f
 **Best for:** Students at any level who want the broadest AI study toolkit
 **Platforms:** Web, iOS, Android
 
-[Quizlet](/tools/quizlet) has been the default flashcard platform for over a decade, and the AI features they've layered on since 2023 have widened the gap. With 60+ million monthly active users, the network effect alone is valuable — chances are someone has already created a study set for whatever you're studying, and you can use it as a starting point.
+[Quizlet](/tools/quizlet) has been the default flashcard platform for over a decade, and the AI features they've layered on since 2023 have widened the gap. With a very large user base, the network effect alone is valuable — chances are someone has already created a study set for whatever you're studying, and you can use it as a starting point.
 
 **What makes it stand out:**
 - **Q-Chat** — An AI tutor that uses Socratic questioning instead of just giving you answers. Ask it to explain a concept and it guides you through the reasoning rather than handing you a paragraph. Aimed at subjects where understanding the "why" matters more than memorizing the "what"
 - **Magic Notes** — Paste text, upload a PDF, or import class notes, and Quizlet generates flashcards, practice tests, and summaries automatically. It is positioned to create cards that test relationships between concepts, not just vocabulary definitions
 - **ChatGPT integration** — As of March 2026, you can create Quizlet study sets directly inside ChatGPT. Ask ChatGPT to explain a topic, then generate a Quizlet set from that conversation in one click
 - **Google Classroom Add-On** — Launched August 2026, letting teachers assign Quizlet activities directly within Google Classroom. Useful for K-12 and university courses that live in the Google ecosystem
-- **Audio recording** — New for back-to-school 2026: record lectures and Quizlet generates notes and study materials from the audio. Built on the finding that 52% of students prefer audio-first study tools
+- **Audio recording** — New for back-to-school 2026: record lectures and Quizlet generates notes and study materials from the audio. Useful for students who prefer audio study
 
 **What could be better:**
 - The free tier is increasingly limited — ad-heavy and missing the AI features that make Quizlet worth using. The gap between free and Plus has grown
 - Q-Chat's guided, Socratic style may not suit students who want direct answers quickly
 - Spaced repetition implementation is basic compared to Anki's FSRS algorithm — it works, but power users will find it less configurable
 
-**Who it's for:** The default recommendation for most students. If you don't have a strong reason to pick something else, Quizlet Plus at $3/month is the safest bet — widest content library, best AI features for the price, and the ecosystem integrations (ChatGPT, Google Classroom) make it the center of gravity.
+**Who it's for:** The default recommendation for most students. If you don't have a strong reason to pick something else, Quizlet Plus at $2.99/month billed yearly is the safest bet — widest content library, best AI features for the price, and the ecosystem integrations (ChatGPT, Google Classroom) make it the center of gravity.
 
 **[Try Quizlet →](/tools/quizlet)**
 
@@ -72,11 +72,11 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 ## 2. StudyFetch — Best AI Tutoring Experience
 
-**Price:** Free (10 chats, 1 study set) · Base: $4.99/mo (annual) / $7.99/mo · Premium: $7.99/mo (annual) / $11.99/mo
+**Price:** Free (about 10 chats and 1 study set, not confirmed on the maker's site) · Premium: $19.99/mo billed monthly, or $96/yr (about $8/mo), US App Store prices
 **Best for:** Students who want an AI tutor that actively teaches, not just quizzes
 **Platforms:** Web, iOS, Android
 
-[StudyFetch](/tools/studyfetch) raised $10 million in April 2025 and has grown to over 7 million users — and the investment shows in the product. While most tools stop at "generate flashcards from your notes," StudyFetch built Spark.E, an AI tutor that actually teaches. It explains concepts, asks follow-up questions, identifies knowledge gaps, and adjusts its teaching style based on your responses.
+[StudyFetch](/tools/studyfetch) says it has more than 9 million users. While most tools stop at "generate flashcards from your notes," StudyFetch built Spark.E, an AI tutor that actually teaches. It explains concepts, asks follow-up questions, identifies knowledge gaps, and adjusts its teaching style based on your responses.
 
 **What makes it stand out:**
 - **Spark.E AI Tutor** — Not a chatbot that answers questions. It's a tutor that teaches. Upload your materials, and Spark.E creates a study session that identifies what you don't know, explains it, then tests you on it. The conversation is designed to feel more like office hours than a search engine
@@ -85,7 +85,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 - **Practice test generation** — AI creates practice exams that mimic the format of your actual tests. Particularly useful for standardized test prep where question format matters as much as content
 
 **What could be better:**
-- The free tier is extremely limited — 10 AI chats and 1 study set is barely enough to evaluate the product. The real value starts at the Base tier
+- The free tier is extremely limited — with about 10 AI chats and 1 study set (not confirmed on the maker's site), it is barely enough to evaluate the product. The real value starts on a paid plan
 - No desktop app — web-only with mobile apps, no offline mode for the web version
 - Newer platform means a smaller community — you won't find pre-made study sets like Quizlet's library
 
@@ -97,11 +97,11 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 ## 3. Knowt — Best Free AI Study Tool
 
-**Price:** Free (unlimited flashcards + AI generation) · Premium: $5/mo / $35/yr · Ultra: $12.49/mo (annual at $149.99/yr) / $19.99/mo
+**Price:** Free (unlimited flashcards + AI generation) · Ultra: $7.99/mo (annual, billed $95.99/yr) / $24.99/mo (monthly)
 **Best for:** Students who want AI flashcard generation without paying anything
 **Platforms:** Web, iOS, Android
 
-[Knowt](/tools/knowt)'s free tier is absurdly generous. While Quizlet locks AI features behind a paywall and StudyFetch gives you 10 free chats, Knowt offers unlimited AI flashcard generation, AI summaries, practice quizzes, and cross-device sync — all free. The catch? Advanced features like the Kai AI chatbot, auto-graded assessments, and unlimited AI summaries require the Ultra tier.
+[Knowt](/tools/knowt)'s free tier is absurdly generous. While Quizlet locks AI features behind a paywall and StudyFetch limits free chats, Knowt offers unlimited AI flashcard generation, AI summaries, practice quizzes, and cross-device sync — all free. The catch? Advanced features like the Kai AI chatbot, auto-graded assessments, and unlimited AI summaries require the Ultra tier.
 
 **What makes it stand out:**
 - **Free AI generation** — Upload notes, PDFs, or images and generate flashcards with AI at no cost. No credit limits, no daily caps on basic generation. This alone makes it the best entry point for students who can't afford a subscription
@@ -110,11 +110,11 @@ Before the reviews, five things separate AI study tools that improve retention f
 - **Auto-graded assessments** (Ultra) — AI generates and grades practice tests, giving you detailed feedback on wrong answers. More structured than flashcard review alone
 
 **What could be better:**
-- The Ultra tier at $12.49-19.99/month is expensive for what it adds over the free plan — the jump from free to paid doesn't feel proportional
+- The Ultra tier at $7.99-24.99/month is expensive for what it adds over the free plan — the jump from free to paid doesn't feel proportional
 - We haven't verified how Knowt's AI card quality compares with Quizlet's Magic Notes, so try both on your own notes
 - Smaller user base means fewer community-created study sets to browse
 
-**Who it's for:** Budget-conscious students who want AI flashcard generation without paying. The free tier covers the core features most students need. Upgrade to Premium ($5/mo) for advanced analytics or Ultra ($12.49/mo) only if you want the AI chat tutor.
+**Who it's for:** Budget-conscious students who want AI flashcard generation without paying. The free tier covers the core features most students need. Upgrade to Ultra ($7.99/mo, billed yearly) only if you want the AI chat tutor.
 
 **[Try Knowt →](/tools/knowt)**
 
@@ -122,7 +122,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 ## 4. Remnote — Best for Serious Knowledge Management
 
-**Price:** Free (unlimited notes, 100 AI credits/mo) · Pro: $10/mo / $96/yr · Pro with AI: $18/mo / $216/yr
+**Price:** Free (unlimited notes, 250 AI credits/mo) · Pro: $8/mo / $96/yr (billed yearly) · Pro with AI: $18/mo / $216/yr (billed yearly)
 **Best for:** Graduate students, researchers, and knowledge workers who want notes and flashcards in one system
 **Platforms:** Web, iOS, Android, Windows, macOS, Linux (offline sync)
 
@@ -136,7 +136,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 **What could be better:**
 - The learning curve is steep — Remnote is more powerful than most tools here, but it takes longer to set up and learn. Students who want to upload a PDF and start studying in 5 minutes will find it overwhelming initially
-- Pro with AI at $18/month is the most expensive subscription on this list. The $10/month Pro tier without AI features feels like paying for half a product
+- Pro with AI at $18/month (billed yearly) is the most expensive subscription on this list. The $8/month Pro tier without AI features feels like paying for half a product
 - The mobile app is functional but not as polished as Quizlet's or StudyFetch's — note-taking on phones is always awkward
 
 **Who it's for:** Graduate students, medical students, researchers, and knowledge workers who want a single system for notes, flashcards, and long-term knowledge retention. If you're studying for a one-off exam, Quizlet is simpler. If you're building expertise over years, Remnote's integrated approach compounds.
@@ -179,7 +179,7 @@ Before the reviews, five things separate AI study tools that improve retention f
 [Anki](/tools/anki) has been the gold standard for spaced repetition since 2006, and it remains the most powerful option for anyone willing to invest time in setup. It's open-source, free on every platform except iOS, and infinitely extensible through add-ons. The AI story is newer — Anki itself has no built-in AI, but a wave of community add-ons now integrate GPT-4-class models for automatic card generation from PDFs, textbooks, and lecture notes.
 
 **What makes it stand out:**
-- **FSRS algorithm** — The Free Spaced Repetition Scheduler is the most mathematically sophisticated spacing algorithm available in any consumer tool. It outperforms the older SM-2 algorithm (which Anki also supports) on retention metrics in controlled studies
+- **FSRS algorithm** — The Free Spaced Repetition Scheduler is the most mathematically sophisticated spacing algorithm available in any consumer tool. It is designed to schedule reviews more efficiently than the older SM-2 algorithm (which Anki also supports)
 - **AI add-ons** — Community-built plugins like AnkiBrain and Smart Notes connect to OpenAI/Claude APIs to auto-generate cards from PDFs and lecture notes. You bring your own API key, so there's no subscription — just per-use API costs
 - **Complete control** — Custom card templates (HTML/CSS), custom fields, tags, filtered decks, and over 1,000 add-ons. No other tool offers this level of customization
 - **Zero recurring cost** — Free on desktop and Android. The $24.99 iOS app is a one-time purchase that funds ongoing development. No monthly fees, no feature gates, no ads
@@ -198,11 +198,11 @@ Before the reviews, five things separate AI study tools that improve retention f
 
 ## 7. Kahoot! — Best for Interactive Classroom Learning
 
-**Price:** Free (basic) · Student Bronze: $3/mo ($36/yr) · Student Gold: $12/mo ($144/yr) · Educator Gold + AccessPass: $25/host/mo ($180/yr)
+**Price:** Free (basic) · Student Bronze: $3/mo ($36 billed yearly) · Student Gold: $12/mo ($144 billed yearly) · Educator plans: see Kahoot's site for current prices
 **Best for:** Teachers and students who learn best through interactive, game-based quizzing
 **Platforms:** Web, iOS, Android
 
-Kahoot! started as a live classroom quiz game and has evolved into a full AI-powered study platform. With 10 million educators on the platform, it has the largest teacher network of any tool here. The AI features are newer — PDF-to-quiz generation, AI content creation, and adaptive learning modes — but they build on top of Kahoot's real strength: making studying feel like a game rather than a chore.
+Kahoot! started as a live classroom quiz game and has evolved into a full AI-powered study platform. It is widely used by teachers. The AI features are newer — PDF-to-quiz generation, AI content creation, and adaptive learning modes — but they build on top of Kahoot's real strength: making studying feel like a game rather than a chore.
 
 **What makes it stand out:**
 - **PDF-to-Kahoot generator** — Upload a PDF, article, or study guide, and AI converts it into an interactive quiz in minutes. The questions include multiple-choice, true/false, and open-ended formats with auto-generated answer explanations
@@ -214,7 +214,7 @@ Kahoot! started as a live classroom quiz game and has evolved into a full AI-pow
 - The pricing is confusing — different tiers for students, educators, and businesses with overlapping features. Hard to know which plan you actually need
 - Individual study features feel secondary to the live game experience — if you're studying alone, Quizlet or StudyFetch offer a better solo experience
 - Kahoot's AI is focused on creating quiz questions rather than study cards
-- Student plans at $3-12/month are expensive for features that are primarily enhanced versions of what Quizlet offers for $3/month
+- Student plans at $3-12/month (billed yearly) are expensive for features that are primarily enhanced versions of what Quizlet offers for $2.99/month billed yearly
 
 **Who it's for:** Teachers who want AI-assisted quiz creation and live classroom engagement. Students who learn better through competitive, game-based formats. Not ideal as a standalone study tool — better as a supplement to a flashcard-first app.
 
@@ -224,7 +224,7 @@ Kahoot! started as a live classroom quiz game and has evolved into a full AI-pow
 
 ## 8. Gizmo — Best Mobile-First Study App
 
-**Price:** Free (limited) · Personal: $1.99/mo · Premium: varies (weekly/annual options available)
+**Price:** Free (limited) · paid plans vary (see Gizmo's site or app store listing for the current price)
 **Best for:** Students who do most of their studying on their phones
 **Platforms:** iOS, Android
 
@@ -234,7 +234,7 @@ Kahoot! started as a live classroom quiz game and has evolved into a full AI-pow
 - **Multi-signal adaptive algorithm** — Most tools use either timing (Anki) or confidence rating (Brainscape) to schedule reviews. Gizmo combines response time, accuracy, and confidence to build a more nuanced model of what you know. Cards that you get right slowly are treated differently from cards you get right instantly
 - **Mobile-optimized UX** — The interface is designed for one-handed phone use. Swipe gestures, haptic feedback, and quick-review sessions that fit into 5-minute windows. Built mobile-first
 - **AI flashcard generation** — Upload text, images, or PDFs and generate cards. Cards can be generated from several source formats
-- **Affordable entry point** — $1.99/month for the Personal tier makes it the cheapest paid option after Anki
+- **Paid plans** — check the current price in the app before subscribing
 
 **What could be better:**
 - No web app — mobile-only limits it for students who want to study at a desktop during long sessions
@@ -251,19 +251,19 @@ Kahoot! started as a live classroom quiz game and has evolved into a full AI-pow
 
 The "best" AI flashcard tool depends on how you study and what you're studying for. Here's the decision framework:
 
-**If you want the safest all-around pick:** Quizlet Plus ($2.99/mo). Largest content library, best AI features for the price, and the ChatGPT + Google Classroom integrations make it the center of gravity for student study tools.
+**If you want the safest all-around pick:** Quizlet Plus ($2.99/mo billed yearly). Largest content library, best AI features for the price, and the ChatGPT + Google Classroom integrations make it the center of gravity for student study tools.
 
-**If you learn best from AI tutoring, not card flipping:** StudyFetch ($7.99/mo). Spark.E teaches actively, and the Live Lecture Assistant on Premium is the best use of AI in any study tool. Worth the premium for lecture-heavy programs.
+**If you learn best from AI tutoring, not card flipping:** StudyFetch ($8/mo billed yearly, $96). Spark.E teaches actively, and the Live Lecture Assistant on Premium is the best use of AI in any study tool. Worth the premium for lecture-heavy programs.
 
 **If you can't spend anything:** Knowt (free). Unlimited AI flashcard generation at no cost. Import your existing Quizlet sets and add AI-generated cards on top.
 
-**If you're building long-term expertise (years, not weeks):** Remnote ($18/mo with AI) for the integrated notes-to-flashcards pipeline, or Anki (free) if you want the best algorithm and don't mind the setup time.
+**If you're building long-term expertise (years, not weeks):** Remnote ($18/mo with AI, billed yearly) for the integrated notes-to-flashcards pipeline, or Anki (free) if you want the best algorithm and don't mind the setup time.
 
 **If you're studying for boards or bar exam:** Brainscape ($7.99/mo annual or $199.99 lifetime) for certified content libraries and rigorous spaced repetition. Anki for the algorithm purists.
 
-**If you're a teacher:** Kahoot ($25/host/mo) for live classroom engagement and AI quiz generation. Nothing else on this list matches Kahoot's classroom experience.
+**If you're a teacher:** Kahoot for live classroom engagement and AI quiz generation. Nothing else on this list matches Kahoot's classroom experience.
 
-**If you study mostly on your phone:** Gizmo ($1.99/mo). The most optimized mobile study UX with a multi-signal adaptive algorithm.
+**If you study mostly on your phone:** Gizmo. The most optimized mobile study UX with a multi-signal adaptive algorithm.
 
 ---
 
@@ -271,19 +271,19 @@ The "best" AI flashcard tool depends on how you study and what you're studying f
 
 ### Do AI flashcard tools actually improve test scores?
 
-The evidence supports it — but with a caveat. Spaced repetition itself is one of the most well-validated study techniques in cognitive science, with decades of research showing 20-40% improvement in long-term retention compared to massed studying (cramming). AI adds value by reducing the time it takes to create study materials and by identifying knowledge gaps you might miss. What AI doesn't do is replace the studying itself — generating 500 flashcards from a textbook means nothing if you don't review them consistently. The students who benefit most are the ones who use AI generation to build decks faster, then commit to the spaced repetition schedule the tool prescribes.
+The evidence supports it — but with a caveat. Spaced repetition itself is one of the most well-validated study techniques in cognitive science, with decades of research showing better long-term retention than massed studying (cramming). AI adds value by reducing the time it takes to create study materials and by identifying knowledge gaps you might miss. What AI doesn't do is replace the studying itself — generating 500 flashcards from a textbook means nothing if you don't review them consistently. The students who benefit most are the ones who use AI generation to build decks faster, then commit to the spaced repetition schedule the tool prescribes.
 
 ### Can AI generate flashcards from lecture recordings?
 
-Two tools on this list offer it. StudyFetch's Live Lecture Assistant (Premium tier, $7.99/mo annual) records lectures in real-time and generates structured notes, flashcards, and study guides as the lecture happens. Quizlet added audio recording for back-to-school 2026, converting lecture audio into study materials. Both require a decent recording — background noise, multiple speakers, and heavy accents reduce quality. For best results, sit near the front and use your phone's microphone directly rather than relying on a laptop mic across the room.
+Two tools on this list offer it. StudyFetch's Live Lecture Assistant (Premium tier, $96/yr) records lectures in real-time and generates structured notes, flashcards, and study guides as the lecture happens. Quizlet added audio recording for back-to-school 2026, converting lecture audio into study materials. Both require a decent recording — background noise, multiple speakers, and heavy accents reduce quality. For best results, sit near the front and use your phone's microphone directly rather than relying on a laptop mic across the room.
 
 ### Is Anki still worth using when paid tools have better AI?
 
-Yes — if you value control and cost over convenience. Anki's FSRS algorithm is still the most mathematically sophisticated spaced repetition system available, and community AI add-ons now offer GPT-4-class card generation on a pay-per-use basis (you pay OpenAI API costs directly). The total cost is Anki ($0) plus whatever API usage you choose — often cheaper than a paid tool. The trade-off is setup time: configuring add-ons and API keys takes longer than uploading a PDF to Quizlet and starting right away. For a one-semester course, Quizlet is faster. For a 4-year medical school program, Anki's free-forever model and superior algorithm save hundreds of dollars and produce better retention.
+Yes — if you value control and cost over convenience. Anki's FSRS algorithm is still the most mathematically sophisticated spaced repetition system available, and community AI add-ons now offer GPT-4-class card generation on a pay-per-use basis (you pay OpenAI API costs directly). The total cost is Anki ($0) plus whatever API usage you choose — often cheaper than a paid tool. The trade-off is setup time: configuring add-ons and API keys takes longer than uploading a PDF to Quizlet and starting right away. For a one-semester course, Quizlet is faster. For a 4-year medical school program, Anki's free-forever model and superior algorithm can save money over several years.
 
 ### Are free tiers good enough, or do I need to pay?
 
-Knowt's free tier is genuinely useful — unlimited AI flashcard generation, practice quizzes, and cross-device sync at no cost. Quizlet's free tier is functional but ad-heavy and missing the AI features that justify using Quizlet over a basic flashcard app. Anki is fully free on every platform except iOS ($24.99 one-time). For most students, Knowt free + Anki covers most of what you need. Pay for Quizlet Plus ($2.99/mo) if you want the best AI generation quality, StudyFetch ($4.99/mo) if you want AI tutoring, or Remnote ($18/mo) if you need integrated note-taking. Don't pay for features you won't use — if you just need flashcards and spaced repetition, the free options are genuinely competitive.
+Knowt's free tier is genuinely useful — unlimited AI flashcard generation, practice quizzes, and cross-device sync at no cost. Quizlet's free tier is functional but ad-heavy and missing the AI features that justify using Quizlet over a basic flashcard app. Anki is fully free on every platform except iOS ($24.99 one-time). For most students, Knowt free + Anki covers most of what you need. Pay for Quizlet Plus ($2.99/mo billed yearly) if you want the best AI generation quality, StudyFetch ($8/mo billed yearly, $96) if you want AI tutoring, or Remnote ($18/mo billed yearly) if you need integrated note-taking. Don't pay for features you won't use — if you just need flashcards and spaced repetition, the free options are genuinely competitive.
 
 ### How do AI study tools handle diagrams, equations, and non-text content?
 

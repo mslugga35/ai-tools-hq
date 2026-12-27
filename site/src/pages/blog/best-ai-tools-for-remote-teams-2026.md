@@ -37,24 +37,24 @@ This list covers 11 tools that solve the real problems of distributed teams: asy
 
 | Workflow | Best Pick | Price | What It Replaces |
 |----------|-----------|-------|------------------|
-| Meeting transcription & synthesis | [Fireflies AI](/tools/fireflies-ai) | $10–40/mo | Manual note-taking, action item lists |
-| Async documentation & knowledge base | [Notion AI](/tools/notion-ai) | $8–12/mo | Outdated wikis, scattered Google Docs |
-| Written communication polish | [Grammarly](/tools/grammarly) | $12–15/mo | Back-and-forth editing, tone questions |
-| AI-powered scheduling | [Motion](/tools/motion) | $19–299/mo | Doodle polls, calendar math, timezone hell |
-| Decision memos & async briefs | [Claude](/tools/claude) | Free–$20/mo | Email threads, unclear decisions |
-| Async video updates | Loom | Free–$15/mo | Unnecessary meetings, long Slack messages |
-| Video editing & podcast production | [Descript](/tools/descript) | $12–24/mo | Adobe Premiere, audio editing expertise |
-| Quick research & fact-checking | [Perplexity AI](/tools/perplexity-ai) | Free–$20/mo | Googling, fact-checking spreadsheets |
-| Async presentations | [Gamma](/tools/gamma) | Free–$10/mo | PowerPoint, lengthy presentations |
-| Ad-hoc automation & brainstorming | [ChatGPT](/tools/chatgpt) | Free–$20/mo | Manual workflows, creative bottlenecks |
-| Distributed project management | [Taskade](/tools/taskade) | Free–$19/mo | Trello, Asana without AI smarts |
+| Meeting transcription & synthesis | [Fireflies AI](/tools/fireflies-ai) | $10–19/seat/mo billed yearly | Manual note-taking, action item lists |
+| Async documentation & knowledge base | [Notion AI](/tools/notion-ai) | $20/seat/mo billed yearly (Business plan) | Outdated wikis, scattered Google Docs |
+| Written communication polish | [Grammarly](/tools/grammarly) | $12/mo billed yearly, $30/mo billed monthly | Back-and-forth editing, tone questions |
+| AI-powered scheduling | [Motion](/tools/motion) | $19–29/seat/mo billed yearly (teams) | Doodle polls, calendar math, timezone hell |
+| Decision memos & async briefs | [Claude](/tools/claude) | Free–$20/mo billed monthly | Email threads, unclear decisions |
+| Async video updates | Loom | Free–$18/user/mo | Unnecessary meetings, long Slack messages |
+| Video editing & podcast production | [Descript](/tools/descript) | $16–24/mo billed yearly | Adobe Premiere, audio editing expertise |
+| Quick research & fact-checking | [Perplexity AI](/tools/perplexity-ai) | Free–$20/mo billed monthly | Googling, fact-checking spreadsheets |
+| Async presentations | [Gamma](/tools/gamma) | Free and paid plans | PowerPoint, lengthy presentations |
+| Ad-hoc automation & brainstorming | [ChatGPT](/tools/chatgpt) | Free–$20/mo billed monthly | Manual workflows, creative bottlenecks |
+| Distributed project management | [Taskade](/tools/taskade) | Free–$10/mo billed yearly | Trello, Asana without AI smarts |
 
 ---
 
 ## 1. Claude — Best for Decision Memos & Async Communication
 
-**Price:** Free tier available, Claude Pro $20/mo  
-**Free Tier:** Yes, with 3.5 Sonnet limited daily messages
+**Price:** Free tier available, Claude Pro $20/mo billed monthly  
+**Free Tier:** Yes, with usage limits
 
 Claude is the tool that changes how distributed teams make decisions. In a typical office, decisions happen in hallway conversations. For remote teams, those conversations turn into email chains with 30 participants and six conflicting opinions. Claude cuts through this by turning loose notes into clear, documented decisions.
 
@@ -78,8 +78,8 @@ Beyond decisions, Claude excels at async knowledge transfer. New hire gets onboa
 
 ## 2. Notion AI — Best for Team Wiki & Meeting Notes Synthesis
 
-**Price:** $10/mo (part of Notion) or $12/mo add-on  
-**Free Tier:** Notion is free; AI features require paid plan
+**Price:** $20/seat/mo billed yearly (Notion Business plan, includes Notion AI credits); Plus at $10/seat/mo billed yearly has only a limited trial of Notion AI  
+**Free Tier:** Notion is free; only a limited trial of Notion AI, full AI credits require Business
 
 Notion is where distributed teams lose information because nobody maintains it. Notion AI flips this: the tool actively helps keep your wiki current. Meeting notes from Fireflies go into Notion, and Notion AI automatically tags them, surfaces contradictions with previous decisions, and flags missing information.
 
@@ -103,7 +103,7 @@ The real power: Notion AI trained on your team's own documentation. It learns yo
 
 ## 3. Fireflies AI — Best for Meeting Transcription & Action Items
 
-**Price:** $10–40/mo (free tier: 10 hrs transcription/month)  
+**Price:** $10–19/seat/mo billed yearly (free tier: 400 minutes of meeting storage per team)  
 **Free Tier:** Yes, generous for small teams
 
 Fireflies is the tool that makes meetings actually contribute to async work instead of interrupting it. It joins every meeting, transcribes it in real-time, and uses AI to extract action items, decisions, and key topics. Instead of someone taking notes (badly), everyone can focus on the discussion. The output is a searchable transcript that becomes your institutional memory.
@@ -128,7 +128,7 @@ For distributed teams, Fireflies makes async followup possible. Meeting happens 
 
 ## 4. Grammarly — Best for Consistent Writing Across Distributed Teams
 
-**Price:** $12–15/mo (Business plan $30/user/mo)  
+**Price:** $12/mo billed yearly or $30/mo billed monthly (Pro); the Superhuman Business suite, which includes Grammarly, is $33/user/mo billed yearly  
 **Free Tier:** Yes, limited to basic suggestions
 
 Distributed teams communicate primarily through writing. Email, Slack, documentation, decision memos — everything is written. Bad writing creates confusion across time zones. Someone writes an ambiguous Slack message at 2 AM their time, and the team spends 4 hours clarifying. By then, the person is asleep and has to wait until tomorrow for response.
@@ -146,15 +146,15 @@ The Business plan is underrated for distributed teams. It creates a shared style
 
 **Cons:**
 - Can be overly cautious (flags things that are stylistically correct)
-- Business plan is expensive for small teams
+- The Business suite is expensive for small teams
 - Doesn't understand complex technical jargon sometimes
 
 ---
 
 ## 5. Loom — Best for Async Video Updates Replacing Meetings
 
-**Price:** Free–$15/mo  
-**Free Tier:** Yes, unlimited videos
+**Price:** Free–$18/user/mo  
+**Free Tier:** Yes, 25 recordings
 
 There are two types of meetings: decisions and updates. Async teams kill decision meetings by writing memos and Loom kills update meetings by replacing them with 5-minute videos. Instead of 8 people blocking 30 minutes for a status update, one person records a 5-minute Loom and people watch it on their own time.
 
@@ -167,7 +167,7 @@ The power move: Loom + Descript. Record your async update in Loom, export to Des
 - Async video is faster than video call for non-interactive updates
 - Can be paused and referenced later (unlike live meetings)
 - Works across time zones without coordination
-- Free tier has no recording limit
+- Free tier includes 25 recordings
 
 **Cons:**
 - Requires decent audio setup (background noise shows up more)
@@ -178,7 +178,7 @@ The power move: Loom + Descript. Record your async update in Loom, export to Des
 
 ## 6. Descript — Best for Editing Team Content & Podcast Production
 
-**Price:** $12–24/mo (Team plans available)  
+**Price:** Hobbyist $16/mo billed yearly ($24 monthly); Creator $24/mo billed yearly ($35 monthly); Business plan for teams  
 **Free Tier:** Yes, basic editing
 
 Descript turns audio and video into written transcripts that you can edit like a document. Delete a sentence from the transcript, and the video edits itself. This is transformative for distributed teams because it makes video content editable without needing to know Adobe Premiere.
@@ -203,7 +203,7 @@ Beyond team updates, Descript is insanely useful for content production. If your
 
 ## 7. ChatGPT — Best for Quick Research, Brainstorming & Ad-Hoc Automation
 
-**Price:** Free or $20/mo (ChatGPT Plus)  
+**Price:** Free or $20/mo billed monthly (ChatGPT Plus)  
 **Free Tier:** Yes, robust free tier
 
 ChatGPT is the generalist tool for teams. Most AI in your workflow is specialized (meeting transcription, scheduling, etc.). ChatGPT is for everything else: "I need a template for this decision memo," "help me think through this architecture," "write the spec for this feature," "generate test data for this scenario."
@@ -229,7 +229,7 @@ The real value for remote teams is reducing back-and-forth. Instead of asking a 
 
 ## 8. Motion — Best for AI-Powered Scheduling Across Time Zones
 
-**Price:** $19–299/mo  
+**Price:** $19–29/seat/mo billed yearly for teams ($29–49 billed monthly; one-person accounts cost more)  
 **Free Tier:** No, but trial available
 
 Scheduling across time zones is a nightmare. Eight people, four time zones, one 30-minute window. Instead of running a Doodle poll, use Motion. Tell Motion "find 30 minutes with these 8 people" and it reads everyone's calendar (if they grant access) and finds the slot. No back-and-forth, no timezone math, just a meeting.
@@ -254,8 +254,8 @@ The async value: fewer meetings about scheduling. Instead of "can you make Thurs
 
 ## 9. Gamma — Best for Async Presentations That Replace Live Decks
 
-**Price:** Free or $10/mo  
-**Free Tier:** Yes, full functionality free
+**Price:** Free, with paid plans (see Gamma's pricing page for current prices)  
+**Free Tier:** Yes, 400 credits that don't refresh monthly
 
 Presentations are meetings dressed up as slideshows. Someone presents, everyone watches, nobody takes notes, and half the information is forgotten by tomorrow. Gamma is for async presentations: you create a Gamma deck, it auto-generates slides from your content, and people view it on their own time.
 
@@ -268,7 +268,7 @@ Gamma's AI is useful because it designs slides automatically. You write the cont
 - Presentations are consumable asynchronously
 - Comments are threaded per slide (feedback without confusion)
 - Works with video embeds and rich media
-- Free tier is genuinely unlimited
+- Free plan credits do not refresh monthly
 
 **Cons:**
 - Doesn't replace interactive presentations well (Q&A, discussions)
@@ -279,8 +279,8 @@ Gamma's AI is useful because it designs slides automatically. You write the cont
 
 ## 10. Perplexity AI — Best for Team Research With Verifiable Sources
 
-**Price:** Free or $20/mo  
-**Free Tier:** Yes, 5 queries/hour
+**Price:** Free or $20/mo billed monthly  
+**Free Tier:** Yes, basic searches with a very limited number of Pro Searches
 
 Perplexity is ChatGPT's fact-checking cousin. Instead of generating answers that might be hallucinated, Perplexity searches the web in real-time and cites sources. For teams that make decisions based on research, this is a game-changer.
 
@@ -304,7 +304,7 @@ Use Perplexity for competitive research, market analysis, industry trends, and a
 
 ## 11. Taskade — Best for Distributed Project Management With AI Smarts
 
-**Price:** Free–$19/mo  
+**Price:** Free–$10/mo billed yearly  
 **Free Tier:** Yes, solid free tier
 
 Taskade is Trello meets AI. You manage projects in a kanban/list view, but Taskade's AI understands your project structure and can auto-generate tasks, suggest next steps, and connect tasks across your workspace.
@@ -317,7 +317,7 @@ The async value: clear task ownership and history. Instead of "who's working on 
 - Clean interface for distributed teams
 - AI can help decompose large tasks
 - Mobile-friendly (good for async updates)
-- Free tier covers small teams fully
+- Free tier covers 2 users
 - Task templates reduce repetition
 
 **Cons:**
@@ -329,40 +329,40 @@ The async value: clear task ownership and history. Instead of "who's working on 
 
 ## Building Your Remote Team AI Stack: Recommended Tiers
 
-### Essential Tier: The Async Foundation ($32–47/mo)
+### Essential Tier: The Async Foundation
 
 If you're starting remote team operations, this stack gets you most of the way:
 
 1. **Claude (Free tier)** — For decision memos and async knowledge
-2. **Fireflies AI ($10/mo)** — Meeting transcription and searchability
+2. **Fireflies AI ($10/mo billed yearly)** — Meeting transcription and searchability
 3. **Grammarly Free** — Writing quality baseline
 4. **Notion (Free)** — Team documentation (Wiki tier)
 5. **Loom (Free)** — Async video updates
 
-This stack covers: meeting intelligence, documented decisions, async video, and clear writing. You're trading $10–15/mo for fewer meetings per week per person. Even a small reduction in meeting time can outweigh the cost of these tools.
+This stack covers: meeting intelligence, documented decisions, async video, and clear writing. You're trading about $10/mo for fewer meetings per week per person. Even a small reduction in meeting time can outweigh the cost of these tools.
 
-### Growth Tier: Building Async Workflows ($60–90/mo)
+### Growth Tier: Building Async Workflows
 
 Once you've stabilized async meetings, level up to handle complexity:
 
 Add to Essential:
-1. **Claude Pro ($20/mo)** — For context-heavy decisions, custom tasks
-2. **Notion AI ($12/mo)** — Team wiki stays current, searchable
-3. **Descript ($12/mo)** — Polish video content and transcripts
-4. **Motion trial → $19/mo** — Stop time zone scheduling drama
+1. **Claude Pro ($20/mo billed monthly)** — For context-heavy decisions, custom tasks
+2. **Notion Business with AI ($20/seat/mo billed yearly)** — Team wiki stays current, searchable
+3. **Descript ($16/mo billed yearly)** — Polish video content and transcripts
+4. **Motion trial → $19/seat/mo billed yearly** — Stop time zone scheduling drama
 
 Growth Tier solves: better decision quality, searchable documentation that ages well, production-quality async content, eliminated scheduling overhead. You're now eliminating meetings AND improving async communication quality.
 
-### Full Tier: Enterprise Async ($130–190/mo)
+### Full Tier: Enterprise Async
 
 For teams scaling to 10+ people or heavy async content production:
 
 Add to Growth:
-1. **Grammarly Business ($30/user/mo)** — Team style consistency, shared rules
-2. **ChatGPT Plus ($20/mo)** — Ad-hoc automation, brainstorming, quick research
-3. **Perplexity AI ($20/mo)** — Verified research and competitive intelligence
-4. **Taskade paid ($19/mo)** — Team project visibility and AI task intelligence
-5. **Gamma paid ($10/mo)** — Professional async presentations
+1. **Superhuman Business with Grammarly ($33/user/mo billed yearly)** — Team style consistency, shared rules
+2. **ChatGPT Plus ($20/mo billed monthly)** — Ad-hoc automation, brainstorming, quick research
+3. **Perplexity AI ($20/mo billed monthly)** — Verified research and competitive intelligence
+4. **Taskade paid ($10/mo billed yearly)** — Team project visibility and AI task intelligence
+5. **Gamma paid plan** — Professional async presentations
 
 Full Tier solves: team-wide communication standards, instant automation without engineering, researched decisions, visible project state, production presentations. Your team now operates like a distributed startup that gets things done without constant meetings.
 

@@ -7,11 +7,11 @@ author: "AI Tools HQ"
 tags: ["ai tools", "writing", "authors", "book writing", "self-publishing", "2026"]
 faqs:
   - question: "What AI tools do book authors actually use in 2026?"
-    answer: "Published authors are adopting tools across three categories: writing assistance (Sudowrite, NovelCrafter), editing and revision (ProWritingAid, Marlowe by Authors AI), and publishing workflow tools (Atticus, Publisher Rocket). The most adopted are Sudowrite for fiction drafting and brainstorming, ProWritingAid for deep editing, and Publisher Rocket for keyword research and market analysis. Literary fiction authors favor lighter-touch tools like ProWritingAid, while indie publishers use the full stack from drafting through market research."
+    answer: "Tools for authors fall into three categories: writing assistance (Sudowrite, NovelCrafter), editing and revision (ProWritingAid, Marlowe by Authors AI), and publishing workflow tools (Atticus, Publisher Rocket). Common starting points are Sudowrite for fiction drafting and brainstorming, ProWritingAid for deep editing, and Publisher Rocket for keyword research and market analysis."
   - question: "Will AI replace book authors?"
-    answer: "No. AI-generated books are immediately recognizable by their lack of authentic voice, lived experience, and narrative surprise. What AI does well is eliminate friction in the writing process: brainstorming plot alternatives when you're stuck, suggesting prose variations for a flat paragraph, catching structural issues across 80,000 words, and handling the business side of publishing. The best-selling indie authors in 2026 use AI as a creative collaborator and business tool — they write faster and market smarter, but the stories remain fundamentally human."
+    answer: "No. AI-generated text often lacks an authentic voice, lived experience, and narrative surprise. What AI does well is eliminate friction in the writing process: brainstorming plot alternatives when you're stuck, suggesting prose variations for a flat paragraph, catching structural issues across 80,000 words, and handling the business side of publishing. Used as a collaborator and business tool, it can help you write and market, but the stories remain yours."
   - question: "How much do writing AI tools cost?"
-    answer: "Basic writing assistants (Sudowrite Hobby plan) start at $10/month. Full-featured writing platforms (NovelCrafter, Sudowrite Pro) run $25-45/month. Professional editing tools (ProWritingAid Premium) cost $30/month or $120/year. Publishing market research (Publisher Rocket) is a one-time $100 purchase. AI editing services (Marlowe) offer per-manuscript pricing at $50-150. Most authors spend $50-100/month total on their AI tool stack."
+    answer: "Basic writing assistants (Sudowrite Hobby plan) start at $10/month. Among fuller writing platforms, NovelCrafter runs $20/month and Sudowrite Professional $22/month; check Sudowrite's monthly or yearly billing terms. Professional editing tools (ProWritingAid Premium) cost $30/month or $120/year. Publishing market research (Publisher Rocket) is a one-time $199 purchase. AI editing services (Marlowe) offer per-report pricing at $29.95. Your total depends on which tools you keep, so add up only the ones you use."
   - question: "Which AI writing tool should I start with?"
     answer: "Start with your biggest bottleneck. If you struggle with first drafts or writer's block, Sudowrite's brainstorming and prose generation gets you moving. If your drafts are complete but need polish, ProWritingAid catches style, structure, and readability issues that self-editing misses. If you're ready to publish but don't know your market, Publisher Rocket shows exactly what readers search for and what sells. Most authors implement 2-3 tools — one for drafting, one for editing, one for publishing."
 ---
@@ -22,7 +22,7 @@ You've got a story inside you—maybe it's been brewing for years. But when you 
 
 This is where most aspiring authors quit.
 
-But this is also 2026, and the tooling has fundamentally changed. AI isn't here to write your book for you. It's here to eliminate the friction: the brainstorming paralysis, the self-editing blindspots, the publishing roadblocks that have nothing to do with your talent as a writer. We researched eight tools that authors are using—and paying for—to write and publish books.
+But this is also 2026, and the tooling has fundamentally changed. AI isn't here to write your book for you. It's here to eliminate the friction: the brainstorming paralysis, the self-editing blindspots, the publishing roadblocks that have nothing to do with your talent as a writer. We researched eight tools for writing and publishing books.
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Editor's Pick</p>
@@ -36,47 +36,47 @@ But this is also 2026, and the tooling has fundamentally changed. AI isn't here 
 | Tool | Best For | Starting Price | Category |
 |------|----------|-----------------|----------|
 | **Sudowrite** | AI-assisted drafting & editing | $10/month | Writing Assistant |
-| **NovelCrafter** | Novel planning & worldbuilding | $39/month | Writing Platform |
+| **NovelCrafter** | Novel planning & worldbuilding | $20/month | Writing Platform |
 | **ProWritingAid** | Deep structural editing | $30/month | AI Editor |
-| **Marlowe by Authors AI** | Manuscript analysis & feedback | $50-150/manuscript | Editorial Service |
-| **Publisher Rocket** | Market research & keywords | $100 one-time | Research Tool |
-| **Atticus** | Book formatting & self-publishing | $199-299 one-time | Publishing Software |
+| **Marlowe by Authors AI** | Manuscript analysis & feedback | $29.95/report | Editorial Service |
+| **Publisher Rocket** | Market research & keywords | $199 one-time | Research Tool |
+| **Atticus** | Book formatting & self-publishing | $147 one-time | Publishing Software |
 | **ChatGPT Plus** | Research & brainstorming | $20/month | General AI |
-| **Scrivener + AI Plugins** | Professional writing environment | $49.99 one-time | Writing Software |
+| **Scrivener** | Professional writing environment | $59.99 one-time | Writing Software |
 
 ---
 
 ## 1. Sudowrite — Best AI Writing Assistant for Authors
 
-**Price:** $10/month (Hobby) | $25/month (Pro) | Free trial available
+**Price:** $10/month (Hobby & Student) | $22/month (Professional), as listed on Sudowrite's pricing page; check the monthly or yearly billing terms | Free trial available
 
 **Best for:** Fiction writers who struggle with first drafts, writer's block, and real-time prose revision.
 
-Sudowrite has become the de facto standard for fiction authors in 2026. It sits inside your writing environment (or web editor) and acts like a co-author who never sleeps and always has three alternative plot directions ready. The magic isn't that it writes for you—it's that it writes *with* you, in your voice, filling gaps you're stuck on without derailing your own momentum.
+Sudowrite is built for fiction authors. It works in its own web editor and acts like a co-author who can offer alternative plot directions when you ask. The magic isn't that it writes for you—it's that it writes *with* you, in your voice, filling gaps you're stuck on without derailing your own momentum.
 
-Here's what authors actually use it for: You're writing a tense scene between two characters and the dialogue feels flat. Highlight the lines, click "Rewrite," and Sudowrite generates five variations of that exchange, each with a different emotional temperature. You pick the one that lands, or you use it as a spark for your own version. Or you're three chapters deep and realize your protagonist's motivation is muddled. Use the "Describe" feature to lay out what should happen, and it generates coherent prose you can riff on. The writing stays yours. The friction disappears.
+Here's one way to use it: you're writing a tense scene between two characters and the dialogue feels flat. Highlight the lines, click "Rewrite," and Sudowrite generates alternative versions of that exchange. You pick the one that lands, or you use it as a spark for your own version. Or you're three chapters deep and realize your protagonist's motivation is muddled. Lay out what should happen and ask it to draft prose you can riff on. The writing stays yours. The friction disappears.
 
-The Pro tier ($25/month) adds "Story Engine"—a structured brainstorming mode that maps character arcs, plot turns, and theme across your entire manuscript. You feed it your premise and midpoint, and it suggests cascading consequences. It is meant to keep you from constantly stopping to figure out what happens next.
+Sudowrite also offers structured story planning tools. You give it your premise and plot points, and it suggests what could follow (check which plan includes the features you want). It is meant to keep you from constantly stopping to figure out what happens next.
 
 **Pros:**
-- Works inside your native writing environment (browser, or integrated with Scrivener)
+- Works in the browser
 - Preserves your voice while accelerating your drafting
-- Story Engine is a game-changer for plot-driven fiction
+- Story planning tools suit plot-driven fiction
 - Free trial lets you test on a real chapter
 
 **Cons:**
 - Not designed for detailed worldbuilding (use NovelCrafter for that)
-- Pro tier features have a learning curve for new users
+- Planning features have a learning curve for new users
 - May feel "samey" if you don't actively prompt it with style direction
 - Less useful for nonfiction structure
 
-**Bottom line:** If you're a fiction writer and you're paying for one tool, it should be Sudowrite. The free tier is worth testing. Pro may be worth it if you rely on Story Engine.
+**Bottom line:** If you're a fiction writer and you're paying for one tool, it should be Sudowrite. The free trial is worth testing. A higher plan may be worth it if you write a lot.
 
 ---
 
 ## 2. NovelCrafter — Best for Novel Planning & Worldbuilding
 
-**Price:** $39/month | 7-day free trial
+**Price:** $20/month (Specialist) | 21-day free trial
 
 **Best for:** Epic fantasy, sci-fi, and literary fiction where worldbuilding is half the work.
 
@@ -94,32 +94,32 @@ NovelCrafter is designed to cut down on chasing continuity holes during revision
 - Great for complex multi-POV narratives
 
 **Cons:**
-- $39/month is the steepest subscription of the bunch
+- $20/month is the steepest subscription of the bunch
 - Learning curve is real—this is not lightweight software
 - Best for outline-first writers; pantsers (discovery writers) may find it prescriptive
 - Limited export options compared to Scrivener
 
-**Bottom line:** If you're writing epic fantasy, sci-fi, or anything with intricate worldbuilding, NovelCrafter pays for itself in sanity and revision time. The free trial is longer (7 days) because the learning curve is real. Commit to it if you're serious about your novel.
+**Bottom line:** If you're writing epic fantasy, sci-fi, or anything with intricate worldbuilding, NovelCrafter is built to keep that detail straight while you draft and revise. The free trial is longer (21 days) because the learning curve is real. Commit to it if you're serious about your novel.
 
 ---
 
 ## 3. ProWritingAid — Best AI Editing Tool
 
-**Price:** $30/month | $120/year | Premium is $60 one-time
+**Price:** $30/month | $120/year | Premium is $399 one-time (lifetime)
 
 **Best for:** Authors who've completed a draft and need to catch structural, style, and readability issues that beta readers miss.
 
-ProWritingAid is the editing assistant you can't afford to hire—a real developmental editor in software form, running on your entire manuscript at once. If you've written a novel or memoir, you know the problem: you've reread your own work so many times that you literally cannot see what's wrong with it. Your eyes skip over awkward prose. You miss repetitive sentence structures. You don't realize your dialogue tags are a crutch.
+ProWritingAid is an editing assistant in software form that can check your entire manuscript. It is not a replacement for a developmental editor. If you've written a novel or memoir, you know the problem: you've reread your own work so many times that you literally cannot see what's wrong with it. Your eyes skip over awkward prose. You miss repetitive sentence structures. You don't realize your dialogue tags are a crutch.
 
 ProWritingAid reads your entire 80,000-word manuscript and generates a diagnostic report: overused words, clichés, passive voice concentration, pacing, consistency in character voice, dialogue attribution patterns, even your use of sensory detail. It color-codes your manuscript showing each issue type. Most importantly, it explains *why* each thing is a problem and gives you concrete revision suggestions.
 
 Here's an illustrative example: You use the word "beautiful" 34 times in your novel. ProWritingAid flags every instance and suggests alternatives based on context. You're not forced to change them all—but you're now aware of the pattern, which is half the battle of self-editing. Same with adverbs. Same with telling instead of showing. The software doesn't rewrite your work. It makes you a better editor of your own work.
 
-The Premium tier ($60 one-time) adds Genre-Specific Goals, where you can say "I'm writing literary fiction" and ProWritingAid calibrates its feedback to what literary fiction readers expect. It also includes detailed live reports as you write, not just post-draft analysis.
+Premium is also sold as a $399 one-time lifetime license, which can cost less than subscribing if you write for several years.
 
 **Pros:**
 - Works on full manuscripts in one go
-- Genre-specific feedback (literary fiction vs. romance vs. thriller)
+- Lets you set writing style goals
 - Catches patterns you'll never self-edit (repeated word choices, sentence structure rhythms)
 - Reasonably priced, especially on annual plan
 - Clear, actionable feedback with explanations
@@ -128,7 +128,7 @@ The Premium tier ($60 one-time) adds Genre-Specific Goals, where you can say "I'
 - Can be overwhelming for first-time users (so many reports)
 - Doesn't help with high-level plot issues (that's a you problem)
 - May miss nuance (can flag good prose as "passive")
-- Requires export to use—not integrated into most writing apps
+- Check that it integrates with your writing app, or plan to export
 
 **Bottom line:** Every author should use ProWritingAid on draft three. It's not a replacement for a human editor on literary fiction, but it catches issues that self-editing misses and saves you money on professional editing by getting your draft in better shape before you hire human eyes.
 
@@ -136,88 +136,86 @@ The Premium tier ($60 one-time) adds Genre-Specific Goals, where you can say "I'
 
 ## 4. Marlowe by Authors AI — Best Manuscript Analysis
 
-**Price:** $50-150 per manuscript (tiered by length and turnaround)
+**Price:** $29.95 per report
 
 **Best for:** Authors who want developmental feedback before querying agents or self-publishing.
 
-Marlowe isn't a tool. It's a service. You upload your manuscript and a professional editor—powered by AI, guided by human expertise—analyzes it and returns detailed feedback on structure, pacing, character development, marketability, and readiness for publication. It's positioned as the bridge between self-editing and hiring a $3,000 developmental editor.
+Marlowe is automated AI analysis for fiction. You upload your manuscript and get a report on plot structure, pacing, characters, dialogue and more. It does not write or rewrite your text.
 
-The report covers: overall structure and pacing, character arcs and voice consistency, market positioning ("this reads like Becky Chambers meets Ted Chiang"), specific scenes that need work, prose-level feedback on ~50 representative pages, and a clear verdict on whether your manuscript is ready to query or self-publish. The turnaround is 7-10 days, and you get a detailed PDF plus a consultation call with a human editor.
+According to Authors AI, the report covers plot structure and narrative arcs, character development, pacing, dialogue, theme, readability, clichés and repeated phrases, and compares your book with genre conventions. Reports arrive in your author dashboard in minutes. Authors AI lists human book editors as a separate service.
 
-This is for authors who've been rejected by agents and don't know why, or who've finished their self-published novel and want professional eyes before they invest in marketing. It's cheaper than traditional developmental editing ($800-3,000) but more thorough than beta readers or AI-only tools. Think of it as quality control that makes sense for a book you're genuinely committed to.
+This is for authors who want a structured second look before querying agents or investing in marketing. It costs far less than a developmental editor, but it is not a substitute for one.
 
 **Pros:**
-- Combines human editorial expertise with AI efficiency
-- Faster and cheaper than traditional developmental editing
-- Includes consultation call to clarify feedback
-- Positions your manuscript for agent querying or self-pub success
-- Works on any genre or manuscript state
+- Automated analysis built for fiction
+- Much faster and cheaper than developmental editing
+- Compares your manuscript with genre conventions
+- Does not rewrite your text
 
 **Cons:**
-- 7-10 day turnaround (not for writers on urgent deadlines)
-- $50-150 per manuscript adds up if you revise multiple times
-- Less useful for early drafts (you need to be at draft 2 minimum)
+- No human editor reviews the report
+- $29.95 per report adds up if you revise multiple times
+- Likely less useful on very early drafts
 - Feedback is less granular than sentence-by-sentence beta reading
 
-**Bottom line:** Use this after your draft is solid but before you query agents or launch self-publishing. It's the professional quality check that prevents public embarrassment and gives you actionable revision direction.
+**Bottom line:** Use this after your draft is solid but before you query agents or launch self-publishing. It can point you to revision priorities.
 
 ---
 
 ## 5. Publisher Rocket — Best for Market Research
 
-**Price:** $100 one-time purchase
+**Price:** $199 one-time purchase
 
 **Best for:** Authors figuring out their market, keywords, and comps before writing or publishing.
 
 Most indie authors write their book in a vacuum, then wonder why nobody buys it. They didn't research their actual market. They didn't know what readers search for. They didn't understand their competition. Publisher Rocket solves this: it's a market research tool built specifically for authors, pulling data from Amazon's search algorithm, keyword demand, comp title performance, and reader behavior.
 
-Here's how authors actually use it: You've written a paranormal romance. Publisher Rocket shows you the search volume for "paranormal romance" vs. "paranormal mystery romance" vs. "paranormal vampire romance." It shows you which keywords have high search volume but low competition (your sweet spot for visibility). It pulls your top 20 comps and shows you their sales rank, price, release date, and reader reviews, so you understand exactly what sells in your micro-niche. You run an Author Stacking analysis to see which authors' readers are likely to read your book too.
+Here's one way to use it: you've written a paranormal romance. Publisher Rocket shows you the search volume for "paranormal romance" vs. "paranormal mystery romance" vs. "paranormal vampire romance." It shows you which keywords have high search volume but low competition (your sweet spot for visibility). It helps you look at comparable titles, so you can understand what sells in your micro-niche.
 
-This is pure business intelligence. Authors who use it before writing adjust their premise slightly to hit a keyword-rich niche. Authors who use it before publishing choose their book description keywords strategically instead of guessing. It's the difference between releasing your book into the void and releasing it where readers are actually searching.
+This is pure business intelligence. Before writing, you can use it to test a premise against a niche. Before publishing, you can choose keywords with data instead of guessing. It's the difference between releasing your book into the void and releasing it where readers are actually searching.
 
 **Pros:**
-- One-time $100 purchase (no subscription)
+- One-time $199 purchase (no subscription)
 - Integrates with Amazon's actual search behavior
 - Gives you comp titles and sales rank data
 - Shows keyword search volume and competition in real numbers
-- Includes Author Stacking (audience overlap analysis)
 
 **Cons:**
-- Only works for fiction in Amazon categories (limited for nonfiction)
+- Focused on Amazon
 - Doesn't cover pre-launch buzz or marketing strategy
 - Data is good but not real-time
 - Best for indie authors; less useful if you're querying agents
 
-**Bottom line:** If you're self-publishing, this $100 is the cheapest market research you can do. Buy it before you finalize your title and description. The data will shape your entire marketing strategy.
+**Bottom line:** If you're self-publishing, this $199 purchase is a focused way to research your market. Buy it before you finalize your title and description. The data will shape your entire marketing strategy.
 
 ---
 
 ## 6. Atticus — Best for Book Formatting & Publishing
 
-**Price:** $199 (standard) | $299 (premium with design templates)
+**Price:** $147 one-time
 
-**Best for:** Self-published authors handling cover design, formatting, and distribution simultaneously.
+**Best for:** Self-published authors who want to write and format their own ebook and print files.
 
-Indie publishing requires juggling: manuscript formatting, cover design, ISBN procurement, distribution to Amazon/IngramSpark, metadata management. Atticus consolidates this into one tool. It's not as powerful as hiring a designer or formatter, but it lets you do professional-quality work without subcontracting everything.
+Atticus is a book writing and formatting app. It's not the same as hiring a designer or formatter, but it lets you produce clean ebook and print files yourself.
 
-You import your manuscript and Atticus handles the formatting for ebook and print, using templates that look professionally designed. The cover builder has enough control for authors to create competent covers without hiring a designer (though you can import designer files too). The project manager tracks all your assets in one place. You publish directly to Amazon KDP and print-on-demand networks, managing ISBNs and metadata from the dashboard.
+You import a DOCX file or write in the app, choose a template or build a custom chapter theme, preview the book on different devices, and export to EPUB, PDF or DOCX. Plan your cover, ISBN and retailer uploads separately.
 
-Atticus is meant to shorten the publishing timeline by replacing three separate vendors with one tool. You're not hunting for a formatter, waiting on a designer's revisions, and coordinating uploads. You're managing everything from one interface. The quality is solid—Atticus books don't look self-published in the way amateurly-formatted books do.
+Atticus is meant to shorten the publishing timeline by letting you format the book yourself instead of waiting on a formatter.
 
 **Pros:**
-- Formatting, cover design, and publishing in one tool
-- One-time cost (no per-project fees)
-- Manages ISBN and distribution complexity
-- Templates look professional without custom design work
-- Replaces separate formatting, cover, and upload vendors
+- Writing and formatting in one tool
+- One-time cost (no monthly fees)
+- Exports to EPUB, PDF and DOCX
+- Templates give a clean layout without custom design work
+- Can replace a separate formatter
 
 **Cons:**
-- $199-299 is a bigger upfront cost than monthly subscriptions
-- Cover design is template-based (limited for non-standard aesthetics)
+- $147 is a bigger upfront cost than monthly subscriptions
+- No cover design, so budget for that separately
 - Formatting is good but less flexible than professional formatters
 - Primarily built for fiction; less effective for heavily formatted nonfiction
 
-**Bottom line:** If you're self-publishing and want to avoid hiring separate vendors for design and formatting, Atticus pays for itself on the first book. The learning curve is mild because the interface is straightforward.
+**Bottom line:** If you're self-publishing and want to avoid hiring a formatter, compare Atticus with what a formatter would charge you. The learning curve is mild because the interface is straightforward.
 
 ---
 
@@ -227,11 +225,11 @@ Atticus is meant to shorten the publishing timeline by replacing three separate 
 
 **Best for:** Any author who needs research, fact-checking, brainstorming, or context on unfamiliar subjects.
 
-ChatGPT Plus (Claude API access or GPT-4o) isn't a writing tool in the traditional sense. It's a research and brainstorming partner that's generalist enough to help with almost any problem. You're writing a thriller set in the Tokyo Yakuza world and you need to understand the organizational structure—ChatGPT explains it. You're stuck on your ending and need to brainstorm five wildly different plot resolutions—ChatGPT generates scenarios. You need to fact-check historical details in your memoir—ChatGPT contextualizes them (with a caveat to verify independently).
+ChatGPT Plus isn't a writing tool in the traditional sense. It's a research and brainstorming partner that's generalist enough to help with almost any problem. You're writing a thriller set in the Tokyo Yakuza world and you need to understand the organizational structure—ChatGPT explains it. You're stuck on your ending and need to brainstorm five wildly different plot resolutions—ChatGPT generates scenarios. You need to fact-check historical details in your memoir—ChatGPT contextualizes them (with a caveat to verify independently).
 
 For nonfiction authors especially, ChatGPT Plus is invaluable. You're writing a book about venture capital and need to understand the LP process—ChatGPT can explain it. You're writing a memoir and you need to research the historical events you're situating your story against—ChatGPT provides context and timeline.
 
-The key limitation: it's not specialized for writers, so you don't get the flow of a dedicated writing tool. It's a general-purpose AI that happens to be very useful for authoring. Most authors use it alongside a specialized tool like Sudowrite, not instead of one.
+The key limitation: it's not specialized for writers, so you don't get the flow of a dedicated writing tool. It's a general-purpose AI that happens to be very useful for authoring. It works well alongside a specialized tool like Sudowrite, not instead of one.
 
 **Pros:**
 - Works for research, brainstorming, and fact-checking
@@ -250,32 +248,32 @@ The key limitation: it's not specialized for writers, so you don't get the flow 
 
 ---
 
-## 8. Scrivener + AI Plugins — Best Writing Environment
+## 8. Scrivener — Best Writing Environment
 
-**Price:** $49.99 one-time (Scrivener) | Plugin costs vary ($0-20/month)
+**Price:** $59.99 one-time (Scrivener) | Any separate AI tool is extra
 
 **Best for:** Professional and serious amateur writers who want a structured writing environment with full manuscript management.
 
-Scrivener is the old guard—the writing software that serious authors have used for 15 years. It's not cutting-edge, but it does what publishing professionals need: chapter/scene organization, character and research databases, full-text search, export to any format, and enough flexibility to handle any manuscript type.
+Scrivener is the old guard: writing software that serious authors have used for many years. It's not cutting-edge, but it does what publishing professionals need: chapter/scene organization, character and research databases, full-text search, export to any format, and enough flexibility to handle any manuscript type.
 
-In 2026, Scrivener's advantage is compatibility with AI plugins. You keep your entire manuscript, research, character notes, and outline in Scrivener (which is excellent for this), and plug in AI features where they help. There are Scrivener plugins that integrate with ChatGPT, Claude, or custom AI services. You can highlight a passage and send it to an AI editor, get suggestions, and accept/reject them without leaving the app.
+Scrivener does not have a built-in plugin system for AI. In practice, you keep your manuscript, research, character notes, and outline in Scrivener (which is excellent for this), and copy passages into ChatGPT, Claude or another AI tool where it helps.
 
-For authors who are already fluent in Scrivener (professional novelists, academics writing long-form nonfiction), adding AI plugins is a natural extension. For new writers, the learning curve is steeper than, say, NovelCrafter, but the flexibility is unmatched.
+For authors who are already fluent in Scrivener (professional novelists, academics writing long-form nonfiction), adding a separate AI tool alongside it is a natural extension. For new writers, the learning curve is steeper than, say, NovelCrafter, but the flexibility is unmatched.
 
 **Pros:**
-- One-time $49.99 purchase (industry standard since 2000s)
+- One-time $59.99 purchase
 - Exceptional organization and structure tools
-- Compatible with AI plugins for modern functionality
+- Works alongside separate AI tools
 - Exports to any format (ePub, MOBI, Word, PDF)
-- Zero subscription cost if you don't use plugins
+- No subscription cost on its own
 
 **Cons:**
 - Steeper learning curve than web-based alternatives
 - UI feels dated compared to modern tools
-- AI integration requires separate plugin setup
+- No built-in AI integration
 - Not as intuitive as NovelCrafter for visual worldbuilding
 
-**Bottom line:** If you're a novelist planning to write multiple books, invest in Scrivener once. If you already use it, explore AI plugins to augment your workflow without switching tools. For first-time writers, it's probably overkill unless you specifically want the organizational features.
+**Bottom line:** If you're a novelist planning to write multiple books, invest in Scrivener once. If you already use it, add a separate AI tool to your workflow without switching. For first-time writers, it's probably overkill unless you specifically want the organizational features.
 
 ---
 
@@ -291,9 +289,9 @@ The right tools depend on where you're stuck. Map your bottleneck:
 
 **Ready to self-publish?** Publisher Rocket (market research) + Atticus (formatting and publishing) are your duo. Add Marlowe if your draft isn't yet professional-grade.
 
-**Writing multiple books or working professionally?** Invest in Scrivener as your base, add Sudowrite for drafting speed, ProWritingAid for editing, and either ChatGPT Plus or specialized AI plugins for your specific needs.
+**Writing multiple books or working professionally?** Invest in Scrivener as your base, add Sudowrite for drafting speed, ProWritingAid for editing, and ChatGPT Plus or another general AI tool for your specific needs.
 
-Most authors use 2-3 tools in combination: one for drafting speed, one for editing depth, one for research or business tools. The total cost lands around $50-100/month, which is cheaper than hiring a single editor for one book.
+A sensible setup is 2-3 tools: one for drafting speed, one for editing depth, one for research or business. Add up the current prices of the ones you pick before you subscribe.
 
 ---
 
@@ -301,7 +299,7 @@ Most authors use 2-3 tools in combination: one for drafting speed, one for editi
 
 The question "Will AI replace authors?" misses the point. AI is replacing tedious, friction-filled parts of authoring: the brainstorming paralysis, the self-editing blindspots, the publishing research drudgery. What AI can't replace is voice, lived experience, and the ability to make readers care about characters who never existed. Those are human superpowers.
 
-In 2026, the best indie authors aren't the ones who write fastest. They're the ones who use AI to eliminate friction so they can spend more time on the parts only they can do—the parts that make their books worth reading. They draft faster with Sudowrite, edit smarter with ProWritingAid, market more strategically with Publisher Rocket, and publish more professionally with Atticus.
+In 2026, the goal isn't to write fastest. It's to use AI to eliminate friction so you can spend more time on the parts only you can do—the parts that make your book worth reading. Sudowrite can help with drafting, ProWritingAid with editing, Publisher Rocket with market research, and Atticus with formatting.
 
 The tools in this guide are aimed at working authors. They're not magic—your manuscript is still your work—but they're designed to help you get published with fewer false starts. If you've been sitting on a book idea, now is the time. The tooling is better, cheaper, and more accessible than it's ever been.
 
