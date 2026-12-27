@@ -188,7 +188,7 @@ These are rough estimates from list prices and assumed AI costs, not measured sa
 - No analytics dashboard comparing performance across channels.
 - No content calendar with drag-and-drop scheduling.
 
-**Migration tip:** For 1–3 posts per day, native scheduling is fine. For teams managing 10+ accounts, pay for Buffer's Essentials plan ($5/month per channel) instead of Hootsuite Essentials. It's cheaper at that size. Use Claude for copywriting regardless.
+**Migration tip:** For 1–3 posts per day, native scheduling is fine. For one person with a few channels, Buffer Essentials ($5/month per channel) costs less than Hootsuite. Teams need Buffer's Team plan ($10/month per channel); at 10 or more channels it costs as much as Hootsuite Essentials or more. Use Claude for copywriting regardless.
 
 ---
 

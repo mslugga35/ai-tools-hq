@@ -22,7 +22,7 @@ Below are the 9 AI language learning tools worth using in 2026 — ranked by AI 
 | Use Case | Top Pick | Price | Why It Wins |
 |----------|----------|-------|-------------|
 | **Best Overall** | Duolingo Max | ~$14/mo annual (unconfirmed) | AI video calls + roleplay with GPT-4o, largest course library, free tier is genuinely useful |
-| **Best Structured Courses** | Babbel | $8.95/mo (annual) | Real-world conversation focus, GPT-4o partner, 14 languages, lifetime option at $299 |
+| **Best Structured Courses** | Babbel | $8.95/mo (annual) | Real-world conversation focus, GPT-4o partner, 14 languages, lifetime option at $299.99 |
 | **Best for Speaking Practice** | Speak | $99.99/yr promo price | Built entirely around AI conversation, OpenAI-backed speech recognition, video-led lessons |
 | **Best Budget Option** | Talkpal AI | ~$4.99/mo annual (unconfirmed) | 130+ languages, roleplay/debate/call modes, low-priced AI conversation |
 | **Best for Immersion** | Rosetta Stone | $13.25/mo | No translation — learn like a child, new Fluency Builder track, 25 languages included |

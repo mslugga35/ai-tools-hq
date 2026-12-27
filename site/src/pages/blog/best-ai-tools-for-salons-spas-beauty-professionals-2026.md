@@ -33,7 +33,7 @@ A third force accelerating AI adoption is the creative burnout plaguing salon pr
 | Fresha | Value-conscious small salons | $14.95-19.95/mo billed monthly | 7 days (Independent) | Marketplace, Zapier, Stripe |
 | Mangomint | Modern salons wanting great UX | $120/mo per location + $10 per user | Ask vendor | Calendly, Zapier, Stripe, Instagram |
 | Zenoti | Multi-location enterprise spas | Quote only | Demo | Salesforce, HubSpot, Xero, Mailchimp |
-| Perfect Corp (YouCam) | Virtual try-on & AR consultation | From about $379-399/mo (billed yearly) | Ask vendor | Most booking platforms via API |
+| Perfect Corp (YouCam) | Virtual try-on & AR consultation | About $379-399/mo (unconfirmed) | Ask vendor | Most booking platforms via API |
 | Phorest | Salon marketing & retention | Quote-based | No free trial (demo) | Built into Phorest salon software |
 | Vagaro | Budget all-in-one platforms | From $30/mo | 30 days | Stripe, PayPal, email, marketplace |
 
@@ -180,7 +180,7 @@ The platform's strength is sophisticated client unification. Zenoti creates a un
 
 Perfect Corp, which operates under the YouCam brand, is the gold standard for AI-powered virtual try-on technology in the beauty industry. The platform uses advanced augmented reality to let clients see how a new hairstyle, hair color, makeup look, or even nail design will look on their specific face before committing. This solves one of the biggest pain points in beauty services: client hesitation and regret. A client can try 15 different shades of blonde on a virtual model that matches their skin tone, facial features, and lighting conditions. They can see how a trendy short cut will look on their specific head shape. This confidence dramatically increases both booking rates and client satisfaction. For salons and spas offering consultation services, Perfect Corp transforms the consultation from abstract discussion into tangible visualization.
 
-Perfect Corp's AI engine learns from user behavior. If a client tries 10 different hair colors but consistently gravitates toward warm tones, the system learns and prioritizes similar options in future sessions. The platform can analyze photos a client has saved and recommend services based on their style preferences. Perfect Corp integrates with most major booking platforms via API or native connectors, so clients can try styles, save their looks, and book an appointment with a stylist who specializes in that service category — all in one seamless flow. Its salon plans start at about $379-399/month on yearly billing, with enterprise pricing by quote. For high-end salons and spas, the virtual try-on experience is increasingly expected by sophisticated clients, especially those researching before booking premium services.
+Perfect Corp's AI engine learns from user behavior. If a client tries 10 different hair colors but consistently gravitates toward warm tones, the system learns and prioritizes similar options in future sessions. The platform can analyze photos a client has saved and recommend services based on their style preferences. Perfect Corp integrates with most major booking platforms via API or native connectors, so clients can try styles, save their looks, and book an appointment with a stylist who specializes in that service category — all in one seamless flow. Its salon plans start at about $379-399/month (not confirmed in US dollars on Perfect Corp's site), with enterprise pricing by quote. For high-end salons and spas, the virtual try-on experience is increasingly expected by sophisticated clients, especially those researching before booking premium services.
 
 **Pros:**
 - Cutting-edge AR technology that actually impresses clients and builds confidence
@@ -194,7 +194,7 @@ Perfect Corp's AI engine learns from user behavior. If a client tries 10 differe
 
 **Cons:**
 - Requires integration effort with your existing booking platform
-- Pricing (from about $379-399/month on yearly billing) is significant and typically requires multi-chair salon to justify ROI
+- Pricing (about $379-399/month, not confirmed in US dollars on Perfect Corp's site) is significant and typically requires multi-chair salon to justify ROI
 - Adoption requires client education — not all clients will use or trust virtual try-on initially
 - Technology accuracy varies by lighting, device quality, and skin tone (still has bias issues reported by users)
 - Best results require high-quality client photos, which introduces friction in some workflows

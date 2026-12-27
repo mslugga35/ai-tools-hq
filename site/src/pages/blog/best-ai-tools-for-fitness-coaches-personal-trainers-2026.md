@@ -35,12 +35,12 @@ By 2026, the best fitness coaches aren't the ones with the most certifications. 
 |------|----------|----------|-----------------|-----------|
 | Trainerize | Client Management | Solo trainers & small teams | $9/mo | 1 client seat |
 | TrueCoach | Client Management | 1:1 custom coaching | $26.34/mo | 14-day trial |
-| TrainHeroic | AI Programming | Strength athletes | $9.99/mo | 14-day trial |
+| TrainHeroic | Programming | Strength athletes | $9.99/mo | 14-day trial |
 | Volt Athletics | AI Programming | Full program generation | $19.99/mo | 3-day trial |
 | Hevy Coach | AI Programming | Hypertrophy & general fitness | $25/mo | 30-day trial |
 | MacroFactor | Nutrition | Adaptive meal tracking | $11.99/mo or $71.99/yr | 7-day trial |
 | Eat This Much Pro | Meal Planning | Custom meal plan generation | $5/mo (billed yearly) | Free forever plan |
-| Sency.AI | Form Analysis | Real-time form feedback | $30/mo | 14-day trial |
+| Sency.AI | Form Analysis | Real-time form feedback | SDK from $99.99/mo (developers) | Ask Sency |
 | Formcheck.AI | Movement Quality | Video movement assessment | Check with vendor | Check with vendor |
 | ChatGPT Plus | Content & Programming | Social content, drafts, brainstorm | $20/mo | ChatGPT free |
 
@@ -90,7 +90,7 @@ By 2026, the best fitness coaches aren't the ones with the most certifications. 
 
 ---
 
-### 3. TrainHeroic — Best AI Programming for Strength Athletes
+### 3. TrainHeroic — Strength Programming for Coaches
 
 **The Reality:** TrainHeroic is a strength programming platform that lets coaches build and deliver training programs and track athletes' logged results. Check the vendor's site for which AI and video features your plan includes.
 
@@ -226,9 +226,9 @@ By 2026, the best fitness coaches aren't the ones with the most certifications. 
 
 ---
 
-### 9. Formcheck.AI — Best Affordable Movement Assessment
+### 9. Formcheck.AI — Asynchronous Movement Assessment
 
-**The Reality:** Formcheck lets you upload or film movement videos and get AI-powered feedback on common form issues. It's simpler than Sency (not real-time, not sports-specific), but it's much cheaper and works asynchronously. You can have clients submit videos every few days, get feedback, and coach without real-time setup.
+**The Reality:** Formcheck lets you upload or film movement videos and get AI-powered feedback on common form issues. It's simpler than Sency (not real-time, not sports-specific), but it works asynchronously. You can have clients submit videos every few days, get feedback, and coach without real-time setup.
 
 **Real Workflow:** Your client films themselves deadlifting at home. They upload to Formcheck. Within minutes, they get feedback: "Neutral spine, but hips are rising faster than shoulders—reset your hip hinge." You review the analysis, add your own notes ("Nice cue, client. Dial in the first rep every time."), and send back. Client watches the next day, adjusts, and retries. No real-time coaching needed.
 

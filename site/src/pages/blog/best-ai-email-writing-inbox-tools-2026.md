@@ -26,7 +26,7 @@ Below are the 9 AI email tools worth a look in 2026, compared on AI writing feat
 | **Best Budget** | Spark Mail | $10/mo ($99/yr) | AI compose, summarize, translate at a fraction of Superhuman's price — works across Gmail, Outlook, iCloud |
 | **Best for Filtering** | SaneBox | $5.42/mo (billed yearly) | AI email triage without changing your email client — works with any provider, sorts automatically |
 | **Best Free** | Gemini for Gmail | Free (Workspace) | Built into Gmail, Help Me Write, thread summaries, smart replies — no extra app needed |
-| **Best for Sales** | Lavender | $29/mo | Real-time email scoring and coaching; the email coach retires December 31, 2026 |
+| **Sales Email Coach (Retiring)** | Lavender | $29/mo | Real-time email scoring and coaching; the email coach retires December 31, 2026 |
 | **Best for Teams** | Missive | $14/user/mo | Shared inboxes, internal comments, team assignments — BYO AI model (Claude, GPT, Gemini) |
 | **Best for Privacy** | Canary Mail | $3/mo | End-to-end PGP encryption + AI writing, phishing detection, works across Gmail/Outlook/iCloud |
 | **Best for Outlook** | Mailbutler | $14/user/mo | AI Smart Assistant for Outlook and Apple Mail — the only strong AI option for non-Gmail users |
@@ -174,7 +174,7 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 
 ---
 
-## 6. Lavender — Best AI Email Coach for Sales
+## 6. Lavender (Email Coach Retiring)
 
 **Price:** Free (5 emails/mo) · Starter: $29/mo · Individual Pro: $49/mo · Teams: $69/user/mo
 **Best for:** Sales professionals and SDRs who need higher reply rates on cold outreach
@@ -197,8 +197,6 @@ Google folded Gemini directly into every Business and Enterprise Workspace plan 
 - The Ora AI sales agent ($500/agent/month) is priced for enterprise — individual SDRs won't touch it
 
 **Who it's for:** SDRs, AEs, and sales teams who send 20+ prospecting emails per day and care about reply rates. If your cold outreach reply rate is under 3%, Lavender's coaching is designed to move that number. If you're a PM replying to internal threads, this isn't your tool.
-
-**[Try Lavender →](/tools/lavender)**
 
 ---
 

@@ -139,7 +139,7 @@ Retell straddles both worlds: solid inbound call handling (customer support, app
 
 ---
 
-### 4. **Air AI** — Best for High-Volume Customer Support
+### 4. **Air AI** — No Voice Agent Listed
 
 Air's website (air.ai), checked in December 2026, describes software for defense readiness and lists no phone agent product or price. We no longer recommend it as a voice platform.
 If you were considering Air AI for high-volume support, compare Retell AI, Bland AI or Vapi instead.

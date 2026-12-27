@@ -236,7 +236,7 @@ The free web version has no limits — no word count cap, no registration, no ti
 
 **What it's best for:** Writers whose first language isn't English — DeepL Write draws on the same language intelligence that powers DeepL's translation engine to produce natural, native-sounding corrections.
 
-**Pricing:** Free (50,000 characters/month); DeepL's pricing page showed euro prices when we checked: Individual €7.49/mo billed annually, and a separate DeepL Write Pro add-on at €6.99/mo per user.
+**Pricing:** Free version available (DeepL's pricing page states no Write limit); DeepL's pricing page showed euro prices when we checked: Individual €7.49/mo billed annually, and a separate DeepL Write Pro add-on at €6.99/mo per user.
 
 **Free trial:** Free tier available.
 

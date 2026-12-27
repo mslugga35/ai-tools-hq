@@ -42,7 +42,7 @@ But this is also 2026, and the tooling has fundamentally changed. AI isn't here 
 | **Publisher Rocket** | Market research & keywords | $199 one-time | Research Tool |
 | **Atticus** | Book formatting & self-publishing | $147 one-time | Publishing Software |
 | **ChatGPT Plus** | Research & brainstorming | $20/month | General AI |
-| **Scrivener + AI Plugins** | Professional writing environment | $59.99 one-time | Writing Software |
+| **Scrivener** | Professional writing environment | $59.99 one-time | Writing Software |
 
 ---
 
@@ -248,7 +248,7 @@ The key limitation: it's not specialized for writers, so you don't get the flow 
 
 ---
 
-## 8. Scrivener + AI Plugins — Best Writing Environment
+## 8. Scrivener — Best Writing Environment
 
 **Price:** $59.99 one-time (Scrivener) | Any separate AI tool is extra
 

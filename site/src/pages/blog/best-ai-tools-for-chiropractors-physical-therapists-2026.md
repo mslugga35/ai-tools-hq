@@ -236,7 +236,7 @@ The platform handles scheduling across multiple room types and provider specialt
 
 ---
 
-## 8. AICA — Best AI Clinical Documentation for Chiro
+## 8. AICA — Unverified Chiropractic Documentation Tool
 
 AICA is described as a chiropractic-specific ambient AI documentation tool that drafts SOAP notes from the visit. We could not find an official product page for it, so we have not confirmed its features, price, trial or ChiroTouch integration. Confirm that the vendor and product are available before you plan around it.
 

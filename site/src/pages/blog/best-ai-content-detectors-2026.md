@@ -174,7 +174,7 @@ The 99.98% claim deserves scrutiny. Vendor-claimed accuracy and independently me
 
 ## 5. Scribbr — Best Free AI Detector
 
-**Price:** Free (unlimited scans, no account required) / Premium $8.33/mo billed yearly via QuillBot
+**Price:** Free (no account required) / Premium $8.33/mo billed yearly via QuillBot
 **Accuracy:** Not independently benchmarked at the same rigor as GPTZero/Originality.ai
 **Best for:** Students, casual users, and anyone who wants a quick check without creating an account
 

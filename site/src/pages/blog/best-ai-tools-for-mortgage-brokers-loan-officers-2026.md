@@ -242,7 +242,7 @@ Floify doesn't publish prices; ask for a quote.
 - Brokers seeking quick ROI with minimal implementation risk
 
 ### Our Verdict
-Floify is the fastest way to modernize your borrower experience. If your current application process still relies on paper or email, Floify is your move. Low cost, low implementation risk, high impact on borrower satisfaction and completion rates.
+Floify is the fastest way to modernize your borrower experience. If your current application process still relies on paper or email, Floify is your move. It is lighter to implement than a full platform.
 
 ---
 
@@ -373,7 +373,7 @@ Mortgage Coach is the easiest tool on this list to justify. For $150/month per o
 
 **Start with your pain point:**
 
-1. **Borrower experience bottleneck?** → Blend (full stack) or Floify (fast, cheap)
+1. **Borrower experience bottleneck?** → Blend (full stack) or Floify (POS only)
 2. **Underwriting/QC bottleneck?** → ICE Mortgage Technology (LOS) or LoanLogics (QC only)
 3. **Pricing/lock desk chaos?** → Optimal Blue
 4. **Internal communication chaos?** → Capacity

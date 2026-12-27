@@ -375,7 +375,7 @@ This tier is for agencies bootstrapping or testing before bigger investment. You
 - [Canva AI](/tools/canva-ai) — about $12/mo (unconfirmed)
 - [Midjourney](/tools/midjourney) — $30/mo (Standard)
 - [Synthesia](https://synthesia.io?via=matt-morales) — $89/mo (Pro)
-- [Fireflies AI](/tools/fireflies-ai) — $10/mo
+- [Fireflies AI](/tools/fireflies-ai) — $10/mo billed yearly
 - [Notion AI](/tools/notion-ai) — $20/mo (Business, per seat)
 - [Grammarly](/tools/grammarly) — $12/mo (Pro, billed annually)
 - **Total:** about $262/month, covers strategy, copy, design, video, calls, operations

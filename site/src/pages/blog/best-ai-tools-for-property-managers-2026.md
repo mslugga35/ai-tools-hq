@@ -193,11 +193,9 @@ Tenant Turner is specialized and worth a look if you handle a high showing volum
 
 ---
 
-## 6. LeaseHawk — Best AI Leasing Assistant
+## 6. LeaseHawk: Check the Current Product
 
 **Price:** Custom quote (no published price or free trial found)
-**Best for:** Leasing teams managing 5+ leases per week
-
 LeaseHawk's pricing link now redirects to Funnel Leasing, and we could not confirm what is sold today under the LeaseHawk name. Ask the vendor what the current product does before you consider it.
 
 ---
@@ -231,10 +229,10 @@ Latchel can save time on maintenance calls. For landlords handling every request
 
 ---
 
-## 8. Rentastic — Best AI Rent Price Optimization
+## 8. Rentastic — Best for Small Landlords' Books and Rent Estimates
 
 **Price:** Core $7/mo and Unlimited $29/mo billed monthly; $5/mo and $19.83/mo billed yearly
-**Best for:** Portfolio managers wanting to optimize rent revenue
+**Best for:** Small landlords
 
 Rentastic is software for landlords and property investors. Check its site for what each plan offers for rent analysis and accounting before you buy it for pricing.
 

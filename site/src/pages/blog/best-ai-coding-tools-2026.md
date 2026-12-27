@@ -199,7 +199,7 @@ At about $59/user/month (not confirmed on the maker's site), Tabnine is among th
 
 ---
 
-## 7. Cody by Sourcegraph — Best for Large Codebases
+## 7. Cody by Sourcegraph — Ending January 31, 2027
 
 **Price:** Sourcegraph's pricing page shows an Enterprise plan starting at $16K a year (minimum annual contract). It shows no per-user price and doesn't mention Cody.
 **Free Tier:** No free plan is listed
@@ -225,7 +225,7 @@ The major caveat: Sourcegraph has announced that Cody reaches end of life on Jan
 
 **Best for:** Large engineering organizations with massive, multi-repository codebases that need AI assistance with deep cross-repo context and code search.
 
-[Try Cody →](/tools/sourcegraph-cody)
+[About Cody →](/tools/sourcegraph-cody)
 
 ---
 

@@ -64,7 +64,7 @@ The quality depends on three things:
 - **120+ style options** spanning corporate, creative, casual, and outdoor settings
 - **Remix feature** lets you tweak backgrounds, outfits, and lighting after generation — no re-uploading
 - **300+ backgrounds and outfits** to choose from in the style selector
-- **Team plans with 60% volume discounts** — the reason most companies choose HeadshotPro over competitors
+- **Team plans with volume discounts of up to 50%**
 
 **Limitations:**
 - Higher price than free editors and some one-time packs

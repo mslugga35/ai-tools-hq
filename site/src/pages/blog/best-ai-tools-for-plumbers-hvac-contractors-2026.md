@@ -11,11 +11,11 @@ faqs:
   - question: "Can I integrate multiple AI tools into my existing business system?"
     answer: "Yes, most modern field service platforms offer API integrations and Zapier compatibility. However, consolidating onto one unified platform typically reduces integration overhead and training costs. Always verify integration compatibility before purchasing."
   - question: "How much time and money can AI tools save for my HVAC business?"
-    answer: "Typical HVAC contractors save 3-5 hours per week on scheduling and dispatching, and improve first-time fix rates by 12-18%. At $150/hour loaded labor cost, that's $450-750 per week or $23k-39k annually in labor savings alone."
+    answer: "It depends on your call volume and how you schedule today. We have not measured savings. Track your dispatch hours, no-shows and repeat visits for a month before and after a trial, then compare."
   - question: "Do I need separate tools for quoting and invoicing?"
     answer: "No—modern field service platforms combine quoting, invoicing, and payment processing. A unified platform reduces data re-entry errors, accelerates cash flow, and provides better financial visibility. Most include mobile invoicing with digital signatures."
   - question: "What's the typical ROI timeline for field service AI software?"
-    answer: "Most contractors see positive ROI within 60-90 days. Quick wins come from reduced scheduling time and fewer missed appointments. Longer-term gains (6-12 months) come from improved pricing accuracy and customer retention through better follow-up."
+    answer: "We found no independent figure. Scheduling time and missed appointments are the first things to measure; pricing accuracy and repeat business take longer to show."
 ---
 
 ## Why AI Tools Matter for Plumbers & HVAC Contractors in 2026
@@ -406,7 +406,7 @@ Before committing, ask vendors: What's the typical ROI timeline? Can we do a 14-
 
 The best AI tool for your plumbing or HVAC business depends on your current maturity and growth stage. Solo contractors or teams under 10 technicians should start with Housecall Pro (fastest ROI with minimal overhead). Mid-sized teams (10-30 technicians) building systematic operations should evaluate ServiceTitan or Jobber depending on whether you prioritize dispatch optimization (ServiceTitan) or ease of use (Jobber). Established HVAC shops with strong service agreement revenue should consider Successware. Teams already on a solid platform looking for the next level should layer in XOi (diagnostics), BuildOps (profitability), or CompanyCam (customer communication).
 
-The data is clear: contractors using modern field service software save 3-5 hours per week, reduce no-shows by 15-25%, and improve margins by 5-8% within 90 days. The question isn't whether to invest in AI tools—it's which one to start with. Pick the one that solves your biggest pain point first, implement it properly, then scale.
+The question is which tool to start with. Pick the one that solves your biggest pain point first, implement it properly, then scale.
 
 ## Sources
 

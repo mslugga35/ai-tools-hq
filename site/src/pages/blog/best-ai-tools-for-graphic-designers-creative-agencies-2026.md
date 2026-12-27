@@ -303,7 +303,7 @@ If you're not doing print-on-demand or merchandise design.
 
 ---
 
-## Cost vs. ROI: The Real Numbers
+## Cost vs. ROI: Measure It Yourself
 
 We have not measured ROI, time savings or cost per design for these tools, so we are not publishing figures.
 
@@ -331,10 +331,10 @@ Pilot one tool with a small group. Track throughput, revision rounds and time to
 - Canva = quick social media / one-off graphics
 - **Skip:** Figma (no team), Adobe (subscription bloat)
 
-### For Small Agencies 3–8 Designers (Budget: $100–150/month)
+### For Small Agencies 3–8 Designers (about $36/month per person)
 **Pick:** Figma AI ($16/month per full seat) + Adobe Firefly ($19.99/month) + Khroma (no price listed)
 - Figma AI = real-time team collaboration (core value)
-- Firefly = batch generation + brand memory
+- Firefly = batch generation
 - Khroma = color system foundation
 - **Skip:** Midjourney (not production-focused), Canva (too simple for agency work)
 

@@ -286,7 +286,7 @@ Integration with major publishing platforms is seamless. Trint can export transc
 
 **What it's best for:** Small teams and individuals wanting transcription without technical complexity. Intuitive interface prioritizes ease over advanced features.
 
-**Pricing:** Free tier available. Basic $8.50/month billed annually, Pro $19/month, Business $59/month.
+**Pricing:** Free tier available. Basic $8.50, Pro $19 and Business $59 per month, billed annually.
 
 **Free trial:** Yes – free tier (with limitations).
 

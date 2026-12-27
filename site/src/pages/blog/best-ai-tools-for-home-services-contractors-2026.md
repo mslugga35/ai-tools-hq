@@ -37,7 +37,7 @@ This guide covers 8 tools used by home service contractors. Whether you run a on
 | **Podium** | Customer communication focus | Quote only | Ask for a demo | Easy |
 | **CompanyCam** | Photo documentation + AI | $63-199/mo (billed annually) | Yes | Very Easy (1 hour) |
 | **BuildOps** | Commercial contractors | Quote only | Ask for a demo | Moderate |
-| **Workiz** | Service business management | $39-199/mo | 7 days | Easy (2-3 hours) |
+| **Workiz** | Service business management | Quote only | 7 days | Easy (2-3 hours) |
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why ServiceTitan is Our Top Pick</h3>
@@ -187,7 +187,7 @@ Jobber's pricing is straightforward, billed monthly: $49/month for Core (suitabl
 
 ### Our Verdict
 
-Jobber is a fast way to digitize a home services operation without complexity. If you're a solo contractor or managing 1-2 other technicians, Jobber covers the essentials at a much lower cost than enterprise platforms. Start with the Core plan ($49/month billed monthly) unless you're just testing the concept.
+Jobber is a fast way to digitize a home services operation without complexity. If you're a solo contractor or managing 1-2 other technicians, Jobber covers the essentials at a much lower cost than enterprise platforms. Core ($49/month billed monthly, one user) is the entry plan.
 
 ---
 
@@ -390,7 +390,7 @@ BuildOps is enterprise software for commercial contractors. If you're running la
 
 ---
 
-## 8. Workiz — Best for Balanced Features & Affordability
+## 8. Workiz — Best for Balanced Features
 
 ### What It Does
 
@@ -409,12 +409,11 @@ Workiz is a well-rounded field service management platform that hits the sweet s
 
 ### Pricing
 
-Workiz offers tiered pricing: $39/month for Starter (1-2 technicians, essential features), $99/month for Standard (up to 5 technicians, full features), and $199/month for Professional (unlimited technicians, advanced features). No setup fees. 7-day free trial available.
+Workiz doesn't publish prices; ask for a quote. A 7-day free trial is offered.
 
 ### Pros
 
 - Excellent balance of features and ease of use
-- Very affordable; competitive with Jobber and Housecall Pro
 - Mobile app is reliable and feature-complete
 - Customer portal reduces no-shows and improves communication
 - Strong automation features (reminders, follow-ups)
@@ -437,7 +436,7 @@ Workiz offers tiered pricing: $39/month for Starter (1-2 technicians, essential 
 
 ### Our Verdict
 
-Workiz is the balanced choice. It offers more features than Jobber, better pricing than Housecall Pro, and none of the complexity of ServiceTitan. If you run 5-10 technicians and want to eliminate scheduling headaches, improve customer communication, and get paid faster, Workiz delivers all of that at a fair price. The 7-day trial is worth testing if you're on the fence.
+Workiz is the balanced choice. It offers more features than Jobber and none of the complexity of ServiceTitan. If you run 5-10 technicians and want to eliminate scheduling headaches, improve customer communication, and get paid faster, Workiz covers all of that. The 7-day trial is worth testing if you're on the fence.
 
 ---
 
@@ -447,7 +446,7 @@ Workiz is the balanced choice. It offers more features than Jobber, better prici
 
 **Industry Specialization**: HVAC and plumbing contractors benefit most from FieldEdge's equipment tracking and seasonal scheduling. General home services contractors are well-served by Housecall Pro or Jobber. Commercial contractors should evaluate BuildOps.
 
-**Budget**: If cost is the limiting factor, Jobber ($49-$199/mo) and Workiz ($39-$199/mo) are worth a look. ServiceTitan, FieldEdge, Podium and BuildOps don't publish prices, so ask them for quotes.
+**Budget**: If cost is the limiting factor, Jobber ($49-$199/mo) is worth a look. Workiz, ServiceTitan, FieldEdge, Podium and BuildOps don't publish prices, so ask them for quotes.
 
 **Integration Needs**: If you use QuickBooks, Stripe, and Google Workspace, nearly all platforms integrate. If you need custom ERPs or legacy systems, ServiceTitan and BuildOps offer the most flexibility.
 

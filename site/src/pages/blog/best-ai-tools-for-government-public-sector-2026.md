@@ -108,7 +108,7 @@ AWS Bedrock is a fully managed service that gives you access to frontier LLMs (s
 - **Custom model imports** — if your agency trained a custom LLM, Bedrock can serve it
 - **Per-token pricing** — transparent, no hidden compute costs; priced per 1 million tokens, varying by model and input/output
 - **Batch processing API** — for large document processing jobs (e.g., reviewing 100,000 FOIA requests); priced lower than the real-time API for some models
-- **FedRAMP High authorization** — government agencies can use immediately
+- **FedRAMP High authorization** — your agency still approves its own use
 - **Guardrails** — built-in content filtering, PII masking, and toxicity detection
 
 **Pricing**
@@ -201,7 +201,7 @@ Google Cloud AI Government is Google Cloud Platform (GCP) deployed in FedRAMP-au
 **Pricing**
 
 - **Document AI extraction:** $1.50 per 1,000 pages for OCR, $10 for layout parsing, $30 for form parsing or custom extraction (first volume tier)
-- **Vertex AI training:** billed by GPU or TPU hour (for scale, a basic NVIDIA T4 GPU lists at about $0.53 an hour on the Vertex AI pricing page; larger GPUs cost several dollars)
+- **Vertex AI training:** billed by GPU or TPU hour (for scale, a basic NVIDIA T4 GPU lists at about $0.40 an hour for custom training on the Vertex AI pricing page, with the host machine billed separately; larger GPUs cost several dollars)
 - **Gemini API:** billed per token; rates vary by model, so check Google's pricing page
 - **BigQuery:** $6.25 per TiB scanned on demand (first 1 TiB a month free); Standard edition is billed by slot-hour ($0.04)
 

@@ -88,7 +88,7 @@ Where Togal.AI prioritizes speed, PlanSwift builds comprehensive takeoffs with b
 
 ---
 
-## 3. Smartvid.io — Best for Real-Time Jobsite Safety Monitoring
+## 3. Smartvid.io — Jobsite Photo Safety Analysis (Now Oracle)
 
 Smartvid.io used AI to analyze jobsite photos and video for safety hazards, such as workers without hard hats. The company later took the name Newmetrix, and Oracle acquired part of its assets in 2022, so ask Oracle what is sold today before you plan around real-time monitoring.
 
@@ -184,7 +184,7 @@ Autodesk Construction Cloud (ACC) is a hub: project documents, RFIs, submittals,
 
 ---
 
-## 7. Swapp AI — Best for Converting Sketches to 3D Construction Models
+## 7. Swapp AI — Modeling and Documentation in Revit and ArchiCAD
 
 Swapp AI is for architecture and engineering firms. The company says it automates documentation and modeling for architecture, MEP and structural engineering, working inside Revit and ArchiCAD.
 
@@ -236,7 +236,7 @@ Hypar is a platform for parametric design workflows. Instead of designing once a
 
 **1. Identify Your Biggest Pain Point**
 
-Is your preconstruction team overwhelmed with takeoffs? Start with Togal.AI or PlanSwift. Are safety incidents your insurance problem? Smartvid.io. Is schedule slip costing you money? ALICE. Pick one and measure the impact, then expand.
+Is your preconstruction team overwhelmed with takeoffs? Start with Togal.AI or PlanSwift. Are safety incidents your insurance problem? Ask Oracle what it offers from Newmetrix. Is schedule slip costing you money? ALICE. Pick one and measure the impact, then expand.
 
 **2. Start Small, Measure Ruthlessly**
 

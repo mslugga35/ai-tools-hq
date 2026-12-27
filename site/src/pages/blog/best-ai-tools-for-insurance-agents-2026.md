@@ -187,7 +187,7 @@ If you're growing beyond 10 agents or operating as part of a larger group, Sales
 Salesforce FSC uses AI to create comprehensive client 360-degree views, integrating life insurance, property & casualty, health insurance, and financial planning data. Relationship intelligence surfaces the next best action for every client interaction. Predictive analytics identify churn risk months in advance, allowing proactive retention campaigns. Advanced reporting lets you drill into any metric—by agent, line, carrier, or client segment.
 
 **Pricing:** 
-$325 (Core), $500 (Advanced) or $700 (Max) per user per month, billed annually. Ask Salesforce about setup costs and any user minimum.
+$325 (Core), $500 (Advanced) or $700 (Max) per user per month, billed annually. The insurance brokerage product is only part of Advanced and Max. Ask Salesforce about setup costs and any user minimum.
 
 **Pros:**
 - Unmatched analytics and reporting capabilities
@@ -244,7 +244,7 @@ Free tier for limited use; $12/month for Plus and $29/month for Pro billed yearl
 | **HawkSoft** | Solo agents & partnerships | Quote only | 1-3 agents |
 | **AgentSync** | Compliance & licensing | Quote only | Multi-state |
 | **Canopy Connect** | Client data intake | $100/mo billed yearly | Any |
-| **Salesforce FSC** | Enterprise analytics | $325+/user/mo (billed annually) | 10+ agents |
+| **Salesforce FSC** | Enterprise analytics | $500+/user/mo with the insurance product (billed annually) | 10+ agents |
 | **Jenni AI** | Proposal & writing assist | $12/mo billed yearly | Any |
 
 ---
@@ -260,7 +260,7 @@ You don't need one miracle tool. Many agencies can layer 2-3 complementary solut
 1. Zywave (quote only) + Canopy Connect (from $100/mo billed yearly) + AgentSync (quote only)
 
 **For 8+ Agent Agencies:**
-1. Salesforce FSC (from $325/user/mo billed annually) + AgentSync (quote only) + EZLynx (quote only) + Canopy Connect (from $100/mo billed yearly)
+1. Salesforce FSC (from $500/user/mo billed annually with the insurance product) + AgentSync (quote only) + EZLynx (quote only) + Canopy Connect (from $100/mo billed yearly)
 
 ---
 

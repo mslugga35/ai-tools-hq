@@ -347,7 +347,7 @@ If your team already uses Notion daily, yes. The workspace-aware Q&A feature alo
 
 ### Why isn't Microsoft Copilot on this list?
 
-[Microsoft Copilot](/tools/microsoft-copilot) is a strong option for enterprises on Microsoft 365, similar to how Gemini works for Google Workspace. We focused on tools accessible to individuals and small teams. Copilot Business is $21 per user/month on top of a Microsoft 365 business plan. If your organization provides it, use it. If you're paying out of pocket, compare it with the tools on this list first.
+[Microsoft Copilot](/tools/microsoft-copilot) is a strong option for enterprises on Microsoft 365, similar to how Gemini works for Google Workspace. We focused on tools accessible to individuals and small teams. Copilot Business is $21 per user/month, billed yearly, on top of a Microsoft 365 business plan. If your organization provides it, use it. If you're paying out of pocket, compare it with the tools on this list first.
 
 ---
 

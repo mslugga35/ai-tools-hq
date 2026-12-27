@@ -206,7 +206,7 @@ The value proposition is simple: Kagi-like privacy at zero cost, with the option
 Smart Mode uses GPT-4 Mini augmented with the live web index, linking every answer to sources. The research mode goes deeper, pulling from multiple sources and synthesizing longer-form answers.
 
 **What makes it stand out:**
-- **Multi-model access:** Choose GPT-4, Claude, or Gemini per query — no other AI search engine offers this range in the free tier
+- **Multi-model access:** Choose GPT-4, Claude, or Gemini per query
 - No behavioral tracking for targeted advertising
 - File and image upload for analysis
 - Clean, distraction-free interface
@@ -403,7 +403,7 @@ For specific factual questions, they can be — AI search engines synthesize mul
 
 ### Is Perplexity AI worth $20/month?
 
-If you search for information professionally — research, writing, analysis, decision-making — yes. The free tier is too limited for daily use, but Pro gives you unlimited queries, frontier model selection (GPT-5.2, Claude 4.6), Model Council for comparing answers, and Deep Research. At about $20/mo (not confirmed on the maker's site), it replaces the time you'd spend clicking through Google results and reading individual articles. If you search casually (a few times a day), the free tier or Andi Search is probably enough.
+If you search for information professionally — research, writing, analysis, decision-making — yes. The free tier is too limited for daily use, but Pro gives you higher weekly Pro Search limits, frontier model selection (GPT-5.2, Claude 4.6), Model Council for comparing answers, and Deep Research. At about $20/mo (not confirmed on the maker's site), it replaces the time you'd spend clicking through Google results and reading individual articles. If you search casually (a few times a day), the free tier or Andi Search is probably enough.
 
 ### What happened to Phind?
 
