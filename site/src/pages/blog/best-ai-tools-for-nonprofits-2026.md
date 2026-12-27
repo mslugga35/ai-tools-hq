@@ -236,7 +236,7 @@ Example workflow: Instead of writing board notes from memory, an executive direc
 
 Nonprofits run on institutional knowledge that lives in someone's head. Notion AI + Notion database helps you systematize it. Build a volunteer database, program curriculum tracker, donor prospect pipeline, or board calendar. Notion AI can help you write procedure documentation, create templates, and summarize complex data.
 
-Real workflow example: A community services nonprofit built a volunteer management system in Notion: hours logged, skills, preferred shifts, background check status, and program feedback. Notion AI helped write the volunteer handbook (pulled from templates and best practices), created a search-friendly FAQ, and generated weekly volunteer summaries for the coordinator. Everything that used to live in emails and Google Docs now has one source of truth.
+Example workflow: A community services nonprofit sets up a volunteer management system in Notion: hours logged, skills, preferred shifts, background check status, and program feedback. Notion AI helps draft the volunteer handbook, a searchable FAQ, and weekly volunteer summaries for the coordinator, so the information sits in one place instead of in emails and Google Docs.
 
 **Price:** 
 - Free Notion: $0

@@ -234,7 +234,7 @@ Latchel can save time on maintenance calls. For landlords handling every request
 **Price:** Core $7/mo and Unlimited $29/mo billed monthly; $5/mo and $19.83/mo billed yearly
 **Best for:** Small landlords
 
-Rentastic is software for landlords and property investors. Check its site for what each plan offers for rent analysis and accounting before you buy it for pricing.
+Rentastic is software for landlords and property investors. Check its site for what each plan offers for rent analysis and accounting before you buy.
 
 **Pros:**
 - Low published price

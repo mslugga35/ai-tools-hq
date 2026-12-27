@@ -54,7 +54,7 @@ Motion is the closest thing to having an AI assistant who actually understands y
 
 The magic happens when you hand Motion your task list and meeting requests. Instead of you manually fitting meetings around your work, Motion does the optimization. Need a 1-hour meeting next Tuesday? Motion proposes three specific times that (1) don't conflict with your current calendar, (2) don't fragment your existing work blocks, and (3) actually fit your energy pattern if you've shared that data. Someone cancels? Motion auto-cascades the reschedule and notifies attendees.
 
-Real example: You have a 4-hour product design block Thursday 10 AM - 2 PM. A client requests a 30-minute call Friday. Motion sees the block is untouchable, proposes Friday 3 PM instead of fragmenting your work. Your job: click approve or suggest an alternative. That's it.
+Example: You have a 4-hour product design block Thursday 10 AM - 2 PM. A client requests a 30-minute call Friday. Motion sees the block is untouchable, proposes Friday 3 PM instead of fragmenting your work. Your job: click approve or suggest an alternative. That's it.
 
 **Pricing:** See Motion's site for current prices. Free trial available.  
 **Free Tier:** Limited — focuses on paid plan.
@@ -78,7 +78,7 @@ Reclaim strips away all the unnecessary UI and focuses on what actually matters:
 
 Reclaim works by analyzing your work patterns and auto-creating time blocks for deep work, exercise, meals — whatever matters to you. When a meeting request comes in, Reclaim protects those blocks first. Your calendar becomes a commitment to your priorities, not just a reactive dump for other people's needs.
 
-Real example: You've blocked 9-11 AM Monday-Friday for "deep work." Every Monday morning, someone tries to book 10 AM. Reclaim declines and counter-offers 2 PM. Over a month, you've actually completed two entire projects because your deep work time was protected. Without Reclaim, those two projects were still a "someday."
+Example: You've blocked 9-11 AM Monday-Friday for "deep work." Every Monday morning, someone tries to book 10 AM. Reclaim declines and counter-offers 2 PM. Your deep work time stays protected without you having to answer.
 
 The habit sync is underrated: you want to lift weights three days a week. Reclaim auto-creates those blocks at smart times (not during your busiest hours), and when conflicts arise, Reclaim auto-reschedules the gym, not your meeting. Your health actually becomes a calendar commitment instead of something you *mean* to do.
 
@@ -107,7 +107,7 @@ Most small teams and freelancers still use email: "When are you free?" → back 
 
 The psychology is underrated: a booking link feels more professional than "let me check my calendar and get back to you." Conversion goes up, friction goes down.
 
-Real example: You used to spend 15 minutes per client onboarding call scheduling it. Now: you share one Calendly link in your welcome email, client books at 3 AM if they want, Zoom link auto-appears on both calendars. You're down to 2 minutes.
+Example: You share one Calendly link in your welcome email, client books at 3 AM if they want, Zoom link auto-appears on both calendars. There is no back-and-forth.
 
 **Pricing:** Free, Standard $10 per seat/month, Teams $16 per seat/month (billed yearly).  
 **Free Tier:** Yes, generous. Single calendar, limited customization.
@@ -139,7 +139,7 @@ SavvyCal replaces Doodle polls and "which time works for everyone" chaos with a 
 
 The AI then finds the "consensus" time — the slot that works for the most people. If perfect consensus is impossible, it highlights the best compromises: "3 of 4 people can make Tuesday 2 PM" vs. "all 4 can make Wednesday 10 AM."
 
-Real example: Organizing a team offsite across four time zones. Old way: make a Doodle poll, watch 20 back-and-forth messages trying to figure out if Tuesday works better, and eventually just pick a time that makes Asia unhappy. SavvyCal way: send one link, everyone indicates their windows, SavvyCal highlights "Tuesday 5 PM PT works for everyone except 15 minutes for someone in Singapore." Decision made in seconds.
+Example: Organizing a team offsite across four time zones. Old way: make a Doodle poll, watch 20 back-and-forth messages trying to figure out if Tuesday works better, and eventually just pick a time that makes Asia unhappy. SavvyCal way: send one link, everyone indicates their windows, SavvyCal highlights "Tuesday 5 PM PT works for everyone except 15 minutes for someone in Singapore." Decision made in seconds.
 
 **Pricing:** Basic $12/month ($10/month billed yearly), Premium $20/month ($17/month billed yearly).  
 **Free Tier:** No permanent free plan — signing up and meeting polls are free, booking links need a paid plan.
@@ -164,7 +164,7 @@ Cal.com is the open-source Calendly alternative. You can use their hosted versio
 
 The hosted version is free. The self-hosted version costs you the server infrastructure. For most people, the hosted free tier is all you need. But the ability to self-host means you never have to worry about Cal.com pivoting, getting acquired, or changing their terms.
 
-Real example: You're building a SaaS product and want booking links for customer demos. You could use Calendly and depend on their API staying stable, or you could spin up Cal.com self-hosted in 30 minutes, customize the branding to match your product, and you own the whole thing. API changes? You control the codebase.
+Example: You're building a SaaS product and want booking links for customer demos. You could use Calendly and depend on their API staying stable, or you could host Cal.com yourself, customize the branding to match your product, and you own the whole thing. API changes? You control the codebase.
 
 **Pricing:** Free (hosted) or infrastructure cost (self-hosted). Enterprise support available.  
 **Free Tier:** Yes, hosted version is completely free.
@@ -190,7 +190,7 @@ Vimcal is for people who spend their life in a calendar and want the fastest pos
 
 The interface is dense and information-rich (not minimalist), which means less clicking to get context. Want to know if 3 PM Tuesday works? Vimcal shows your full day, all attendee calendars, and potential conflicts in one view. No loading screens, no unnecessary clicks.
 
-Real example: You coordinate a lot of meetings. Old calendar: click to see Tuesday, click to invite people, wait for their calendars to load, see conflicts, close and re-open to try a different time. Vimcal: type the meeting time, hit Tab, Vimcal shows you all attendee availability *and* your task list for that day, highlight a time, done.
+Example: You coordinate a lot of meetings. Old calendar: click to see Tuesday, click to invite people, wait for their calendars to load, see conflicts, close and re-open to try a different time. Vimcal: type the meeting time, hit Tab, Vimcal shows you all attendee availability *and* your task list for that day, highlight a time, done.
 
 **Pricing:** $30/month billed monthly ($24/month billed yearly). Free trial available.  
 **Free Tier:** Limited trial period.
@@ -216,7 +216,7 @@ Morgen is the solution for calendar chaos: you've got Google Calendar for work, 
 
 Morgen unifies all of them in one interface. Add your calendars, color-code by type (work/personal/client), and Morgen shows you a single day/week/month view across all sources. Creating a meeting? It suggests which calendar to add it to based on the attendee.
 
-Real example: You're deciding between a 3 PM client call (on your Calendly calendar) and a 3 PM personal gym block (on Apple Calendar). Without Morgen, you'd have two apps open. With Morgen, one view, conflict resolved instantly, and the calendar choice is automatically optimized.
+Example: You're deciding between a 3 PM client call (on your Calendly calendar) and a 3 PM personal gym block (on Apple Calendar). Without Morgen, you'd have two apps open. With Morgen, one view, conflict resolved instantly, and the calendar choice is automatically optimized.
 
 **Pricing:** Pro $15/month billed yearly ($30/month billed monthly); Team $10/seat/month billed yearly ($25 billed monthly). 14-day trial.  
 **Free Tier:** No — Morgen has one paid plan, with a 14-day trial, no card required.

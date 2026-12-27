@@ -83,7 +83,7 @@ The real win: agency clients who need weekly blog content, monthly email sequenc
 
 The template system is where Jasper shines—it learns your client's voice, automatically applies tone, and generates output that's closer to final-draft than ChatGPT's cold takes. It's built for marketing teams, not general writing.
 
-Real scenario: You're launching three simultaneous client campaigns (SaaS, e-comm, agency services). That's 15 different ad angles, email sequences, and landing page headlines. Jasper can produce first drafts of those so your copywriter spends the time on editing and refinement.
+Example scenario: You're launching three simultaneous client campaigns (SaaS, e-comm, agency services). That's 15 different ad angles, email sequences, and landing page headlines. Jasper can produce first drafts of those so your copywriter spends the time on editing and refinement.
 
 **Price:** Pro $69/month billed monthly or $59 billed yearly; Business is custom
 

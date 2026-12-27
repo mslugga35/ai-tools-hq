@@ -428,7 +428,7 @@ The interface is drag-and-drop simple. Organize clips, add transitions, adjust a
 
 Clipchamp can be used for YouTube video editing, course creation, and social media content. The unlimited exports mean you're not paying per video or managing export credits.
 
-The main limitation is advanced features. If you need complex color grading, keyframe animation, or custom plugins, you need professional tools. But for 90% of content creators, Clipchamp is more than sufficient.
+The main limitation is advanced features. If you need complex color grading, keyframe animation, or custom plugins, you need professional tools. But for simple edits, Clipchamp is enough.
 
 **Pros:**
 - Simple, drag-and-drop interface

@@ -16,7 +16,7 @@ faqs:
     answer: "The key is giving the AI specific details about the property and neighborhood — not just bed/bath counts. Feed it your MLS notes, mention the original hardwood floors, the walkability score, the new craft brewery two blocks away. Then tell it to write in your voice (paste 2-3 of your best past descriptions as examples). Review and add your personal observations before posting. The best agents use AI for the first draft, then add the human touches that make listings stand out."
 ---
 
-Real estate agents spend roughly 60% of their time on tasks that have nothing to do with showing homes or closing deals. Writing listing descriptions. Following up with cold leads. Creating social media posts. Scheduling showings. Designing flyers. Sending contracts back and forth.
+Real estate agents spend much of their time on tasks that have nothing to do with showing homes or closing deals. Writing listing descriptions. Following up with cold leads. Creating social media posts. Scheduling showings. Designing flyers. Sending contracts back and forth.
 
 AI tools won't negotiate a counteroffer for you or hold a buyer's hand during their first walkthrough. But they will handle the mountain of administrative and marketing work that eats your day — so you can spend more time doing the things that actually earn commission.
 
@@ -173,7 +173,7 @@ The real estate-specific templates are where Canva shines. Hundreds of pre-built
 **Price:** Free (up to 2,500 subscribers) / Pro from $9/mo billed yearly ($10 monthly)
 **Free Tier:** Yes — 2,500 subscribers, 10,000 emails/month
 
-The money in real estate is in the follow-up. Studies show it takes 8-12 touchpoints before a lead converts to a client, and most agents give up after 2-3. [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) automates the follow-up so you never drop a lead again.
+The money in real estate is in the follow-up. Leads often need repeated follow-up before they become clients. [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) automates the follow-up so you never drop a lead again.
 
 Set up drip campaigns for every stage of the buyer journey: "just browsing" leads get monthly market updates and neighborhood guides. Active buyers get new listing alerts and mortgage rate changes. Past clients get anniversary check-ins and home value updates. Each sequence runs automatically — you set it up once and it nurtures leads for months.
 

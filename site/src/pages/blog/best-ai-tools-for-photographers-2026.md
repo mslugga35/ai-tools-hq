@@ -122,7 +122,7 @@ Topaz Photo is the tool you reach for when the image is almost perfect but techn
 
 **The workflow:** Open your image in Topaz Photo (standalone) or apply it as a plugin from Lightroom/Photoshop. The AI detects what the image needs: noise reduction, sharpening, upscaling, or a combination. You adjust the strength, preview the result at 100%, and process. Batch processing handles entire shoots — run all your high-ISO reception photos through the denoiser overnight.
 
-**Real-world impact:** A concert photographer shooting at ISO 6400-12800 in dark venues can use it to reduce noise. A real estate photographer can upscale smartphone photos to print resolution when a client needs a specific angle they only captured on their phone. A wildlife photographer shooting at 600mm can crop aggressively and upscale without the image falling apart.
+**Where it can help:** A concert photographer shooting at ISO 6400-12800 in dark venues can use it to reduce noise. A real estate photographer can upscale smartphone photos to print resolution when a client needs a specific angle they only captured on their phone. A wildlife photographer shooting at 600mm can crop aggressively and upscale without the image falling apart.
 
 **Price:** $199/year (Topaz Photo, Mac and PC), or $39/month billed monthly. The old one-time Photo AI license is no longer sold.
 

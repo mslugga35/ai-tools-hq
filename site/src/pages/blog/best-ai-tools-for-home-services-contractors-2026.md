@@ -436,7 +436,7 @@ Workiz doesn't publish prices; ask for a quote. A 7-day free trial is offered.
 
 ### Our Verdict
 
-Workiz is the balanced choice. It offers more features than Jobber and none of the complexity of ServiceTitan. If you run 5-10 technicians and want to eliminate scheduling headaches, improve customer communication, and get paid faster, Workiz covers all of that. The 7-day trial is worth testing if you're on the fence.
+Workiz sits between Jobber and ServiceTitan. If you run 5-10 technicians and want to eliminate scheduling headaches, improve customer communication, and get paid faster, Workiz covers all of that. The 7-day trial is worth testing if you're on the fence.
 
 ---
 

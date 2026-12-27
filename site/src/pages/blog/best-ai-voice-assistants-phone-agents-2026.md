@@ -279,7 +279,7 @@ Don't just listen to a demo. Here's what separates mediocre from excellent:
 **A:** Radically better. Old IVR: "Press 1 for sales, 2 for support." AI agent: "What's this about?" → understands context → routes appropriately. IVR is script-driven; AI is conversation-driven. IVR fails on non-scripted input; AI improvises.
 
 ### **Q: Can AI handle my specific industry?**
-**A:** Probably, but not perfectly. AI works best on straightforward tasks (appointment booking, basic troubleshooting, lead capture). It struggles with domain expertise (medical diagnosis, legal advice, complex technical support). Use AI for the 70% of calls that are routine; keep humans for the 30% that aren't.
+**A:** Probably, but not perfectly. AI works best on straightforward tasks (appointment booking, basic troubleshooting, lead capture). It struggles with domain expertise (medical diagnosis, legal advice, complex technical support). Use AI for routine calls and keep humans for the rest.
 
 ### **Q: How do I know if my customers will accept an AI agent?**
 **A:** Test it. Run a two-week pilot. Track completion rates (how many customers successfully complete the call?), satisfaction scores (did they get what they wanted?), and escalation rates (how many ask for a human?). Set your targets before you start.

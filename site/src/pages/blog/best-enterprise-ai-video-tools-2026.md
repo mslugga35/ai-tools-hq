@@ -19,7 +19,7 @@ faqs:
 ---
 
 
-Enterprise video production is broken. A 3-minute training video costs $10,000–20,000 to produce with a production agency, takes 4–6 weeks, and becomes outdated the moment your product changes. AI video platforms have changed that math completely — the same video now costs $30–200 and takes 30 minutes to produce.
+Agency video production can be slow and expensive, and videos go out of date when the product changes. AI video platforms let you edit and regenerate a video instead of reshooting it.
 
 We researched the leading enterprise AI video platforms for L&D, marketing, and internal communications use cases, using public information from each vendor. Here's what looks best at scale.
 

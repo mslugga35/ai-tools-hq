@@ -300,7 +300,7 @@ Google announced a wave of AI study features on August 19, 2026 — the most agg
 
 ### Are AI homework tools cheating?
 
-It depends on how you use them — and your school's policy. A 2026 survey found that 92% of students use AI while studying, but only 18% use it to fully complete assignments. Using Khanmigo or ChatGPT Study Mode to understand a concept you're stuck on is analogous to asking a tutor — most schools allow it. Using Photomath to copy 30 answers you never looked at is plagiarism by any definition. The practical test: if you can solve a similar problem without the tool after using it, you learned something. If you can't, you copied. Check your school's specific AI policy — many now distinguish between "AI as tutor" (allowed) and "AI as author" (prohibited).
+It depends on how you use them — and your school's policy. In [HEPI's 2026 survey](https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/) of UK undergraduates, 95% said they use AI in some way. Using Khanmigo or ChatGPT Study Mode to understand a concept you're stuck on is analogous to asking a tutor — most schools allow it. Using Photomath to copy 30 answers you never looked at is plagiarism by any definition. The practical test: if you can solve a similar problem without the tool after using it, you learned something. If you can't, you copied. Check your school's specific AI policy — many now distinguish between "AI as tutor" (allowed) and "AI as author" (prohibited).
 
 ### Can AI math solvers handle advanced topics like differential equations or linear algebra?
 
