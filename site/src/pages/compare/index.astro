@@ -69,7 +69,7 @@ const popularComparisons = [
       </div>
 
       <button id="compare-btn" class="btn-primary">Compare</button>
-      <p id="compare-error" class="compare-error" style="display: none;"></p>
+      <p id="compare-error" class="compare-error" role="alert" style="display: none;"></p>
     </div>
 
     <section class="popular-comparisons">
@@ -340,8 +340,8 @@ const popularComparisons = [
     if (tool1?.value && tool2?.value) {
       if (tool1.value === tool2.value) {
         if (errorEl) {
-          errorEl.textContent = 'Please select two different tools';
           errorEl.style.display = 'block';
+          errorEl.textContent = 'Please select two different tools';
         }
         return;
       }
@@ -349,8 +349,8 @@ const popularComparisons = [
       const group = tool1.selectedOptions[0].dataset.group;
       if (!group || group !== tool2.selectedOptions[0].dataset.group) {
         if (errorEl) {
-          errorEl.textContent = 'We have no side-by-side page for these two yet. Try two tools of the same kind, such as two writing tools.';
           errorEl.style.display = 'block';
+          errorEl.textContent = 'We have no side-by-side page for these two yet. Try two tools of the same kind, such as two writing tools.';
         }
         return;
       }
@@ -359,8 +359,8 @@ const popularComparisons = [
       window.location.href = `/compare/${slugs[0]}/${slugs[1]}`;
     } else {
       if (errorEl) {
-        errorEl.textContent = 'Please select two tools to compare';
         errorEl.style.display = 'block';
+        errorEl.textContent = 'Please select two tools to compare';
       }
     }
   });

@@ -10,7 +10,7 @@ tags: ["ai marketing", "advertising", "email marketing", "seo", "best of", "2026
 
 We researched AI marketing tools across paid ads, email, social media, and SEO. Here are 10 that stand out, based on public information.
 
-AI marketing tools fall into a few buckets: ad creative generators (AdCreative.ai, Pencil, Omneky), email and copy platforms (Jasper, Phrasee, Unbounce Smart Copy), campaign orchestration (Albert.ai, Smartly.io, Persado), and all-in-one platforms (Systeme.io, [Zaap](https://app.zaap.ai/create-url/?ref=matt&sub1=marketing)). The right choice depends on your marketing stack, budget, and where you're spending the most time.
+AI marketing tools fall into a few buckets: ad creative generators (AdCreative.ai, Pencil, Omneky), email and copy platforms (Jasper, Phrasee), campaign orchestration (Albert.ai, Smartly.io, Persado), and all-in-one platforms (Systeme.io, [Zaap](https://app.zaap.ai/create-url/?ref=matt&sub1=marketing)). The right choice depends on your marketing stack, budget, and where you're spending the most time.
 
 ## Quick Summary: Our Top 3 Picks
 
@@ -188,31 +188,11 @@ There is no ongoing free plan, but you can create six ads free through a guided 
 
 ---
 
-## 7. Unbounce Smart Copy — Best AI Landing Page Copy
+## 7. Unbounce Smart Copy: No Longer Sold on Its Own
 
-**Price:** Included with Unbounce plans starting at $99/mo
-**Free Tier:** Smart Copy free plan available (limited generations)
+**Status:** Unbounce discontinued the stand-alone Smart Copy product on January 28, 2026.
 
-Unbounce Smart Copy is built specifically for conversion-focused copy. While Jasper writes broad marketing content, Smart Copy specializes in the words that make people click, sign up, and buy: headlines, CTAs, value propositions, and landing page body copy. Unbounce says it is trained on its own conversion data, with landing pages in mind.
-
-The integration with Unbounce's landing page builder is seamless. You describe your product, target audience, and goal, and Smart Copy generates complete landing page sections.
-
-Smart Copy has a standalone free plan with limited generations that works even without an Unbounce subscription. But the real value comes when paired with Unbounce's landing page builder, where the AI and the page builder work together. If you're not using Unbounce for landing pages, you'll get more value from [Jasper Chat](/tools/jasper-chat) for general marketing copy.
-
-**Pros:**
-- Trained on Unbounce's conversion data, according to Unbounce
-- Generates headlines, CTAs, and body copy tuned for conversion
-- Free standalone plan available without Unbounce subscription
-- Seamless integration with Unbounce's landing page builder
-
-**Cons:**
-- Full value requires Unbounce subscription ($99+/month) for the builder integration
-- Focused on landing page copy; limited utility for other marketing content types
-- Free plan generations are restricted; power users need a paid Unbounce plan
-
-**Best for:** Marketers using Unbounce for landing pages who want AI copy trained specifically on conversion data, not general content generation.
-
-[Try Unbounce Smart Copy →](/tools/unbounce-smart-copy)
+For marketing copy, look at [Jasper Chat](/tools/jasper-chat) instead.
 
 ---
 
@@ -309,7 +289,7 @@ Zaap is purpose-built for creators. If you're running an e-commerce store, SaaS 
 | **Persado** | Custom (enterprise) | No | AI messaging optimization | Impression-trained AI |
 | **Phrasee** | Custom | No | Email subject lines | Brand-specific language models |
 | **Pencil** | $14/mo | Free trial (6 ads) | Social video ads | AI video ad generation |
-| **Unbounce Smart Copy** | Included ($99+/mo) | Free standalone | Landing page copy | Conversion-trained AI |
+| **Unbounce Smart Copy** | Discontinued | No | No longer sold on its own | Ended January 28, 2026 |
 | **Albert.ai** | Quote only | No | Autonomous campaigns | Cross-channel auto-optimization |
 | **EmailOctopus** | $9/mo (billed yearly) | Yes (2,500 subs) | Budget email marketing | Generous free tier |
 | **Zaap** | $9/mo | Yes | Creator sales pages | All-in-one creator platform |

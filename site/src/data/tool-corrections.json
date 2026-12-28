@@ -2910,7 +2910,7 @@
   "sider": {
     "pricing": {
       "was": "Free (limited) / Basic $8.99/mo / Pro $12.99/mo / Unlimited $24.99/mo",
-      "now": "Free (limited); paid plans Nano, Lite, Pro and Max; Pro $50/month, or $37.50/month billed yearly ($450/year)",
+      "now": "Free (limited); paid plans Nano, Lite, Pro and Max; Pro list price $50/month, lower when billed yearly",
       "source": "https://sider.ai/pricing",
       "checked": "2026-12-28"
     },
