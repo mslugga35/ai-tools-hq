@@ -131,7 +131,7 @@ export function withTextFixes(text: string, fixes: Correction[] = []): string {
   if (out === before) return out;
   return out
     .split('\n')
-    .map(line => line.replace(/ {2,}/g, ' ').trim())
+    .map(line => line.replace(/ {2,}/g, ' ').trim().replace(/^•$/, ''))
     .filter((line, i, all) => line !== '' || (i > 0 && all[i - 1] !== ''))
     .join('\n')
     .trim();

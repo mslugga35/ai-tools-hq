@@ -233,7 +233,7 @@ const faqSchema = {
         <div class="cta-buttons">
           {toolLink !== '#' ? (
             <a href={toolLink} class="btn-primary btn-cta" target="_blank" rel="noopener sponsored">
-              🚀 Try {tool.name} Free →
+              🚀 Try {tool.name}{isFree ? ' Free' : ''} →
             </a>
           ) : (
             <a href={tool.website} class="btn-primary btn-cta" target="_blank" rel="noopener">
@@ -400,7 +400,7 @@ const faqSchema = {
           <div class="compare-cta">
             {toolLink !== '#' ? (
               <a href={toolLink} class="btn-primary btn-large" target="_blank" rel="noopener sponsored">
-                Try {tool.name} Free →
+                Try {tool.name}{isFree ? ' Free' : ''} →
               </a>
             ) : (
               <a href={tool.website} class="btn-primary btn-large" target="_blank" rel="noopener">
@@ -455,7 +455,7 @@ const faqSchema = {
         <p class="sidebar-pricing">{tool.pricing}</p>
         {toolLink !== '#' ? (
           <a href={toolLink} class="btn-primary sidebar-btn" target="_blank" rel="noopener sponsored">
-            Start Free Trial →
+            Visit {tool.name} →
           </a>
         ) : (
           <a href={tool.website} class="btn-primary sidebar-btn" target="_blank" rel="noopener">
