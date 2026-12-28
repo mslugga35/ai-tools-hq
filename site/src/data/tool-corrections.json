@@ -336,6 +336,22 @@
       {
         "was": "Lacks advanced editing tools compared to dedicated graphic design software",
         "now": ""
+      },
+      {
+        "was": "• Customizable styles and themes",
+        "now": ""
+      },
+      {
+        "was": "• Community-driven feedback and support via Discord",
+        "now": ""
+      },
+      {
+        "was": "• High-resolution image outputs",
+        "now": ""
+      },
+      {
+        "was": "• Regular updates and improvements based on user input",
+        "now": ""
       }
     ]
   },
@@ -688,7 +704,79 @@
     "offer": 0,
     "text": [
       {
+        "was": "Cyber Suite bundles essential cybersecurity tools into a single SaaS platform — VPN, password manager, threat detection, dark web monitoring, and device optimization all under one roof.\n\nThe AI-powered threat detection is the standout feature, proactively identifying and blocking suspicious activity before it becomes a problem. The dark web monitoring adds peace of mind by alerting you if your credentials appear in data breaches.\n\nBest for: Individuals and small teams who want comprehensive cybersecurity without juggling multiple subscriptions. If you're currently paying separately for a VPN, password manager, and antivirus, Cyber Suite consolidates everything at a competitive price.",
+        "now": "Cyber Suite SaaS is a cybersecurity platform for businesses and MSPs, with penetration testing through its CyberStrafe module. CyberSuite Lite is free, and Pro is $199/month on a 1-year term."
+      },
+      {
+        "was": "• AI-powered threat detection and monitoring",
+        "now": ""
+      },
+      {
+        "was": "• Password management and vault",
+        "now": ""
+      },
+      {
+        "was": "• VPN and secure browsing",
+        "now": ""
+      },
+      {
+        "was": "• Dark web monitoring for data breaches",
+        "now": ""
+      },
+      {
+        "was": "• Email security and phishing protection",
+        "now": ""
+      },
+      {
+        "was": "• Device cleanup and optimization",
+        "now": ""
+      },
+      {
+        "was": "• Identity theft protection alerts",
+        "now": ""
+      },
+      {
+        "was": "• Multi-device support (PC, Mac, mobile)",
+        "now": ""
+      },
+      {
+        "was": "All-in-one security solution",
+        "now": ""
+      },
+      {
+        "was": "AI-driven threat detection",
+        "now": ""
+      },
+      {
+        "was": "Covers multiple devices",
+        "now": ""
+      },
+      {
+        "was": "Dark web monitoring included",
+        "now": ""
+      },
+      {
+        "was": "Easy setup and management",
+        "now": ""
+      },
+      {
+        "was": "Regular security updates",
+        "now": ""
+      },
+      {
         "was": "No free tier available",
+        "now": ""
+      },
+      {
+        "was": "Can be resource-intensive on older devices",
+        "now": ""
+      },
+      {
+        "was": "VPN speeds vary by server location",
+        "now": ""
+      },
+      {
+        "was": "Newer product with smaller user base",
         "now": ""
       }
     ]
@@ -835,7 +923,7 @@
   "elevenlabs": {
     "pricing": {
       "was": "Free tier - Pro $5/mo",
-      "now": "Free $0/mo; Starter $6/mo; Creator $22/mo; Pro $99/mo; Scale $299/mo; Business $990/mo (USD, billed monthly)",
+      "now": "Free $0/mo; Starter $6/mo ($5 billed yearly); Creator $22/mo; Pro $99/mo ($82.50 billed yearly); Scale $299/mo; Business $990/mo (USD, monthly billing unless noted)",
       "source": "https://elevenlabs.io/pricing",
       "checked": "2026-12-28"
     },
@@ -855,6 +943,10 @@
       {
         "was": "Generous free tier for testing (10,000 characters/month)",
         "now": "Generous free tier for testing (10,000 credits/month)"
+      },
+      {
+        "was": "For serious production, Pro ($99/month) provides 500,000 characters.",
+        "now": "For serious production, there is Pro ($99/month)."
       }
     ],
     "offer": 0
@@ -1056,7 +1148,25 @@
       "source": "https://www.foxit.com/pdf-editor/pricing/",
       "checked": "2026-12-28"
     },
-    "offer": 10.99
+    "offer": 10.99,
+    "text": [
+      {
+        "was": "The AI capabilities (20 free credits/month on Standard) are modest compared to dedicated AI PDF tools, but they're included rather than sold as an add-on.",
+        "now": "The AI capabilities (300 free credits/month on PDF Editor) are modest compared to dedicated AI PDF tools, but they're included rather than sold as an add-on."
+      },
+      {
+        "was": "20 free AI credits/month — the Standard plan includes document summarization, AI-assisted redaction, and chat-with-PDF at no additional cost. Not unlimited, but enough for occasional use without paying extra",
+        "now": "300 free AI credits/month: the PDF Editor plan includes document summarization, AI-assisted redaction, and chat-with-PDF at no additional cost"
+      },
+      {
+        "was": "20 AI credits per month is thin — power users will exhaust them in a day. Additional credits likely require an upgrade or add-on",
+        "now": ""
+      },
+      {
+        "was": "up to 30% off for teams of 15+",
+        "now": "up to 30% off for 30 or more licenses"
+      }
+    ]
   },
   "fragcut": {
     "text": [
@@ -1165,11 +1275,11 @@
   "gemini-for-gmail": {
     "pricing": {
       "was": "Free with Google Workspace (Business Starter: $7/user/mo includes Gemini)",
-      "now": "Included in Google Workspace Business Starter: $7/user/month, billed monthly (annual commitment saves 16%)",
-      "source": "https://workspace.google.com/pricing",
+      "now": "Included in Google Workspace Business Starter: $7/user/month with a 1-year commitment, or $8.40/user/month month-to-month",
+      "source": "https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans",
       "checked": "2026-12-28"
     },
-    "offer": 7
+    "offer": 8.4
   },
   "getimg-ai": {
     "pricing": {
@@ -1300,7 +1410,13 @@
       "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
       "checked": "2026-12-28"
     },
-    "offer": null
+    "offer": null,
+    "text": [
+      {
+        "was": "Free access via YouTube creator tools",
+        "now": ""
+      }
+    ]
   },
   "granola": {
     "pricing": {
@@ -1317,6 +1433,7 @@
       "source": "https://www.greptile.com/pricing",
       "checked": "2026-12-28"
     },
+    "offer": null,
     "text": [
       {
         "was": "• Free tier launched June 2026 — 50 reviews/month with unlimited team members",
@@ -1637,10 +1754,6 @@
     "offer": null,
     "text": [
       {
-        "was": "SDRs, AEs, and sales teams who send 20+ prospecting emails per day and care about reply rates. If your cold outreach reply rate is under 3%, Lavender's coaching can meaningfully move that number. If you're a PM replying to internal threads, this isn't your tool.",
-        "now": ""
-      },
-      {
         "was": "The free tier at 5 emails/month is essentially a demo — you need the $29/month Starter for any real use",
         "now": ""
       }
@@ -1667,7 +1780,7 @@
   "lovo-ai": {
     "pricing": {
       "was": "Free tier - Pro $25/mo",
-      "now": "Free plan; Basic $24 per user per month, billed yearly ($288/yr, USD)",
+      "now": "Free plan; paid plans available",
       "source": "https://lovo.ai/pricing",
       "checked": "2026-12-28"
     },
@@ -1675,7 +1788,15 @@
     "text": [
       {
         "was": "The Pro tier is priced at $25 per month, which is competitive when compared to other voiceover tools on the market.",
-        "now": "The Basic plan is $24 per user per month, billed yearly."
+        "now": ""
+      },
+      {
+        "was": "While it has its limitations, the overall value it provides—especially at the Pro tier—makes it worth considering for content creators looking to elevate their audio projects.",
+        "now": "While it has its limitations, the overall value it provides—especially on paid plans—makes it worth considering for content creators looking to elevate their audio projects."
+      },
+      {
+        "was": "Affordable pricing for the Pro tier compared to competitors",
+        "now": "Affordable pricing for paid plans compared to competitors"
       }
     ]
   },
@@ -1924,15 +2045,23 @@
         "now": ""
       },
       {
-        "was": "While the pricing may deter smaller businesses, the features and capabilities justify the investment for those who require in-depth text analysis.",
-        "now": ""
-      },
-      {
         "was": "Higher pricing tiers may be prohibitive for small businesses",
         "now": ""
       },
       {
         "was": "Limited functionality in the free tier compared to paid options",
+        "now": ""
+      },
+      {
+        "was": "In conclusion, MonkeyLearn is a powerful text analysis tool that provides significant value for businesses looking to leverage AI for data insights. While the pricing may deter smaller businesses, the features and capabilities justify the investment for those who require in-depth text analysis. Overall, for organizations serious about turning unstructured data into actionable insights, MonkeyLearn is a commendable choice.",
+        "now": ""
+      },
+      {
+        "was": "MonkeyLearn's commitment to continuous improvement and user support also sets it apart in a crowded market.",
+        "now": ""
+      },
+      {
+        "was": "Strong community and regular updates from the development team",
         "now": ""
       }
     ]
@@ -2021,6 +2150,14 @@
       {
         "was": "Pricing can escalate quickly with additional features",
         "now": ""
+      },
+      {
+        "was": "In conclusion, Obviously AI is an excellent choice for businesses looking to get started with machine learning without heavy investment in technical resources. Its user-friendly design and rapid model-building capabilities make it a strong contender in the no-code analytics space, although it may not fully satisfy the needs of advanced users. Overall, it is a worthy investment for organizations eager to leverage data in their decision-making processes.",
+        "now": ""
+      },
+      {
+        "was": "Flexible pricing options that cater to different business sizes",
+        "now": ""
       }
     ]
   },
@@ -2057,7 +2194,7 @@
   "opus-clip": {
     "pricing": {
       "was": "Free tier - Pro $15/mo",
-      "now": "Free $0 · Starter $15/mo (monthly only) · Pro $29/mo billed monthly · Business: custom pricing",
+      "now": "Free $0 · Starter $15/mo (monthly only) · Pro $29/mo billed monthly ($14.50/mo billed annually) · Business: custom pricing",
       "source": "https://www.opus.pro/pricing",
       "checked": "2026-12-28"
     },
@@ -2444,23 +2581,23 @@
     "offer": 0,
     "text": [
       {
-        "was": "The $10/month Pro tier without AI features feels like paying for half a product",
-        "now": "The $8/month Pro tier without AI features feels like paying for half a product"
+        "was": "Pro with AI at $18/month is the most expensive subscription on this list. The $10/month Pro tier without AI features feels like paying for half a product",
+        "now": "Pro with AI at $18/month billed yearly is the most expensive subscription on this list. The $8/month (billed yearly) Pro tier without AI features feels like paying for half a product"
       }
     ]
   },
   "replit-ai": {
     "pricing": {
       "was": "Free tier - Pro $20/mo",
-      "now": "Free tier - Core $20/month ($18/month billed yearly); Pro $100/month ($90/month billed yearly)",
+      "now": "Core $20/month ($18/month billed yearly); Pro $100/month ($90/month billed yearly)",
       "source": "https://replit.com/pricing",
       "checked": "2026-12-28"
     },
-    "offer": 0,
+    "offer": 20,
     "text": [
       {
         "was": "However, the Pro version at $20 per month unlocks a host of additional features, including enhanced performance, more extensive project support, and advanced AI capabilities.",
-        "now": "The paid Core plan costs $20 per month and the Pro plan $100 per month."
+        "now": "In terms of pricing, the paid Core plan costs $20 per month and the Pro plan $100 per month."
       },
       {
         "was": "For serious developers or teams that require these features, the Pro version can offer good value for money.",
@@ -2469,6 +2606,18 @@
       {
         "was": "the value provided by the Pro version can justify the cost",
         "now": "the value provided by a paid plan can justify the cost"
+      },
+      {
+        "was": "In terms of pricing, Replit offers a free tier, which is great for newcomers who want to experiment without financial commitment.",
+        "now": ""
+      },
+      {
+        "was": "However, it’s worth noting that the free tier has limitations, which may deter some users who need more advanced features.",
+        "now": ""
+      },
+      {
+        "was": "Limited features in the free tier compared to the Pro version",
+        "now": ""
       }
     ]
   },
@@ -2512,18 +2661,62 @@
     },
     "pricing": {
       "was": "Free tier - Pro $9/mo",
-      "now": "See rytr.me for current plans",
+      "now": "Free plan; Personal $19/month; Pro $49/month (USD, billed monthly)",
       "source": "https://rytr.me/pricing",
       "checked": "2026-12-28"
     },
-    "offer": null,
+    "offer": 0,
     "text": [
       {
         "was": "Rytr is an AI writing tool that caters to various writing needs, making it an excellent choice for individuals and businesses looking to streamline their content creation process. With its powerful AI, users can generate content for blogs, social media, emails, and more, all while having the flexibility to choose from different writing tones and styles. This feature is particularly beneficial for creators who want to maintain a consistent voice across multiple platforms.\n\nThe pricing structure of Rytr is user-friendly, offering a free tier that allows users to explore its capabilities without commitment. The Pro plan, priced at just $9 per month, unlocks additional features and increased usage limits, providing great value for users who need more extensive content generation. Compared to other writing tools like Jasper or Grammarly, Rytr stands out for its affordability and ease of use, making it an attractive option for freelancers and small businesses.\n\nHowever, it's important to note that while Rytr excels in generating content quickly, it may sometimes produce output that feels generic or lacks depth, particularly in more complex subjects. Users may need to invest additional time in editing to refine the content generated by the AI. Additionally, the free tier comes with limitations that might not satisfy users who require more robust functionality right from the start.\n\nOverall, Rytr is a powerful writing assistant that offers a blend of affordability and efficiency, making it suitable for anyone from casual writers to professional marketers. Its intuitive interface and diverse features make it a worthy contender in the AI writing tool market, especially for those who prioritize quick content generation without breaking the bank.",
         "now": "rytr.me now describes itself as an AI relationship manager, not mainly an AI writing tool."
       },
       {
+        "was": "• Multiple writing tones and styles",
+        "now": ""
+      },
+      {
+        "was": "• AI-driven content generation for various formats (blogs, emails, social media, etc.)",
+        "now": ""
+      },
+      {
+        "was": "• Built-in plagiarism checker",
+        "now": ""
+      },
+      {
+        "was": "• User-friendly interface with real-time editing",
+        "now": ""
+      },
+      {
+        "was": "• Customizable templates for different writing needs",
+        "now": ""
+      },
+      {
         "was": "Affordable pricing, especially with the Pro plan at $9/month",
+        "now": ""
+      },
+      {
+        "was": "Versatile tool suitable for different types of writing",
+        "now": ""
+      },
+      {
+        "was": "Saves time by generating content quickly",
+        "now": ""
+      },
+      {
+        "was": "Intuitive and easy-to-navigate interface",
+        "now": ""
+      },
+      {
+        "was": "Limited features in the free tier",
+        "now": ""
+      },
+      {
+        "was": "Occasionally produces generic or repetitive content",
+        "now": ""
+      },
+      {
+        "was": "May require manual editing for nuanced topics",
         "now": ""
       }
     ]
@@ -2557,7 +2750,13 @@
       "source": "https://shipper.now/pricing",
       "checked": "2026-12-28"
     },
-    "offer": 0
+    "offer": 0,
+    "text": [
+      {
+        "was": "Pro plan limited to 250 credits/month",
+        "now": ""
+      }
+    ]
   },
   "shortwave": {
     "pricing": {
@@ -2566,7 +2765,7 @@
       "source": "https://www.shortwave.com/pricing",
       "checked": "2026-12-28"
     },
-    "offer": 30,
+    "offer": null,
     "text": [
       {
         "was": "No free tier anymore — the 2026 reprice eliminated the personal free plan, making the cheapest option $24/user/month annual. This is a significant jump for individuals who previously used it free",
@@ -2826,7 +3025,40 @@
       "was": "Tabnine is an AI-powered code completion tool designed to enhance productivity for developers by providing intelligent code suggestions. It is suitable for individual programmers and teams looking to streamline their coding process and improve code quality across various programming languages.",
       "now": "Tabnine is an AI code completion tool. Tricentis announced on July 30, 2026 that it had acquired Tabnine, and tabnine.com now redirects to Tricentis.",
       "checked": "2026-12-28"
-    }
+    },
+    "pricing": {
+      "was": "Free tier - Pro $12/mo",
+      "now": "No public price; tabnine.com now redirects to Tricentis",
+      "source": "https://www.tabnine.com",
+      "checked": "2026-12-28"
+    },
+    "offer": null,
+    "text": [
+      {
+        "was": "The pricing structure of Tabnine is quite appealing, with a free tier that allows users to experience its core functionalities without any financial commitment. This is particularly advantageous for beginners or those who are just getting started with coding, as it allows them to explore the benefits of AI assistance without upfront costs. The Pro version, priced at $12 per month, offers enhanced capabilities such as team training, which customizes suggestions based on a team's specific coding practices and preferences.",
+        "now": ""
+      },
+      {
+        "was": "The Pro version might be considered a bit pricey for individual developers, especially those on a tight budget.",
+        "now": ""
+      },
+      {
+        "was": "In conclusion, Tabnine is a powerful tool that can greatly enhance a developer’s productivity by offering intelligent code completions tailored to individual coding styles. Its free tier makes it accessible to all developers, while the Pro version provides valuable features for teams looking to optimize their workflow. Despite some minor drawbacks, Tabnine is a worthwhile investment for developers seeking to leverage AI in their coding practices.",
+        "now": ""
+      },
+      {
+        "was": "The free tier offers a substantial feature set for beginners",
+        "now": ""
+      },
+      {
+        "was": "Pro version provides advanced features and better performance",
+        "now": ""
+      },
+      {
+        "was": "The Pro version may be considered expensive for individual developers",
+        "now": ""
+      }
+    ]
   },
   "taskade": {
     "pricing": {
@@ -2906,7 +3138,19 @@
       },
       {
         "was": "Lifetime license at $79.99 — covers 4 devices across all platforms. After 8 months, you've broken even compared to ChatPDF's $10/month. After a year, you're saving $40+ versus any subscription competitor",
-        "now": "Lifetime license at $79.99 covers 4 devices across all platforms. The AI Assistant is a separate add-on at $69/year"
+        "now": "Lifetime license covers 4 devices across all platforms. The AI Assistant is a separate add-on at $69/year"
+      },
+      {
+        "was": "The monthly plan at $4/month is cheap, but you need to evaluate whether the AI quality justifies it versus the free tier of ChatPDF",
+        "now": ""
+      },
+      {
+        "was": "Enterprise pricing jumps significantly from the individual plans",
+        "now": ""
+      },
+      {
+        "was": "The $79.99 lifetime license covers four devices across every platform — Windows, Mac, iOS, Android, and web.",
+        "now": "The lifetime license covers four devices across every platform — Windows, Mac, iOS, Android, and web."
       }
     ]
   },
