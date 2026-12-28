@@ -342,7 +342,6 @@ Check Bushel's current price for grain marketing and payments.
 - Grain farmers selling corn, soybeans, or wheat
 - Operations seeking better marketing margins
 - Young and beginning farmers without established buyer relationships
-- Operations with unpredictable cash flow
 
 ### Our Verdict
 

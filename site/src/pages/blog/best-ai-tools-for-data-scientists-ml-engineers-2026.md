@@ -135,7 +135,7 @@ If you have massive datasets (100GB+), work with diverse data types (structured 
 
 **What It Does**
 
-GitHub Copilot is an AI coding assistant trained on billions of lines of open-source code. In Jupyter notebooks or VS Code, you write a comment or start typing code, and Copilot suggests the next 5–10 lines. For data science workflows—pandas operations, matplotlib plots, scikit-learn pipelines—Copilot is shockingly accurate. You write `# Load CSV and preview first 5 rows` and Copilot generates `df = pd.read_csv('data.csv'); df.head()`. You type `# Standardize features` and it suggests the exact scikit-learn code.
+GitHub Copilot is an AI coding assistant trained on billions of lines of open-source code. In Jupyter notebooks or VS Code, you write a comment or start typing code, and Copilot suggests the next 5–10 lines. For data science workflows—pandas operations, matplotlib plots, scikit-learn pipelines—Copilot can suggest whole blocks. You write `# Load CSV and preview first 5 rows` and Copilot generates `df = pd.read_csv('data.csv'); df.head()`. You type `# Standardize features` and it suggests the exact scikit-learn code.
 
 Copilot doesn't replace data scientists; it eliminates boilerplate. The real win is on the boring work: data loading, feature scaling, train-test splits, confusion matrix plots. Copilot is meant to save time on every notebook, and that adds up across a data science team.
 
@@ -326,8 +326,6 @@ Deepnote is lighter-weight than Hex but heavier-featured than Jupyter. It focuse
 - **Free**: $0, up to 3 editors and 5 projects, limited AI features.
 - **Team**: $49 per editor per month, billed monthly.
 - **Enterprise**: custom pricing.
-
-Weights & Biases' pricing page now redirects to CoreWeave.
 
 Check whether the free limits fit your work before you upgrade.
 

@@ -147,7 +147,7 @@ Each has its own strengths. The best way to choose is to try both on your own pr
 
 The real question: What do you primarily use AI for?
 
-- **Mostly coding?** → ChatGPT
+- **Mostly coding?** → Try both on your own code
 - **Mostly writing?** → Claude
 - **Mixed use?** → Try both free tiers, then choose
 

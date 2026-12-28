@@ -72,7 +72,7 @@ The limitation is scope: Scholarcy is purpose-built for research and long-form c
 
 **Best AI feature:** The length slider lets you control how condensed you want the output, from a tight compression to a broader summary. Toggle between paragraph mode (flowing prose) and bullet-point mode (key takeaways).
 
-QuillBot is the Swiss Army knife of AI writing tools, and its summarizer is the most accessible entry point. Paste text, move the slider, click summarize. No account required for basic use. The output is clean and grammatically correct, which matters more than it sounds — many free summarizers produce choppy, sentence-fragment summaries.
+QuillBot is the Swiss Army knife of AI writing tools, and its summarizer is the most accessible entry point. Paste text, move the slider, click summarize. No account required for basic use.
 
 In paragraph mode, QuillBot produces a short prose summary, and in bullet mode it lists key points. As with any summarizer, expect it to miss some nuance in longer pieces.
 
@@ -158,9 +158,9 @@ The free plan allows 10 answers a day. The paid plans (Plus, Pro, and Max) raise
 
 **Cons:**
 - Web articles only — no PDF or video support
-- Struggles with satirical or heavily opinionated content
+- Check how it handles satire and opinion pieces
 - No collaboration or sharing features
-- Extension occasionally fails on paywalled content
+- Check whether the extension works on paywalled pages you use
 - Limited customization of summary format
 
 **Best for:** Journalists, researchers, and content curators who skim dozens of web articles daily and need to quickly identify which ones deserve full reading.
@@ -195,9 +195,9 @@ Free plans have limits, so heavy users will likely need a paid plan. How far the
 
 **Cons:**
 - Usage limits can matter for heavy users
-- Mind maps occasionally oversimplify complex topics
-- Chrome extension can slow down YouTube page load
-- Less accurate on heavily accented or multilingual content
+- Check mind maps of complex topics against the source
+- Check whether the Chrome extension slows your pages
+- Check accuracy on accented or multilingual audio
 
 **Best for:** Students, content creators, and researchers who consume educational YouTube content and need structured, navigable notes.
 
@@ -373,8 +373,8 @@ Before relying on it for regular meetings, check how many meetings and how much 
 
 **Cons:**
 - Requires meeting participants to consent to recording
-- Occasional transcription errors with heavy accents or crosstalk
-- Action item detection misses implicit commitments
+- Check transcripts with heavy accents or crosstalk
+- Check that action items cover what was agreed
 
 **Best for:** Teams and managers who want to turn meetings into structured documentation with tracked action items, without manual note-taking.
 

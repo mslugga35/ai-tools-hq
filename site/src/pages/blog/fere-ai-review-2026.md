@@ -107,7 +107,7 @@ Start with conservative rules, such as rebalancing stablecoin yield positions wh
 | | Fere AI | Zerion | DeBank | 3Commas |
 |---|---|---|---|---|
 | **Best for** | AI agents + signals | Portfolio tracking | Multi-chain tracking | Bot trading |
-| **AI signals** | ✅ Advanced | ❌ | ❌ | ❌ Basic |
+| **AI signals** | ✅ Advanced | ❌ | ❌ | Basic |
 | **Autonomous execution** | ✅ | ❌ | ❌ | ✅ |
 | **Multi-chain** | ✅ | ✅ | ✅ | ⚠️ CEX-focused |
 | **DeFi positions** | ✅ | ✅ | ✅ | ❌ |
@@ -121,7 +121,7 @@ Fere AI's differentiation is the combination of AI signal intelligence + autonom
 
 Fere AI does not show a public price. Ask Fere AI about current plans, including whether basic portfolio tracking is free.
 
-[Check current Fere AI pricing →](https://fere.ai)
+Check the current price with Fere AI before you sign up.
 
 ---
 

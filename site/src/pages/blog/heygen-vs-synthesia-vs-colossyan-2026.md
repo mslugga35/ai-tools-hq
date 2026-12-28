@@ -17,7 +17,7 @@ But which platform is actually worth your money? This comparison puts HeyGen, Sy
 | | HeyGen | Synthesia | Descript | Colossyan |
 |---|---|---|---|---|
 | **Best For** | Marketing/Social | Enterprise L&D | Podcasters/Creators | Training Videos |
-| **Starting Paid Price** | $29/mo billed monthly | $19/mo ($14 billed yearly) | $24/mo per person ($16 billed yearly) | $59/mo billed yearly |
+| **Starting Paid Price** | $29/mo billed monthly | $19/mo ($14 billed yearly) | About $24/mo per person, or $16 billed yearly (check the billing period) | $59/mo billed yearly |
 | **Free Tier** | ✅ (3 videos a month) | ✅ (Basic, watermarked) | ✅ (limited) | ✅ (Starter) |
 | **Custom Avatar** | ✅ | ✅ | ✅ | ✅ |
 
@@ -137,7 +137,7 @@ This comparison uses public information such as pricing pages and product docume
 - Already create podcasts, YouTube videos, or short-form content
 - Want to edit video by editing text
 - Need screen recording + video editing in one tool
-- Are a solo creator with a tight budget ($24/mo, or $16/mo billed yearly)
+- Are a solo creator with a tight budget (about $24/mo, or $16/mo billed yearly; check the billing period)
 
 **Choose Colossyan if you:**
 - Want to start on a free plan

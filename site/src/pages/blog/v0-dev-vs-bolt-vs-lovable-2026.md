@@ -27,7 +27,7 @@ Here's how the three compare.
 | | v0.dev | Bolt.new | Lovable |
 |---|---|---|---|
 | **Best For** | React apps and UI on Vercel | Full-stack prototypes | Product builders (non-dev) |
-| **Starting Price** | Free (limited); Plus $30/user/mo, billed monthly | Free (limited); Pro $25/mo | Free (limited); Pro $25/mo |
+| **Starting Price** | Free (limited); Plus $30/user/mo, billed monthly | Free (limited); Pro $25/mo, billed monthly | Free (limited); Pro $25/mo, billed monthly |
 | **Code Output** | Full-stack apps, React + Tailwind UI | Full-stack app code | App code with Supabase |
 | **Deployment** | Vercel (1-click) | StackBlitz / Netlify | Lovable hosting |
 | **Backend Support** | ✅ Builds backend logic | ✅ Full-stack | ✅ Supabase integration |

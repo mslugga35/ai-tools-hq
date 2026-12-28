@@ -70,7 +70,7 @@ Here's what makes Vic.ai different. Most OCR tools extract data and dump it in a
 
 ---
 
-## 2. Botkeeper — Automated Bookkeeping (status unconfirmed)
+## Botkeeper — Automated Bookkeeping (status unconfirmed)
 
 **Check first:** A trade publication reported in February 2026 that Botkeeper was winding down. Its website is still up. We could not confirm its status, so we do not recommend starting with it until the company confirms it in writing.  
 **Price:** Per license (one license is one client entity). 1-4 licenses: $149 a month each, or $134 a month billed yearly. 5-9: $109, or $98 billed yearly. 10-24: $79, or $71 billed yearly. 25 or more: $59, or $53 billed yearly (all per month). No free trial.  
@@ -99,7 +99,7 @@ The platform integrates with a range of accounting and banking systems. It also 
 
 ---
 
-## 3. MindBridge — Best AI Audit Analytics
+## 2. MindBridge — Best AI Audit Analytics
 
 **Price:** No public price; ask MindBridge for a quote  
 **Best for:** Audit firms, forensic accounting, transaction-level anomaly detection  
@@ -127,7 +127,7 @@ Because it looks at the whole population, it can surface errors that sample-base
 
 ---
 
-## 4. Intuit ProConnect — Best for Tax Preparation
+## 3. Intuit ProConnect — Best for Tax Preparation
 
 **Price:** User Access is $210 per user per year, plus pay-per-return fees or a yearly bundle. The Essentials 50 bundle was shown at a sale price of $2,478 a year; check the maker's current price.  
 **Best for:** Tax preparation firms, individual CPAs, IRS Authorized e-filers  
@@ -153,7 +153,7 @@ To e-file, you need an IRS-approved Electronic Filing Identification Number (EFI
 
 ---
 
-## 5. Caseware — Best for Audit Workflow
+## 4. Caseware — Best for Audit Workflow
 
 **Price:** No public price; ask Caseware for a quote  
 **Best for:** Audit firms, mid-to-large practices, firms needing paper-trail documentation  
@@ -181,7 +181,7 @@ The strength of Caseware is standardization. Every audit follows the same workfl
 
 ---
 
-## 6. Kira (now Litera Kira) — Best for Document Review
+## 5. Kira (now Litera Kira) — Best for Document Review
 
 **Price:** No public price; ask Litera for a quote  
 **Best for:** Firms handling M&A due diligence, contract review, litigation support  
@@ -209,7 +209,7 @@ For audit and due diligence work, Kira is built to speed up the contract review 
 
 ---
 
-## 7. Dext — Best Receipt & Expense AI
+## 6. Dext — Best Receipt & Expense AI
 
 **Price:** Check the maker's current price  
 **Best for:** Bookkeeping firms, practices with high expense volume, client-facing expense management  

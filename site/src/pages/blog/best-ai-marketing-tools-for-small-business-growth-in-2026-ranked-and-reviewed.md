@@ -116,7 +116,7 @@ harbor: true
   <li><strong>Canva AI (Magic Studio)</strong> - Not just design. Canva's AI now generates branded social graphics, writes captions, and even produces short video content. The free plan has a limited monthly allowance of AI uses.</li>
 </ul>
 
-<p>Browse our <a href="https://www.ai-tools-hq.com/category/marketing" target="_blank">AI social media tools category</a> for more on these platforms.</p>
+<p>Browse our <a href="https://www.ai-tools-hq.com/category/marketing" target="_blank">AI marketing tools category</a> for more on these platforms.</p>
 
 <h2>AI Software for Paid Advertising and Campaign Management</h2>
 
@@ -144,7 +144,7 @@ harbor: true
   <li><strong>Integration depth</strong> - Does it connect natively with your CRM, email platform, or website? Disconnected tools create more work, not less.</li>
   <li><strong>Free trial quality</strong> - A genuine free tier or trial shows the vendor trusts their own product. Watch out for tools that lock core features behind paywalls from day one.</li>
   <li><strong>Output quality consistency</strong> - Performance can vary depending on the complexity of the task. Test the tool with your actual use cases, not the demo examples on their landing page.</li>
-  <li><strong>Support and documentation</strong> - Small teams cannot afford to troubleshoot alone. Check our <a href="https://www.ai-tools-hq.com" target="_blank">AI tools knowledge base</a> for guides and platform comparisons.</li>
+  <li><strong>Support and documentation</strong> - Small teams cannot afford to troubleshoot alone. Check our <a href="https://www.ai-tools-hq.com" target="_blank">AI Tools HQ directory</a> for guides and platform comparisons.</li>
   <li><strong>Pricing scalability</strong> - Does the pricing model reward your growth or punish it? Some platforms charge per contact or per output, which can explode your costs as you scale.</li>
 </ol>
 
