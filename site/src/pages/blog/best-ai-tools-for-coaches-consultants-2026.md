@@ -40,7 +40,7 @@ These 10 tools cover the full coaching and consulting lifecycle: winning clients
 | **Client Portal & CRM** | [Notion AI](/tools/notion-ai) | Free – $20/mo (billed yearly) | Scattered spreadsheets |
 | **Content Creation** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | The "I should post more" guilt |
 | **Video Content** | [Descript](/tools/descript) | Free – $24/mo billed yearly | Expensive video editors |
-| **Visual Branding** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Outsourcing to designers |
+| **Visual Branding** | [Canva AI](/tools/canva-ai) | Free – $18/mo billed monthly | Outsourcing to designers |
 | **Email Marketing** | [EmailOctopus](https://emailoctopus.com/?ref=matt) | Free – $9/mo billed yearly | Paying $50+/mo for Mailchimp |
 | **Lead Magnets & Courses** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | Weeks of content creation |
 

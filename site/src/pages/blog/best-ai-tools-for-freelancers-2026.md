@@ -36,7 +36,7 @@ These 10 tools cover the entire freelance lifecycle: winning clients, managing p
 | **Proposals & Pitching** | [Claude](/tools/claude) | Free – $20/mo | Hours of client research |
 | **Writing & Content** | [ChatGPT](/tools/chatgpt) | Free – $20/mo | First-draft grind |
 | **Copywriting at Scale** | [Jasper](/tools/jasper) | From $69/mo | Junior copywriter |
-| **Design & Visuals** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Outsourcing to designers |
+| **Design & Visuals** | [Canva AI](/tools/canva-ai) | Free – $18/mo (unconfirmed) | Outsourcing to designers |
 | **Premium Creative Assets** | [Midjourney](/tools/midjourney) | From $10/mo | Stock photo subscriptions |
 | **Writing Polish** | [Grammarly](/tools/grammarly) | Free – $12/mo billed yearly | Manual proofreading |
 | **Project Management** | [Notion AI](/tools/notion-ai) | Free – $10/mo (billed yearly) | Spreadsheet chaos |
@@ -320,7 +320,7 @@ You don't need all 10 tools. Start with your biggest time sink and work outward.
 [Claude](/tools/claude) (free) for proposals and client communication. [ChatGPT](/tools/chatgpt) (free) for drafting deliverables. [Grammarly](/tools/grammarly) (free) for polishing everything. [Canva AI](/tools/canva-ai) (free) for any visual work. Total: $0/month. Focus on winning clients and delivering quality — the paid tools can wait.
 
 **Growing (3-5 regular clients, $30-50/month):**
-Upgrade Claude or ChatGPT to paid for unlimited access. Add [Otter.ai](/tools/otter-ai) (free tier) for client calls. Add [Notion AI](/tools/notion-ai) for project tracking and client portals. Consider [Midjourney](/tools/midjourney) ($10/mo) if you deliver visual content. Total: $30-50/month. Every tool should save you more time than it costs.
+Upgrade Claude or ChatGPT to paid for unlimited access. Add [Otter.ai](/tools/otter-ai) (free tier) for client calls. Add [Notion AI](/tools/notion-ai) for project tracking and client portals. Consider [Midjourney](/tools/midjourney) ($10/mo billed monthly) if you deliver visual content. Total: $30-50/month. Every tool should save you more time than it costs.
 
 **Scaling ($5K+/month revenue, $70-120/month in tools):**
 The full stack tailored to your niche. Content freelancers add [Jasper](/tools/jasper) and [Descript](/tools/descript). Research-heavy freelancers add [Perplexity AI](/tools/perplexity-ai) Pro. Add [EmailOctopus](https://emailoctopus.com/?ref=matt) (free up to 2,500 subscribers) to build a client newsletter that generates inbound leads. Consider [SignWell](https://www.signwell.com/?via=matt-morales) (free tier available) for professional contract signing. Total: $70-120/month. At this revenue level, these tools pay for themselves many times over.

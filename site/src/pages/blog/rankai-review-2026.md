@@ -13,7 +13,7 @@ RankAI has been quietly picking up attention in the SEO community as one of the 
 >
 > **Best for:** Content marketers, SEO agencies, and in-house teams producing 10+ articles per month
 >
-> **Price:** From ~$49/mo
+> **Price:** From ~$49/mo (unconfirmed)
 >
 > **Our take:** RankAI offers AI-assisted content briefs and on-page optimization aimed at helping writers hit topical coverage targets, along with AI scoring and competitive analysis. Worth trialing if you're spending hours manually building content briefs.
 
@@ -65,9 +65,9 @@ Pricing is tiered by the number of content briefs (called "credits") per month:
 
 | Plan | Price | Credits/mo | Key Limits |
 |------|-------|-----------|------------|
-| Starter | ~$49/mo | 15 briefs | 1 user |
-| Growth | ~$99/mo | 40 briefs | 3 users |
-| Agency | ~$199/mo | 100 briefs | 10 users |
+| Starter | ~$49/mo (unconfirmed) | 15 briefs | 1 user |
+| Growth | ~$99/mo (unconfirmed) | 40 briefs | 3 users |
+| Agency | ~$199/mo (unconfirmed) | 100 briefs | 10 users |
 | Enterprise | Custom | Unlimited | Custom users, API |
 
 A 7-day free trial is available with no credit card required. Brief credits don't roll over.
@@ -104,7 +104,7 @@ On the Starter plan, 15 briefs per month goes fast if you're publishing weekly. 
 
 | Feature | RankAI | Surfer SEO | Clearscope |
 |---------|--------|-----------|------------|
-| **Starting Price** | ~$49/mo | $89/mo | $170/mo |
+| **Starting Price** | ~$49/mo (unconfirmed) | $49/mo billed yearly | $129/mo billed monthly |
 | **Content Score** | ✅ | ✅ | ✅ |
 | **AI Brief Generation** | ✅ | ✅ | ✅ |
 | **Built-in AI Writer** | ✅ | ✅ | ❌ |
@@ -116,7 +116,7 @@ On the Starter plan, 15 briefs per month goes fast if you're publishing weekly. 
 
 **Choose Surfer SEO if:** You want the most polished experience and a proven platform with the largest user community.
 
-**Choose Clearscope if:** You're a larger enterprise team that prioritizes content grading rigor over feature breadth. (The $170/mo entry price is steep for small teams.)
+**Choose Clearscope if:** You're a larger enterprise team that prioritizes content grading rigor over feature breadth. (The $129/mo entry price, billed monthly, is steep for small teams.)
 
 ## Who Should Use RankAI?
 
@@ -138,7 +138,7 @@ RankAI promises fast content brief creation and a clear optimization target for 
 
 It's a newer tool in this category, and the AI writer is best treated as a starting point. But if you're currently spending a lot of time per article building briefs manually—or publishing articles without a structured optimization process—RankAI may pay for itself quickly.
 
-For most content teams on the Growth plan ($99/mo), the math works: 40 briefs/month at $99 is $2.50 per brief. If even one well-optimized article drives meaningful organic traffic, the ROI is clear.
+For most content teams on the Growth plan ($99/mo, unconfirmed), the math works: 40 briefs/month at $99 is $2.50 per brief. If even one well-optimized article drives meaningful organic traffic, the ROI is clear.
 
 **Worth trialing, especially if you're between Surfer SEO's price and Clearscope's entry point.**
 

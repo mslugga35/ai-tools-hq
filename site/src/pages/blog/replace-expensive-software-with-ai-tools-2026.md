@@ -19,8 +19,8 @@ Here's what one person, one small team, or one business could cut from their sta
 
 | Category | Old Tool | Old Cost/mo | AI Cost/mo | Annual Savings |
 |----------|----------|----------|----------|----------|
-| Writing | Grammarly Pro | $30 | $0–20 | $120–360 |
-| Design | Canva Pro | ~$18 (unconfirmed) | $0–15 | $36–216 |
+| Writing | Grammarly Pro | $30 billed monthly | $0–20 | $120–360 |
+| Design | Canva Pro | ~$18 (unconfirmed, billing period not confirmed) | $0–15 | $36–216 |
 | Video Editing | Adobe Premiere | $22.99 | $0–20 | $36–276 |
 | Customer Support | Zendesk | $25 | $20 | $60 |
 | Data Analysis | Tableau | ~$75 (unconfirmed) | $0–25 | $600–900 |
@@ -346,8 +346,8 @@ If three people use Grammarly and two use Claude, your writing style will drift.
 
 Let's say you're a 5-person SaaS startup with this current stack:
 
-- Grammarly Pro (1 person): $30/mo
-- Canva Pro (1 person): ~$18/mo (unconfirmed)
+- Grammarly Pro (1 person): $30/mo billed monthly
+- Canva Pro (1 person): ~$18/mo (unconfirmed, billing period not confirmed)
 - Otter.ai Pro (1 person): $16.99/mo
 - Hootsuite (1 person): $99/mo
 - Ahrefs Lite (1 person): $129/mo

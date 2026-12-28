@@ -37,7 +37,7 @@ We researched AI tools through the lens of a working real estate agent's daily w
 | **Listing Descriptions** | [Jasper](/tools/jasper) | From $59/mo (billed yearly) | Copywriter |
 | **Property Videos** | [Synthesia](https://synthesia.io/pricing?via=matt-morales&sub1=real-estate) | From $19/mo | Videographer ($500+/shoot) |
 | **Listing Voiceovers** | [ElevenLabs](https://try.elevenlabs.io/f4il4v3cm496) | Free – $22/mo | Voice actor |
-| **Marketing Materials** | [Canva AI](/tools/canva-ai) | Free – $18/mo | Graphic designer |
+| **Marketing Materials** | [Canva AI](/tools/canva-ai) | Free – $18/mo billed monthly | Graphic designer |
 | **Email Campaigns** | [EmailOctopus](https://emailoctopus.com/pricing?ref=matt&sub1=real-estate) | Free – from $9/mo billed yearly | Email marketing service |
 | **Contract Signing** | [SignWell](https://www.signwell.com/sign_up/?via=matt-morales&sub1=real-estate) | Free – $36/mo | DocuSign (at half the price) |
 | **CRM + Billing** | [Outseta](https://outseta.com/pricing?via=matt-morales&sub1=real-estate) | From $47/mo | Separate CRM + invoicing tools |

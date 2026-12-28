@@ -120,7 +120,7 @@ Example workflow: An animal rescue needs to promote an adoption event. A volunte
 **Price:** 
 - Canva for Nonprofits: Completely free
 - Verify your nonprofit status through TechSoup or direct Canva application
-- Commercial Canva Pro: $18/month, but you don't need it if you qualify for the nonprofit version
+- Commercial Canva Pro: $18/month (unconfirmed), but you don't need it if you qualify for the nonprofit version
 
 **Free Tier:**
 - Canva for Nonprofits includes all Pro features

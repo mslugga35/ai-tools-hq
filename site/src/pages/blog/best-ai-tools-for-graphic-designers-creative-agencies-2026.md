@@ -29,7 +29,7 @@ This guide breaks down the 8 most powerful AI design tools available today: pric
 |------|----------|-----------------|---------------|-----------------|
 | **Adobe Firefly** | Enterprise automation | $9.99/mo | Team plans available | Moderate |
 | **Figma AI** | Collaborative teams | $16/mo (Professional, full seat) | 1–100+ users | Low |
-| **Canva Magic Studio** | SMBs & freelancers | Free; Pro ~$18/mo (unconfirmed) | 1–5 users | Very Low |
+| **Canva Magic Studio** | SMBs & freelancers | Free; Pro ~$18/mo (unconfirmed, billing period not confirmed) | 1–5 users | Very Low |
 | **Midjourney** | Concept art & originals | $10–120/mo (billed monthly) | Team plans available | High |
 | **Vectorizer.AI** | Raster-to-vector conversion | $9.99/mo (billed monthly) | Single user | Very Low |
 | **Khroma** | Color & pattern generation | No price listed | Single user | Low |
@@ -102,7 +102,7 @@ If you need image generation or if your team is fully remote and async (Figma's 
 
 ## 3. Canva Magic Studio — Beginner-Friendly + Affordable
 
-**Pricing:** Free (limited); Canva Pro about $18/month (not confirmed on the maker's site); Canva Business, which replaced Teams, about $25 per person per month (not confirmed on the maker's site)  
+**Pricing:** Free (limited); Canva Pro about $18/month (not confirmed on the maker's site; billing period not confirmed); Canva Business, which replaced Teams, about $25 per person per month (not confirmed on the maker's site)  
 **Best For:** Freelancers, SMBs, social media managers, non-designers  
 
 Canva Magic Studio is one of the most accessible AI design tools. No design experience required. You type a description, get 4 design options, pick one, done. Perfect for businesses that don't have a designer.
@@ -316,14 +316,14 @@ Pilot one tool with a small group. Track throughput, revision rounds and time to
 ## Final Verdict: Which Tools Should You Buy?
 
 ### For Solopreneurs (Budget: $20–50/month)
-**Pick:** Canva Magic Studio (Pro about $18/month, not confirmed on the maker's site)
+**Pick:** Canva Magic Studio (Pro about $18/month, not confirmed on the maker's site; billing period not confirmed)
 - Lowest learning curve
 - Covers social media, emails, basic graphics
 - One-person operation = no team collaboration needed
 - **Skip:** Figma, Adobe, Midjourney (overkill for your use case)
 
 ### For Design Freelancers (Budget: $50–100/month)
-**Pick:** Midjourney ($30/month) + Vectorizer.AI ($9.99/month) + Canva Pro (about $18/month, not confirmed on the maker's site)
+**Pick:** Midjourney ($30/month) + Vectorizer.AI ($9.99/month) + Canva Pro (about $18/month, not confirmed on the maker's site; billing period not confirmed)
 - Midjourney = unique concepts for premium clients
 - Vectorizer = client logo conversions (sell as service)
 - Canva = quick social media / one-off graphics

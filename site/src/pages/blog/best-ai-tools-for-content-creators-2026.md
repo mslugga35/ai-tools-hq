@@ -198,7 +198,7 @@ Copy.ai specializes in the short stuff — ad headlines, social captions, produc
 
 ### 8. Surfer SEO — Best for SEO Content Optimization
 
-**Price:** $89/month (Essential) | $129/month (Scale) | $219/month (Enterprise)
+**Price:** Discovery $49/month billed yearly | billed monthly: $119 (Standard) | $219 (Pro) | $359 (Peace of Mind)
 
 Surfer SEO analyzes the top-ranking pages for your target keyword and gives you a data-driven content brief: word count, headings, NLP terms to include, and a real-time content score as you write. Pair it with any AI writer (or write yourself) and you'll rank faster.
 
@@ -249,7 +249,7 @@ Midjourney is known for aesthetically strong AI images. Version 6.1 adds text in
 
 ### 10. Canva AI — Best for Non-Designers
 
-**Price:** Free tier | $15/month (Pro) | $30/month (Teams)
+**Price:** Free tier | $15/month (Pro, unconfirmed) | $30/month (Teams, unconfirmed)
 
 Canva AI wraps image generation, background removal, text-to-video, and smart resizing into the design tool millions already use. "Magic Design" takes a prompt and generates complete social posts, presentations, or videos with brand-consistent styling.
 
@@ -404,9 +404,9 @@ Fliki turns blog posts, scripts, or text prompts into videos with AI voiceover, 
 | [Descript](/tools/descript) | Audio/Video | $33/mo | Yes | Podcast editing |
 | [Jasper](/tools/jasper) | Writing | $49/mo | No | Long-form SEO content |
 | [Copy.ai](/tools/copy-ai) | Writing | $49/mo | Yes | Short-form marketing |
-| [Surfer SEO](/tools/surfer-seo) | Writing/SEO | $89/mo | No | SEO optimization |
+| [Surfer SEO](/tools/surfer-seo) | Writing/SEO | $49/mo billed yearly | No | SEO optimization |
 | [Midjourney](/tools/midjourney) | Image | $10/mo | No | Visual content |
-| [Canva AI](/tools/canva-ai) | Image | $15/mo | Yes | Non-designer graphics |
+| [Canva AI](/tools/canva-ai) | Image | $15/mo (unconfirmed) | Yes | Non-designer graphics |
 | [Leonardo AI](/tools/leonardo-ai) | Image | $12/mo | Yes | Free image generation |
 | [EmailOctopus](/tools/emailoctopus) | Marketing | $9/mo | Yes | Newsletter growth |
 | [Zaap](/tools/zaap) | Marketing | $29/mo | Yes | Creator storefront |

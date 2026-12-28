@@ -118,8 +118,8 @@ The downside: Asana feels designed for people with clear processes and clear rep
 
 ## 4. Notion AI — Best for Knowledge-Heavy Teams
 
-**Price:** $10/month for Notion AI add-on (on top of $10-18 base subscription)  
-**Free Trial:** Notion Core is free; AI is add-on only  
+**Price:** Notion AI comes with the Business plan, $20 per seat/month billed yearly (no separate add-on)  
+**Free Trial:** Notion Core is free; full AI needs the Business plan  
 **Best AI Feature:** Context-aware Q&A that searches your entire workspace
 
 Notion isn't a project management tool. It's a workspace. That's why Notion AI is in this list—because knowledge-heavy teams (content, research, product) spend more time searching for information than moving tickets.
@@ -134,7 +134,6 @@ Notion doesn't have task dependencies, resource leveling, or timeline forecastin
 - AI Q&A is genuinely useful for institutional knowledge retrieval
 - Database summaries can speed up report writing
 - Flexible enough to be part of a larger toolkit (Notion + Monday + Slack)
-- Add-on pricing means you don't pay for features you don't use
 
 **Cons:**
 - No task automation or dependency management
