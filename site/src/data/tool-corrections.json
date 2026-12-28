@@ -694,6 +694,33 @@
       "checked": "2026-12-22"
     }
   },
+  "cursor": {
+    "pricing": {
+      "was": "Free tier - Pro $20/mo",
+      "now": "Free plan; for new customers: Plus $8/month, Premium $30/month, Super $100/month, Ultra $200/month",
+      "source": "https://docs.grok.com",
+      "checked": "2026-12-28"
+    },
+    "offer": 0,
+    "text": [
+      {
+        "was": "The Pro version, priced at $20 per month, unlocks additional functionalities that appeal particularly to professional developers or teams working on complex projects.",
+        "now": "New customers buy paid access as an X Subscription, from $8 per month (Plus) to $200 per month (Ultra)."
+      },
+      {
+        "was": "However, the Pro version's price tag of $20 per month could be considered steep for individual developers, especially those just starting their careers.",
+        "now": "However, the higher tiers could be considered steep for individual developers, especially those just starting their careers."
+      },
+      {
+        "was": "While the free tier is comprehensive, some advanced functionalities are reserved for Pro users, which may deter budget-conscious programmers.",
+        "now": "While the free tier is comprehensive, some advanced functionalities are reserved for paid plans, which may deter budget-conscious programmers."
+      },
+      {
+        "was": "The Pro version can be pricey for individual developers",
+        "now": "Paid plans can be pricey for individual developers"
+      }
+    ]
+  },
   "cyber-suite-saas": {
     "pricing": {
       "was": "Pro plans from $99/month, enterprise tiers available",
@@ -1189,7 +1216,13 @@
       "now": "Free $0; Basic $10/mo; Pro $30/mo (yearly billing, USD); Enterprise custom",
       "source": "https://www.framer.com/pricing",
       "checked": "2026-12-22"
-    }
+    },
+    "text": [
+      {
+        "was": "AI credits run out fast on Free/Basic plans — heavy agent use needs Pro or Scale",
+        "now": "AI credits run out fast on Free/Basic plans — heavy agent use needs Pro or higher"
+      }
+    ]
   },
   "frase": {
     "pricing": {
@@ -1251,7 +1284,14 @@
         "was": "Gauth returns solutions faster than any other camera-scanning tool tested. Point, scan, answer — usually under 3 seconds for standard problems.",
         "now": "Point, scan and get an answer for standard problems."
       }
-    ]
+    ],
+    "pricing": {
+      "was": "Free (limited) · Plus: $11.99/mo, $21.99/quarter, or $99.99/yr · Tutor (live human help): ~$19.99/mo",
+      "now": "Free (limited) · Plus: $11.99/mo, $31.99/quarter, or $99.99/yr · Tutor (live human help): ~$19.99/mo",
+      "source": "Apple App Store listing: Gauth AI Study Companion",
+      "checked": "2026-12-28"
+    },
+    "offer": 0
   },
   "gemini": {
     "pricing": {
@@ -1418,6 +1458,21 @@
       }
     ]
   },
+  "gptzero": {
+    "pricing": {
+      "was": "Free (5,000 words/month) / Essential $14.99/mo (150,000 words) / Custom enterprise plans",
+      "now": "Free (10,000 words/month) / Essential $14.99/mo (150,000 words) / Custom enterprise plans",
+      "source": "GPTZero help center: difference between the free and paid plans",
+      "checked": "2026-12-28"
+    },
+    "offer": 0,
+    "text": [
+      {
+        "was": "Free tier at 5,000 words/month is tight for regular use — roughly 2-3 essays",
+        "now": "Free tier is capped at 10,000 words/month"
+      }
+    ]
+  },
   "granola": {
     "pricing": {
       "was": "Free (25 meetings), Individual $18/mo",
@@ -1450,7 +1505,20 @@
       "was": "Grok is an AI writing assistant developed by xAI, offering advanced language generation capabilities with a unique conversational style. It is designed to provide witty, direct responses and challenge traditional AI communication paradigms.",
       "now": "Grok is xAI's AI assistant. It is a general assistant, not only a writing tool: the vendor says you can chat, search, reason and create in one place. It is free to try on the web, iOS and Android.",
       "checked": "2026-12-22"
-    }
+    },
+    "pricing": {
+      "was": "Free on X, SuperGrok $30/mo, Heavy $300/mo",
+      "now": "Free plan; Plus $8/month, Premium $30/month, Super $100/month, Ultra $200/month",
+      "source": "https://docs.grok.com",
+      "checked": "2026-12-28"
+    },
+    "offer": 0,
+    "text": [
+      {
+        "was": "While the free version accessible through X provides basic functionality, the SuperGrok and Heavy tiers offer more sophisticated features for professionals and power users.",
+        "now": "While the free version accessible through X provides basic functionality, the paid Plus, Premium, Super and Ultra plans offer more for professionals and power users."
+      }
+    ]
   },
   "h2o-ai": {
     "description": {
@@ -2085,6 +2153,21 @@
       }
     ]
   },
+  "nightcafe": {
+    "pricing": {
+      "was": "Free credits - Pro $9.99/mo",
+      "now": "Free credits; paid plans from $7.49/month (AI Beginner) to $62.49/month (AI Artist), USD before tax",
+      "source": "NightCafe Help: NightCafe PRO plans",
+      "checked": "2026-12-28"
+    },
+    "offer": 0,
+    "text": [
+      {
+        "was": "The Pro subscription at $9.99 per month unlocks additional features and allows for more frequent use of the platform, which can be particularly valuable for serious creators.",
+        "now": "Paid plans start at $7.49 per month (USD, before tax) and allow more frequent use of the platform, which can be particularly valuable for serious creators."
+      }
+    ]
+  },
   "notebooklm": {
     "description": {
       "was": "NotebookLM is an innovative AI-powered research and note-taking tool developed by Google that leverages advanced language models to help users synthesize information, generate insights, and streamline their research workflow. The platform allows users to upload documents and interact with an AI assistant that can provide contextual summaries, answer questions, and generate new content based on the uploaded materials.",
@@ -2275,6 +2358,15 @@
       }
     ]
   },
+  "pdfgear": {
+    "pricing": {
+      "was": "Free (all features, no watermarks, no subscription — ever)",
+      "now": "Free (no watermarks, no subscription today); PDFgear says some advanced options may carry a fee later",
+      "source": "https://www.pdfgear.com/insights/is-pdfgear-free.htm",
+      "checked": "2026-12-28"
+    },
+    "offer": 0
+  },
   "pencil": {
     "pricing": {
       "was": "Enterprise pricing",
@@ -2298,6 +2390,33 @@
       {
         "was": "However, the high pricing and potential limitations in customization",
         "now": "However, potential limitations in customization"
+      }
+    ]
+  },
+  "peppertype": {
+    "pricing": {
+      "was": "From $35/mo",
+      "now": "No public price; the maker now offers a sales-led service (book a Growth Audit)",
+      "source": "pepper.inc Peppertype page",
+      "checked": "2026-12-28"
+    },
+    "offer": null,
+    "text": [
+      {
+        "was": "In terms of pricing, Peppertype starts at $35 per month, which may seem steep for freelancers or small businesses operating on tight budgets.",
+        "now": "Pepper's site does not show a public price for Peppertype; it offers a sales-led service instead."
+      },
+      {
+        "was": "However, considering the time saved and the potential increase in content production, many users may find the investment worthwhile.",
+        "now": ""
+      },
+      {
+        "was": "Additionally, the pricing structure might not be suitable for everyone, particularly those just starting out in content creation.",
+        "now": ""
+      },
+      {
+        "was": "Pricing may be a barrier for small businesses or freelancers",
+        "now": ""
       }
     ]
   },
@@ -2639,6 +2758,21 @@
       }
     ]
   },
+  "rev": {
+    "pricing": {
+      "was": "Free (45 AI min/mo) · Essentials: $25.49/mo annual (5,000 AI min) · Pro: $47.99/mo annual (10,000 AI min) · Pay-as-you-go: $0.25/min AI, $1.99/min human",
+      "now": "Free (45 AI min/mo) · Essentials: $25.49/seat/month billed yearly (5,000 AI min) · Pro: $47.99/seat/month billed yearly (10,000 AI min) · Pay-as-you-go: $0.25/min AI, $1.99/min human",
+      "source": "https://www.rev.com/pricing",
+      "checked": "2026-12-28"
+    },
+    "offer": 0,
+    "text": [
+      {
+        "was": "Essentials ($25.49/mo) to Pro ($47.99/mo)",
+        "now": "Essentials ($25.49/seat/month billed yearly) to Pro ($47.99/seat/month billed yearly)"
+      }
+    ]
+  },
   "runway-ml": {
     "pricing": {
       "was": "Free tier - Pro $15/mo",
@@ -2769,6 +2903,21 @@
     "text": [
       {
         "was": "No free tier anymore — the 2026 reprice eliminated the personal free plan, making the cheapest option $24/user/month annual. This is a significant jump for individuals who previously used it free",
+        "now": ""
+      }
+    ]
+  },
+  "sider": {
+    "pricing": {
+      "was": "Free (limited) / Basic $8.99/mo / Pro $12.99/mo / Unlimited $24.99/mo",
+      "now": "Free (limited); paid plans Nano, Lite, Pro and Max; Pro $50/month, or $37.50/month billed yearly ($450/year)",
+      "source": "https://sider.ai/pricing",
+      "checked": "2026-12-28"
+    },
+    "offer": 0,
+    "text": [
+      {
+        "was": "Basic tier at $8.99/mo doesn't include all models — Pro needed for full access",
         "now": ""
       }
     ]
@@ -3060,6 +3209,14 @@
       }
     ]
   },
+  "talkpal-ai": {
+    "text": [
+      {
+        "was": "No web version — mobile only as of August 2026",
+        "now": ""
+      }
+    ]
+  },
   "taskade": {
     "pricing": {
       "was": "Free tier - Pro $5/mo",
@@ -3118,6 +3275,90 @@
       "source": "https://www.tubebuddy.com/pricing",
       "checked": "2026-12-22"
     }
+  },
+  "unbounce-smart-copy": {
+    "description": {
+      "was": "Unbounce Smart Copy is an AI-powered copywriting tool designed to help marketers create compelling content quickly and efficiently. It's ideal for businesses of all sizes looking to enhance their marketing campaigns with high-quality, persuasive copy without the need for extensive writing skills.",
+      "now": "Unbounce Smart Copy was an AI copywriting tool; Unbounce discontinued the stand-alone product on January 28, 2026.",
+      "checked": "2026-12-28"
+    },
+    "pricing": {
+      "was": "Included with Unbounce",
+      "now": "Discontinued: stand-alone Smart Copy ended January 28, 2026",
+      "source": "Unbounce Help Center: Smart Copy discontinuation",
+      "checked": "2026-12-28"
+    },
+    "offer": null,
+    "text": [
+      {
+        "was": "Unbounce Smart Copy is a powerful addition to the Unbounce ecosystem, leveraging artificial intelligence to streamline the copywriting process for marketers. By providing users with tailored, high-quality copy across various formats, Smart Copy allows businesses to focus more on strategy and execution rather than getting bogged down in the writing process. The tool is particularly useful for those who may not have strong writing skills or who need to produce large volumes of content quickly, such as social media posts, ad copy, or landing page text.",
+        "now": "Unbounce discontinued the stand-alone Smart Copy product on January 28, 2026."
+      },
+      {
+        "was": "The pricing structure is straightforward since it's included with Unbounce subscriptions, making it an attractive option for existing users. This integrated approach means that users can create and publish their landing pages with optimized content in one seamless workflow, which can significantly enhance productivity and campaign effectiveness.",
+        "now": ""
+      },
+      {
+        "was": "When comparing Unbounce Smart Copy to other AI writing tools like Jasper or Copy.ai, it stands out due to its tailored focus on marketing content and seamless integration with Unbounce's landing page capabilities. While those alternatives may offer more extensive features or broader use cases, Smart Copy excels in providing relevant and context-specific content, especially for marketers already engaged with the Unbounce platform.",
+        "now": ""
+      },
+      {
+        "was": "However, the tool is not without its drawbacks. It is exclusively available to Unbounce subscribers, which may deter potential users who are not ready to commit to the platform. Additionally, while the AI-generated content is generally high-quality, some users report that it may require additional editing to align with their specific brand voice or tone. There can also be occasional inconsistencies in the output, which users should be prepared to address.",
+        "now": ""
+      },
+      {
+        "was": "In conclusion, Unbounce Smart Copy is a highly efficient tool for marketers seeking to enhance their content creation process. Its ease of use, time-saving capabilities, and integration with Unbounce make it a valuable asset for any marketing team. While it may not be perfect and has some limitations, the overall value it provides, particularly for Unbounce users, makes it a worthwhile investment in the fast-paced world of digital marketing.",
+        "now": ""
+      },
+      {
+        "was": "Limited to Unbounce subscribers, restricting access for non-users",
+        "now": ""
+      },
+      {
+        "was": "AI-generated copy tailored to various marketing needs",
+        "now": ""
+      },
+      {
+        "was": "Customizable templates for different content types",
+        "now": ""
+      },
+      {
+        "was": "Integration with Unbounce landing pages for seamless workflow",
+        "now": ""
+      },
+      {
+        "was": "Multilingual capabilities to reach diverse audiences",
+        "now": ""
+      },
+      {
+        "was": "Collaboration tools for team input and feedback",
+        "now": ""
+      },
+      {
+        "was": "Saves time on copywriting tasks",
+        "now": ""
+      },
+      {
+        "was": "High-quality, engaging content generation",
+        "now": ""
+      },
+      {
+        "was": "Easy to use interface that requires no prior writing experience",
+        "now": ""
+      },
+      {
+        "was": "Integration with Unbounce enhances productivity",
+        "now": ""
+      },
+      {
+        "was": "Some users may find the AI-generated content needs further editing for brand voice",
+        "now": ""
+      },
+      {
+        "was": "Occasional inconsistencies in tone or style across different outputs",
+        "now": ""
+      }
+    ]
   },
   "updf-ai": {
     "pricing": {

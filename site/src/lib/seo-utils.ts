@@ -91,6 +91,15 @@ export function generateComparisonPairs(tools: Tool[]): [Tool, Tool][] {
 }
 
 /**
+ * Address of the comparison page of two tools, or null when no such page is built.
+ * Follows the rules of generateComparisonPairs(): same category, both with content, slugs in alphabetical order.
+ */
+export function comparisonPath(a: Tool, b: Tool): string | null {
+  const [pair] = a.slug === b.slug ? [] : generateComparisonPairs([a, b]);
+  return pair ? `/compare/${pair[0].slug}/${pair[1].slug}` : null;
+}
+
+/**
  * Split bullet-point text (from Supabase) into clean string array.
  * Handles newline-separated text with optional bullet markers.
  *

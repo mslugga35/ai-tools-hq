@@ -1,11 +1,13 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { getAllTools } from '../../lib/supabase';
+import { comparisonPath, hasSubstantiveContent } from '../../lib/seo-utils';
 
 const tools = await getAllTools();
 
 // Generate popular comparisons dynamically
 // Slugs must be in alphabetical order to match generateComparisonPairs() output
+const bySlug = new Map(tools.map(t => [t.slug, t]));
 const popularComparisons = [
   { tools: ['chatgpt', 'claude'], title: 'ChatGPT vs Claude' },
   { tools: ['cursor', 'github-copilot'], title: 'Cursor vs GitHub Copilot' },
@@ -25,7 +27,12 @@ const popularComparisons = [
   { tools: ['heygen', 'runway'], title: 'HeyGen vs Runway' },
   { tools: ['runway', 'synthesia'], title: 'Runway vs Synthesia' },
   { tools: ['kling-ai', 'runway'], title: 'Kling AI vs Runway' },
-];
+].flatMap(({ tools: [a, b], title }) => {
+  // Show a card only when its comparison page is built
+  const [x, y] = [bySlug.get(a), bySlug.get(b)];
+  const href = x && y && comparisonPath(x, y);
+  return href ? [{ href, title }] : [];
+});
 ---
 
 <Layout
@@ -44,7 +51,7 @@ const popularComparisons = [
         <select id="tool1">
           <option value="">Select a tool...</option>
           {tools.map(t => (
-            <option value={t.slug}>{t.name}</option>
+            <option value={t.slug} data-group={hasSubstantiveContent(t) ? t.category || 'Other' : undefined}>{t.name}</option>
           ))}
         </select>
       </div>
@@ -56,7 +63,7 @@ const popularComparisons = [
         <select id="tool2">
           <option value="">Select a tool...</option>
           {tools.map(t => (
-            <option value={t.slug}>{t.name}</option>
+            <option value={t.slug} data-group={hasSubstantiveContent(t) ? t.category || 'Other' : undefined}>{t.name}</option>
           ))}
         </select>
       </div>
@@ -69,7 +76,7 @@ const popularComparisons = [
       <h2>Popular Comparisons</h2>
       <div class="comparison-grid">
         {popularComparisons.map(comp => (
-          <a href={`/compare/${comp.tools[0]}/${comp.tools[1]}`} class="comparison-card">
+          <a href={comp.href} class="comparison-card">
             <span class="tool-name">{comp.title.split(' vs ')[0]}</span>
             <span class="vs-badge">VS</span>
             <span class="tool-name">{comp.title.split(' vs ')[1]}</span>
@@ -338,8 +345,17 @@ const popularComparisons = [
         }
         return;
       }
-      // Sort slugs alphabetically to match static path generation
-      const slugs = [tool1.value, tool2.value].sort();
+      // A comparison page exists only for two tools of the same category that both have enough content
+      const group = tool1.selectedOptions[0].dataset.group;
+      if (!group || group !== tool2.selectedOptions[0].dataset.group) {
+        if (errorEl) {
+          errorEl.textContent = 'We have no side-by-side page for these two yet. Try two tools of the same kind, such as two writing tools.';
+          errorEl.style.display = 'block';
+        }
+        return;
+      }
+      // Same order as generateComparisonPairs()
+      const slugs = [tool1.value, tool2.value].sort((a, b) => a.localeCompare(b, 'en'));
       window.location.href = `/compare/${slugs[0]}/${slugs[1]}`;
     } else {
       if (errorEl) {
