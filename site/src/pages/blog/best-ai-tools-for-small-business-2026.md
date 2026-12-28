@@ -257,7 +257,7 @@ The voice cloning feature on paid plans lets you create a digital twin of your o
 
 ## 9. Notion AI — Best AI Workspace for Small Teams
 
-**Price:** Free (Notion) / $10/mo (Plus) / $20/mo (Business, per seat) — full Notion AI comes with Business; Free and Plus only get a trial  
+**Price:** Free (Notion) / $10/mo (Plus) / $20/mo (Business, per seat), billed yearly — full Notion AI comes with Business; Free and Plus only get a trial  
 **Free Tier:** Yes — limited blocks
 
 Notion AI turns your existing workspace into an AI-powered knowledge base. If your business already lives in Notion (or you're willing to migrate), Notion AI transforms it from a document storage tool into an active participant in your work. It can summarize meeting notes, draft project plans from bullet points, answer questions by searching across your entire workspace, and generate first drafts of anything from SOPs to client proposals.
@@ -271,7 +271,7 @@ What makes Notion AI particularly valuable for small businesses is the instituti
 - Drafting SOPs and process documents from scratch
 
 **Cons:**
-- Ongoing AI use needs the Business plan ($20 per seat per month)
+- Ongoing AI use needs the Business plan ($20 per seat per month billed yearly)
 - Requires buy-in from the whole team to get full value
 - AI quality may be inconsistent for highly specialized or technical content
 
@@ -372,7 +372,7 @@ The business case is simple: one poorly written email that costs you a client is
 **Cons:**
 - Can be overly prescriptive about style (easy to ignore)
 - AI rewrites may alter meaning; always review suggestions
-- $12/month may be hard to justify if you're a confident writer
+- $12/month billed yearly may be hard to justify if you're a confident writer
 
 **Best for:** Small business owners communicating extensively in writing who want a real-time editor that catches mistakes before they reach clients, partners, or the public.
 
@@ -405,14 +405,14 @@ The AI summary feature is where it earns its keep. After a call, Otter is design
 
 ## 15. Canva AI — Best AI Design Tool
 
-**Price:** Free / $15/mo (Pro) / $30/user/mo (Teams)  
+**Price:** Free / $15/mo (Pro, unconfirmed) / $30/user/mo (Teams, unconfirmed)  
 **Free Tier:** Yes — generous, most features included
 
 Canva AI brings professional-quality design within reach of business owners with zero design training. The AI features — Magic Design, Magic Write, background remover, image generator, and the new Dream Lab for advanced image creation — mean you can produce social posts, pitch decks, proposals, flyers, and marketing materials in minutes rather than hours.
 
 What separates Canva from other design tools is the template depth. There are thousands of templates built for specific business use cases: LinkedIn posts, investor pitch decks, restaurant menus, real estate flyers, email headers, and more. The AI layers on top by suggesting layouts, generating copy, and creating images that fit your brand colors and style.
 
-The Pro plan at $15/month is worth it for the Brand Kit feature alone — your logo, fonts, and brand colors are automatically applied to every template, making it nearly impossible to produce off-brand materials.
+The Pro plan at $15/month (unconfirmed) is worth it for the Brand Kit feature alone — your logo, fonts, and brand colors are automatically applied to every template, making it nearly impossible to produce off-brand materials.
 
 **Pros:**
 - Massive template library for virtually any business design need
@@ -446,16 +446,16 @@ The trap to avoid: adding 10 AI subscriptions at once, using none of them deeply
 
 ## Final Recommendations by Business Type
 
-**Solopreneur / Freelancer:** Claude Pro ($20) + Grammarly Pro ($12) + SignWell Free + Canva Free  
+**Solopreneur / Freelancer:** Claude Pro ($20) + Grammarly Pro ($12 billed yearly) + SignWell Free + Canva Free  
 *Total: $32/mo — covers writing, communication, contracts, and design*
 
-**E-commerce / Product Business:** ChatGPT Plus ($20) + Synthesia Starter ($19) + ElevenLabs Starter ($6) + Canva Pro ($15) + EmailOctopus ($9)  
+**E-commerce / Product Business:** ChatGPT Plus ($20) + Synthesia Starter ($19) + ElevenLabs Starter ($6) + Canva Pro ($15, unconfirmed) + EmailOctopus ($9)  
 *Total: $69/mo — covers content creation, video, audio, design, and email*
 
 **SaaS / Subscription Business:** Claude Pro ($20) + Baremetrics ($49) + Outseta ($47) + EmailOctopus ($24) + Zapier Professional ($20)  
 *Total: $160/mo — covers analytics, CRM/billing, email, and automation*
 
-**Agency / Consulting:** Jasper Pro ($69) + Notion AI ($20) + Otter.ai Pro ($17) + SignWell Business ($36) + Zapier Professional ($20)  
+**Agency / Consulting:** Jasper Pro ($69) + Notion AI ($20 billed yearly) + Otter.ai Pro ($17) + SignWell Business ($36) + Zapier Professional ($20)  
 *Total: $162/mo — covers content, knowledge management, meetings, contracts, and automation*
 
 The AI tools market is moving fast. New tools are launching every week, and the tools on this list are actively improving. We update this post every quarter. If you find something better, reach out — we research everything.

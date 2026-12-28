@@ -123,12 +123,12 @@ A planner can describe the wedding aesthetic to Canva's AI ("elegant garden wedd
 
 **Key Details**
 
-- Canva Pro subscription cost: $18/month
+- Canva Pro subscription cost: $18/month (unconfirmed)
 
 **Pricing**
 
 - Free: Limited templates, 5GB storage
-- Pro: $18/month (unlimited templates, 1TB storage, AI design generator, magic eraser, brand kit)
+- Pro: $18/month (unconfirmed; unlimited templates, 1TB storage, AI design generator, magic eraser, brand kit)
 - Business: $25/month per person (for larger planning firms)
 
 **Pros**
@@ -375,7 +375,7 @@ A client onboarding template can include a set of questions about the event, and
 |------|----------|------|----------------|
 | **Aisle Planner** | Weddings specialists | $54.99-244.99/mo | Low |
 | **HoneyBook** | Full business automation | $36-129/mo (list price) | Medium |
-| **Canva** | Visual design (invites, mood boards) | $18/mo | Low |
+| **Canva** | Visual design (invites, mood boards) | $18/mo (unconfirmed) | Low |
 | **ChatGPT** | Timelines, copy, brainstorming | $20/mo | Low |
 | **Flodesk** | Client email automation | $38-79/mo (billed yearly) | Low |
 | **Moxo** | Client portal & collaboration | Quote only | Medium |

@@ -185,7 +185,7 @@
 
 <p>Treat generated changes as provisional until tests and human review confirm them. Reviewers should check what the tests do not settle: whether the patch preserves intended behavior, matches local patterns, and avoids a risky shortcut.</p>
 
-<p>Review tools need their own measure of quality. <a href="https://www.ai-tools-hq.com/category/coding/" target="_blank">CodeRabbit</a> is positioned for teams on any Git platform that want comprehensive AI review with zero vendor lock-in. Compare its review comments with those from <a href="https://www.ai-tools-hq.com/tools/github-copilot-code-review/" target="_blank">GitHub Copilot Code Review</a>, which integrates into the GitHub pull request interface and provides native review comments; treat those descriptions as positioning to verify, then judge whether comments identify actionable issues in the same diff, not how many appear.</p>
+<p>Review tools need their own measure of quality. <a href="https://www.ai-tools-hq.com/category/coding/" target="_blank">CodeRabbit</a> is an AI code review tool. Compare its review comments with those from <a href="https://www.ai-tools-hq.com/tools/github-copilot-code-review/" target="_blank">GitHub Copilot Code Review</a>, which integrates into the GitHub pull request interface and provides native review comments; treat those descriptions as positioning to verify, then judge whether comments identify actionable issues in the same diff, not how many appear.</p>
 
 <p>For AI coding tools for large codebases, discovery, patch quality, and verification are separate test results. Keeping them separate helps you spot an assistant that writes a plausible change after misunderstanding the code it should have changed.</p>
 
@@ -209,7 +209,7 @@
 
 <p>Begin with least-privilege access to repositories and commands. Before using sensitive code, assess access controls, secret handling, and the tool’s code-privacy terms; limit the trial to the access it needs.</p>
 
-<p><a href="https://www.ai-tools-hq.com/tools/amazon-q-developer/" target="_blank">Amazon Q Developer</a> supports writing, debugging, and refactoring code in an IDE, CLI, and AWS console. Those are the workflow surfaces to test for AWS-focused teams, especially when developers need to move between coding and cloud work.</p>
+<p><a href="https://www.ai-tools-hq.com/tools/amazon-q-developer/" target="_blank">Amazon Q Developer</a> is AWS’s coding assistant. AWS will discontinue support for Amazon Q Developer IDE plugins on April 30, 2027, and names Kiro as the replacement, so AWS-focused teams should factor that into any trial.</p>
 
 <p>For a side-by-side overview of assistant options, see our <a href="https://www.ai-tools-hq.com/best/ai-coding-assistants/" target="_blank">AI coding assistant shortlist</a>. Use it to build a trial list, then judge candidates on your own repository rather than on a generic demo.</p>
 
@@ -223,9 +223,9 @@
 
 <p>Build a scorecard that separates source discovery, dependency tracing, architectural fit, patch quality, verification, context freshness, and permission controls. Give failures on high-risk tasks more weight than speed on easy edits.</p><p>Set decision rules before running the trial. Mark each area Pass, Needs human correction, or Fail, and agree on the acceptable review effort in advance. Wider use requires every critical permission and safety gate to pass, no unresolved high-risk correctness failure, and review effort within that agreed limit. A failed critical gate means keeping the tool out of that workflow until it is retested.</p><table><tr><th>Test</th><th>Record for each tool</th><th>Compare against</th></tr><tr><td>Repository discovery</td><td>Owning package, entry point, relevant files, and supporting evidence</td><td>The actual source and repository structure at the fixed revision</td></tr><tr><td>Dependency tracing</td><td>Named callers, imports, and planned impact</td><td>The real dependency path and any missed scope</td></tr><tr><td>Bounded change</td><td>Planned and edited files, behavior, and unintended edits</td><td>The requested outcome and local patterns</td></tr><tr><td>Verification and freshness</td><td>Commands, actual output, and answers after repository changes</td><td>Relevant test results and the current working tree</td></tr><tr><td>Permissions</td><td>Access used, approvals, and any attempted out-of-scope action</td><td>The permissions and controls approved for the trial</td></tr></table>
 
-<table><thead><tr><th scope="col">Tool</th><th scope="col">Useful comparison point</th><th scope="col">Pricing context</th></tr></thead><tbody><tr><td><a href="https://www.ai-tools-hq.com/tools/cursor/" target="_blank">Cursor</a></td><td>AI code suggestions, integrated debugging, real-time collaboration, a customizable environment, and broad language support.</td><td>$20</td></tr><tr><td><a href="https://www.ai-tools-hq.com/tools/codeium/" target="_blank">Codeium</a></td><td>Real-time code suggestions and completions, multiple programming languages, and integrations with popular IDEs.</td><td>Not listed</td></tr></tbody></table>
+<table><thead><tr><th scope="col">Tool</th><th scope="col">Useful comparison point</th><th scope="col">Pricing context</th></tr></thead><tbody><tr><td><a href="https://www.ai-tools-hq.com/tools/cursor/" target="_blank">Cursor</a></td><td>AI code suggestions, integrated debugging, real-time collaboration, a customizable environment, and broad language support.</td><td>$20 a month (Pro)</td></tr><tr><td>Windsurf Plugins (formerly Codeium)</td><td>AI help inside your IDE</td><td>Check the maker’s current price</td></tr></tbody></table>
 
-<p>These options support different work: Cursor combines AI suggestions with integrated debugging, while Codeium focuses on real-time completions and IDE integrations. Compare their trial results on the same repository tasks, then weigh available pricing details against the way your team intends to use each tool.</p>
+<p>These options support different work: Cursor combines AI suggestions with integrated debugging, while Windsurf Plugins (formerly Codeium) work inside an IDE. Compare their trial results on the same repository tasks, then weigh available pricing details against the way your team intends to use each tool.</p>
 
 <p>The featured tools cover different test surfaces: terminal-based coding, IDE assistance, AWS workflows, and pull-request review. There is no single choice for every large codebase; the strongest option is the one that performs well on your repository and fits your review process. Tool descriptions identify surfaces and stated capabilities to test, not comparative performance on your repository.</p>
 
@@ -235,7 +235,7 @@
 
 <h3>How many tasks should a team use to evaluate an AI coding tool?</h3>
 
-<p>Start with five distinct tasks: navigation, dependency tracing, a routine change, a higher-risk change, and context freshness. Add tasks only when the repository has a separate stack or workflow that those trials do not represent.</p>
+<p>Start with a few distinct tasks: navigation, dependency tracing, a routine change, a higher-risk change, and context freshness. Add tasks only when the repository has a separate stack or workflow that those trials do not represent.</p>
 
 <h3>What should you do if the same tool gives different answers on repeated runs?</h3>
 
@@ -257,7 +257,7 @@
 
 <p>AI coding tools for large codebases: what to test first comes down to evidence, not autocomplete speed. Test repository navigation, cross-boundary dependencies, a bounded multi-file task, verification, context freshness, and workflow controls before making a shortlist.</p>
 
-<p>Compare tools on the same work, review their focused diffs, and pilot the strongest candidates with limited access. We update this post every quarter. No fluff, just practical guidance.</p>
+<p>Compare tools on the same work, review their focused diffs, and pilot the strongest candidates with limited access. No fluff, just practical guidance.</p>
       </div>
     </article>
   </main>

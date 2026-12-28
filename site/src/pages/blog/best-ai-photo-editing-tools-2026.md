@@ -241,7 +241,7 @@ Lensa is lighter-weight than Photoshop but heavier than a basic filter app. It's
 
 **What it's best for:** Non-designers, small business owners, and marketing teams creating social media graphics, flyers, and branded content.
 
-**Pricing:** Free tier with basic AI; Pro about $18/month or $144 billed yearly; Business about $25 per person per month (not confirmed on Canva's site).
+**Pricing:** Free tier with basic AI; Pro about $18/month billed monthly or $144 billed yearly; Business about $25 per person per month (not confirmed on Canva's site).
 
 **Free trial:** Full free tier; 7-day free trial for Pro features.
 
@@ -251,7 +251,7 @@ Canva's genius is accessibility. Most users aren't photographers; they're market
 
 The AI features integrate seamlessly into templates. Start with a Canva-designed social media post, upload a background image, and Magic Edit removes logo watermarks or unwanted people. Magic Expand lets you resize a 1200x630 Facebook image to 1200x900 for Pinterest, and AI fills the extra space intelligently. This isn't Photoshop-grade control, but it is much quicker for simple edits.
 
-The Pro tier (about $18/month, unconfirmed) includes unlimited AI edit requests, higher resolution exports, and brand kit tools. For small teams, it's an efficiency tool worth testing on your own routine edits. Templates, Magic Edit, and Magic Expand keep simple social graphics quick, which is a big part of Canva's appeal.
+The Pro tier (about $18/month billed monthly, unconfirmed) includes unlimited AI edit requests, higher resolution exports, and brand kit tools. For small teams, it's an efficiency tool worth testing on your own routine edits. Templates, Magic Edit, and Magic Expand keep simple social graphics quick, which is a big part of Canva's appeal.
 
 The tradeoff is control. You get smart defaults, not pixel-perfect precision. Professional designers might find Canva's AI simplistic. For brand consistency and team collaboration, though, Canva beats Figma and Adobe's team offerings.
 
@@ -259,7 +259,7 @@ The tradeoff is control. You get smart defaults, not pixel-perfect precision. Pr
 - Integrated design + AI editing in one platform
 - Templates accelerate project start
 - Magic Edit and Magic Expand are intuitive
-- Pro tier affordable at about $18/month (unconfirmed)
+- Pro tier affordable at about $18/month billed monthly (unconfirmed)
 - Excellent for team collaboration
 - Mobile app works well for quick edits
 

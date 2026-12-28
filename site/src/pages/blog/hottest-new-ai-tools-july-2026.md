@@ -95,7 +95,7 @@ The answer is scoped, single-use virtual Visa cards. Issue a card from CLI, MCP 
 
 ## 3. Notion AI — Your Workspace Finally Talks to Itself
 
-**Price:** $10/member/month (Notion AI add-on) / Included in Notion Business and Enterprise plans
+**Price:** Included in Notion Business ($20/member/month billed yearly) and Enterprise plans
 **Category:** Productivity / Knowledge Management
 **Best for:** Teams who live in Notion and want AI that understands their entire workspace, not just the current page
 
@@ -111,12 +111,12 @@ The practical impact is significant. Ask Notion AI to draft a project update and
 - No migration needed: works with your existing Notion setup, databases, and integrations
 
 **Limitations:**
-- $10/member/month adds up for large teams already paying for Notion subscriptions
+- $20/member/month billed yearly (Business) adds up for large teams already paying for Notion subscriptions
 - Context quality depends on workspace organization — messy databases produce messy AI outputs
 - Meeting automation requires Notion Calendar (their calendar product, not just any calendar)
 - Cross-workspace search can be slow on very large workspaces (10,000+ pages)
 
-**Who it's for:** Teams that use Notion as their operating system — not just for docs, but for project tracking, meeting notes, knowledge bases, and team wikis. If your information is already in Notion, AI 2.5 makes it dramatically more useful. If you're only using Notion for simple note-taking, the AI add-on is overkill.
+**Who it's for:** Teams that use Notion as their operating system — not just for docs, but for project tracking, meeting notes, knowledge bases, and team wikis. If your information is already in Notion, AI 2.5 makes it dramatically more useful. If you're only using Notion for simple note-taking, the AI features are overkill.
 
 ---
 
