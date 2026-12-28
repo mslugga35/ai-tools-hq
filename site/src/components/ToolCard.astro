@@ -1,6 +1,6 @@
 ---
 import type { Tool } from '../lib/supabase';
-import { classifyPricing } from '../lib/seo-utils';
+import { classifyPricing, isRetired } from '../lib/seo-utils';
 
 export interface Props {
   tool: Tool;
@@ -33,6 +33,8 @@ const categoryVars: Record<string, string> = {
 const accentVar = categoryVars[tool.category] || '--accent-primary';
 const accentValue = `var(${accentVar})`;
 const pricing = classifyPricing(tool.pricing);
+// "Free" only where the price line has a free plan or trial
+const tryLabel = isRetired(tool.pricing) ? 'Visit' : pricing.key === 'paid' ? 'Try It' : 'Try Free';
 
 // Upgrade affiliate link: homepage → pricing/trial page + sub1=card-{slug} attribution
 const buildCardLink = (affiliateLink: string, slug: string): string => {
@@ -103,7 +105,7 @@ const shortDesc = tool.description && tool.description.length > 100
       </svg>
     </a>
     <a href={cardLink} class="btn-try" target="_blank" rel="noopener sponsored">
-      <span>Try Free</span>
+      <span>{tryLabel}</span>
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
         <polyline points="15 3 21 3 21 9"/>

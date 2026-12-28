@@ -4,7 +4,7 @@ import ToolCard from '../../components/ToolCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import ExitIntentPopup from '../../components/ExitIntentPopup.astro';
 import { getAllTools } from '../../lib/supabase';
-import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd } from '../../lib/seo-utils';
+import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd, isRetired } from '../../lib/seo-utils';
 
 export async function getStaticPaths() {
   const tools = await getAllTools();
@@ -48,13 +48,14 @@ const toolPros = splitBullets(tool.pros);
 const toolCons = splitBullets(tool.cons);
 
 // Derive a "Best For" line from description (first sentence) + category
-const bestForLine = tool.description?.split(/[.!?]/)[0]?.trim()
+const retired = isRetired(tool.pricing);
+const bestForLine = retired ? 'No longer sold' : tool.description?.split(/[.!?](?=\s|$)/)[0]?.trim()
   || `${tool.category} workflows`;
 
 // Safe HTML formatters
 const safeFeatures = escapeHtml(tool.features)
   .replace(/•/g, '<div class="feature-item">•')
-  .replace(/\n/g, '</div>');
+  .replace(/\n+/g, '</div>');
 
 const safeReview = escapeHtml(tool.review)
   .replace(/\n\n/g, '</p><p>')
@@ -89,7 +90,7 @@ const appCategoryMap: Record<string, string> = {
 };
 
 const appCategory = appCategoryMap[tool.category?.toLowerCase() || ''] || 'BusinessApplication';
-const isFree = tool.pricing?.toLowerCase().includes('free');
+const isFree = !retired && tool.pricing?.toLowerCase().includes('free');
 const priceMatch = tool.pricing?.match(/\$(\d+(?:\.\d{2})?)/);
 const numericPrice = priceMatch ? priceMatch[1] : undefined;
 const toolFeatures = splitBullets(tool.features);
@@ -233,7 +234,7 @@ const faqSchema = {
         <div class="cta-buttons">
           {toolLink !== '#' ? (
             <a href={toolLink} class="btn-primary btn-cta" target="_blank" rel="noopener sponsored">
-              🚀 Try {tool.name} Free →
+              {retired ? 'Visit' : '🚀 Try'} {tool.name}{isFree ? ' Free' : ''} →
             </a>
           ) : (
             <a href={tool.website} class="btn-primary btn-cta" target="_blank" rel="noopener">
@@ -266,29 +267,35 @@ const faqSchema = {
     </header>
 
     <article class="review-content">
-      <section class="features">
-        <h2>Key Features</h2>
-        <div class="feature-list" set:html={safeFeatures} />
-      </section>
+      {toolFeatures.length > 0 && (
+        <section class="features">
+          <h2>Key Features</h2>
+          <div class="feature-list" set:html={safeFeatures} />
+        </section>
+      )}
 
       <div class="pros-cons">
-        <section class="pros">
-          <h2>✓ Pros</h2>
-          <ul>
-            {toolPros.map(pro => (
-              <li>{pro}</li>
-            ))}
-          </ul>
-        </section>
+        {toolPros.length > 0 && (
+          <section class="pros">
+            <h2>✓ Pros</h2>
+            <ul>
+              {toolPros.map(pro => (
+                <li>{pro}</li>
+              ))}
+            </ul>
+          </section>
+        )}
 
-        <section class="cons">
-          <h2>✗ Cons</h2>
-          <ul>
-            {toolCons.map(con => (
-              <li>{con}</li>
-            ))}
-          </ul>
-        </section>
+        {toolCons.length > 0 && (
+          <section class="cons">
+            <h2>✗ Cons</h2>
+            <ul>
+              {toolCons.map(con => (
+                <li>{con}</li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
 
       <section class="full-review">
@@ -344,26 +351,28 @@ const faqSchema = {
         </dl>
       </section>
 
-      <section class="verdict">
-        <h2>Our Verdict</h2>
-        <div class="verdict-box">
-          <p>
-            <strong>{tool.name}</strong> stands out in the {tool.category.toLowerCase()} category{tool.pricing?.includes('Free') ? ' with a free tier that lets you get started immediately' : ''}.
-            {tool.pricing && !tool.pricing.includes('Free') ? ` Pricing: ${tool.pricing}.` : ''}
-            {tool.pros ? ` Its key strengths include ${toolPros.slice(0, 2).map(p => p.toLowerCase()).join(' and ')}.` : ''}
-            {tool.cons ? ` Keep in mind that ${toolCons.slice(0, 1).map(c => c.toLowerCase()).join('')}.` : ''}
-          </p>
-          {toolLink !== '#' ? (
-            <a href={toolLink} class="btn-primary btn-large" target="_blank" rel="noopener sponsored">
-              Get Started with {tool.name} →
-            </a>
-          ) : (
-            <a href={tool.website} class="btn-primary btn-large" target="_blank" rel="noopener">
-              Visit {tool.name} →
-            </a>
-          )}
-        </div>
-      </section>
+      {!retired && (
+        <section class="verdict">
+          <h2>Our Verdict</h2>
+          <div class="verdict-box">
+            <p>
+              <strong>{tool.name}</strong> stands out in the {tool.category.toLowerCase()} category{tool.pricing?.includes('Free') ? ' with a free tier that lets you get started immediately' : ''}.
+              {tool.pricing && !tool.pricing.includes('Free') ? ` Pricing: ${tool.pricing}.` : ''}
+              {tool.pros ? ` Its key strengths include ${toolPros.slice(0, 2).map(p => p.toLowerCase()).join(' and ')}.` : ''}
+              {tool.cons ? ` Keep in mind that ${toolCons.slice(0, 1).map(c => c.toLowerCase()).join('')}.` : ''}
+            </p>
+            {toolLink !== '#' ? (
+              <a href={toolLink} class="btn-primary btn-large" target="_blank" rel="noopener sponsored">
+                Get Started with {tool.name} →
+              </a>
+            ) : (
+              <a href={tool.website} class="btn-primary btn-large" target="_blank" rel="noopener">
+                Visit {tool.name} →
+              </a>
+            )}
+          </div>
+        </section>
+      )}
       {relatedTools.length > 0 && (
         <section class="comparison-table">
           <h2>{tool.name} vs {relatedTools[0].name}: Quick Comparison</h2>
@@ -373,7 +382,7 @@ const faqSchema = {
                 <tr>
                   <th class="compare-feature-col"></th>
                   <th class="compare-tool-col compare-winner">
-                    <span class="compare-badge">Our Pick</span>
+                    {!retired && <span class="compare-badge">Our Pick</span>}
                     {tool.name}
                   </th>
                   <th class="compare-tool-col">
@@ -400,7 +409,7 @@ const faqSchema = {
           <div class="compare-cta">
             {toolLink !== '#' ? (
               <a href={toolLink} class="btn-primary btn-large" target="_blank" rel="noopener sponsored">
-                Try {tool.name} Free →
+                {retired ? 'Visit' : 'Try'} {tool.name}{isFree ? ' Free' : ''} →
               </a>
             ) : (
               <a href={tool.website} class="btn-primary btn-large" target="_blank" rel="noopener">
@@ -455,7 +464,7 @@ const faqSchema = {
         <p class="sidebar-pricing">{tool.pricing}</p>
         {toolLink !== '#' ? (
           <a href={toolLink} class="btn-primary sidebar-btn" target="_blank" rel="noopener sponsored">
-            Start Free Trial →
+            Visit {tool.name} →
           </a>
         ) : (
           <a href={tool.website} class="btn-primary sidebar-btn" target="_blank" rel="noopener">

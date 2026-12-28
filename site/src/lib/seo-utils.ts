@@ -200,7 +200,13 @@ export interface PricingInfo {
   color: string;
 }
 
+/** True when the price line says the product has closed, was retired or became part of another one. */
+export function isRetired(pricing: string | undefined): boolean {
+  return /\bretire[ds]?\b|\bdiscontinued\b|\bshuts down\b|\bno longer (sold|offered)\b|\bnow part of\b/i.test(pricing || '');
+}
+
 const PRICING_RULES: { test: (p: string) => boolean; info: PricingInfo }[] = [
+  { test: isRetired,                        info: { key: 'paid', label: 'No longer sold', color: '#6b7280' } },
   { test: p => p.includes('free trial'),    info: { key: 'free trial', label: 'Free Trial', color: '#3b82f6' } },
   { test: p => p === 'free' || p.startsWith('free ('), info: { key: 'free', label: 'Free', color: '#10b981' } },
   { test: p => p.includes('freemium'),       info: { key: 'freemium', label: 'Freemium', color: '#eab308' } },
