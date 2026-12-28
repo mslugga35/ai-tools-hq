@@ -112,7 +112,7 @@ On the Starter plan, 15 briefs per month goes fast if you're publishing weekly. 
 | **Rank Tracking** | Basic | ✅ | ❌ |
 | **Team Collaboration** | Growth plan+ | All plans | All plans |
 
-**Choose RankAI if:** You want Surfer-level content optimization at a lower price point and you don't need advanced cluster planning.
+**Choose RankAI if:** You want Surfer-level content optimization and you don't need advanced cluster planning.
 
 **Choose Surfer SEO if:** You want the most polished experience and a proven platform with the largest user community.
 
@@ -140,7 +140,7 @@ It's a newer tool in this category, and the AI writer is best treated as a start
 
 For most content teams on the Growth plan ($99/mo, unconfirmed), the math works: 40 briefs/month at $99 is $2.50 per brief. If even one well-optimized article drives meaningful organic traffic, the ROI is clear.
 
-**Worth trialing, especially if you're between Surfer SEO's price and Clearscope's entry point.**
+**Worth trialing if Clearscope's entry price is more than you want to pay.**
 
 ---
 

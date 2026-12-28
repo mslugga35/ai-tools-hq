@@ -203,4 +203,4 @@ The category is about 18 months behind text-based AI agents in maturity, which m
 
 These aren't all the good launches — they're the ones with enough signal to warrant coverage. If you spotted something we should review, [submit a tool](/get-reviewed) and we'll take a look.
 
-Want the full list of AI tools in any category? Browse [all 139+ reviewed tools](/tools) or jump to the [Coding](/category/coding), [Video](/category/video), or [Productivity](/category/productivity) categories.
+Want the full list of AI tools in any category? Browse [all 290+ listed tools](/tools) or jump to the [Coding](/category/coding), [Video](/category/video), or [Productivity](/category/productivity) categories.
