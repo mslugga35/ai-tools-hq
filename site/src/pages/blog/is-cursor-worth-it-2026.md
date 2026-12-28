@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Is Cursor Worth $20/mo in 2026? Honest Answer"
-description: "Cursor costs $20/month for Pro. We researched it and compared it with the alternatives. Here's whether it's worth it — and who should and shouldn't pay."
+title: "Is Cursor Worth Paying For in 2026? Honest Answer"
+description: "Cursor's $20 Pro plan is no longer offered to new customers. Here's what the current plans cost, and who should and shouldn't pay."
 pubDate: 2026-04-16
 author: "AI Tools HQ"
 tags: ["cursor", "ai coding", "review", "worth it", "2026"]
@@ -10,75 +10,72 @@ tags: ["cursor", "ai coding", "review", "worth it", "2026"]
 
 **Short answer:** Yes — if you're billing clients or shipping product. No — if you're mostly learning or doing hobby projects.
 
-Here's the longer version, based on researching Cursor's features, pricing, and alternatives.
+Here's the longer version. One thing first: the $20 Pro plan is no longer offered to new customers, and Cursor's pricing pages now redirect to Grok's site.
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Try Cursor Free First</p>
-  <p style="color:#e2e8f0;font-weight:600;font-size:1rem;margin:0 0 1rem;">Free tier: 2,000 completions + 50 agent requests — no credit card</p>
-  <a href="/tools/cursor" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Start Free Trial →</a>
-  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Upgrade to Pro anytime &nbsp;·&nbsp; Cancel anytime</p>
+  <p style="color:#e2e8f0;font-weight:600;font-size:1rem;margin:0 0 1rem;">Free plan with limited usage</p>
+  <a href="/tools/cursor" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">See our Cursor page →</a>
+  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Paid plans start at $8 a month</p>
 </div>
 
-## What You Get for $20/mo (Cursor Pro)
+## Cursor's Current Plans
 
-| Feature | Free | Pro ($20/mo) |
-|---------|------|--------------|
-| Completions | 2,000/month | Unlimited |
-| Agent requests (fast) | 50/month | 500/month |
-| Agent requests (slow) | Unlimited | Unlimited |
-| Background Agents | ❌ | ✅ |
-| Model access | GPT-4o mini | Full Claude + GPT-4o |
-| Priority support | ❌ | ✅ |
+| Plan | Price (billed monthly) |
+|------|------------------------|
+| Free | $0, limited usage |
+| Plus | $8/mo |
+| Premium | $30/mo |
+| Super | $100/mo |
+| Ultra | $200/mo |
 
-The jump from free to Pro is mostly about **agent request volume**. Free gives you 50 fast requests — that can run out quickly once you run a multi-file refactor that burns through many in one shot.
+The step up from free is mostly about **how much you can use it**. A multi-file refactor can use up a limited allowance quickly.
 
 ---
 
 ## The Real ROI Question
 
-Cursor Pro pays for itself if it saves you **30 minutes of coding time per month**. At $67/hour (median US developer rate), that's $33.50 of time recovered — you're already ahead.
+Compare the monthly price of a plan with the value of the time it saves you. Try the free plan on a real project first and see how much it helps.
 
-That break-even point is low for anyone who codes regularly.
-
-**The math only works if you're actively coding.** If you write code 2-3 days a week on real projects, yes. If you're learning on weekends, probably not.
+**It only pays off if you're actively coding.** If you write code 2-3 days a week on real projects, yes. If you're learning on weekends, probably not.
 
 ---
 
-## Where Cursor Pro Is Worth Every Dollar
+## Where a Paid Cursor Plan Is Worth It
 
 ### 1. Multi-File Refactors
 Describe a change across your codebase in plain English. Cursor's Composer plans the edit, shows you what it will change across every affected file, and executes. This is designed to turn a long manual refactor into a shorter review-and-approve process.
 
 ### 2. Codebase Onboarding
-Drop into an unfamiliar repo. Cursor has indexed the whole thing. Ask "where does authentication happen?" and get a real answer with file references. This alone is worth $20 for developers who context-switch between codebases.
+Drop into an unfamiliar repo. Cursor has indexed the whole thing. Ask "where does authentication happen?" and get a real answer with file references. This alone can justify paying if you context-switch between codebases.
 
 ### 3. Background Agents
-Queue a task — "write tests for all my API routes" — and keep coding while Cursor works in another thread. Review and merge when it's done. This async workflow is only available on Pro and above.
+Queue a task — "write tests for all my API routes" — and keep coding while Cursor works in another thread. Review and merge when it's done. Check which plan includes this before you buy.
 
 ### 4. Bug Hunting
 Describe a symptom. Cursor searches your codebase for related code, hypothesizes causes, and implements fixes.
 
 ---
 
-## Where Cursor Pro Is NOT Worth It
+## Where Paying for Cursor Is NOT Worth It
 
-**You're a student or hobbyist.** Try [Codeium free](/tools/codeium) instead — unlimited completions at zero cost. You'll develop your skills, and Cursor will still be there when you start shipping.
+**You're a student or hobbyist.** Start on a free plan. Codeium is now called Windsurf, and its free plan has a light quota. You'll develop your skills, and you can pay when you start shipping.
 
-**You write code <5 hours/week.** The free tier's 2,000 completions may be enough for part-time coding. You may not need to pay.
+**You write code <5 hours/week.** A free plan's limited usage may be enough for part-time coding. You may not need to pay.
 
-**You primarily use JetBrains IDEs.** Cursor is VS Code only. For JetBrains users, [GitHub Copilot](/tools/github-copilot) ($10/mo) supports IntelliJ, PyCharm, and WebStorm natively.
+**You primarily use JetBrains IDEs.** Cursor's editor is its own desktop app. It also has a terminal CLI, and JetBrains IDEs can start Cursor agents, but that is not the full editor. [GitHub Copilot](/tools/github-copilot) ($10/mo) supports IntelliJ, PyCharm, and WebStorm natively.
 
-**Your company blocks third-party AI tools.** Cursor sends code to its servers by default. Some enterprises prohibit this without a Cursor Business agreement.
+**Your company blocks third-party AI tools.** Check your company's policy, and read Cursor's data terms, before you use it on work code.
 
 ---
 
-## Cursor Free vs Pro: The Real Difference
+## Cursor Free vs Paid: The Real Difference
 
-The 50 fast agent requests on the free tier can run out quickly. Credit use depends on the action:
+The free plan's limited usage can run out quickly. How fast you use it depends on the action:
 
-Small inline edits use the fewest credits, while multi-file Composer tasks and Background Agent tasks use many more.
+Small inline edits use the least, while multi-file Composer tasks and Background Agent tasks use much more.
 
-One complex agent session can use up a large share of your free allocation. Pro's 500 fast requests is a much larger allocation — though very high-volume users may want Pro+ ($60/mo) for 3x the allocation.
+One complex agent session can use up a large share of a free allowance. Paid plans give you more, and very high-volume users can look at the Super or Ultra plans.
 
 ---
 
@@ -86,31 +83,31 @@ One complex agent session can use up a large share of your free allocation. Pro'
 
 | Tool | Price | Best For |
 |------|-------|----------|
-| **Cursor Pro** | $20/mo | Best multi-file agent, VS Code |
-| GitHub Copilot | $10/mo | GitHub-native teams, JetBrains |
+| **Cursor Plus** | $8/mo | Entry paid plan |
+| **Cursor Premium** | $30/mo | Heavier multi-file agent work |
+| GitHub Copilot Pro | $10/mo per user | GitHub-native teams, JetBrains |
 | Claude Code | $20/mo | Long context, terminal workflows |
-| Windsurf Pro | $10/mo | Cheaper |
-| Codeium | Free | Zero budget |
+| Windsurf Pro | Check current price | An alternative editor, formerly Codeium |
 
-If budget is the constraint, [Windsurf at $10/mo](/blog/cursor-vs-windsurf-2026) is a legitimate Cursor alternative. If you want the best-in-class agentic experience and are billing for your work, Cursor Pro's $20 is justified.
+If budget is the constraint, Cursor Plus at $8 a month is the lowest-priced paid option in this table, and [Windsurf](/blog/cursor-vs-windsurf-2026) is another Cursor alternative; check its current price. If you want a strong agentic experience and are billing for your work, a paid Cursor plan can be justified.
 
 ---
 
 ## Our Verdict
 
-**Pay for Cursor Pro if:**
+**Pay for a Cursor plan if:**
 - You code 20+ hours/week professionally
 - You regularly do multi-file refactors
 - You bill clients or ship product
 - You're tired of the free tier credit ceiling
 
-**Stick with free (Codeium or Cursor free) if:**
+**Stick with free (Cursor or Windsurf) if:**
 - You're learning to code
 - You code <10 hours/week
 - You need JetBrains support
 - Your budget is tight
 
-The $20/month is a good deal for working developers. It's not worth it for everyone else.
+A paid plan is a good deal for working developers. It's not worth it for everyone else.
 
 ---
 

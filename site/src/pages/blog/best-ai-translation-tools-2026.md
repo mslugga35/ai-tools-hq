@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "8 Best AI Translation Tools in 2026 (For Business, Content & Localization)"
-description: "AI translation has moved far beyond Google Translate. These 8 tools handle real business localization — from marketing copy that sounds native to technical docs with consistent terminology. We compared them using public information about their features and typical use cases."
+description: "AI translation has moved far beyond Google Translate. These 8 tools handle real business localization — from marketing copy that sounds native to technical docs with consistent terminology. This guide is based on public information about their features and typical use cases."
 pubDate: 2026-05-02
 author: "AI Tools HQ"
 tags: ["ai tools", "translation", "localization", "business tools", "content", "2026"]
@@ -13,49 +13,49 @@ faqs:
   - question: "Can AI translation tools maintain brand voice across languages?"
     answer: "Yes, but only if you invest in setup. Tools like DeepL and Phrase let you create glossaries (brand terms that should never be translated or should always be translated a specific way) and style guides (formal vs. casual tone per market). Without these, AI will translate accurately but inconsistently — your German site might sound formal while your Spanish site sounds casual. Expect to spend time on glossary setup for each language, then ongoing maintenance as your terminology evolves."
   - question: "How much do AI translation tools cost for a small business?"
-    answer: "DeepL Pro starts at $9/month for individuals and $25/user/month for teams — that covers unlimited text translation and document translation. If you need a full localization platform (Phrase, Lokalise), expect $25-100/month for small projects (under 50K words). Enterprise platforms like Smartling and Unbabel run $500-5,000+/month depending on volume and language pairs. For a small business translating a website and some marketing materials into 2-3 languages, budget $50-150/month."
+    answer: "DeepL's Individual plan is EUR 7.49 a month billed annually, and Team is EUR 24.99 per user per month billed annually (prices include VAT), each with monthly character limits. Lokalise lists plans from $149 a month (check the billing terms). Weglot website translation starts at EUR 15 a month. Smartling prices by the word; ask for a quote for your volume. Unbabel needs a quote."
 ---
 
 Most businesses discover they need translation the hard way: they expand into a new market, run their website through Google Translate, and watch conversion rates crater because "Add to Cart" became something that sounds like a command to put things in a shopping basket in German. Or their Spanish support docs use formal verb conjugations that make the brand sound like a government agency.
 
 AI translation in 2026 is genuinely good — good enough that the question isn't "should we use AI?" but "which AI translation approach fits our content type and quality bar?" The tools in this guide range from drop-in replacements for basic translation to full localization platforms that manage terminology, style, and deployment across dozens of languages.
 
-We compared these tools for real content types: marketing copy, technical documentation, e-commerce product descriptions, and customer support articles. The ranking reflects how well each tool fits nuanced content, not just word-for-word conversion, and is based on research rather than hands-on testing.
+This guide looks at four content types: marketing copy, technical documentation, e-commerce product descriptions, and customer support articles. The ranking is our opinion of how well each tool fits nuanced content, not just word-for-word conversion, and is based on research rather than hands-on testing.
 
 <div style="background:linear-gradient(135deg,#0f172a,#1a1f3a);border:1px solid #3b4a6b;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;text-align:center;">
   <p style="color:#94a3b8;font-size:0.85rem;margin:0 0 0.5rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;">Editor's Pick</p>
   <p style="color:#e2e8f0;font-weight:700;font-size:1.1rem;margin:0 0 1rem;">DeepL Pro — Best Overall AI Translation for Business</p>
   <a href="/tools" style="display:inline-block;background:#6366f1;color:white;padding:0.65rem 1.5rem;border-radius:8px;font-weight:600;text-decoration:none;font-size:0.95rem;">Browse All AI Tools →</a>
-  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Free tier available • 30+ languages</p>
+  <p style="color:#64748b;font-size:0.8rem;margin:0.75rem 0 0;">Free tier available • 100+ languages</p>
 </div>
 
 ## Quick Comparison Table
 
 | Tool | Category | Best For | Starting Price | Languages |
 |------|----------|----------|----------------|-----------|
-| **DeepL Pro** | General Translation | Business docs, marketing copy | $9/mo | 33 |
-| **Phrase** | Localization Platform | Software/app localization | $25/mo | 500+ |
+| **DeepL Pro** | General Translation | Business docs, marketing copy | EUR 7.49/mo billed annually | 100+ |
+| **Phrase** | Localization Platform | Software/app localization | 27 a month (check currency), billed annually (Freelancer) | 500+ |
 | **Smartling** | Enterprise Localization | Large-scale content operations | Custom | 150+ |
-| **Lokalise** | Dev-Friendly Localization | Agile teams, CI/CD integration | $25/mo | 100+ |
-| **Unbabel** | Human-in-the-Loop | Customer support, regulated content | Custom | 30+ |
-| **ModernMT** | Adaptive MT | High-volume technical translation | $25/mo | 60+ |
-| **Translated (MateCat)** | CAT + AI | Professional translators, agencies | Free + API | 200+ |
-| **Weglot** | Website Translation | WordPress/Shopify site translation | $15/mo | 110+ |
+| **Lokalise** | Dev-Friendly Localization | Agile teams, CI/CD integration | $149/mo (check billing terms) | 400+ (AI translation 100+) |
+| **Unbabel** | Human-in-the-Loop | Customer support, regulated content | No public price | 30+ |
+| **ModernMT** (retiring end of 2026) | Adaptive MT | Look at Lara Translate instead | Not for new projects | Check Lara |
+| **Translated (MateCat)** | CAT + AI | Professional translators, agencies | Free | Check current list |
+| **Weglot** | Website Translation | WordPress/Shopify site translation | EUR 15/mo | 110+ |
 
 ---
 
 ## 1. DeepL Pro — Best Overall AI Translation for Business
 
-DeepL is known for translations that read naturally rather than like machine output. Where Google Translate might technically convey meaning, DeepL is often credited with better tone and natural phrasing.
+DeepL is known for translations that read naturally rather than like machine output. In our opinion it is a strong choice when tone and natural phrasing matter, not just literal meaning.
 
 **The workflow:** Paste text into the web interface, upload documents (PDF, DOCX, PPTX), or integrate via API. DeepL preserves formatting — your PowerPoint slides come back translated with layout intact. The glossary feature lets you lock specific terms (brand names, product names, industry jargon) so they're always translated your way or left untranslated.
 
 **In practice:** Many teams use DeepL as a first draft followed by human review. API users can process large volumes of text for product descriptions, support docs, and internal communications.
 
-**Price:** Free tier handles 5,000 characters per translation. DeepL Pro Starter at $9/month for individuals. Teams at $25/user/month with glossaries, team management, and higher API limits. Enterprise pricing for SSO, advanced data security, and custom models.
+**Price:** The free plan allows 50,000 characters per user per month. Individual is EUR 7.49 a month billed annually (300,000 characters a month). Team is EUR 24.99 per user per month billed annually, with glossaries and team management. Prices include VAT. Enterprise pricing for SSO, advanced data security, and custom models.
 
 **Pros:**
-- Superior quality on European languages (German, French, Spanish, Dutch, Polish)
+- In our view, strong on European languages (German, French, Spanish, Dutch, Polish)
 - Document translation preserves formatting
 - Glossary and formality settings give real control
 - API is fast and well-documented
@@ -64,7 +64,7 @@ DeepL is known for translations that read naturally rather than like machine out
 - Asian language quality (Japanese, Korean, Chinese) may trail Google for some content types
 - Free tier character limits are restrictive for business use
 - No built-in localization workflow — it's a translation engine, not a platform
-- Document translation has file size limits (10MB on Pro)
+- Document translation has file count and size limits
 
 ---
 
@@ -76,12 +76,12 @@ Phrase is what you graduate to when DeepL isn't enough — when you need to mana
 
 **Where it shines:** A SaaS company launching in 5 new markets can set up Phrase once and have new feature strings automatically queued for translation on every sprint. The translation memory means repeated phrases ("Save changes", "Are you sure?") are translated once and reused everywhere.
 
-**Price:** Starter at $25/month for small projects. Team plans at $100-300/month for multiple projects and languages. Enterprise plans for high-volume operations with custom MT training.
+**Price:** Phrase lists a Freelancer plan at 27 per month and a Team plan at 1,245 per month, both billed annually (check the currency shown on its page), with a 14-day free trial. Enterprise plans are custom-priced.
 
 **Pros:**
 - Deep CI/CD integration (GitHub Actions, CLI tools, webhooks)
 - Translation memory + glossary reduce costs over time
-- Supports 500+ language/locale combinations
+- Phrase says its platform supports 500+ languages
 - Quality assurance checks catch inconsistencies automatically
 
 **Cons:**
@@ -100,10 +100,10 @@ Smartling is built for companies that translate millions of words per month acro
 
 **Scale matters:** A company translating their entire help center (500+ articles) into 15 languages can set up automated workflows where new articles are translated soon after publication. Updates to existing articles trigger re-translation of only the changed sections. The system tracks what's current, what's stale, and what's pending across every language.
 
-**Price:** Custom pricing only. Typical enterprise contracts run $2,000-10,000+/month depending on word volume and number of languages. They offer translation-as-a-service (including linguists) or platform-only licensing.
+**Price:** Smartling prices by the word; ask for a quote for your volume. Cost also depends on languages and whether you use its linguists or the platform only.
 
 **Pros:**
-- Unmatched CMS and marketing tool integrations
+- CMS and marketing tool integrations
 - Neural MT with automatic quality estimation
 - Visual context — translators see where strings appear in your UI
 - Robust analytics on translation costs, quality, and turnaround time
@@ -118,16 +118,16 @@ Smartling is built for companies that translate millions of words per month acro
 
 ## 4. Lokalise — Best for Developer-First Localization
 
-Lokalise is Phrase's main competitor but takes a more developer-friendly approach. The UI is cleaner, the API is more intuitive, and the integrations feel like they were built by engineers who actually use them. If your localization bottleneck is engineering time rather than translator availability, Lokalise removes the friction.
+Lokalise's documentation says it supports over 400 languages out of the box, with AI translation for more than 100. Lokalise is Phrase's main competitor but takes a more developer-friendly approach. The UI is cleaner, the API is more intuitive, and the integrations feel like they were built by engineers who actually use them. If your localization bottleneck is engineering time rather than translator availability, Lokalise removes the friction.
 
 **The workflow:** Install the Lokalise CLI, point it at your i18n files (JSON, YAML, XLIFF, Android XML, iOS .strings), and push keys to the platform. Translators work in a browser-based editor with in-context screenshots showing exactly where each string appears. When translations are approved, pull them back into your codebase with one command.
 
 **Developer experience:** Lokalise's API covers everything — you can automate the entire localization pipeline in CI/CD. Push new strings on merge to main, trigger MT for first-pass translation, notify translators, and pull approved translations into a PR. Some teams run this entirely in GitHub Actions with zero manual steps.
 
-**Price:** Essential at $25/month for small teams. Pro at $90/month with advanced workflows and branching. Enterprise pricing for SSO, audit logs, and custom integrations.
+**Price:** Explorer is listed at $149, Growth at $379, and Advanced at $1,049 a month (check whether that is monthly or annual billing), with a 14-day free trial. Enterprise pricing is by demo.
 
 **Pros:**
-- Best-in-class developer experience (CLI, API, SDK)
+- Developer tools (CLI, API, SDK)
 - Over-the-air translation updates (mobile apps update without app store release)
 - Branching support for parallel development
 - Clean, fast UI that translators actually enjoy using
@@ -135,7 +135,7 @@ Lokalise is Phrase's main competitor but takes a more developer-friendly approac
 **Cons:**
 - Translation memory is less mature than Phrase
 - Machine translation is plugged in (DeepL, Google) rather than proprietary
-- Some advanced workflow features require Pro plan
+- Some advanced workflow features require a higher plan
 - Limited CAT tool features compared to dedicated translator tools
 
 ---
@@ -146,9 +146,9 @@ Unbabel combines AI translation with a global network of human editors to delive
 
 **The workflow:** Integrate with your support platform (Zendesk, Salesforce Service Cloud, Intercom, Freshdesk). When an agent drafts a response, Unbabel's AI translates it, a human editor reviews it, and the approved translation goes back to the customer. Inbound messages from customers are translated to English instantly for the agent.
 
-**The business case:** Hiring native-speaking support agents for every market is expensive and operationally complex. A 50-person support team in one location using Unbabel can serve 15+ markets at a fraction of the cost of distributed teams.
+**The business case:** Hiring native-speaking support agents for every market is expensive and operationally complex. A support team in one location using Unbabel can serve more markets without hiring native speakers for each.
 
-**Price:** Custom pricing based on volume and language pairs. Typical costs run $0.03-0.08 per word with human review. Enterprise contracts start around $1,000/month.
+**Price:** We found no official public price. Ask Unbabel for a quote based on volume and language pairs.
 
 **Pros:**
 - Human review ensures quality for customer-facing content
@@ -164,48 +164,30 @@ Unbabel combines AI translation with a global network of human editors to delive
 
 ---
 
-## 6. ModernMT — Best Adaptive Machine Translation Engine
+## 6. ModernMT (retiring at the end of 2026)
 
-ModernMT is an AI translation engine that learns from your corrections in real time. Unlike static MT models (translate → get output → done), ModernMT adapts its translations based on every edit a translator makes. Over time, it learns your terminology, style preferences, and domain-specific patterns without requiring formal training data.
-
-**The workflow:** ModernMT plugs into your existing CAT tool (Trados, memoQ, MateCat) or runs via API. As translators work, the engine adapts on the fly. A translator correcting "cloud storage" to "almacenamiento en la nube" once means ModernMT uses that translation consistently in future segments — across the same document and across future projects.
-
-**Why it matters:** Traditional custom MT requires thousands of sentence pairs for training, weeks of model tuning, and regular retraining. ModernMT delivers similar quality improvements through incremental learning.
-
-**Price:** Starter at $25/month for freelancers. Professional at $50/month for agencies. Enterprise with volume pricing and dedicated instances.
-
-**Pros:**
-- Real-time adaptation without formal training
-- Works inside existing CAT tools (no workflow disruption)
-- Open-source version available for self-hosting
-- Quality improves continuously with use
-
-**Cons:**
-- Not a standalone platform — needs a CAT tool or integration layer
-- Adaptation is per-user, not shared across team by default
-- Fewer languages than Google or DeepL
-- UI is minimal — designed for integration, not standalone use
+ModernMT says it is evolving into Lara, Translated's newer product, and will shut down by the end of 2026. Do not start a new project on it. Look at Lara Translate instead; its maker says it translates text, documents, images and audio in more than 200 languages. The older open-source MMT code is still on GitHub.
 
 ---
 
-## 7. Translated (MateCat) — Best Free CAT Tool with AI Translation
+## 7. Translated (MateCat) — CAT Tool with AI Translation
 
-MateCat is an open-source, browser-based CAT (Computer-Assisted Translation) tool backed by Translated, one of the largest translation companies in Europe. It's free to use, includes built-in MT from multiple engines, and provides professional-grade features that competing tools charge hundreds per month for. If you work with professional translators or run a translation agency, MateCat eliminates tool licensing costs.
+MateCat is an open-source, browser-based CAT (Computer-Assisted Translation) tool backed by Translated, one of the largest translation companies in Europe. It includes built-in MT from multiple engines and professional-grade features. It is worth a look if you work with professional translators or run a translation agency.
 
-**The workflow:** Upload your document (DOCX, XLIFF, PO, SRT, HTML — 70+ formats supported). MateCat segments the text, applies translation memory matches and machine translation suggestions, and presents them side-by-side for the translator. The translator accepts, edits, or replaces each segment. The completed translation exports in the original format with layout preserved.
+**The workflow:** Upload your document (DOCX, XLIFF, PO, SRT, HTML and other formats). MateCat segments the text, applies translation memory matches and machine translation suggestions, and presents them side-by-side for the translator. The translator accepts, edits, or replaces each segment. The completed translation exports in the original format with layout preserved.
 
-**The free factor:** MateCat is genuinely free for individual use — unlimited projects, unlimited words, built-in MT. The business model is that Translated uses aggregated (anonymized) translation data to improve their MT engine. If you need private translation memory or API access, paid plans start at reasonable rates.
+**Before you rely on it:** Check Translated's current terms for how translation data is used, and what private translation memory or API access costs.
 
-**Price:** Free for individual use with shared TM. MyMemory API at $20/month for private translation memory. Enterprise plans for dedicated infrastructure.
+**Price:** Translated says MateCat is free and open-access, funded through optional paid translation.
 
 **Pros:**
-- Completely free for individual translators and small teams
-- Supports 70+ file formats with layout preservation
-- Built-in MT from multiple engines (Google, DeepL, ModernMT)
+- Browser-based, so nothing to install
+- Supports many file formats with layout preservation
+- Built-in MT from multiple engines (ask which ones)
 - Active open-source community
 
 **Cons:**
-- Translation memory is shared by default on free tier (privacy concern)
+- Check whether your translation memory is shared (privacy concern)
 - UI is functional but dated compared to Phrase or Lokalise
 - No built-in project management for multi-translator workflows
 - Limited integrations with developer tools (no CI/CD pipeline support)
@@ -218,9 +200,9 @@ Weglot is the fastest path from monolingual website to multilingual website. Ins
 
 **The workflow:** Add the Weglot snippet to your site (WordPress plugin, Shopify app, or JavaScript snippet for any platform). Weglot detects all text content, translates it via its neural MT engine, and serves translated versions on subdirectories (/fr/, /es/, /de/) or subdomains. New content is translated automatically when published. You review and edit translations in a visual editor that shows your actual website.
 
-**SEO done right:** Weglot creates proper translated URLs, generates hreflang tags, submits translated sitemaps, and serves translated metadata (title tags, meta descriptions). Google indexes each language version independently. This is the part most DIY translation setups get wrong — Weglot handles it automatically.
+**SEO done right:** Weglot creates proper translated URLs, generates hreflang tags, submits translated sitemaps, and serves translated metadata (title tags, meta descriptions). This is the part most DIY translation setups get wrong — Weglot handles it automatically.
 
-**Price:** Starter at $15/month for 1 language and 10,000 words. Business at $29/month for 3 languages and 50,000 words. Pro at $79/month for 5 languages. Advanced and Enterprise plans for high-traffic sites.
+**Price:** Starter is EUR 15 a month (or EUR 150 a year) for 1 language and 10,000 words. Business is EUR 29 a month (or EUR 290 a year) for 3 languages and 50,000 words. Pro is EUR 79 a month (or EUR 790 a year) for 5 languages and 200,000 words. Prices exclude VAT. There is a free plan (2,000 words, 1 language) and a 14-day trial on paid plans. Advanced and Enterprise plans are for high-traffic sites.
 
 **Pros:**
 - Quick setup
@@ -238,7 +220,7 @@ Weglot is the fastest path from monolingual website to multilingual website. Ins
 
 ## Which AI Translation Tool Should You Choose?
 
-**Translating business documents and marketing copy?** Start with **DeepL Pro**. Best quality-per-dollar for straightforward translation.
+**Translating business documents and marketing copy?** Start with **DeepL Pro**. In our view it offers good value for straightforward translation.
 
 **Localizing a software product or app?** Choose between **Phrase** (more mature, better TM) and **Lokalise** (better DX, cleaner API).
 
@@ -246,8 +228,8 @@ Weglot is the fastest path from monolingual website to multilingual website. Ins
 
 **Translating customer support conversations?** **Unbabel** is purpose-built for this with human-in-the-loop quality.
 
-**Working with professional translators?** **MateCat** is free and supports the formats and workflows translators expect.
+**Working with professional translators?** **MateCat** supports the formats and workflows translators expect.
 
 **Just need your website in multiple languages?** **Weglot** gets you live quickly with proper SEO.
 
-The best approach for most businesses in 2026: use DeepL for ad-hoc translation, then add a localization platform when you're managing more than 3 languages or translating software UI strings. Don't skip the glossary setup — it's the single highest-ROI investment in translation quality.
+The best approach for most businesses in 2026: use DeepL for ad-hoc translation, then add a localization platform when you're managing more than 3 languages or translating software UI strings. Don't skip the glossary setup — it's one of the most useful investments in translation quality.

@@ -17,10 +17,10 @@ Google's Gemini and Anthropic's Claude are both gunning for the same thing: the 
 | Writing quality | **Claude** | Reputation for more nuanced, less corporate-sounding output |
 | Coding | **Claude** | Stronger reasoning on complex problems |
 | Multimodal (images, video) | **Gemini** | Native Google infrastructure; better media analysis |
-| Document analysis | **Claude** | 200K context handles massive files cleanly |
+| Document analysis | **Claude** | Our preference for working through long files |
 | Search integration | **Gemini** | Built into Google Search and Workspace |
 | Speed | **Gemini** | Flash model is built for speed |
-| Pricing | **Tie** | Both $20/mo for Pro; value depends on your use case |
+| Pricing | **Tie** | About $20 a month for each Pro plan; value depends on your use case |
 | API accessibility | **Claude** | Anthropic's API is easier to start with for developers |
 
 **Bottom line:** Claude for writing, coding, and complex reasoning. Gemini for anything that touches Google Workspace, media files, or needs real-time search integration.
@@ -31,13 +31,13 @@ Google's Gemini and Anthropic's Claude are both gunning for the same thing: the 
 
 | Plan | Google Gemini | Claude (Anthropic) |
 |------|--------------|-------------------|
-| Free | Gemini (limited) | Claude (limited) |
-| Pro | $19.99/mo (Google One AI Premium) | $20/mo (Claude Pro) |
-| API | Per-token (tiered) | Per-token (tiered) |
-| Context window | Up to 1M tokens (1.5 Pro) | 200K tokens |
-| Included perks | Google Workspace integration | Priority access during peak |
+| Free | Check the maker's current plans | Yes, with limits |
+| Pro | $19.99 a month, or $199.99 billed yearly (Google AI Pro) | $20 a month, or $200 billed yearly (Claude Pro) |
+| API | Per-token | Per-token |
+| Context window | Depends on model and plan | Depends on model and plan |
+| Included perks | Google Workspace integration | More usage than the free plan |
 
-Gemini's 1M token context window is a spec win on paper. In practice, most users don't need it — but if you're processing an entire codebase or a large document corpus, Gemini's capacity is genuinely useful. Claude's 200K window handles most real-world tasks comfortably.
+If you process an entire codebase or a large document collection, check each maker's current context limits for the plan you'd buy.
 
 ---
 
@@ -54,7 +54,7 @@ Gemini's writing improved throughout 2025, but it has a reputation for bullet-ha
 ## Coding Comparison
 
 ### Claude Strengths:
-- Exceptional at understanding requirements before writing code
+- Good at working out requirements before writing code, in our view
 - Multi-file refactoring with strong type safety awareness
 - Explains the *why* behind every code decision
 - Claude Code (CLI) handles terminal-native autonomous workflows
@@ -126,25 +126,21 @@ Claude Pro includes web search capabilities, but Gemini's search integration is 
 - Do data science work in Google Colab
 - Need multimodal analysis (images, video, charts)
 - Want real-time search baked into your AI assistant
-- Process very large documents (1M token context)
 
 **Run both if you:**
 - Have high AI usage across different task types
-- Can justify two $20/mo subscriptions against productivity gains
+- Can justify two subscriptions of about $20 a month against productivity gains
 
 ---
 
 ## The Bottom Line
 
-Claude is the better all-around AI assistant for most knowledge workers. Its writing quality, coding depth, and reasoning consistency give it the edge over Gemini on the tasks most people do every day, based on our research.
+Claude is the better all-around AI assistant for most knowledge workers. Its writing quality, coding depth, and reasoning consistency give it the edge over Gemini on the tasks most people do every day, in our view.
 
 Gemini wins where Google wins: search, Workspace integration, and media processing. For teams already in the Google ecosystem, Gemini may be the higher-leverage choice.
 
-The honest answer in 2026 is that both are excellent. The wrong choice is not using either.
+The honest answer in 2026 is that both are good choices, in our view. The wrong choice is not using either.
 
----
-
-*AI Tools HQ compares AI assistants using public information. We don't take money from Anthropic or Google to influence these rankings.*
 
 [Compare more AI assistants →](/compare)
 

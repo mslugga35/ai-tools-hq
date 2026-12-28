@@ -12,23 +12,23 @@ We researched Cursor and compared it with GitHub Copilot and Claude Code using p
 
 > **Quick Verdict**
 >
-> **Best for:** Professional developers working on multi-file projects who code 4+ hours daily
+> **Best for:** Professional developers working on multi-file projects who code for hours every day
 >
-> **Price:** Free / $20/mo (Pro) / $60/mo (Pro+) / $200/mo (Ultra) / $40/user/mo (Teams)
+> **Price:** Free / $8/mo (Plus) / $30/mo (Premium) / $100/mo (Super) / $200/mo (Ultra) / $30, $100, or $200 per seat/mo (Teams)
 >
-> **Our take:** Cursor is the most complete AI-native code editor available in 2026. It is built to handle multi-file edits, and its codebase-wide context awareness is meant to help the AI understand your project. But the credit system can get expensive fast, and large monorepos may be a challenge.
+> **Our take:** Cursor is the most complete AI-native code editor available in 2026. It is built to handle multi-file edits, and its codebase-wide context awareness is meant to help the AI understand your project. But check the usage limits on your plan, and large monorepos may be a challenge.
 
 ## What Is Cursor?
 
-Cursor is a standalone code editor built as a fork of VS Code, with AI deeply integrated into every part of the development experience. Unlike extensions that bolt AI onto an existing editor, Cursor was designed from the ground up to make AI-assisted coding feel natural. It launched in early 2023, crossed 1 million users by mid-2025, and has become the default editor for a growing number of professional development teams.
+Cursor is a standalone code editor built as a fork of VS Code, with AI deeply integrated into every part of the development experience. Unlike extensions that bolt AI onto an existing editor, Cursor was designed from the ground up to make AI-assisted coding feel natural. Besides the desktop editor, Cursor has a terminal CLI and cloud agents you can run from a browser or phone.
 
 The reason developers are switching from VS Code isn't just the AI features. It's that Cursor understands your entire codebase. It indexes your project's structure, dependencies, coding patterns, and file relationships, then uses that context to generate suggestions that actually fit your project. When you ask it to refactor a function, it knows which other files depend on that function and can update them all at once. That kind of whole-project awareness is what separates Cursor from tools that only see the file you have open.
 
 ## Key Features
 
-### Tab Completions (Supermaven-Powered)
+### Tab Completions
 
-Cursor's autocomplete is powered by Supermaven, and it is built for speed. Suggestions go beyond single-line completions: Cursor can predict multi-line blocks, auto-import modules in TypeScript and Python, and anticipate where you'd want to edit next. The predictions are context-aware, meaning they factor in your project's conventions and the code you've written recently. For day-to-day typing speed, this can save time.
+Cursor's autocomplete is built for speed. Suggestions go beyond single-line completions: Cursor can predict multi-line blocks, auto-import modules in TypeScript and Python, and anticipate where you'd want to edit next. The predictions are context-aware, meaning they factor in your project's conventions and the code you've written recently. For day-to-day typing speed, this can save time.
 
 ### Agent Mode
 
@@ -44,7 +44,7 @@ Cursor indexes your entire project and builds a semantic understanding of how ev
 
 ### Cloud Agents (Background Tasks)
 
-New in the latest version, Cloud Agents let Cursor run tasks in the background while you continue working. You can kick off a refactoring job, switch to another part of the codebase, and come back to review the results when they're ready. For larger codebases, this async workflow can be a productivity boost. For example, you could generate test suites for multiple modules while you focus on feature development.
+Cloud Agents let Cursor run tasks in the background while you continue working. You can kick off a refactoring job, switch to another part of the codebase, and come back to review the results when they're ready. For larger codebases, this async workflow can be a productivity boost. For example, you could generate test suites for multiple modules while you focus on feature development.
 
 ### MCP Server Integration and Third-Party Connections
 
@@ -52,32 +52,25 @@ Cursor connects to GitHub, Slack, Linear, and supports MCP (Model Context Protoc
 
 ## Pricing
 
-Cursor overhauled its pricing in mid-2025, moving from a simple request-based system to a credit-based model. Here's the full breakdown as of February 2026:
+Cursor's pricing has changed. Its pricing pages now redirect to Grok's site, where new customers are offered one subscription for Grok, Grok Build, and X. These are the plans for new customers:
 
-| Plan | Price | Tab Completions | Agent/Chat | Credits for Premium Models | Key Extras |
-|------|-------|-----------------|------------|---------------------------|------------|
-| **Hobby (Free)** | $0/mo | Limited (2,000/mo) | Limited | None | 2-week Pro trial included |
-| **Pro** | $20/mo ($16/mo annual) | Unlimited | Extended limits | $20/mo credit pool | Cloud Agents, CLI, Code Review, MCP |
-| **Pro+** | $60/mo | Unlimited | Extended limits | ~$60/mo credit pool (3× Pro) | Same features as Pro, higher usage cap |
-| **Ultra** | $200/mo | Unlimited | Extended limits | ~$200/mo credit pool (20× Pro) | Priority access to new features |
-| **Teams** | $40/user/mo | Unlimited | Extended limits | $20/user/mo credit pool | Centralized billing, analytics, SSO, admin controls |
-| **Enterprise** | Custom | Unlimited | Custom | Shared pool | Invoice billing, SCIM, audit logs, SLA |
+| Plan | Price (billed monthly) | Usage |
+|------|------------------------|-------|
+| **Free** | $0 | Limited |
+| **Plus** | $8/mo | Base usage |
+| **Premium** | $30/mo | 4x Plus usage |
+| **Super** | $100/mo | 15x Plus usage |
+| **Ultra** | $200/mo | 50x Plus usage |
+| **Teams** | $30, $100, or $200 per seat/mo | Matches the seat tier |
+| **Enterprise** | Contact sales | Ask Cursor |
 
-### How the Credit System Actually Works
+### Old Plans
 
-This is where Cursor's pricing gets complicated. Your monthly subscription includes a pool of dollar-based credits equal to your plan price. Those credits get consumed when you manually select premium models like Claude Sonnet 4.5, GPT-5, or Gemini 3. Each model has different per-request costs:
+The older Pro ($20/month), Pro+ ($60), Ultra ($200), and Teams Standard ($40 per user) plans are no longer offered to new customers. Existing subscribers can keep them. If you are on one, check your account for how usage is counted.
 
-- **Claude Sonnet 4.5:** ~$0.09 per request
-- **GPT-5:** ~$0.04 per request
-- **Gemini:** ~$0.036 per request
+### Is It Worth Paying For?
 
-On the Pro plan, your $20 credit pool covers roughly 225 Claude Sonnet requests, 500 GPT-5 requests, or 550 Gemini requests per month. If you burn through your credits before the billing cycle resets, you either switch to Auto Mode (which picks cheaper models automatically and doesn't cost credits) or pay overages.
-
-The free "Auto" mode doesn't consume credits and is meant to handle most tasks. Tab completions are also completely free on paid plans. So if you primarily rely on autocomplete and Auto mode, the Pro plan at $20/month can stretch pretty far. But if you're running heavy Agent Mode sessions with premium models, you can use up your credits quickly.
-
-### Is It Worth $20/Month?
-
-For developers coding 4+ hours daily on multi-file projects, absolutely. The time savings on just one complex refactor can justify a month's cost. For occasional coders or hobbyists building simple projects, the free tier or a cheaper tool like [GitHub Copilot](/tools/github-copilot) is probably the smarter choice.
+For developers who code all day on multi-file projects, we think so. For occasional coders or hobbyists building simple projects, the free plan or a tool like [GitHub Copilot](/tools/github-copilot) is probably enough.
 
 ## Pros
 
@@ -95,7 +88,7 @@ Cursor doesn't just look at your current file. It understands your project's dep
 
 ### Model Flexibility
 
-You get access to Claude, GPT-5, Gemini, and other frontier models, and you can switch between them depending on the task. Need Claude's reasoning for a tricky architecture decision? Switch to it. Want GPT-5's speed for quick completions? Use that instead. The Auto mode is smart about picking the right model for simpler tasks, which helps conserve credits.
+Cursor lets you switch between models depending on the task. Check which models your plan includes. The Auto mode picks a model for you on simpler tasks.
 
 ### Strong Integration Ecosystem
 
@@ -103,13 +96,13 @@ GitHub, Slack, Linear, and MCP server support mean Cursor fits into existing tea
 
 ## Cons
 
-### The Credit System Is Confusing and Unpredictable
+### Usage Limits Take Some Watching
 
-This looks like the biggest frustration for users. Cursor's credit-based pricing sounds straightforward until you start using Agent Mode heavily. Each agent step is a separate model call, so a single complex task can use many requests. The lack of a clear, real-time credit usage dashboard in the editor compounds the problem. You can check usage on the web dashboard, but there's no persistent indicator telling you how many credits you have left while you're working.
+Agent Mode can use a lot of your allowance, since a single complex task can involve many model calls. Check how usage is counted on your plan and keep an eye on it, especially if you lean on premium models.
 
 ### Large Codebases May Be a Challenge
 
-We did not test Cursor on very large monorepos, so we can't say how it performs there. Indexing a very large codebase is more demanding than a small project, so try it on your own repo during the trial before you commit.
+We did not test Cursor on very large monorepos, so we can't say how it performs there. Indexing a very large codebase is more demanding than a small project, so try it on your own repo on the free plan before you commit.
 
 ### AI Still Makes Mistakes (And Agent Mode Can Compound Them)
 
@@ -123,45 +116,41 @@ Cursor requires an internet connection for all AI features. If you're on a fligh
 
 Your code is sent to cloud servers for AI processing. Cursor has a privacy mode and the Enterprise plan offers more controls, but if you're working on classified government projects or highly sensitive financial code, the cloud-based processing model may be a non-starter. This is a real issue for enterprise security teams evaluating Cursor for org-wide adoption.
 
-### No Live Support on Expensive Plans
-
-Even the Ultra plan at $200/month doesn't include live chat or priority phone support. You get community Discord, email, and documentation. For a premium subscription, the support experience feels thin. Enterprise plans presumably include better SLAs, but individual and small team users are largely on their own when issues arise.
-
 ## Cursor vs GitHub Copilot vs Claude Code
 
 Here's how Cursor stacks up against its two biggest competitors for [AI-assisted coding](/category/coding):
 
 | Feature | Cursor | GitHub Copilot | Claude Code |
 |---------|--------|----------------|-------------|
-| **Type** | Standalone IDE (VS Code fork) | VS Code extension + GitHub integration | Terminal-based CLI agent |
+| **Type** | Standalone IDE (VS Code fork) | VS Code extension + GitHub integration | Agent: terminal, IDE extensions, desktop, web |
 | **Best For** | Multi-file projects, heavy refactoring | Quick completions, GitHub-centric workflows | Complex reasoning, autonomous long tasks |
-| **Starting Price** | $20/mo (Pro) | $10/mo (Pro) | $20/mo (Claude Pro) |
-| **Premium Tier** | $60/mo (Pro+) / $200/mo (Ultra) | $39/mo (Pro+) | $100/mo (Claude Max) |
-| **Team Plan** | $40/user/mo | $19/user/mo (Business) | $25/user/mo (Team) |
-| **Code Completions** | Unlimited (paid plans) | Unlimited (paid plans) | Not applicable (chat/agent based) |
-| **Multi-File Editing** | Excellent (Composer + Agent) | Limited | Excellent (terminal-based) |
-| **Codebase Context** | Full project indexing | Current file + limited repo | Entire codebase (1M token context) |
-| **Agent Mode** | Yes (foreground + background) | Yes (coding agent creates PRs) | Yes (autonomous terminal agent) |
+| **Entry Paid Plan** | $8/mo (Plus) | $10/mo (Pro) | $20/mo (Claude Pro, billed monthly) |
+| **Higher Tiers** | $30 (Premium) / $100 (Super) / $200 (Ultra) per month | $39/mo (Pro+) | from $100/mo (Claude Max) |
+| **Team Plan** | $30, $100, or $200 per seat/mo | $19 (Business) or $39 (Enterprise) per user/mo | $25/user/mo billed monthly, or $20 billed yearly (Team) |
+| **Code Completions** | Check your plan limits | Unlimited (paid plans) | Not applicable (chat/agent based) |
+| **Multi-File Editing** | Yes (Composer + Agent) | Limited | Yes (agent-based) |
+| **Codebase Context** | Full project indexing | Current file + limited repo | Works across your repository |
+| **Agent Mode** | Yes (foreground + background) | Yes (coding agent creates PRs) | Yes (autonomous agent) |
 | **Autonomy Level** | Medium-High (guided agent) | Medium (PR-focused agent) | High (fully autonomous) |
-| **IDE Integration** | Is the IDE | VS Code, JetBrains, Neovim, etc. | Works in any terminal |
+| **IDE Integration** | Is the IDE | VS Code, JetBrains, Neovim, etc. | VS Code, JetBrains, desktop app, web, terminal |
 | **Offline** | No (AI requires internet) | No (AI requires internet) | No (API-based) |
-| **Model Access** | Claude, GPT-5, Gemini, more | GPT-5, Claude, Gemini, more | Claude models only |
+| **Model Access** | Check which models your plan includes | GPT-5, Claude, Gemini, more | Claude models only |
 
 ### When to Pick Each
 
-**Choose Cursor if** you want the deepest AI integration in your editor, you work on multi-file projects regularly, and you're comfortable paying $20-60/month for significant productivity gains. Cursor is the most complete AI-native IDE experience available.
+**Choose Cursor if** you want the deepest AI integration in your editor, you work on multi-file projects regularly, and you're comfortable paying for a plan that matches your usage. Cursor is the most complete AI-native IDE experience available.
 
-**Choose [GitHub Copilot](/tools/github-copilot) if** you want the cheapest entry point ($10/month), you're already deep in the GitHub ecosystem, and your AI needs are primarily fast inline completions and occasional agent tasks. Copilot works inside your existing editor.
+**Choose [GitHub Copilot](/tools/github-copilot) if** you want AI inside your existing editor for $10/month, you're already deep in the GitHub ecosystem, and your AI needs are primarily fast inline completions and occasional agent tasks.
 
-**Choose [Claude Code](/tools/claude) if** you prefer working in the terminal, need the strongest reasoning capabilities for complex architectural problems, or want an agent that works autonomously on long-running tasks. Claude Code excels at deep analysis and multi-step problem solving but doesn't give you an IDE experience.
+**Choose [Claude Code](/tools/claude) if** you want one agent you can use in the terminal, your IDE, a desktop app or the browser, need the strongest reasoning capabilities for complex architectural problems, or want an agent that works autonomously on long-running tasks. Claude Code excels at deep analysis and multi-step problem solving. You can review its diffs visually, but it is an agent rather than an editor.
 
-**Our recommendation for most developers:** Start with Cursor Pro at $20/month. The multi-file editing and codebase context alone justify the price over Copilot. If you find yourself hitting credit limits regularly, upgrade to Pro+ at $60/month. Keep [Claude](/tools/claude) as a secondary tool for the really hard problems that benefit from extended reasoning.
+**Our recommendation for most developers:** Start with Cursor's free plan, then move to Plus at $8/month. In our view, the multi-file editing and codebase context are the reason to pick it over Copilot. If you hit usage limits regularly, move up to Premium at $30/month. Keep [Claude](/tools/claude) as a secondary tool for the really hard problems that benefit from extended reasoning.
 
 ## Who Should Use Cursor?
 
 ### Great For:
 
-- **Professional developers** coding 4+ hours daily on complex projects with multiple interconnected files
+- **Professional developers** coding for hours every day on complex projects with multiple interconnected files
 - **Full-stack developers** who need to make coordinated changes across frontend, backend, and database layers
 - **Development teams** looking to standardize AI tooling and speed up dev cycles
 - **VS Code users** who want AI integration without learning a completely new editor
@@ -172,15 +161,15 @@ Here's how Cursor stacks up against its two biggest competitors for [AI-assisted
 - **You're learning to code.** Relying on AI-generated code before understanding fundamentals will hurt you long-term. Build your skills first.
 - **You only code occasionally.** If you write code once or twice a week for simple scripts, the free tier or GitHub Copilot at $10/month is enough.
 - **You work on classified or highly sensitive code.** Cloud processing is a hard constraint that privacy mode doesn't fully resolve.
-- **Your codebase is enormous.** Enterprise-scale monorepos may be a challenge, so try Cursor on your own repo during the trial first.
-- **Predictable billing matters to you.** The credit system makes monthly costs hard to forecast if you use premium models and Agent Mode heavily.
+- **Your codebase is enormous.** Enterprise-scale monorepos may be a challenge, so try Cursor on your own repo on the free plan first.
+- **Predictable billing matters to you.** Check how usage limits and overages work before relying on Agent Mode heavily.
 
 ## Final Verdict
 
-Cursor has earned its position as the leading AI code editor in 2026. The combination of Supermaven-powered completions, Composer's multi-file editing, and Agent Mode's autonomous capabilities creates an experience that's genuinely different from bolting an AI extension onto VS Code. Based on our research, the productivity difference could be significant, especially on multi-file refactors and feature builds that touch several parts of a codebase.
+Cursor has earned its position as a leading AI code editor in 2026. The combination of fast completions, Composer's multi-file editing, and Agent Mode's autonomous capabilities creates an experience that's genuinely different from bolting an AI extension onto VS Code. In our view it can save real time, especially on multi-file refactors and feature builds that touch several parts of a codebase.
 
-That said, Cursor isn't without friction. The credit system is the weakest part of the product. It adds mental overhead that doesn't exist with simpler flat-rate tools, and heavy Agent Mode usage can make your monthly bill unpredictable. Performance on large codebases is worth checking, and the lack of offline capabilities or live support at any price tier are genuine gaps. These aren't dealbreakers for most developers, but they're worth knowing about before you commit.
+That said, Cursor isn't without friction. Its pricing has just changed, and heavy Agent Mode usage can run into plan limits. Performance on large codebases is worth checking, and the lack of offline capabilities is a genuine gap. These aren't dealbreakers for most developers, but they're worth knowing about before you commit.
 
-Our overall recommendation: if you're a professional developer or part of a team building software daily, Cursor Pro at $20/month is worth trying. Give it two weeks with real projects. You'll know within the first few days whether the multi-file editing and codebase context make enough of a difference to justify switching. And if you're exploring other [AI coding tools](/category/coding) or looking at broader productivity options like the [best AI writing tools in 2026](/blog/best-ai-writing-tools-2026), make sure to compare what actually fits your specific workflow rather than chasing feature lists.
+Our overall recommendation: if you're a professional developer or part of a team building software daily, Cursor is worth trying. Give it two weeks with real projects on the free plan or Plus ($8/month). You'll know whether the multi-file editing and codebase context make enough of a difference to justify switching. And if you're exploring other [AI coding tools](/category/coding) or looking at broader productivity options like the [best AI writing tools in 2026](/blog/best-ai-writing-tools-2026), make sure to compare what actually fits your specific workflow rather than chasing feature lists.
 
 [Try Cursor →](/tools/cursor)

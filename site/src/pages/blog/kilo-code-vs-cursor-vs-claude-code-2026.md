@@ -1,30 +1,30 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "Kilo Code vs Cursor vs Claude Code 2026: Which AI Coding Tool Should You Use?"
-description: "Kilo Code is free and open-source. Cursor costs $20/mo for a full AI IDE. Claude Code goes deepest on reasoning. Here's how to pick the right one for your workflow in 2026."
+description: "Kilo Code is free and open-source. Cursor is a full AI IDE with a free plan. Claude Code goes deepest on reasoning. Here's how to pick the right one for your workflow in 2026."
 pubDate: 2026-06-01
 author: "AI Tools HQ"
 tags: ["kilo code", "cursor", "claude code", "ai coding", "coding agents", "comparison", "open source", "2026"]
 faqs:
   - question: "Is Kilo Code really free?"
-    answer: "Yes. Kilo Code itself is free and open-source. You pay only for the AI API you connect it to (Anthropic, OpenAI, Gemini, or local models via Ollama — which can be completely free)."
+    answer: "For individuals, yes. Kilo Code is open-source and its Free plan costs $0, with model usage billed separately (Anthropic, OpenAI, Gemini, or local models via Ollama — which have no API cost). There is also a Teams plan at $15 per user per month."
   - question: "How does Kilo Code compare to Cursor for teams?"
-    answer: "Cursor has a dedicated Teams plan ($40/user/mo) with SSO and centralized billing. Kilo Code has no native team management — each developer manages their own API keys. For teams wanting enterprise controls, Cursor or Claude Code for Teams wins."
+    answer: "Both sell team plans. Kilo Code Teams is $15 per user per month. Cursor's team pricing has changed, so check its current pricing page. Compare the admin, billing and sign-on features your team needs before you choose."
   - question: "Can Kilo Code use Claude models?"
-    answer: "Yes. Kilo Code supports Anthropic's Claude models directly via API. You get the same Claude intelligence as Claude Code, just in a different interface (VS Code extension vs terminal agent)."
+    answer: "Yes. Kilo Code supports Anthropic's Claude models directly via API. You get the same Claude intelligence as Claude Code, just in a different interface (a VS Code extension vs Anthropic's own agent)."
   - question: "What is Kilo Code best for?"
     answer: "Kilo Code is best for developers who want agentic AI coding without a monthly subscription, who prefer to stay in VS Code, and who want to control exactly which AI model they use and how much they spend."
   - question: "Does Claude Code require Claude Pro?"
-    answer: "Claude Code works with Claude Pro ($20/mo) at light usage. For serious autonomous coding work, Claude Max ($100/mo or $200/mo) gives you 5x or 20x the usage limits. API access is also available for pay-as-you-go usage."
+    answer: "Claude Code works with Claude Pro ($20 a month, or $17 a month billed yearly). For heavier coding work, Claude Max starts at $100 a month with 5x the Pro usage, and a higher tier is available. API access is also available for pay-as-you-go usage."
 ---
 
 Three tools. Three completely different bets on where AI coding is headed.
 
-**Cursor** says the future is a purpose-built AI IDE — VS Code rebuilt from scratch with codebase intelligence at its core. **Claude Code** says the future is a reasoning agent that can think through hard problems autonomously, without needing a GUI at all. **Kilo Code** says the future is open: bring your own model, bring your own API key, and keep your existing VS Code setup.
+**Cursor** says the future is a purpose-built AI IDE — VS Code rebuilt from scratch with codebase intelligence at its core. **Claude Code** says the future is a reasoning agent that can think through hard problems autonomously. **Kilo Code** says the future is open: bring your own model, bring your own API key, and keep your existing VS Code setup.
 
 All three are legitimately good. The right one depends on what you care about most.
 
-> **Bottom line:** Kilo Code if you want zero subscription cost and model flexibility. Cursor if you want the best IDE experience with agentic features. Claude Code if you need the deepest reasoning for complex problems. Many developers are running all three.
+> **Bottom line:** Kilo Code if you want zero subscription cost and model flexibility. Cursor if you want the best IDE experience with agentic features. Claude Code if you need the deepest reasoning for complex problems.
 
 ---
 
@@ -32,17 +32,17 @@ All three are legitimately good. The right one depends on what you care about mo
 
 | | Kilo Code | Cursor | Claude Code |
 |---|---|---|---|
-| **Type** | VS Code extension (open-source) | AI-native IDE (VS Code fork) | Terminal CLI agent |
-| **Price** | Free (pay API costs only) | $0–$200/mo subscription | $20–$200/mo subscription |
+| **Type** | VS Code extension (open-source) | AI-native IDE (VS Code fork) | Agent: terminal, IDE, desktop, web |
+| **Price** | Free plan (pay API costs); Teams $15/user/mo | Free plan; paid plans (check current price) | Pro $20/mo ($17/mo billed yearly); Max from $100/mo |
 | **Model flexibility** | Any — Anthropic, OpenAI, Gemini, Ollama, more | Claude, GPT-5, Gemini, more | Claude models only |
-| **Bring your own key** | ✅ Yes | ❌ No | ✅ API access available |
-| **IDE experience** | ✅ Stays in VS Code | ✅ Full VS Code fork | ❌ Terminal only |
+| **Bring your own key** | ✅ Yes | Partly (OpenAI models, local Chat and Agent only) | ✅ API access available |
+| **IDE experience** | ✅ Stays in VS Code | ✅ Full VS Code fork | ✅ VS Code and JetBrains extensions |
 | **MCP support** | ✅ Native | ✅ (Cursor 3) | ✅ Native |
 | **Background agents** | ✅ | ✅ (Cursor 3) | ✅ |
-| **Team billing** | ❌ No native plan | ✅ $40/user/mo | ✅ $25/user/mo |
+| **Team billing** | ✅ $15/user/mo | ✅ (check current price) | ✅ $25/seat/mo ($20/seat/mo billed yearly) |
 | **Open source** | ✅ GitHub (MIT) | ❌ Proprietary | ❌ Proprietary |
 | **Offline / local models** | ✅ Via Ollama | ❌ | ❌ |
-| **Extended reasoning** | ✅ (depends on model) | ❌ | ✅ Native |
+| **Extended reasoning** | Depends on model | Depends on model | ✅ Native |
 
 ---
 
@@ -60,9 +60,9 @@ The core idea: you install it in VS Code, connect your own AI API key (Anthropic
 - Use any AI provider — mix and match based on task and cost
 - Run entirely locally with Ollama (zero API cost, though model quality varies)
 
-**The big advantage:** Kilo Code is the only tool in this comparison that can genuinely be free. With Ollama and a capable local model like DeepSeek Coder V2 or Qwen2.5-Coder, your total cost is $0/month. With Claude 3.5 Sonnet via API, you pay per token — typically $5–30/month for moderate use, often less than a Cursor Pro subscription.
+**The big advantage:** With Ollama and a capable local model like DeepSeek Coder V2 or Qwen2.5-Coder, your model cost is $0/month. With Claude Sonnet 5.6 via API, you pay per token: $2 per million input tokens and $10 per million output tokens, so your bill depends on how much you use it.
 
-**The tradeoff:** No polished product team behind it. No team management, no centralized billing, no customer support. Configuration takes more effort upfront. And the quality of your experience depends heavily on which model you choose.
+**The tradeoff:** Configuration takes more effort upfront, and the quality of your experience depends heavily on which model you choose. Team features come with the paid Teams plan.
 
 ---
 
@@ -72,12 +72,12 @@ Cursor is a full code editor — not an extension, but a VS Code fork rebuilt fr
 
 **What sets Cursor apart:**
 - **Codebase indexing**: Cursor understands your whole project structure, not just the open file
-- **Composer (Cmd+I)**: Multi-file edits with a visual diff before accepting — the most polished agentic edit UX we've seen
+- **Composer (Cmd+I)**: Multi-file edits with a visual diff before accepting, a polished agentic edit flow in our view
 - **Background Cloud Agents** (Cursor 3): Kick off a task, keep coding, come back to the diff
 - **Auto PR creation**: Full loop from task description to pull request without leaving the editor
-- **Tab completion**: Fast (100-200ms), predicts edit sequences not just tokens
+- **Tab completion**: Predicts edit sequences, not just tokens
 
-**Price:** Free (Hobby, 2K completions) → $20/mo (Pro) → $60/mo (Pro+) → $200/mo (Ultra)
+**Price:** A free plan with limited usage, then paid plans. Cursor's plan names and prices have changed, so check its current pricing page.
 
 Cursor is the premium IDE experience. You're paying for polish, for a team that maintains the product, for the smoothest multi-file editing flow in the market. The subscription is the price for not thinking about API keys and model selection.
 
@@ -85,18 +85,18 @@ Cursor is the premium IDE experience. You're paying for polish, for a team that 
 
 ## What Is Claude Code?
 
-Claude Code is Anthropic's official terminal-based agent. It's not an IDE — it's a CLI you run in your terminal that can autonomously read files, write code, run tests, manage git, and iterate until a task is done.
+Claude Code is Anthropic's official coding agent. It runs in the terminal, in VS Code and JetBrains through extensions, in a desktop app, and on the web. It can autonomously read files, write code, run tests, manage git, and iterate until a task is done.
 
 **What sets Claude Code apart:**
-- **200K context window**: Hold your entire codebase in context at once. No selective loading.
+- **Reads your codebase**: Searches and reads files across your project as it works.
 - **Extended thinking**: For hard problems (architecture, complex bugs, distributed systems), Claude can run extended reasoning chains you can actually read
 - **Native tool use**: File reads, bash commands, git — all autonomous, not prompted step-by-step
 - **Sub-agents**: Spin up parallel agents for large tasks (test this module while refactoring that one)
 - **Claude models only**: You get Anthropic's best, but nothing else
 
-**Price:** $20/mo (Claude Pro) → $100/mo (Claude Max 5×) → $200/mo (Claude Max 20×)
+**Price:** Claude Pro at $20/mo (or $17/mo billed yearly) → Claude Max from $100/mo (5× Pro usage), with a higher tier above it
 
-Claude Code's weakness is the interface — it's a terminal. There's no visual diff before changes, no GUI to browse files, no autocomplete as you type. It's a power tool for developers who think in abstractions and need an AI that can reason alongside them at that level.
+You can review its diffs visually in the VS Code, JetBrains and desktop versions. It does not offer autocomplete as you type. It's a power tool for developers who think in abstractions and need an AI that can reason alongside them at that level.
 
 ---
 
@@ -104,25 +104,25 @@ Claude Code's weakness is the interface — it's a terminal. There's no visual d
 
 ### Cost Efficiency: Kilo Code Wins (for individuals)
 
-If you're a solo developer willing to manage your own API keys, Kilo Code is almost certainly the cheapest path. Claude 3.5 Sonnet via the Anthropic API costs roughly $3/MTok input and $15/MTok output. A developer doing moderate agentic work might spend $10–25/month — less than Cursor Pro at $20/mo — and get Claude-level intelligence.
+If you're a solo developer willing to manage your own API keys, Kilo Code can be a low-cost path: you pay for the tokens you use. Claude Sonnet 5.6 via the Anthropic API costs $2/MTok input and $10/MTok output. Your monthly bill depends on your usage, so it can come in under or over a flat subscription.
 
 With Ollama and a good local model: $0/month after hardware.
 
-**Winner: Kilo Code**
+**Winner: Kilo Code** (for light or local-model use)
 
 ### IDE Experience: Cursor Wins
 
 Cursor is the best-feeling AI IDE. The inline completions are fast, the Composer diff interface is the most visual and controlled of any tool here, and the keyboard shortcuts feel natural because it *is* VS Code. If you're spending 6+ hours a day writing code in an editor, Cursor's ergonomics are worth the subscription.
 
-Kilo Code also lives in VS Code, which is a real advantage over Claude Code's terminal-only approach. But Kilo Code's UX is an extension layered on top — Cursor's AI is woven into the editor at a deeper level.
+Kilo Code also lives in VS Code, which is a real advantage over Claude Code, which is an agent rather than an editor with tab completion. But Kilo Code's UX is an extension layered on top — Cursor's AI is woven into the editor at a deeper level.
 
 **Winner: Cursor**
 
 ### Reasoning Depth: Claude Code Wins
 
-For hard problems — debugging a non-obvious race condition, designing a complex data model, explaining why a distributed system is misbehaving — Claude Code's extended thinking and 200K context window are in a different category.
+For hard problems — debugging a non-obvious race condition, designing a complex data model, explaining why a distributed system is misbehaving — Claude Code's extended thinking is a real strength.
 
-Kilo Code with Claude models via API gets close (same underlying model), but without the extended thinking mode and sub-agent parallelism that Claude Code supports natively.
+Kilo Code with Claude models via API uses the same underlying models, so reasoning depends on the model and settings you choose. Claude Code's built-in sub-agents are the difference we would weigh.
 
 **Winner: Claude Code**
 
@@ -136,7 +136,7 @@ Cursor supports multiple models (Claude, GPT-5, Gemini) but abstracts them behin
 
 ### Multi-File Editing: Cursor Wins
 
-Cursor's Composer is the most controlled multi-file editing experience: you see exactly which files will change, with a diff per file, before accepting anything. Kilo Code does multi-file edits well, but the UX is less polished. Claude Code's agentic editing is the most autonomous (it decides what to touch and does it), but the least visual.
+Cursor's Composer is the most controlled multi-file editing experience: you see exactly which files will change, with a diff per file, before accepting anything. Kilo Code does multi-file edits well, but the UX is less polished. Claude Code's agentic editing is the most autonomous (it decides what to touch and does it).
 
 For guided refactors where you want control over what changes: Cursor. For "go figure this out autonomously": Claude Code. For cost-conscious multi-file work: Kilo Code.
 
@@ -170,12 +170,12 @@ Kilo Code with Ollama sends your code to no one — everything runs locally. For
 ### Choose Claude Code if:
 - Your highest-value work is solving genuinely hard problems (not boilerplate)
 - You need autonomous task execution on large, complex codebases
-- You work primarily from the terminal and don't need an IDE
+- You like working from the terminal, or want the same agent in your IDE, desktop app or browser
 - You want extended reasoning traces to understand the AI's logic
 - You're doing architecture-level work more than day-to-day coding
 
 ### Use All Three (the meta-strategy):
-This isn't a hypothetical — many developers use Kilo Code for open-source personal projects (free), Cursor as their daily driver at work ($20/mo), and Claude Code for hard problems and large autonomous tasks ($20/mo for Claude Pro). The total is $40/mo for world-class AI across the entire development spectrum.
+One way to combine them: Kilo Code for open-source personal projects, Cursor as your daily driver at work, and Claude Code (Claude Pro, $20/mo) for hard problems and large autonomous tasks.
 
 ---
 
@@ -185,27 +185,27 @@ This isn't a hypothetical — many developers use Kilo Code for open-source pers
 | Cost | What You Pay |
 |------|-------------|
 | Extension | Free |
-| Claude 3.5 Sonnet API | ~$10–25/mo (moderate use) |
-| GPT-4o API | ~$8–20/mo (moderate use) |
+| Claude Sonnet 5.6 API | $2 input / $10 output per 1M tokens |
+| GPT-4o API | $2.50 input / $10 output per 1M tokens |
 | Ollama (local) | $0/mo (after hardware) |
-| Enterprise | N/A — no team plan |
+| Teams | $15 per user per month |
+
+Claude 3.5 Sonnet has been retired, so use a current Claude model.
 
 ### Cursor
 | Plan | Price | Included |
 |------|-------|---------|
-| Hobby | Free | 2,000 completions, limited agents |
-| Pro | $20/mo | Unlimited completions, Background Agents |
-| Pro+ | $60/mo | 3× premium model credit pool |
-| Ultra | $200/mo | 20× credit pool |
-| Business | $40/user/mo | SSO, admin, centralized billing |
+| Free | $0 | Limited usage |
+| Paid individual plans | Check Cursor's current price | Plan names and limits have changed |
+| Team plans | Check Cursor's current price | Admin and centralized billing |
 
 ### Claude Code
 | Plan | Price | Included |
 |------|-------|---------|
-| Claude Pro | $20/mo | Claude access, standard limits |
-| Claude Max (5×) | $100/mo | 5× usage limits |
-| Claude Max (20×) | $200/mo | 20× usage limits |
-| Teams | $25/user/mo | Shared usage, admin controls |
+| Claude Pro | $20/mo, or $17/mo billed yearly | Claude access, standard limits |
+| Claude Max (5×) | $100/mo | 5× Pro usage |
+| Claude Max (higher tier) | Check Claude's current price | More usage than Max 5× |
+| Team (Standard seat) | $25/seat/mo, or $20/seat/mo billed yearly | Admin controls |
 
 ---
 
@@ -213,11 +213,11 @@ This isn't a hypothetical — many developers use Kilo Code for open-source pers
 
 **Kilo Code** is the best deal in AI coding for solo developers who want maximum flexibility and minimum cost. The open-source approach means you own your setup — no vendor lock-in, no subscription dependency, and no code leaving your machine if you use Ollama.
 
-**Cursor** is the best experience. If you're a professional developer who values polished tooling and spends most of your day inside an editor, $20/month for Cursor Pro is among the best purchases in your dev stack.
+**Cursor** is the best experience. If you're a professional developer who values polished tooling and spends most of your day inside an editor, a paid Cursor plan is worth considering.
 
 **Claude Code** is the best reasoner. If your most valuable work is solving hard problems — not generating boilerplate — Claude Code's depth of reasoning is worth the subscription.
 
-The real answer for most developers: **start with Kilo Code** to get a feel for agentic coding at zero cost, **graduate to Cursor** when you want a smoother daily experience, and **add Claude Code** when you hit problems complex enough to warrant it.
+The real answer for most developers: **start with Kilo Code** to get a feel for agentic coding with no subscription, **graduate to Cursor** when you want a smoother daily experience, and **add Claude Code** when you hit problems complex enough to warrant it.
 
 ---
 
