@@ -222,3 +222,11 @@ export function classifyPricing(pricing: string | undefined): PricingInfo {
   }
   return PAID_DEFAULT;
 }
+
+/**
+ * First sentence of a text, without its closing mark.
+ * A dot only ends the sentence before a space or the end, so "Albert.ai" and "$1.99" stay whole.
+ */
+export function firstSentence(text?: string | null): string {
+  return (text ?? '').split(/[.!?]+(?=\s|$)/)[0].trim();
+}
