@@ -66,7 +66,7 @@ What sets it apart from the previous generation of doc tools: Mintlify generates
 **Category:** Productivity / Voice
 **Best for:** Anyone who writes a lot — developers, writers, sales reps, executives
 
-Wispr Flow is the voice dictation product that prior voice tools failed to be. It works in *every* application — not a dedicated window, not a sidebar plugin — your actual cursor, in Slack, Gmail, VS Code, your CRM, anywhere. You speak, it types where your cursor is.
+Wispr Flow is a voice dictation app that types where your cursor is, in apps such as Slack, Gmail, VS Code, or your CRM. You speak, it types.
 
 What makes it different from older dictation tools: multiple AI layers running simultaneously handle transcription, filler word removal ("um," "uh," "like"), punctuation, and style matching for the app you're in. You don't get a raw transcript — you get polished text that matches the tone of where you're writing.
 
@@ -170,9 +170,9 @@ The workflow: connect your design system (or start from a popular one like shadc
 **Category:** Developer Tools / Code Editors
 **Best for:** Developers who want Cursor-level AI without the Electron overhead
 
-Zed 1.0 shipped in May 2026 with ProductHunt and HackerNews discussion — unusual for a code editor launch, where fatigue is high. The reason: Zed delivers something the AI code editor market hasn't — a genuinely fast, low-latency editor that doesn't sacrifice performance for AI features.
+Zed 1.0 shipped in May 2026 with ProductHunt and HackerNews discussion. Zed's pitch is a fast, low-latency editor that doesn't sacrifice performance for AI features.
 
-Zed is Rust-native. No Electron, no Chromium overhead. It opens large codebases instantly, handles multi-file edits without lag, and still ships agentic workflows (similar to Cursor Composer) and inline completions. In 2026 it supports Amazon Bedrock, Anthropic, GitHub Copilot, Deepseek, Google AI, Mistral, Ollama, OpenAI, and OpenRouter — you're not locked to a provider.
+Zed is Rust-native. No Electron, no Chromium overhead. It is built to open large codebases quickly, and ships agentic workflows (similar to Cursor Composer) and inline completions. In 2026 it supports Amazon Bedrock, Anthropic, GitHub Copilot, Deepseek, Google AI, Mistral, Ollama, OpenAI, and OpenRouter — you're not locked to a provider.
 
 **What makes it stand out:**
 - Rust-native and built for speed, with no Electron overhead

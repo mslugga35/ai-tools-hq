@@ -82,7 +82,6 @@ The Premium plan raises the word limit and adds the paraphraser, grammar checker
 - No account needed for basic summarization
 - Adjustable length slider gives precise control
 - Paragraph and bullet-point output modes
-- Grammatically clean output
 - Premium includes several writing tools in one subscription
 - Works on any text content
 
@@ -109,7 +108,7 @@ The Premium plan raises the word limit and adds the paraphraser, grammar checker
 
 Wordtune Read takes a different approach to summarization. Instead of producing a standalone summary, it embeds AI assistance directly into your reading experience. Upload a PDF or paste a URL, and Wordtune presents the document with AI annotations: key points are highlighted, complex sentences are explained, and you can ask questions about any section.
 
-Wordtune presents an uploaded document with AI annotations, highlights key points, flags unclear passages, and answers follow-up questions about specific sections. The "ask anything" feature is genuinely useful — it's like having a research assistant who's already read the document.
+Wordtune presents an uploaded document with AI annotations, highlights key points, flags unclear passages, and answers follow-up questions about specific sections. In our view the "ask anything" feature is useful — it's like having a research assistant who's already read the document.
 
 The free Basic plan (3 summaries a month) is only enough to try it. The paid Advanced and Unlimited plans raise the summary limit and include Wordtune's rewriting tools.
 
@@ -142,7 +141,7 @@ The weakness is that small free allowance. If you summarize regularly, expect to
 
 **Best AI feature:** The Chrome and Firefox extensions add a one-click summarize button to any webpage. TLDR This strips ads, popups, and navigation, then extracts the core content and summarizes it — all without leaving the page.
 
-TLDR This does one thing exceptionally well: it summarizes web articles fast. Click the extension, get a summary in seconds. The tool strips away the noise of modern web pages — ads, cookie banners, sidebar widgets — and finds the actual content before summarizing it. For anyone who reads dozens of articles daily, this workflow efficiency compounds.
+TLDR This does one thing: it summarizes web articles fast. Click the extension, get a summary in seconds. The tool strips away the noise of modern web pages — ads, cookie banners, sidebar widgets — and finds the actual content before summarizing it. For anyone who reads dozens of articles daily, this workflow efficiency compounds.
 
 Like all current AI summarizers, it can take satirical content literally, so check the summary against the article for opinion or satire pieces.
 
@@ -295,7 +294,7 @@ Premium is the paid option for heavier use. For students watching lecture record
 - No account needed for basic use
 - Handles long videos
 - Clean, section-by-section summary format
-- Free tier is genuinely usable
+- The free tier is usable, in our view
 - Simple interface with no learning curve
 - Works on lectures, talks, and documentary content
 
@@ -397,7 +396,7 @@ We compared each summarizer against four criteria, using public information such
 
 ## When to Use a Dedicated Summarizer vs. ChatGPT or Claude
 
-ChatGPT and Claude are excellent general-purpose summarizers. If you already have a subscription, you can paste text and get a solid summary. So why use a dedicated tool?
+ChatGPT and Claude are capable general-purpose summarizers. If you already have a subscription, you can paste text and get a solid summary. So why use a dedicated tool?
 
 **Use a dedicated tool when:**
 - You need browser extensions for one-click workflow (TLDR This, Recall)

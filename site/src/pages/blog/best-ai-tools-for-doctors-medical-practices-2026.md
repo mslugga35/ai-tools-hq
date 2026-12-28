@@ -34,14 +34,14 @@ AI tools for clinics have matured. Ambient AI scribes, clinical decision support
 
 | Tool | Category | Best For | Pricing | HIPAA Compliant | EHR Integration |
 |------|----------|----------|----------------|-----------------|-----------------|
-| **Abridge** | Clinical Documentation | Ambient note generation | No public price | Yes (BAA) | Epic, Cerner, Athena |
-| **Microsoft Dragon Copilot** (formerly Nuance DAX) | Clinical AI + Scribe | Enterprise health systems | No public price (contact sales) | Yes (BAA) | Epic (primary), Cerner |
-| **Athenahealth with AI** | Practice Management + AI | All-in-one clinic workflow | No public price (ask for a quote) | Yes (Built-in) | Native |
-| **Regard** | Clinical Decision Support | Diagnostic assistance, AI co-pilot | No public price found | Yes (BAA) | Check with maker |
-| **Freed** | Lightweight AI Scribe | Small practices, solo practitioners | Premier $119/mo, or $104/mo billed annually (cheaper plans exist) | Yes (BAA) | EHR push on Premier |
-| **Luma Health** | Patient Engagement + Scheduling | No-shows, patient outreach | No public price (ask for a quote) | Yes (BAA) | Integrations (confirm yours) |
-| **Viz.ai** | Radiology AI + Clinical Workflow | Medical imaging interpretation | No public price (quoted per facility) | Yes (BAA) | PACS (confirm yours) |
-| **Suki** | Voice-Powered AI Assistant | Hands-free clinical documentation | No public dollar price | Yes (BAA) | Epic, Cerner, Athena |
+| **Abridge** | Clinical Documentation | Ambient note generation | No public price | Ask for a BAA | Ask the maker |
+| **Microsoft Dragon Copilot** (formerly Nuance DAX) | Clinical AI + Scribe | Enterprise health systems | No public price (contact sales) | Ask for a BAA | Ask the maker |
+| **Athenahealth with AI** | Practice Management + AI | All-in-one clinic workflow | No public price (ask for a quote) | Ask for a BAA | Native |
+| **Regard** | Clinical Decision Support | Diagnostic assistance, AI co-pilot | No public price found | Ask for a BAA | Check with maker |
+| **Freed** | Lightweight AI Scribe | Small practices, solo practitioners | Premier $119/mo, or $104/mo billed annually (cheaper plans exist) | Ask for a BAA | EHR push on Premier |
+| **Luma Health** | Patient Engagement + Scheduling | No-shows, patient outreach | No public price (ask for a quote) | Ask for a BAA | Integrations (confirm yours) |
+| **Viz.ai** | Radiology AI + Clinical Workflow | Medical imaging interpretation | No public price (quoted per facility) | Ask for a BAA | PACS (confirm yours) |
+| **Suki** | Voice-Powered AI Assistant | Hands-free clinical documentation | No public dollar price | Ask for a BAA | Ask the maker |
 
 ---
 

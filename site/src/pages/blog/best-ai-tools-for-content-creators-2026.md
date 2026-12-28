@@ -75,7 +75,7 @@ Opus Clip takes a long video (YouTube, Zoom, podcast) and automatically clips it
 
 **Price:** Free tier (3 videos a month) | $29/month (Creator) | $149/month plus $20/month per extra seat (Business), monthly billing
 
-HeyGen is a major Synthesia competitor, with a focus on personalization. Its standout feature is video translation — take an existing video of yourself and HeyGen dubs it into other languages while matching your lip movements. Game-changer for creators with international audiences.
+HeyGen is a major Synthesia competitor, with a focus on personalization. Its standout feature is video translation — take an existing video of yourself and HeyGen dubs it into other languages while matching your lip movements. A useful option for creators with international audiences.
 
 **Pros:**
 - Video translation with lip-sync in many languages
@@ -104,7 +104,7 @@ HeyGen is a major Synthesia competitor, with a focus on personalization. Its sta
 ElevenLabs is the gold standard for AI voice. Clone your voice from a short sample, generate voiceovers in many languages, or design a completely new voice by describing it.
 
 **Pros:**
-- Best-in-class voice naturalness and emotion
+- Natural, expressive voices, in our view
 - Voice cloning from a short audio sample
 - Pre-built voices in many languages
 - Voice design — describe a voice, it creates it
@@ -129,7 +129,7 @@ ElevenLabs is the gold standard for AI voice. Clone your voice from a short samp
 Descript treats audio/video like a Google Doc — edit the transcript and the media follows. Delete a sentence from the text, and it's cut from the video. It also has "Overdub" voice cloning for fixing mistakes without re-recording.
 
 **Pros:**
-- Transcript-based editing is incredibly intuitive
+- Transcript-based editing is intuitive, in our view
 - Overdub lets you fix mistakes by typing corrections
 - Automatic filler word and silence removal
 - Built-in screen recording and teleprompter
@@ -176,7 +176,7 @@ Jasper is the enterprise AI writing tool. It excels at long-form blog posts, ad 
 
 **Price:** Chat plan (5 seats) $29/month, or $24/month billed yearly | Higher tiers from $1,000/month billed yearly
 
-Copy.ai specializes in the short stuff — ad headlines, social captions, product descriptions, email subject lines. Its workflow automation lets you build multi-step content pipelines (research → outline → draft → polish) that run on autopilot.
+Copy.ai specializes in the short stuff — ad headlines, social captions, product descriptions, email subject lines. Its workflow automation lets you build multi-step content pipelines (research → outline → draft → polish). Workflow credits are listed on the higher plans, from $1,000 a month billed yearly.
 
 **Pros:**
 - Workflow automation for multi-step content creation
@@ -228,7 +228,7 @@ Midjourney is known for aesthetically strong AI images. It can render text in im
 
 **Pros:**
 - Strong aesthetic quality
-- Excellent at photorealistic and artistic styles
+- Handles photorealistic and artistic styles
 - Text rendering in images
 - Style reference and character consistency features
 - Active community for inspiration and prompts

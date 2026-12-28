@@ -75,6 +75,8 @@ The crash recovery story is worth noting: Muse Code maintains a local event log 
 
 On August 6, OpenAI flipped a switch: GPT-5.6 Luna became the default model for all free ChatGPT users, with a new Think button rolling out the following week. This is arguably the biggest AI democratization move of 2026.
 
+Since then, ChatGPT Free has moved on: it now uses GPT-6 Luna.
+
 To put this in context: GPT-5.6 Luna is a legitimate frontier model. It's not a dumbed-down version of Sol — it's the same architecture, optimized for efficiency and speed. OpenAI cut its API price by 80% on July 30 to $0.20 per million input tokens, making it cheaper than most open-source hosting. Now it's on ChatGPT's free plan, where usage limits still apply.
 
 The Think button is the quiet killer feature. Free users can tap it for harder questions — math proofs, code debugging, multi-step reasoning — and Luna spends more compute working through the answer. It's not unlimited (subject to abuse guardrails), but it brings reasoning capabilities that were previously locked behind Pro tier subscriptions.

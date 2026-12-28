@@ -203,7 +203,7 @@ canonical: "https://www.ai-tools-hq.com/blog/the-rise-of-agentic-marketing-workf
     <tr>
       <td style="padding: 12px 16px; border-bottom: 1px solid #eee;"><strong>Madgicx</strong></td>
       <td style="padding: 12px 16px; border-bottom: 1px solid #eee;">Meta Ads autonomous optimization</td>
-      <td style="padding: 12px 16px; border-bottom: 1px solid #eee;">From $45/month, or $32 billed annually (ad spend under $1,000)</td>
+      <td style="padding: 12px 16px; border-bottom: 1px solid #eee;">From $45 a month, or $32 a month billed annually (ad spend under $1,000)</td>
       <td style="padding: 12px 16px; border-bottom: 1px solid #eee;">DTC brands, agencies</td>
     </tr>
     <tr style="background: #f9f9f9;">
@@ -251,7 +251,7 @@ canonical: "https://www.ai-tools-hq.com/blog/the-rise-of-agentic-marketing-workf
 
 <p>A persistent misconception about agentic marketing workflows is that the goal is full autonomy. In our view it shouldn't be.</p>
 
-<p>The reason is straightforward: agents are excellent at execution, but humans are better at goal-setting, ethical judgment, and detecting when a situation falls outside the agent's training distribution.</p>
+<p>The reason is straightforward: agents are good at execution, but humans are better at goal-setting, ethical judgment, and detecting when a situation falls outside the agent's training distribution.</p>
 
 <p>The practical implication is that your agentic workflow design should actively include human checkpoints, particularly at the brief-input stage, the content-approval stage, and the budget-reallocation stage.</p>
 

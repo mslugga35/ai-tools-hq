@@ -16,7 +16,7 @@ GPT-5 is not just an incremental update. OpenAI's model introduces native comput
 >
 > **Price:** API (GPT-5.4): $2.50/M input, $15/M output | ChatGPT Plus: $20/mo | Pro: from $100/mo
 >
-> **Our take:** GPT-5 is a strong general-purpose AI model. The computer-use feature is genuinely transformative for agent workflows, and the context window makes it practical for enterprise-scale document analysis. But you'll pay for it — heavy API usage adds up fast, and Pro starts at $100 a month.
+> **Our take:** GPT-5 is a strong general-purpose AI model. In our view the computer-use feature matters for agent workflows, and the context window makes it practical for enterprise-scale document analysis. But you'll pay for it — heavy API usage adds up fast, and Pro starts at $100 a month.
 
 ## What's New in GPT-5
 
@@ -63,7 +63,7 @@ For content creation, marketing copy, and long-form analysis, GPT-5 is positione
 - Nuanced tone matching for brand-specific content
 - Following complex multi-constraint instructions
 
-## Computer-Use: The Game Changer
+## Computer-Use
 
 This is GPT-5's headline feature. Computer-use means you can tell GPT-5 to:
 
@@ -93,10 +93,7 @@ OpenAI has shut down GPT-5-mini, so don't build on it.
 | Capability | GPT-5.4 | Claude Opus 4.6 | Gemini Ultra |
 |-----------|---------|-----------------|--------------|
 | Computer-use | Native | Via tool-use | Limited |
-| Code generation | Excellent | Excellent | Very good |
-| Creative writing | Very good | Excellent | Good |
 | Cost efficiency | Moderate | Moderate | Ultra is a paid plan (from $99.99/mo) |
-| Agent workflows | Best | Very good | Good |
 
 **Bottom line:** In our view, GPT-5 is the pick for agentic work and computer-use, and Claude for creative tasks. The "best" model depends entirely on your use case.
 

@@ -88,7 +88,7 @@ Cursor doesn't just look at your current file. It understands your project's dep
 
 ### Model Flexibility
 
-You get access to Claude, GPT-5, Gemini, and other frontier models, and you can switch between them depending on the task. Need Claude's reasoning for a tricky architecture decision? Switch to it. Want GPT-5's speed for quick completions? Use that instead. The Auto mode picks a model for you on simpler tasks.
+Cursor lets you switch between models depending on the task. Check which models your plan includes. The Auto mode picks a model for you on simpler tasks.
 
 ### Strong Integration Ecosystem
 
@@ -126,15 +126,15 @@ Here's how Cursor stacks up against its two biggest competitors for [AI-assisted
 | **Best For** | Multi-file projects, heavy refactoring | Quick completions, GitHub-centric workflows | Complex reasoning, autonomous long tasks |
 | **Entry Paid Plan** | $8/mo (Plus) | $10/mo (Pro) | $20/mo (Claude Pro, billed monthly) |
 | **Higher Tiers** | $30 (Premium) / $100 (Super) / $200 (Ultra) per month | $39/mo (Pro+) | from $100/mo (Claude Max) |
-| **Team Plan** | $30, $100, or $200 per seat/mo | Check GitHub's current price | $25/user/mo billed monthly, or $20 billed yearly (Team) |
+| **Team Plan** | $30, $100, or $200 per seat/mo | $19 (Business) or $39 (Enterprise) per user/mo | $25/user/mo billed monthly, or $20 billed yearly (Team) |
 | **Code Completions** | Check your plan limits | Unlimited (paid plans) | Not applicable (chat/agent based) |
-| **Multi-File Editing** | Excellent (Composer + Agent) | Limited | Excellent (agent-based) |
+| **Multi-File Editing** | Yes (Composer + Agent) | Limited | Yes (agent-based) |
 | **Codebase Context** | Full project indexing | Current file + limited repo | Works across your repository |
 | **Agent Mode** | Yes (foreground + background) | Yes (coding agent creates PRs) | Yes (autonomous agent) |
 | **Autonomy Level** | Medium-High (guided agent) | Medium (PR-focused agent) | High (fully autonomous) |
 | **IDE Integration** | Is the IDE | VS Code, JetBrains, Neovim, etc. | VS Code, JetBrains, desktop app, web, terminal |
 | **Offline** | No (AI requires internet) | No (AI requires internet) | No (API-based) |
-| **Model Access** | Claude, GPT-5, Gemini, more | GPT-5, Claude, Gemini, more | Claude models only |
+| **Model Access** | Check which models your plan includes | GPT-5, Claude, Gemini, more | Claude models only |
 
 ### When to Pick Each
 

@@ -54,7 +54,7 @@ Gemini's writing improved throughout 2025, but it has a reputation for bullet-ha
 ## Coding Comparison
 
 ### Claude Strengths:
-- Exceptional at understanding requirements before writing code
+- Good at working out requirements before writing code, in our view
 - Multi-file refactoring with strong type safety awareness
 - Explains the *why* behind every code decision
 - Claude Code (CLI) handles terminal-native autonomous workflows
@@ -139,7 +139,7 @@ Claude is the better all-around AI assistant for most knowledge workers. Its wri
 
 Gemini wins where Google wins: search, Workspace integration, and media processing. For teams already in the Google ecosystem, Gemini may be the higher-leverage choice.
 
-The honest answer in 2026 is that both are excellent. The wrong choice is not using either.
+The honest answer in 2026 is that both are good choices, in our view. The wrong choice is not using either.
 
 
 [Compare more AI assistants →](/compare)

@@ -37,7 +37,7 @@ Before the list: we filtered by signal quality, not just hype. Criteria:
 
 ## 1. Framer AI Agents — Design Sites with AI on the Canvas
 
-**Price:** Free $0 / Basic $10 a month / Pro $30 a month / Enterprise custom; extra editors $20 a month each
+**Price:** Free $0 / Basic $10 a month / Pro $30 a month / Enterprise custom; extra editors $20 a month each (check whether billing is monthly or yearly)
 **Category:** Web Design / Website Building
 **Best for:** Designers and founders who want AI to handle the building while they direct the vision
 

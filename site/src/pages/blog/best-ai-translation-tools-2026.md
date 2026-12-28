@@ -13,7 +13,7 @@ faqs:
   - question: "Can AI translation tools maintain brand voice across languages?"
     answer: "Yes, but only if you invest in setup. Tools like DeepL and Phrase let you create glossaries (brand terms that should never be translated or should always be translated a specific way) and style guides (formal vs. casual tone per market). Without these, AI will translate accurately but inconsistently — your German site might sound formal while your Spanish site sounds casual. Expect to spend time on glossary setup for each language, then ongoing maintenance as your terminology evolves."
   - question: "How much do AI translation tools cost for a small business?"
-    answer: "DeepL's Individual plan is EUR 7.49 a month billed annually, and Team is EUR 24.99 per user per month billed annually (prices include VAT), each with monthly character limits. Lokalise lists plans from $149 a month (check the billing terms). Weglot website translation starts at EUR 15 a month. Smartling and Unbabel need a quote."
+    answer: "DeepL's Individual plan is EUR 7.49 a month billed annually, and Team is EUR 24.99 per user per month billed annually (prices include VAT), each with monthly character limits. Lokalise lists plans from $149 a month (check the billing terms). Weglot website translation starts at EUR 15 a month. Smartling prices by the word; ask for a quote for your volume. Unbabel needs a quote."
 ---
 
 Most businesses discover they need translation the hard way: they expand into a new market, run their website through Google Translate, and watch conversion rates crater because "Add to Cart" became something that sounds like a command to put things in a shopping basket in German. Or their Spanish support docs use formal verb conjugations that make the brand sound like a government agency.
@@ -34,7 +34,7 @@ This guide looks at four content types: marketing copy, technical documentation,
 | Tool | Category | Best For | Starting Price | Languages |
 |------|----------|----------|----------------|-----------|
 | **DeepL Pro** | General Translation | Business docs, marketing copy | EUR 7.49/mo billed annually | 100+ |
-| **Phrase** | Localization Platform | Software/app localization | 27/mo billed annually (Freelancer) | 500+ |
+| **Phrase** | Localization Platform | Software/app localization | 27 a month (check currency), billed annually (Freelancer) | 500+ |
 | **Smartling** | Enterprise Localization | Large-scale content operations | Custom | 150+ |
 | **Lokalise** | Dev-Friendly Localization | Agile teams, CI/CD integration | $149/mo (check billing terms) | 400+ (AI translation 100+) |
 | **Unbabel** | Human-in-the-Loop | Customer support, regulated content | No public price | 30+ |
@@ -55,7 +55,7 @@ DeepL is known for translations that read naturally rather than like machine out
 **Price:** The free plan allows 50,000 characters per user per month. Individual is EUR 7.49 a month billed annually (300,000 characters a month). Team is EUR 24.99 per user per month billed annually, with glossaries and team management. Prices include VAT. Enterprise pricing for SSO, advanced data security, and custom models.
 
 **Pros:**
-- Superior quality on European languages (German, French, Spanish, Dutch, Polish)
+- In our view, strong on European languages (German, French, Spanish, Dutch, Polish)
 - Document translation preserves formatting
 - Glossary and formality settings give real control
 - API is fast and well-documented
@@ -100,10 +100,10 @@ Smartling is built for companies that translate millions of words per month acro
 
 **Scale matters:** A company translating their entire help center (500+ articles) into 15 languages can set up automated workflows where new articles are translated soon after publication. Updates to existing articles trigger re-translation of only the changed sections. The system tracks what's current, what's stale, and what's pending across every language.
 
-**Price:** Ask Smartling for a quote. Cost depends on word volume, languages, and whether you use its linguists or the platform only.
+**Price:** Smartling prices by the word; ask for a quote for your volume. Cost also depends on languages and whether you use its linguists or the platform only.
 
 **Pros:**
-- Unmatched CMS and marketing tool integrations
+- CMS and marketing tool integrations
 - Neural MT with automatic quality estimation
 - Visual context — translators see where strings appear in your UI
 - Robust analytics on translation costs, quality, and turnaround time
@@ -127,7 +127,7 @@ Lokalise's documentation says it supports over 400 languages out of the box, wit
 **Price:** Explorer is listed at $149, Growth at $379, and Advanced at $1,049 a month (check whether that is monthly or annual billing), with a 14-day free trial. Enterprise pricing is by demo.
 
 **Pros:**
-- Best-in-class developer experience (CLI, API, SDK)
+- Developer tools (CLI, API, SDK)
 - Over-the-air translation updates (mobile apps update without app store release)
 - Branching support for parallel development
 - Clean, fast UI that translators actually enjoy using

@@ -148,7 +148,7 @@ Procare does not publish a price. Use its request-pricing form to get a quote.
 - Mature, stable platform trusted by large networks
 - Deep customization and API access for enterprise needs
 - Strong compliance and audit trail features
-- Excellent support for multi-location networks
+- Support for multi-location networks
 - Integrates well with accounting and payroll software
 
 ### Cons
@@ -187,7 +187,7 @@ Kangarootime does not publish a price. Contact its sales team for a quote.
 
 ### Pros
 - Simpler than enterprise solutions
-- Excellent mobile experience for staff and parents
+- Mobile experience for staff and parents
 - Designed for straightforward setup
 - Simple, uncluttered interface
 - Customer support available
@@ -212,7 +212,7 @@ In our opinion, Kangarootime is a good choice for small and mid-size centers tha
 ## 5. Playground: Modern Childcare Operations
 
 ### What It Does
-Playground is a newly designed platform built specifically for modern childcare operations. It combines enrollment, billing, attendance, and parent communication. Ask the maker who owns the product now and which AI features it includes.
+Playground is a platform for childcare operations. It combines enrollment, billing, attendance, and parent communication. Ask who owns it now and which AI features it includes.
 
 ### Key Features
 - **Enrollment workflow** for signup and follow-up
@@ -231,11 +231,11 @@ Check the maker's current price for Playground; we could not confirm one.
 - Modern, clean interface
 - Puts enrollment tools alongside daily operations
 - Good balance of features and simplicity
-- Parent app integration is seamless
-- Excellent for growth-focused centers
+- Includes parent communication
+- Aimed at growth-focused centers
 
 ### Cons
-- Newer platform with smaller customer base than Brightwheel or Procare
+- Ask who owns it now
 - Fewer integrations and API options
 - Limited reporting customization
 - Premium support and advanced features still being built out
@@ -247,7 +247,7 @@ Check the maker's current price for Playground; we could not confirm one.
 - Networks planning expansion and needing scalable infrastructure
 
 ### Our Verdict
-Playground is worth a look if you want a newer platform. The enrollment workflow can help centers struggling with follow-up and conversion. For centers focused on growth, it's worth comparing with Brightwheel.
+Playground is worth a look, but ask who owns it now. The enrollment workflow can help centers struggling with follow-up and conversion. For centers focused on growth, it can be compared with Brightwheel.
 
 ---
 
@@ -313,7 +313,7 @@ Kindertales does not publish a price. Request a demo and quote.
 - Strong focus on developmental tracking and parent communication
 - Meal planning tools are built in
 - Good for centers wanting to demonstrate developmental outcomes
-- Excellent for parent engagement around nutrition
+- Helps with parent communication around nutrition
 - Combines development, meals, and billing
 
 ### Cons
@@ -352,8 +352,8 @@ LineLeader, the new name of ChildcareCRM, focuses on enrollment management, lead
 LineLeader does not show a public price on its site. Ask the maker for a quote.
 
 ### Pros
-- Excellent for enrollment and lead management
-- Integrates seamlessly with major childcare platforms
+- Focused on enrollment and lead management
+- Integrates with major childcare platforms
 - Built specifically for childcare enrollment
 - Strong marketing automation features
 - A fit for growth-focused centers
@@ -386,7 +386,7 @@ Start with MyKidReports for parent communication (free Lite up to 5 children, th
 Brightwheel or Kangarootime are good starting points. Ask both for a demo and a quote and compare them.
 
 **If you have 100–300 children:**
-Choose between Brightwheel (if you want simplicity), Procare (if you need enterprise features), or Playground (if you want a modern platform).
+Choose between Brightwheel (if you want simplicity) and Procare (if you need enterprise features). If you look at Playground, ask who owns it now.
 
 **If you have 300+ children or multiple locations:**
 Procare Solutions is the standard choice. Brightwheel also scales well if your locations are independent.

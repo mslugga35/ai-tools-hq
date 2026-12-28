@@ -83,7 +83,7 @@ Prior to this, Cowork was only in the Frontier early-access program for select M
 
 ## Limitations
 
-Honest take: Cowork is impressive but not magic.
+Honest take: Cowork looks useful but is not magic.
 
 - **Setup time matters.** Skills need to be written carefully — vague instructions produce vague results.
 - **Not a Copilot killer.** For creative work (writing, code), the chat interface is still better.
@@ -100,7 +100,7 @@ Access to Cowork comes with Microsoft 365 Copilot, but Cowork may be billed by u
 | Plan | Price |
 |---|---|
 | Microsoft 365 Copilot Business (billed monthly) | $25.20/user/month |
-| Microsoft 365 Copilot Business (billed yearly) | $18/user/month as a first-year promo through December 31, 2026; regular price $21 |
+| Microsoft 365 Copilot Business (billed yearly) | $21/user/month regular; $18 promo until December 31, 2026 |
 | Copilot Cowork usage | Check how it is billed |
 
 To get Copilot Cowork, you need a qualifying Microsoft 365 Business or Enterprise plan plus the Copilot add-on.

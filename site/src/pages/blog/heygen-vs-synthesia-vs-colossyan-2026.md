@@ -109,7 +109,7 @@ LMS/SCORM export matters for enterprise L&D teams, so confirm which plan include
 
 ### Custom AI Avatars
 
-All three let you create a custom avatar by recording a short video of yourself. Recording requirements, plan limits, and add-on costs differ, so check each maker's current terms before you choose.
+HeyGen, Synthesia, and Colossyan let you create a custom avatar by recording a short video of yourself. Recording requirements, plan limits, and add-on costs differ, so check each maker's current terms before you choose.
 
 ---
 

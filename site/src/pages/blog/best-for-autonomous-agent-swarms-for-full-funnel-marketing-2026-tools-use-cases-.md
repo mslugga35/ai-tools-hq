@@ -58,7 +58,6 @@ harbor: true
 
 <p><strong>Creator note:</strong> Curated lists only help if they’re actually useful. We’re focused on practical swarm patterns, where teams can start in 2026 without waiting for a “perfect” platform.</p>
 
-<img src="https://www.ai-tools-hq.com" alt="AI Tools HQ" style="width: 280px; min-width: 280px; max-width: 280px; height: auto; border-radius: 8px; margin: 10px 5px; display: inline-block; object-fit: cover;">
 
 <h2>What Autonomous Agent Swarms for Full-Funnel Marketing Actually Do in 2026</h2>
 <p>In 2026, <strong>Autonomous Agent Swarms for Full-Funnel Marketing</strong> are best understood as <strong>coordinated specialists</strong> that execute funnel tasks in sequence (and sometimes in parallel). Instead of one agent doing “everything,” a swarm splits work into smaller, testable steps.</p>

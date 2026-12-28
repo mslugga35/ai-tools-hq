@@ -60,7 +60,7 @@ The learning curve looks minimal. Custom fields, board templates, and status aut
 **Free Trial:** No general paid trial is shown; start with the free plan  
 **Best AI Feature:** ClickUp AI that writes task descriptions, summaries, and standing meeting agendas
 
-ClickUp is what you get when a startup decides to integrate AI from the ground up instead of bolting it on later. It's ambitious, occasionally chaotic, and shockingly effective once you commit to its worldview.
+ClickUp is what you get when a startup decides to integrate AI from the ground up instead of bolting it on later. It's ambitious, occasionally chaotic, and in our view effective once you commit to its worldview.
 
 We researched ClickUp's AI features. The killer feature looks like AI writing: feed it a voice note or bullet points, and it is designed to generate a complete task description with acceptance criteria, linked resources, and priority.
 
@@ -103,7 +103,7 @@ The downside: Asana feels designed for people with clear processes and clear rep
 
 **Pros:**
 - Risk detection aims to catch problems before they become emergencies
-- Portfolio-level view is unmatched for leadership visibility
+- Portfolio-level view for leadership visibility
 - Native task dependencies
 - Integrations with Slack and Microsoft Teams
 
@@ -119,19 +119,19 @@ The downside: Asana feels designed for people with clear processes and clear rep
 ## 4. Notion AI — Best for Knowledge-Heavy Teams
 
 **Price:** Notion AI comes with the Business plan, $20 per seat a month (no separate add-on). Notion says yearly billing saves up to 20%.  
-**Free Trial:** Notion Core is free; full AI needs the Business plan  
+**Free Trial:** Free plan with a limited AI trial; full AI needs the Business plan  
 **Best AI Feature:** Context-aware Q&A that searches your entire workspace
 
 Notion isn't a project management tool. It's a workspace. That's why Notion AI is in this list—because knowledge-heavy teams (content, research, product) spend more time searching for information than moving tickets.
 
-We researched Notion AI for content teams. The game-changer looks like the AI search that is designed to understand context. Ask "what was our decision on headings in Q1?" and it is meant to return the relevant conversations.
+We researched Notion AI for content teams. The feature that stands out to us is the AI search, which is designed to understand context. Ask "what was our decision on headings in Q1?" and it is meant to return the relevant conversations.
 
 The AI also generates table summaries and meeting notes automatically if you use the database structure. It can also summarize things like competitor research, though AI summaries need editing.
 
 Notion doesn't have task dependencies, resource leveling, or timeline forecasting. It's not trying to be a PM tool. But if your team's bottleneck is "I can't find the right context," Notion AI may solve that problem without switching to a dedicated PM platform.
 
 **Pros:**
-- AI Q&A is genuinely useful for institutional knowledge retrieval
+- AI Q&A for finding institutional knowledge
 - Database summaries can speed up report writing
 - Flexible enough to be part of a larger toolkit (Notion + Monday + Slack)
 
@@ -258,7 +258,7 @@ Taskade's pricing is per workspace, not per person, which can work well for smal
 The trade-off: Taskade looks less suited to larger teams. There's no portfolio view, no resource planning, no advanced dependencies. But if you're small and you want AI to remove admin friction, Taskade is underrated.
 
 **Pros:**
-- Team-based pricing is a game changer for small teams
+- Team-based pricing can suit small teams
 - Slack integration
 - Free tier is legitimately useful; not a crippled demo
 - Mobile app available

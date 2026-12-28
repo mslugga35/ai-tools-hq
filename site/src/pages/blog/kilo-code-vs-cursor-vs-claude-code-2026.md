@@ -42,7 +42,7 @@ All three are legitimately good. The right one depends on what you care about mo
 | **Team billing** | ✅ $15/user/mo | ✅ (check current price) | ✅ $25/seat/mo ($20/seat/mo billed yearly) |
 | **Open source** | ✅ GitHub (MIT) | ❌ Proprietary | ❌ Proprietary |
 | **Offline / local models** | ✅ Via Ollama | ❌ | ❌ |
-| **Extended reasoning** | ✅ (depends on model) | ❌ | ✅ Native |
+| **Extended reasoning** | Depends on model | Depends on model | ✅ Native |
 
 ---
 
@@ -122,7 +122,7 @@ Kilo Code also lives in VS Code, which is a real advantage over Claude Code, whi
 
 For hard problems — debugging a non-obvious race condition, designing a complex data model, explaining why a distributed system is misbehaving — Claude Code's extended thinking is a real strength.
 
-Kilo Code with Claude models via API gets close (same underlying model), but without the extended thinking mode and sub-agent parallelism that Claude Code supports natively.
+Kilo Code with Claude models via API uses the same underlying models, so reasoning depends on the model and settings you choose. Claude Code's built-in sub-agents are the difference we would weigh.
 
 **Winner: Claude Code**
 

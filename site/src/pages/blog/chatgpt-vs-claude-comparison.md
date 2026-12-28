@@ -23,14 +23,14 @@ ChatGPT and Claude are the two leading AI assistants. But which one should you u
 
 | Category | Winner | Why |
 |----------|--------|-----|
-| Coding | **ChatGPT** | Code Interpreter can run code |
+| Coding | **Tie** | Try both on your own code |
 | Writing | **Claude** | Our preference for long-form drafts |
 | Reasoning | **Claude** | Our preference for analyzing documents |
 | Speed | **Not compared** | Response speed depends on plan, model, and load |
 | Free Tier | **Tie** | Both offer free options |
 | Price | **Tie** | Both paid personal plans are $20 a month, billed monthly |
 
-**Bottom line:** ChatGPT for code execution and its wider feature set. Claude, in our view, for long documents and long-form writing.
+**Bottom line:** ChatGPT for its wider feature set. Claude, in our view, for long documents and long-form writing.
 
 ---
 
@@ -49,7 +49,7 @@ Both entry-level paid plans cost $20 a month when billed monthly.
 ## Coding Comparison
 
 ### ChatGPT Strengths:
-- Code interpreter can run code
+- Code Interpreter
 - Wide programming language support
 - Debugging help
 
@@ -58,7 +58,7 @@ Both entry-level paid plans cost $20 a month when billed monthly.
 - Refactoring help
 - Handling large codebases
 
-**Edge: ChatGPT** (it can execute code with Code Interpreter)
+**Edge: Tie** (try both on your own code)
 
 ---
 
@@ -120,10 +120,8 @@ How much text each assistant can hold at once depends on the model and plan, so 
 ## Which Should You Choose?
 
 **Choose ChatGPT if you:**
-- Write code frequently
 - Need image generation
 - Want custom GPTs
-- Need code execution
 
 **Choose Claude if you:**
 - Write long-form content

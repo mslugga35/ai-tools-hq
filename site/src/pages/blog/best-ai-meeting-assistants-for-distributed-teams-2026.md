@@ -30,9 +30,9 @@ harbor: true
     <td style="padding:10px; border:1px solid #e5e7eb; vertical-align:top;">
       <strong>Where to compare</strong>
       <ul>
-        <li>Use our <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/tools" target="_blank"><strong>AI tools directory</strong></a> to browse meeting and productivity tools</li>
-        <li>Run quick comparisons on <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/compare" target="_blank"><strong>Compare</strong></a></li>
-        <li>Want writing-adjacent workflows? See <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/best/ai-writing-tools" target="_blank"><strong>Best AI writing tools</strong></a></li>
+        <li>Use our <a href="https://www.ai-tools-hq.com/tools" target="_blank"><strong>AI tools directory</strong></a> to browse meeting and productivity tools</li>
+        <li>Run quick comparisons on <a href="https://www.ai-tools-hq.com/compare" target="_blank"><strong>Compare</strong></a></li>
+        <li>Want writing-adjacent workflows? See <a href="https://www.ai-tools-hq.com/best/ai-writing-tools" target="_blank"><strong>Best AI writing tools</strong></a></li>
       </ul>
     </td>
   </tr>
@@ -102,10 +102,10 @@ harbor: true
 <p>If you’re comparing meeting assistants alongside broader <em>ai tools best ai tools ai software ai tool reviews ai alternatives</em>, Otter is a strong baseline to test against alternatives that emphasize either deeper integrations or stronger admin controls.</p>
 
 <p style="margin-top:14px;">
-  <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/tools" target="_blank"><strong>Browse meeting-related tools in our directory</strong></a> and compare options side by side.
+  <a href="https://www.ai-tools-hq.com/tools" target="_blank"><strong>Browse meeting-related tools in our directory</strong></a> and compare options side by side.
 </p>
 
-<a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab" target="_blank">
+<a href="https://www.ai-tools-hq.com" target="_blank">
   <img src="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab" alt="AI Tools HQ" style="width: 280px; min-width: 280px; max-width: 280px; height: auto; border-radius: 8px; margin: 10px 5px; display: inline-block; object-fit: cover;">
 </a>
 
@@ -153,7 +153,7 @@ harbor: true
 <p>This is where many “best AI meeting assistant” lists fall short. We keep our focus on what distributed teams actually need in 2026, so you don’t buy a tool that works only in demos.</p>
 
 <p style="margin-top:14px;">
-  If you want to compare across productivity categories, start with our <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/category/productivity" target="_blank"><strong>productivity category</strong></a>.
+  If you want to compare across productivity categories, start with our <a href="https://www.ai-tools-hq.com/category/productivity" target="_blank"><strong>productivity category</strong></a>.
 </p>
 
 <h2>How to choose the right tool: a distributed-team decision framework</h2>
@@ -174,13 +174,13 @@ harbor: true
 
 
 <p style="margin-top:14px;">
-  After you shortlist, you can cross-check categories and related tools using <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/tools" target="_blank"><strong>our tool directory</strong></a> and <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/compare" target="_blank"><strong>side-by-side comparisons</strong></a>.
+  After you shortlist, you can cross-check categories and related tools using <a href="https://www.ai-tools-hq.com/tools" target="_blank"><strong>our tool directory</strong></a> and <a href="https://www.ai-tools-hq.com/compare" target="_blank"><strong>side-by-side comparisons</strong></a>.
 </p>
 
 <h2>Alternatives to consider if you need something beyond meeting capture</h2>
 <p>Some distributed teams want “meeting intelligence,” others want “meeting outputs” that plug into existing documentation and writing workflows. That’s why we encourage considering related tools as alternatives.</p>
 
-<p>If your team spends time turning meeting notes into documents, you may benefit from pairing a meeting assistant with strong writing tooling. Our directory includes <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/best/ai-writing-tools" target="_blank"><strong>Best AI writing tools</strong></a> that can help turn summaries into clean internal updates.</p>
+<p>If your team spends time turning meeting notes into documents, you may benefit from pairing a meeting assistant with strong writing tooling. Our directory includes <a href="https://www.ai-tools-hq.com/best/ai-writing-tools" target="_blank"><strong>Best AI writing tools</strong></a> that can help turn summaries into clean internal updates.</p>
 
 <ul>
   <li><strong>Alternative approach</strong>: meeting assistant for capture, then a writing tool for polishing summaries into team-ready docs</li>
@@ -213,5 +213,5 @@ harbor: true
 <h2>Conclusion</h2>
 <p><strong>Best AI Meeting Assistants for Distributed Teams 2026</strong> comes down to practical output, not buzzwords. We recommend choosing tools that deliver accurate transcripts, actionable summaries, and pricing clarity that matches distributed meeting volume, then validating with a short pilot.</p>
 
-<p>If you want to move quickly, use our <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/tools" target="_blank"><strong>AI tools directory</strong></a> and <a href="https://outgoing-oyster-428.convex.cloud/api/storage/d8a51b25-e421-43ac-9b56-cbed47f126ab/compare" target="_blank"><strong>compare</strong></a> workflow to shortlist tools and find the best fit for your distributed team in 2026. And if you know an AI tool we should review, send us the name and website through our contact page so we can add honest, research-based coverage.</p>
+<p>If you want to move quickly, use our <a href="https://www.ai-tools-hq.com/tools" target="_blank"><strong>AI tools directory</strong></a> and <a href="https://www.ai-tools-hq.com/compare" target="_blank"><strong>compare</strong></a> workflow to shortlist tools and find the best fit for your distributed team in 2026. And if you know an AI tool we should review, send us the name and website through our contact page so we can add honest, research-based coverage.</p>
       

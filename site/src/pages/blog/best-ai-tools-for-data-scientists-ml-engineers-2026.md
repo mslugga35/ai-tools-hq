@@ -41,7 +41,7 @@ This guide covers tools across the complete ML lifecycle—from notebook develop
 
 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 24px; border-radius: 8px; color: white; margin: 24px 0;">
   <h3 style="margin-top: 0; color: white;">Why Weights & Biases is Our Top Pick</h3>
-  <p>Weights & Biases solves the hardest problem in data science: reproducibility and collaboration. W&B makes it easy to compare 50 model runs, drill into hyperparameter trade-offs, and share findings with non-technical stakeholders via interactive dashboards. There is a free plan (up to 5 model seats, 5 GB of storage a month), and Pro starts from $60 a month, billed monthly. For teams moving from "notebooks on laptops" to "production ML systems," in our view this is the most valuable tool on this list.</p>
+  <p>In our view, Weights & Biases tackles a hard problem in data science: reproducibility and collaboration. W&B makes it easy to compare 50 model runs, drill into hyperparameter trade-offs, and share findings with non-technical stakeholders via interactive dashboards. There is a free plan (up to 5 model seats, 5 GB of storage a month), and Pro starts from $60 a month, billed monthly. For teams moving from "notebooks on laptops" to "production ML systems," in our view this is the most valuable tool on this list.</p>
 </div>
 
 ---
@@ -68,6 +68,8 @@ Beyond experiment tracking, W&B's integrations connect to your entire ML stack: 
 - **Free**: $0, up to 5 model seats and 5 GB of storage a month.
 - **Pro**: from $60 a month, billed monthly (not priced per user), up to 10 model seats.
 - **Enterprise**: custom pricing.
+
+Weights & Biases' pricing page now redirects to CoreWeave.
 
 **Pros**
 
@@ -98,7 +100,7 @@ If you have massive datasets (100GB+), work with diverse data types (structured 
 
 **Key Features**
 
-- **Unified workspace**: SQL, Python, and R notebooks in one interface; seamless data access across tables, files, and streams.
+- **Unified workspace**: SQL, Python, and R notebooks in one interface; data access across tables, files, and streams.
 - **AutoML**: Upload a CSV or table, select target column, and get baseline models (XGBoost, LightGBM, neural networks) ranked by performance in minutes. No manual hyperparameter tuning.
 - **Feature Store**: Define features once (transformations, aggregations, point-in-time joins), reuse across experiments and models. Prevents "features computed differently in dev vs. production" bugs.
 - **Model Training**: Distributed training on 100+ GPU cluster. Handles batch normalization, gradient aggregation, and checkpoint management automatically.
@@ -112,7 +114,7 @@ If you have massive datasets (100GB+), work with diverse data types (structured 
 
 **Pros**
 
-- Scales data + ML seamlessly; load 500GB dataset and train on the full dataset without sampling.
+- Scales data and ML together; load 500GB dataset and train on the full dataset without sampling.
 - Feature Store prevents common ML bugs: feature leakage, train-test skew, feature drift.
 - Delta Lake gives you ACID transactions on data lakes; much safer than raw Parquet files.
 - AutoML gives you a quick baseline to compare manual work against.
@@ -144,27 +146,26 @@ Copilot doesn't replace data scientists; it eliminates boilerplate. The real win
 - **Test generation**: Generates unit tests for functions; helps catch edge cases you'd miss.
 - **Refactoring suggestions**: Highlights inefficient or repetitive code; suggests improvements.
 - **30+ language support**: Works in Python, R, SQL, JavaScript, and 25+ other languages.
-- **IDE integration**: Seamless integration into VS Code, JupyterLab, PyCharm, Sublime, and other editors.
+- **IDE integration**: Works in VS Code, JupyterLab, PyCharm, Sublime, and other editors.
 
 **Pricing**
 
 - **Pro**: $10 a month per user.
-- **Business (Team)**: GitHub's plans page does not show a price; contact GitHub sales.
+- **Business**: $19 per user per month. **Enterprise**: $39 per user per month.
 - **Free tier**: GitHub Copilot Free (limited suggestions, 2,000 completions/month).
 
-Individual data scientists can start on Free or Pro; teams can ask GitHub about Business.
+Individual data scientists can start on Free or Pro; teams can look at Business.
 
 **Pros**
 
 - Fast way to write boilerplate code and cut down on typing.
-- Remarkably accurate for pandas, numpy, scikit-learn, and matplotlib code.
-- Works offline (local model option available).
+- Useful for pandas, numpy, scikit-learn, and matplotlib code, in our view.
 - Auto-generates docstrings and type hints, improving code quality without extra effort.
 - Team licensing includes usage analytics and centralized billing.
 
 **Cons**
 
-- Requires GitHub account; not compatible with other Git platforms (GitLab, Gitea).
+- Requires a GitHub account.
 - Less effective at novel algorithms or domain-specific logic; better for known patterns.
 - Generates code that matches training data; sometimes outdated library syntax or suboptimal patterns.
 - Privacy concerns: Copilot is trained on public repos; some enterprises restrict usage.
@@ -202,7 +203,7 @@ If you work with custom deep learning architectures (transformers, GANs, diffusi
 **Pros**
 
 - PyTorch Lightning cuts boilerplate while keeping the flexibility of raw PyTorch.
-- Seamless scaling: code runs identically on 1 GPU and 100 nodes (just change distributed backend flag).
+- Scaling: Lightning says code runs identically on 1 GPU and 100 nodes (just change distributed backend flag).
 - Cloud GPUs on demand, without setting up your own infrastructure.
 - Experiment tracking automatically integrated; no extra logging code needed.
 - Deployment is one command; no Docker, Kubernetes, or infrastructure expertise required.
@@ -245,7 +246,7 @@ Hex bridges the gap between Jupyter notebooks (powerful but hard to share) and B
 
 **Pros**
 
-- Best-in-class collaboration; real-time editing beats email attachments or Slack screenshots by orders of magnitude.
+- Real-time editing is easier to share than email attachments or screenshots, in our view.
 - Interactive elements let non-technical stakeholders explore data without learning Python.
 - No setup required; runs in browser with zero infrastructure.
 - Version control and commenting reduce back-and-forth iterations dramatically.
@@ -266,14 +267,14 @@ Hex bridges the gap between Jupyter notebooks (powerful but hard to share) and B
 
 **What It Does**
 
-Gretel generates synthetic data that's realistic and privacy-safe. Feed Gretel real customer data (PII, financial records, health data), and it learns the patterns, then generates new data that preserves statistical properties but contains no real individuals. This solves multiple problems: sharing sensitive datasets without GDPR/HIPAA violations, augmenting small datasets for training, and testing ML models on "realistic fake data" instead of holding out real customers.
+Gretel generates synthetic data: it learns patterns from real data and creates new records. It may help with privacy reviews; confirm with your privacy team.
 
 Gretel has described its models as using differential privacy, which is meant to limit what can be learned about any one record. No method removes all risk, so have your privacy team review synthetic data before you share it.
 
 **Key Features**
 
-- **Synthetic data generation**: Learn patterns from real data, generate unlimited synthetic records with identical statistical distribution.
-- **Differential privacy**: Mathematically proven privacy guarantees; synthetic data can't be reverse-engineered to recover real records.
+- **Synthetic data generation**: Learn patterns from real data, generate synthetic records, then check how closely they match your data.
+- **Differential privacy**: Ask which privacy settings are available and what they cover.
 - **Data quality metrics**: Evaluate synthetic data quality via similarity scores, distribution matching, and downstream ML model accuracy.
 - **PII detection and masking**: Auto-detect personally identifiable information; redact or mask before synthesis.
 - **Tabular and text data**: Handle structured data (tables) and unstructured data (text, descriptions).
@@ -286,10 +287,10 @@ Gretel does not currently show a public price. Its website now redirects to an N
 **Pros**
 
 - Combines synthetic data generation with differential privacy.
-- Solves GDPR/HIPAA compliance challenges by eliminating need to share real data.
+- May help with privacy reviews; confirm with your privacy team.
 - Synthetic data is designed to preserve the statistical properties of real data; check quality metrics for your own use case.
 - Data augmentation can enlarge a training set without collecting more real data.
-- PII detection and masking prevent accidental leaks during synthesis.
+- PII detection and masking can help catch personal data before synthesis.
 
 **Cons**
 
@@ -297,7 +298,7 @@ Gretel does not currently show a public price. Its website now redirects to an N
 - Synthetic data quality degrades for rare events or long-tail distributions.
 - Less mature than other tools on this list; smaller community and fewer open integrations.
 
-**Best for:** Organizations working with sensitive data (financial, healthcare, PII) that need to share datasets with partners, regulators, or open-source communities without GDPR/HIPAA violations. Also useful for data augmentation in ML training when real data is scarce.
+**Best for:** Organizations working with sensitive data (financial, healthcare, PII) that are looking at synthetic data for sharing or testing; confirm with your privacy team first. Also useful for data augmentation in ML training when real data is scarce.
 
 ---
 
@@ -307,7 +308,7 @@ Gretel does not currently show a public price. Its website now redirects to an N
 
 Deepnote is a browser-based notebook designed as a modern Jupyter replacement. You write Python, SQL, or R in cells, visualize outputs, and collaborate in real-time. The "AI features" angle: Deepnote has built-in AI that generates code completions, suggests visualizations based on your data, and answers questions about your analysis directly in the notebook.
 
-Deepnote is lighter-weight than Hex (no interactive elements or app building) but heavier-featured than Jupyter. It focuses on the core notebook experience: code execution, visualization, collaboration, and sharing. There is a free plan with limits (up to 3 editors and 5 projects); you pay when you need more.
+Deepnote is lighter-weight than Hex but heavier-featured than Jupyter. It focuses on the core notebook experience: code execution, visualization, collaboration, and sharing. There is a free plan with limits (up to 3 editors and 5 projects); you pay when you need more.
 
 **Key Features**
 
@@ -326,6 +327,8 @@ Deepnote is lighter-weight than Hex (no interactive elements or app building) bu
 - **Team**: $49 per editor per month, billed monthly.
 - **Enterprise**: custom pricing.
 
+Weights & Biases' pricing page now redirects to CoreWeave.
+
 Check whether the free limits fit your work before you upgrade.
 
 **Pros**
@@ -333,7 +336,7 @@ Check whether the free limits fit your work before you upgrade.
 - The free plan costs nothing to start.
 - AI code generation works inside the notebook, with context that includes your data.
 - Real-time collaboration without the complexity of self-hosting JupyterHub.
-- SQL integration is seamless; no pandas boilerplate needed.
+- SQL is built in; less pandas boilerplate.
 - Scheduled runs and webhooks enable light automation (no need for Airflow for simple cron jobs).
 
 **Cons**
@@ -377,7 +380,7 @@ The real power: you can grab a pre-trained model that took a large lab far more 
 - Core libraries are free and open-source, with little vendor lock-in.
 - Largest community of ML researchers and engineers; papers, blog posts, code all published to Hub.
 - Fine-tuning is trivial: load model, add data, run training script (3–5 lines).
-- Model Hub has excellent documentation and community discussions; usually faster to get answers than Google.
+- Model Hub has excellent documentation and community discussions; useful for finding answers.
 - Basic CPU Spaces are free, which suits prototyping and sharing work.
 
 **Cons**
@@ -403,13 +406,13 @@ Here's how a team of 3 data scientists might use these tools in 2026:
 
 4. **Weights & Biases** (throughout): Experiment dashboard compares 20 model runs side-by-side. Hyperparameter sweep identifies which knobs matter. Reports share findings with product team and stakeholders.
 
-5. **Gretel** (optional): If working with sensitive data, generate synthetic dataset for team collaboration and external sharing without privacy violations.
+5. **Gretel** (optional): If working with sensitive data, generate a synthetic dataset for team collaboration, and confirm with your privacy team before you share it.
 
 6. **Databricks** (if scaling): For 100GB+ datasets or real-time serving, use Databricks Feature Store to manage features and Databricks Model Serving for production inference.
 
 7. **Hugging Face Spaces** (deployment): Deploy final model as interactive web app for stakeholders to test. One click; no DevOps needed.
 
-This workflow cuts down on infrastructure management, boilerplate coding, and experiment tracking chaos. Each tool does one thing exceptionally well; they compose together with minimal friction.
+This workflow cuts down on infrastructure management, boilerplate coding, and experiment tracking chaos. Each tool has a clear job.
 
 ---
 
@@ -417,7 +420,7 @@ This workflow cuts down on infrastructure management, boilerplate coding, and ex
 
 The ML tools landscape in 2026 is more mature and pragmatic than it was 2–3 years ago. The hype around "AutoML will replace data scientists" has faded; teams now understand that AutoML is a useful starting point, not a replacement for human judgment. The best teams use tools strategically: offload the boring stuff (boilerplate, hyperparameter search, infrastructure) to automation, then spend their brainpower on the hard problems (feature engineering, model validation, shipping systems that work in production).
 
-The 8 tools above represent the cutting edge of what works in practice. Pick the ones that solve your specific pain points—don't try to adopt all of them at once. A team might start with Hex + GitHub Copilot (collaboration + coding speed), add Weights & Biases when they have 20+ experiments to compare, and bring in Databricks only when they're working with terabyte-scale data.
+The 8 tools above are our shortlist. Pick the ones that solve your specific pain points—don't try to adopt all of them at once. A team might start with Hex + GitHub Copilot (collaboration + coding speed), add Weights & Biases when they have 20+ experiments to compare, and bring in Databricks only when they're working with terabyte-scale data.
 
 The underlying philosophy: use tools to eliminate friction, not to impress people on Twitter.
 

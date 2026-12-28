@@ -52,7 +52,7 @@ Mitchell 1 is the industry standard for diagnostic repair information, combining
 - **Video Guides**: Step-by-step repair videos for common procedures reduce tech training overhead
 - **Mobile Access**: Technicians access procedures on tablet or phone directly at the lift
 - **Parts Pricing**: Real-time parts cost lookup to help quote jobs accurately
-- **Shop Reports**: Management dashboards showing diagnostic time saved, labor hours, and technician efficiency metrics
+- **Shop Reports**: Management dashboards showing labor hours and technician efficiency metrics
 
 ### Pricing
 Mitchell 1 does not show a public price. Ask the maker for a quote. Its website offers a free demo. Implementation requires staff comfort with digital workflows.
@@ -60,7 +60,7 @@ Mitchell 1 does not show a public price. Ask the maker for a quote. Its website 
 ### Pros
 - Fastest path to OEM repair data without expensive physical manuals
 - Can help shorten diagnostic work
-- Excellent for training junior technicians on complex systems
+- Useful for training junior technicians on complex systems
 - Mobile app keeps information at the point of work
 
 ### Cons
@@ -207,7 +207,7 @@ ALLDATA is a subscription database of OEM repair procedures, wiring diagrams, te
 
 ### Key Features
 - **Complete OEM Library**: Wiring diagrams, technical service bulletins, recall information, and component diagrams for all major brands
-- **Hybrid Search**: Search by part number, symptom, or component; AI suggests related service bulletins
+- **Search**: Search by part number, symptom, or component
 - **Multi-Brand Coverage**: Single subscription covers all domestic and import brands in one interface
 - **Mobile Access**: Works on phones and tablets with offline download capability for shops with poor internet
 - **Shop Notes**: Technicians annotate procedures with shop-specific tricks and time savers

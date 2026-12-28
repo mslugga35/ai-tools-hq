@@ -67,10 +67,10 @@ Climate FieldView is priced per year, not per acre. The Basic plan is $0. The Pl
 ### Pros
 
 - Satellite imagery built into the platform
-- Seamless sync with major equipment manufacturer APIs
+- Syncs with major equipment manufacturers' data
 - Works with your field data history
 - Aimed at operations of many sizes, including large ones
-- Exceptional mobile app for field scouts and operators
+- Mobile app for field scouts and operators
 - Variable rate application prescriptions can help you target inputs
 
 ### Cons
@@ -119,7 +119,7 @@ Bushel Farm Lite is $199 per year and Bushel Farm Essentials is $599 per year, b
 
 - Published yearly pricing
 - Interface built around everyday farm records
-- Excellent mobile app with offline functionality
+- Mobile app with offline use
 - Keeps your farm records in one place
 - Great for detailed record-keeping and profitability analysis
 - 30-day free trial
@@ -193,7 +193,7 @@ We found no public price for Granular. Ask the maker for a quote.
 
 ### Our Verdict
 
-Granular is the Ferrari of farm management platforms—powerful and sophisticated. If you're managing 10,000+ acres across multiple locations and need real-time equipment integration with prescriptive analytics, Granular delivers unmatched capabilities. For smaller operations, the complexity may not be worth it. Smaller farms may be better served by Bushel Farm and specialized tools like FieldView.
+In our view, Granular is aimed at large operations. If you are managing 10,000+ acres across multiple locations and want equipment data and prescriptive analytics in one place, ask for a demo. Smaller farms may be better served by Bushel Farm and tools like FieldView.
 
 ---
 
@@ -276,7 +276,7 @@ Taranis does not list a public price. Ask the maker for a quote, including any c
 - Can reduce the time spent walking fields
 - Early detection can help limit yield loss
 - Multi-spectral imaging detects stress before visual symptoms
-- Excellent mobile app with field-level detail
+- Mobile app with field-level detail
 - Variable rate recommendations reduce pesticide and fungicide costs
 
 ### Cons
@@ -306,38 +306,34 @@ In our opinion, Taranis is a strong choice for aggressive disease and pest manag
 
 ### What It Does
 
-Bushel is a grain marketing and farm payments platform that helps farmers optimize grain sales, manage crop contracts, and handle payments. It combines grain price intelligence, contract management, and integrated payment processing to help farmers capture better margins and manage cash flow.
+Bushel is a grain marketing and farm payments platform that helps farmers optimize grain sales, manage crop contracts, and handle payments. It combines grain price intelligence, contract management, and integrated payment processing to help farmers capture better margins.
 
 ### Key Features
 
 - **Price aggregation** – Real-time bids from multiple buyers (elevators, processors, exporters)
 - **Contract management** – Digital contracts with transparent terms and conditions
 - **Logistics coordination** – Schedule deliveries and manage transportation
-- **Payment processing** – Integrated payment settlement with cash advancement options
+- **Payment processing** – Integrated payment settlement
 - **Market intelligence** – Historical price analysis and forecasting
-- **Working capital** – Advance payments against stored grain (financing)
 - **Mobile app** – Manage grain sales and logistics from the field
 - **Reporting** – Export sales history and profitability by crop and buyer
 
 ### Pricing
 
-Bushel lists plans called Rainfall, Lite, and Essentials. Check the maker's current price, and ask about any transaction fees or financing rates before you sign up.
+Check Bushel's current price for grain marketing and payments.
 
 ### Pros
 
 - Offers tiered plans
 - Keeps contracts and payments in one place
 - Helps farmers access multiple buyers without extra sales calls
-- Working capital options improve cash flow during crop year
 - Integrates with banking and accounting systems
 - Mobile app makes remote grain sales possible
-- Community features connect farmers with other sellers
 
 ### Cons
 
 - Pricing advantage varies by location and crop type
 - Not all elevators and buyers use Bushel
-- Any financing you use adds interest cost
 - Volume discounts on grain bids may be lower than direct relationships
 - Requires education on contract terms and pricing strategies
 
@@ -345,13 +341,12 @@ Bushel lists plans called Rainfall, Lite, and Essentials. Check the maker's curr
 
 - Grain farmers selling corn, soybeans, or wheat
 - Operations seeking better marketing margins
-- Farmers needing working capital during crop year
 - Young and beginning farmers without established buyer relationships
 - Operations with unpredictable cash flow
 
 ### Our Verdict
 
-Bushel isn't a production tool, but it directly impacts profitability through better grain sales and pricing. If you're a grain farmer selling to elevators, Bushel should be in your workflow. Access to bids without extra work can be valuable. If you're seeking working capital, compare the terms with your bank's. The key is education: farmers who understand pricing strategies and contract terms capture maximum value.
+Bushel isn't a production tool, but it directly impacts profitability through better grain sales and pricing. If you're a grain farmer selling to elevators, Bushel should be in your workflow. Access to bids without extra work can be valuable. The key is education: farmers who understand pricing strategies and contract terms capture maximum value.
 
 ---
 
@@ -380,7 +375,7 @@ AgriWebb's price depends on how many animals you manage. It lists Essentials, Co
 
 - Purpose-built for livestock farmers and ranchers
 - Strong mobile app for field-based tracking
-- Excellent veterinary and health record integration
+- Veterinary and health records
 - Helps optimize feed costs and animal welfare
 - Supports multiple livestock types (cattle, sheep, goats, pigs)
 - Strong support for rotational grazing and pasture management
@@ -403,7 +398,7 @@ AgriWebb's price depends on how many animals you manage. It lists Essentials, Co
 
 ### Our Verdict
 
-In our opinion, AgriWebb is a strong livestock management platform, especially if you're in the Southern Hemisphere. US farmers may find it less locally integrated than platforms developed for North American markets, but the functionality is excellent. If livestock is your primary enterprise, AgriWebb's deep herd management and rotational grazing features are worth the subscription. For mixed operations, you might combine AgriWebb with a crop-focused platform like Bushel Farm.
+In our opinion, AgriWebb is a strong livestock management platform, especially if you're in the Southern Hemisphere. US farmers may find it less locally integrated than platforms developed for North American markets, but it covers the core livestock jobs. If livestock is your primary enterprise, AgriWebb's deep herd management and rotational grazing features are worth the subscription. For mixed operations, you might combine AgriWebb with a crop-focused platform like Bushel Farm.
 
 ---
 
@@ -433,7 +428,7 @@ We found no current public price for PTx Trimble. Ask a dealer for a quote that 
 - GPS guidance for accurate, repeatable passes
 - Less overlap can save fuel and wear
 - VRA capabilities support yield optimization
-- Excellent integration with modern equipment
+- Built to work with modern equipment
 - Strong dealer support and service network
 - An established name in precision agriculture
 

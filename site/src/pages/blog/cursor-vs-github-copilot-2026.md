@@ -25,7 +25,7 @@ This guide looks at common work like building Next.js features, refactoring Pyth
 |---------|--------|----------------|
 | **Free Plan** | Yes (limited usage) | Yes (2,000 completions a month) |
 | **Entry Paid Plan** | Plus, $8/mo | Pro, $10/mo |
-| **Team Price** | $30, $100 or $200 per seat/mo, by tier | Check GitHub's current price |
+| **Team Price** | $30, $100 or $200 per seat/mo, by tier | $19 (Business) or $39 (Enterprise) per user/mo |
 | **Interface** | VSCode fork (full IDE) | VSCode extension |
 | **Code Completion** | Advanced (based on codebase context) | Good |
 | **Codebase Understanding** | Built around full-codebase indexing | In our view, less project-aware |
@@ -51,7 +51,7 @@ Cursor's pricing pages now redirect to Grok Build pages. The old $20 Pro plan is
 **GitHub Copilot:**
 - **Free**: $0, 2,000 completions a month, no credit card required
 - **Pro**: $10/month
-- **Business and Enterprise**: check GitHub's current price
+- **Business**: $19 per user per month. **Enterprise**: $39 per user per month
 
 The two entry prices are close: Cursor Plus is $8 a month and Copilot Pro is $10 a month. Check how much usage each one includes, because that matters more than the $2 gap.
 

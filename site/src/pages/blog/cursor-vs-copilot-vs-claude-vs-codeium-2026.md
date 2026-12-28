@@ -28,7 +28,7 @@ Three tools. One desk. This comparison puts Cursor, GitHub Copilot, and Claude C
 | Best overall | **Cursor** | Full-codebase context, best multi-file agent |
 | Best for free | **GitHub Copilot** | Free plan with limited use, a simple place to start |
 | Best for GitHub teams | **GitHub Copilot** | Native PR review, tight Actions integration |
-| Best for complex reasoning | **Claude Code** | Strongest at understanding intent across large contexts |
+| Best for complex reasoning | **Claude Code** | Our pick for reasoning across large contexts |
 | Best for autocomplete speed | **Cursor** | Supermaven-powered fast suggestions |
 | Best value (paid) | **GitHub Copilot** | $10/mo for unlimited completions |
 | Best for legacy codebases | **Claude Code** | Long context window for large files |
@@ -52,7 +52,7 @@ Three tools. One desk. This comparison puts Cursor, GitHub Copilot, and Claude C
 
 | Feature | Cursor | GitHub Copilot | Claude Code |
 |---------|--------|----------------|-------------|
-| Inline autocomplete | ✅ Best-in-class | ✅ Excellent | ❌ Not offered |
+| Inline autocomplete | ✅ Our pick | ✅ Yes | ❌ Not offered |
 | Multi-file agent | ✅ Composer | ✅ Workspace | ✅ Native |
 | Codebase indexing | ✅ Full | ✅ Full | ✅ Via context |
 | Context window | Medium | Medium | **Large** |

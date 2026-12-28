@@ -87,9 +87,9 @@ One complex agent session can use up a large share of a free allowance. Paid pla
 | **Cursor Premium** | $30/mo | Heavier multi-file agent work |
 | GitHub Copilot Pro | $10/mo per user | GitHub-native teams, JetBrains |
 | Claude Code | $20/mo | Long context, terminal workflows |
-| Windsurf Pro | $20/mo | An alternative editor, formerly Codeium |
+| Windsurf Pro | Check current price | An alternative editor, formerly Codeium |
 
-If budget is the constraint, Cursor Plus at $8 a month is the lowest-priced paid option in this table, and [Windsurf](/blog/cursor-vs-windsurf-2026) is another Cursor alternative at $20 a month for Pro. If you want a strong agentic experience and are billing for your work, a paid Cursor plan can be justified.
+If budget is the constraint, Cursor Plus at $8 a month is the lowest-priced paid option in this table, and [Windsurf](/blog/cursor-vs-windsurf-2026) is another Cursor alternative; check its current price. If you want a strong agentic experience and are billing for your work, a paid Cursor plan can be justified.
 
 ---
 

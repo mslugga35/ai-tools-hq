@@ -257,7 +257,7 @@ Vercel AI SDK streaming on the client. Cloudflare Workers AI inference on the ed
 
 *Stars are our editorial judgment from public information, not test results.*
 
-**For most developers building AI-powered web apps:** Start with Vercel AI SDK — the React DX is unmatched and provider flexibility future-proofs your stack.
+**For most developers building AI-powered web apps:** Start with Vercel AI SDK — in our view the React developer experience and provider flexibility are strong reasons.
 
 **For high-volume, globally-distributed, or privacy-first apps:** Cloudflare Workers AI is genuinely compelling — especially when inference cost is the difference between a profitable and unprofitable product.
 

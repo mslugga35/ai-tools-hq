@@ -115,7 +115,6 @@ If you want your CEO's likeness as an avatar (instead of a generic persona), ask
 |---------|-----------|--------|-----------|------|
 | **Free plan** | Yes (watermarked) | Yes (watermarked) | Yes | Check the maker |
 | **Paid pricing** | Starter $19/mo ($14 billed yearly); Pro $89/mo ($59 billed yearly) | Creator $29/mo ($24 billed yearly); Pro from $49/mo; Business $149/mo + $20 per extra seat | Professional $59/mo billed yearly; Enterprise custom | Check the maker's current price |
-| **Ease of Use** | Excellent | Good | Good | Okay |
 | **Best For** | Internal/B2B videos | Customer-facing content | Training content | Social media |
 
 **Synthesia vs HeyGen**: In our view Synthesia wins on simplicity. Test HeyGen if avatar realism is critical; choose Synthesia if you value ease of use.
