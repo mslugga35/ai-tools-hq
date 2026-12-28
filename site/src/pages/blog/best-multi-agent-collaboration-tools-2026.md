@@ -11,9 +11,9 @@ Single-agent coding has a ceiling. You can run Claude Code on your terminal and 
 
 Multi-agent collaboration platforms solve this. They give AI agents a shared workspace, file reservation systems, and visibility into what other agents are doing. The result: multiple AI instances working in parallel on the same codebase without collisions.
 
-This category is new. Most of these tools launched in 2026. Here's what's worth paying attention to.
+This category is new. Some of these tools are recent launches and others are established frameworks. Here's what's worth paying attention to.
 
-> **Bottom line up front:** Murmell is the most interesting new entrant — it launched in August 2026 and lets you run Claude Code, Codex, and Kimi on the same repo simultaneously with file-level locking. For orchestrating agents in code (rather than a visual interface), existing frameworks like LangGraph and AutoGen are more mature but require more setup.
+> **Bottom line up front:** Murmell is the most interesting new entrant — it launched in August 2026 and lets you run Claude Code, Codex, and Kimi on the same repo simultaneously with file-level locking. For orchestrating agents in code (rather than a visual interface), existing frameworks like LangGraph are more mature but require more setup. AutoGen is now in maintenance mode.
 
 ---
 
@@ -21,9 +21,9 @@ This category is new. Most of these tools launched in 2026. Here's what's worth 
 
 Three shifts made this category viable:
 
-1. **Models got cheap.** Running three parallel Claude Haiku instances costs $0.01 per 10,000 tokens. Running three agents in parallel is financially practical.
-2. **Tool calling got reliable.** Models in 2026 can consistently call APIs, read files, and write output without hallucinating function signatures. Multi-agent coordination requires each agent to reliably execute subtasks.
-3. **Codebases got too big for one agent.** A 100k-file repo can't fit in context. Specializing agents on subsystems and running them in parallel is more effective than one mega-context window.
+1. **Smaller models cost less.** Running several agents in parallel on a small model such as Claude Haiku costs less than running them on a large one. Check the current API price before you plan a budget.
+2. **Tool calling improved.** Models can call APIs, read files, and write output, though they still make mistakes. Multi-agent coordination requires each agent to execute subtasks dependably, so review the output.
+3. **Codebases can be too big for one agent.** A very large repo may not fit in one context window. Specializing agents on subsystems and running them in parallel can be a practical answer.
 
 ---
 
@@ -32,10 +32,10 @@ Three shifts made this category viable:
 | Tool | Interface | Agent Support | File Coordination | Best For |
 |---|---|---|---|---|
 | **Murmell** | Visual canvas (browser) | Claude Code, Codex, Kimi | ✅ File reservation | Dev teams running multiple AI agents |
-| **Microsoft AutoGen** | Code / Python SDK | Any OpenAI-compatible | ⚠️ Application-level | Developer orchestration frameworks |
+| **Microsoft AutoGen** (maintenance mode) | Code / Python SDK | Any OpenAI-compatible | ⚠️ Application-level | Developer orchestration frameworks |
 | **LangGraph** | Code / Python SDK | Any LangChain-compatible | ⚠️ Application-level | Complex agentic workflows |
 | **CrewAI** | Code / Python SDK | OpenAI, Anthropic, local | ⚠️ No native file lock | Role-based agent teams |
-| **Cursor Background Agents** | Cursor IDE | Cursor's model | ❌ Sequential only | Long-running single tasks |
+| **Cursor Background Agents** | Cursor IDE | Models offered in Cursor | Check current docs | Long-running tasks |
 
 ---
 
@@ -46,7 +46,7 @@ Three shifts made this category viable:
 [Murmell](/tools/murmell) launched publicly in August 2026 and tackles the multi-agent collision problem directly. It's a browser-based canvas where your team and multiple AI agents share the same project directory simultaneously.
 
 **How file coordination works:**
-Before any agent writes to a file, it claims that path. A second agent that tries to edit the same file sees it as claimed and works elsewhere. If two edits do collide (rare), Murmell snapshots the earlier state before applying the write — nothing is permanently lost.
+Before any agent writes to a file, it claims that path. A second agent that tries to edit the same file sees it as claimed and works elsewhere. If two edits do collide, Murmell snapshots the earlier state before applying the write — nothing is permanently lost.
 
 **Supported agents (at launch):**
 - Claude Code
@@ -79,7 +79,7 @@ Everyone on your team sees the same terminal views showing what each agent is do
 
 AutoGen is Microsoft Research's framework for building multi-agent conversations. Rather than a visual interface, it's a Python SDK where you define agents, their capabilities, and the patterns by which they communicate (sequential, group chat, nested, swarm).
 
-AutoGen is the most mature option in this category — it's been in development since 2023 and has an active community. The 0.4 release (late 2025) introduced a new architecture that makes it significantly more composable.
+AutoGen is now in maintenance mode: it gets bug fixes, security patches and documentation only, and Microsoft no longer actively maintains it. Microsoft points new users to its successor, Microsoft Agent Framework.
 
 **What it does well:**
 - Agent conversation patterns (sequential, group chat, Swarm for dynamic handoffs)
@@ -92,7 +92,7 @@ AutoGen is the most mature option in this category — it's been in development 
 - No native file locking for parallel file edits
 - Steep learning curve for non-developers
 
-**Verdict:** Best-in-class for developers who need maximal control and are comfortable writing Python orchestration logic. Not a pick-up-and-go tool.
+**Verdict:** Keep it only for projects already built on it. For new work, start with Microsoft Agent Framework.
 
 **[Try Microsoft AutoGen →](/tools/microsoft-autogen)**
 
@@ -124,7 +124,7 @@ The graph model is particularly powerful for workflows that have both sequential
 
 [CrewAI](/tools/crewai) structures multi-agent work as a "crew" — agents with defined roles (Researcher, Writer, Editor), backstories, and goals. You define the crew, each agent's tools, and the task sequence. CrewAI handles the orchestration.
 
-The role-based framing maps well to how teams work, which makes it accessible for non-framework developers. The tradeoff is less flexibility than AutoGen or LangGraph for unusual workflow patterns.
+The role-based framing maps well to how teams work, which makes it accessible for non-framework developers. The tradeoff is less flexibility than LangGraph for unusual workflow patterns.
 
 **Emerging in 2026:** CrewAI added support for running agents in a cloud environment (crewai.com), reducing the need to self-host the orchestration layer.
 
@@ -140,7 +140,7 @@ The category is moving fast. A few trends to watch:
 
 **Agent observability.** As multi-agent systems get more complex, knowing *what happened* becomes critical. Expect more tools focused on tracing agent decisions across a multi-agent run.
 
-**On-device agent coordination.** Tools like NobodyWho (which runs LLMs locally on any device) are laying the groundwork for privacy-first multi-agent systems that never send data to the cloud.
+**On-device agent coordination.** Tools like NobodyWho (which runs LLMs locally) are laying the groundwork for privacy-first multi-agent systems that never send data to the cloud.
 
 ---
 
@@ -150,7 +150,7 @@ The category is moving fast. A few trends to watch:
 → **Murmell** — browser-based, bring your own API keys, file locking included.
 
 **You're building a custom multi-agent application and need full control:**
-→ **AutoGen** (most mature, most flexible) or **LangGraph** (best for graph-based workflows with loops).
+→ **Microsoft Agent Framework** (AutoGen's successor) or **LangGraph** (best for graph-based workflows with loops).
 
 **You want a role-based team feel and a gentler learning curve:**
 → **CrewAI**, especially with their hosted option.
@@ -160,4 +160,4 @@ The category is moving fast. A few trends to watch:
 
 ---
 
-*Know a multi-agent tool we missed? [Submit it for review](/get-reviewed) — we evaluate new tools weekly.*
+*Know a multi-agent tool we missed? [Submit it for review](/get-reviewed).*

@@ -9,7 +9,7 @@ tags: ["new ai tools 2026", "producthunt launches", "ai tools may 2026", "mintli
 
 Every week, dozens of AI tools launch on ProductHunt, get upvoted on HackerNews, and blow up on X. Most are noise. A few are genuinely worth your attention.
 
-This is the May 2026 edition: the six tools that actually stood out from the churn — whether from upvote counts, HN discussion quality, or the kind of word-of-mouth that means something. We've pulled pricing, real feature details, and honest positioning for each.
+This is the May 2026 edition: the six tools that actually stood out from the churn — whether from upvote counts, HN discussion quality, or the kind of word-of-mouth that means something. Prices and features change, so check each maker's site before you buy.
 
 ---
 
@@ -20,7 +20,7 @@ This is the May 2026 edition: the six tools that actually stood out from the chu
 3. **KLING AI 3.0** — Physics-accurate AI video with multi-shot storytelling
 4. **Vapi** — The developer platform for voice AI agents
 5. **Magic Patterns** — AI prototyping with your real design system
-6. **Zed** — The AI-native code editor that's actually fast
+6. **Zed** — The AI-native code editor built for speed
 
 ---
 
@@ -37,11 +37,11 @@ Before the list: we filtered by signal quality, not just hype. Criteria:
 
 ## 1. Mintlify — AI Documentation That Keeps Itself Updated
 
-**Price:** Free (starter) / $150/mo (Pro) / Enterprise custom
+**Price:** Free $0 (5 editors) / Pro $540 a month, or $450 a month billed yearly (unlimited editors) / Enterprise custom
 **Category:** Developer Tools / Documentation
 **Best for:** Engineering teams tired of documentation rot
 
-Mintlify hit ~360 upvotes on ProductHunt in May 2026 — the kind of number that means developer adoption, not marketing. The pitch: it scans your codebase and generates documentation that explains what your code does, how to use it, and how to deploy it. Then it *keeps it updated* as the code changes.
+Mintlify drew developer attention on ProductHunt in May 2026. The pitch: it scans your codebase and generates documentation that explains what your code does, how to use it, and how to deploy it. Then it *keeps it updated* as the code changes.
 
 What sets it apart from the previous generation of doc tools: Mintlify generates interactive OpenAPI playgrounds from your backend code and auto-creates flowcharts and sequence diagrams from function logic. The docs aren't static — they're live representations of your actual codebase.
 
@@ -52,7 +52,7 @@ What sets it apart from the previous generation of doc tools: Mintlify generates
 - Supports custom domains, versioning, and analytics on what users search for
 
 **Limitations:**
-- Pro tier jumps sharply from free (limited pages) to $150/mo
+- The Pro tier is a big jump from free: $540 a month, or $450 a month billed yearly
 - Best results require structured codebases — legacy monoliths need cleanup first
 - Primarily focused on developer-facing documentation, not end-user content
 
@@ -70,7 +70,7 @@ Wispr Flow is the voice dictation product that prior voice tools failed to be. I
 
 What makes it different from older dictation tools: multiple AI layers running simultaneously handle transcription, filler word removal ("um," "uh," "like"), punctuation, and style matching for the app you're in. You don't get a raw transcript — you get polished text that matches the tone of where you're writing.
 
-As of April 2026, Wispr Flow is available on Mac, Windows, iOS, and Android — the only major AI dictation tool on all four platforms. The company has raised $80M+ in venture funding, including a $30M Series A from Menlo Ventures.
+As of April 2026, Wispr Flow is available on Mac, Windows, iOS, and Android.
 
 **What makes it stand out:**
 - Works in every application — not locked to a dedicated window
@@ -83,13 +83,13 @@ As of April 2026, Wispr Flow is available on Mac, Windows, iOS, and Android — 
 - Requires microphone access and background process (privacy consideration)
 - Filler word removal occasionally over-corrects on technical terminology
 
-**Who it's for:** Power users who write 5,000+ words a week and want to reclaim their time. At $12/mo, it pays for itself fast.
+**Who it's for:** Power users who write 5,000+ words a week and want to reclaim their time. If dictation saves you enough typing, the fee can be worth it.
 
 ---
 
 ## 3. KLING AI 3.0 — Physics-Accurate AI Video With Multi-Shot Storytelling
 
-**Price:** $6.99/mo (Standard) / $24.99/mo (Pro) / $64.99/mo (Premier)
+**Price:** Paid Standard, Pro, and Premier plans; check the maker's current price
 **Category:** Video Generation
 **Best for:** Creators, marketers, and filmmakers who need consistent characters across shots
 
@@ -102,14 +102,13 @@ The underlying Omni One architecture delivers 4K at 60fps and physics simulation
 - Physics-accurate motion via Omni One architecture
 - 4K 60fps output
 - Scene-aware direction logic built into the generation process
-- Competitive pricing vs. RunwayML and Sora
 
 **Limitations:**
 - 3–15 second clips; not yet a long-form video tool
-- Premier tier ($64.99/mo) required for best output quality
+- Check which plan you need for the best output quality
 - Complex prompts still require iteration to get right
 
-**Who it's for:** Content creators and video marketers who need short-form, high-quality AI video clips without Runway or Sora pricing.
+**Who it's for:** Content creators and video marketers who need short-form, high-quality AI video clips.
 
 ---
 
@@ -126,7 +125,7 @@ The platform is modular at every layer: you bring your own LLM (GPT-4o, Claude, 
 **What makes it stand out:**
 - Handles turn-taking, interruption handling, and backchanneling properly
 - Modular: bring your own LLM + TTS + STT
-- Sub-400ms latency for natural-feeling conversations
+- Built for low-latency, natural-feeling conversations
 - Built-in testing and monitoring for voice flows
 - Phone number provisioning included
 
@@ -141,7 +140,7 @@ The platform is modular at every layer: you bring your own LLM (GPT-4o, Claude, 
 
 ## 5. Magic Patterns — AI Prototyping With Your Real Design System
 
-**Price:** Free (limited) / $25/mo (Pro) / Team pricing available
+**Price:** Free / Starter $20 a month / Business $100 a month (billed monthly, not per seat) / Enterprise custom
 **Category:** Design / Coding
 **Best for:** Product teams who want to prototype in hours, not days
 
@@ -167,16 +166,16 @@ The workflow: connect your design system (or start from a popular one like shadc
 
 ## 6. Zed — The AI-Native Code Editor That Actually Ships
 
-**Price:** Free (personal) / $20/mo (Pro with AI) / Team pricing
+**Price:** Personal $0 / Pro $10 a month (14-day trial) / Business $30 per seat a month
 **Category:** Developer Tools / Code Editors
 **Best for:** Developers who want Cursor-level AI without the Electron overhead
 
-Zed 1.0 shipped in May 2026 with ~350 ProductHunt upvotes and sustained HackerNews discussion — unusual for a code editor launch, where fatigue is high. The reason: Zed delivers something the AI code editor market hasn't — a genuinely fast, low-latency editor that doesn't sacrifice performance for AI features.
+Zed 1.0 shipped in May 2026 with ProductHunt and HackerNews discussion — unusual for a code editor launch, where fatigue is high. The reason: Zed delivers something the AI code editor market hasn't — a genuinely fast, low-latency editor that doesn't sacrifice performance for AI features.
 
 Zed is Rust-native. No Electron, no Chromium overhead. It opens large codebases instantly, handles multi-file edits without lag, and still ships agentic workflows (similar to Cursor Composer) and inline completions. In 2026 it supports Amazon Bedrock, Anthropic, GitHub Copilot, Deepseek, Google AI, Mistral, Ollama, OpenAI, and OpenRouter — you're not locked to a provider.
 
 **What makes it stand out:**
-- Rust-native: fastest code editor available, no Electron overhead
+- Rust-native and built for speed, with no Electron overhead
 - Multi-model AI (Anthropic, OpenAI, Mistral, Deepseek, and more)
 - True multiplayer collaboration (Google Docs-style, built-in)
 - Agentic task execution competitive with Cursor
@@ -193,9 +192,9 @@ Zed is Rust-native. No Electron, no Chromium overhead. It opens large codebases 
 
 ## The Emerging Category to Watch: Voice AI Agents
 
-If there's one meta-trend in May 2026 launches, it's **voice AI agents**. Not just TTS/STT tooling — but full platforms for building AI that interacts by voice in production. Vapi is the clearest example, but Retell AI, Hume AI, and Play.ai are all moving in the same direction.
+If there's one meta-trend in May 2026 launches, it's **voice AI agents**. Not just TTS/STT tooling — but full platforms for building AI that interacts by voice in production. Vapi is the clearest example, but Retell AI and Hume AI are also moving in the same direction.
 
-The category is about 18 months behind text-based AI agents in maturity, which means first-mover content and tooling coverage is still wide open. Expect this to be the dominant AI infrastructure story of late 2026.
+In our view the category is still younger than text-based AI agents. We expect this to be the big AI infrastructure story of late 2026.
 
 ---
 
@@ -203,4 +202,4 @@ The category is about 18 months behind text-based AI agents in maturity, which m
 
 These aren't all the good launches — they're the ones with enough signal to warrant coverage. If you spotted something we should review, [submit a tool](/get-reviewed) and we'll take a look.
 
-Want the full list of AI tools in any category? Browse [all 290+ listed tools](/tools) or jump to the [Coding](/category/coding), [Video](/category/video), or [Productivity](/category/productivity) categories.
+Want the full list of AI tools in any category? Browse [all listed tools](/tools) or jump to the [Coding](/category/coding), [Video](/category/video), or [Productivity](/category/productivity) categories.

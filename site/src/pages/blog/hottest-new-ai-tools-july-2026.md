@@ -9,7 +9,7 @@ tags: ["new ai tools 2026", "ai tools july 2026", "framer ai agents", "agentcard
 
 Every month, dozens of AI tools launch on ProductHunt, get discussed on HackerNews, and break through in enterprise. Most are incremental. A few actually shift how work gets done.
 
-This is the July 2026 edition: six tools that stood out — whether from real adoption momentum, genuine technical differentiation, or the kind of infrastructure play that signals where AI is heading next. We've pulled real pricing, features, and honest positioning for each.
+This is the July 2026 edition: six tools that stood out — whether from real adoption momentum, genuine technical differentiation, or the kind of infrastructure play that signals where AI is heading next. Prices and features change, so check each maker's site before you buy.
 
 ---
 
@@ -19,7 +19,7 @@ This is the July 2026 edition: six tools that stood out — whether from real ad
 2. **Agentcard** — Give your AI agent its own debit card with budget caps and auto-destruct
 3. **Notion AI** — Workspace-wide AI that pulls context from databases, docs, and calendars
 4. **OpenAI Codex Security CLI** — Open-source security scanner that finds, validates, and patches vulnerabilities
-5. **Grok Build** — xAI open-sourced 845K lines of Rust: the full agent loop, TUI, and extension system
+5. **Grok Build** — xAI open-sourced it in Rust: the full agent loop, TUI, and extension system
 6. **OpenAI Presence** — Enterprise platform for deploying governed voice and chat agents at scale
 
 ---
@@ -28,7 +28,7 @@ This is the July 2026 edition: six tools that stood out — whether from real ad
 
 Before the list: we filtered by signal quality, not just hype. Criteria:
 
-- **Real adoption data** — GitHub activity, enterprise rollouts, YC backing, and Product Hunt traction
+- **Signs of adoption** — GitHub activity, enterprise rollouts, and community attention
 - **Clear pricing** — transparent cost structure where possible, honest flags when it's enterprise-only
 - **Distinct category** — tools that solve a specific problem, not "another chatbot wrapper"
 - **Technical moat** — architecture or access advantage that won't be trivially replicated
@@ -37,11 +37,11 @@ Before the list: we filtered by signal quality, not just hype. Criteria:
 
 ## 1. Framer AI Agents — Design Sites with AI on the Canvas
 
-**Price:** Free / Basic ~$10/mo / Pro ~$30/mo / Scale ~$100/mo (AI credits pooled per workspace)
+**Price:** Free $0 / Basic $10 a month / Pro $30 a month / Enterprise custom; extra editors $20 a month each
 **Category:** Web Design / Website Building
 **Best for:** Designers and founders who want AI to handle the building while they direct the vision
 
-Framer 3.0 launched in late June and hit full stride in July, becoming the #1 Product of the Month on Product Hunt. The headline feature: AI Agents that work directly on your design canvas — not in a chat sidebar, not in a separate tool, but right where you're designing.
+Framer 3.0 launched in late June and hit full stride in July. The headline feature: AI Agents that work directly on your design canvas — not in a chat sidebar, not in a separate tool, but right where you're designing.
 
 What separates this from other AI website builders: Framer Agents don't just generate a page and hand it to you. They design layouts, edit existing sections, write copy, manage your CMS, fix SEO issues, and analyze site performance — all as reversible edits you can review before committing. The branching system borrows from Git: agents make changes in an isolated branch, you review the diff, and merge only what you want.
 
@@ -53,7 +53,7 @@ What separates this from other AI website builders: Framer Agents don't just gen
 - Ships as a real website, not a prototype — hosting, domains, and CMS included
 
 **Limitations:**
-- AI credits run out fast on Free/Basic plans — heavy agent use needs Pro or Scale
+- Free and Basic plans include fewer AI credits — heavy agent use may need Pro or higher
 - Agent quality varies by task — layout and copy are strong, complex interactions need manual work
 - Branching adds a learning curve for designers unfamiliar with version control concepts
 - Ecosystem lock-in: designs don't export cleanly to other platforms
@@ -66,11 +66,11 @@ What separates this from other AI website builders: Framer Agents don't just gen
 
 ## 2. Agentcard — Give Your AI Agent a Debit Card
 
-**Price:** Free (5 cards/month) / Usage-based beyond free tier
+**Price:** Vault Free plan at $0 (up to 5,000 users); card issuing is $5,000 a month plus a 1% revenue share per transaction
 **Category:** AI Agent Infrastructure / FinTech
 **Best for:** Developers building AI agents that need to make real purchases autonomously
 
-[Agentcard](/tools/agentcard) launched on July 14, 2026 and was accepted into Y Combinator's Summer 2026 batch — and it solves a problem every agent builder has quietly worked around: how do you let an AI agent buy things without handing it your credit card?
+[Agentcard](/tools/agentcard) launched on July 14, 2026 and it tackles a problem every agent builder has quietly worked around: how do you let an AI agent buy things without handing it your credit card?
 
 The answer is scoped, single-use virtual Visa cards. Issue a card from CLI, MCP server, REST API, or Chrome extension. Set a dollar cap. The card self-destructs after one use or 7 days, whichever comes first. A hold is placed on your real card and only charged when the agent actually transacts. Every card requires human approval before issuance.
 
@@ -78,11 +78,10 @@ The answer is scoped, single-use virtual Visa cards. Issue a card from CLI, MCP 
 - Single-use virtual Visa cards with hard budget caps and automatic expiry (7 days max)
 - Four integration paths: CLI, MCP server (works with Claude Code, Cursor, Windsurf, Codex, Cline, Goose), REST API for B2B, Chrome extension
 - Human-in-the-loop by design — every card issuance requires approval
-- Real financial infrastructure, not a demo — actual Visa network transactions
-- Y Combinator S2026 backed — serious institutional validation
+- Built around virtual Visa cards rather than a demo wallet
 
 **Limitations:**
-- Free tier is 5 cards/month — enough for testing, not production workloads
+- Card issuing has no free tier, and the $5,000 monthly fee puts it out of reach for small projects
 - Limited to Visa network acceptance (no ACH, wire, or crypto)
 - Agent must know the exact purchase URL and amount — no browse-and-decide shopping
 - Early-stage startup: API stability and uptime track record still forming
@@ -95,7 +94,7 @@ The answer is scoped, single-use virtual Visa cards. Issue a card from CLI, MCP 
 
 ## 3. Notion AI — Your Workspace Finally Talks to Itself
 
-**Price:** Included in Notion Business ($20/member/month billed yearly) and Enterprise plans
+**Price:** Included, through AI credits, in Notion Business ($20 per member per month; Notion advertises savings for yearly billing) and Enterprise plans
 **Category:** Productivity / Knowledge Management
 **Best for:** Teams who live in Notion and want AI that understands their entire workspace, not just the current page
 
@@ -111,12 +110,12 @@ The practical impact is significant. Ask Notion AI to draft a project update and
 - No migration needed: works with your existing Notion setup, databases, and integrations
 
 **Limitations:**
-- $20/member/month billed yearly (Business) adds up for large teams already paying for Notion subscriptions
+- $20 per member per month (Business) adds up for large teams
 - Context quality depends on workspace organization — messy databases produce messy AI outputs
 - Meeting automation requires Notion Calendar (their calendar product, not just any calendar)
-- Cross-workspace search can be slow on very large workspaces (10,000+ pages)
+- AI use is limited by the plan's credits
 
-**Who it's for:** Teams that use Notion as their operating system — not just for docs, but for project tracking, meeting notes, knowledge bases, and team wikis. If your information is already in Notion, AI 2.5 makes it dramatically more useful. If you're only using Notion for simple note-taking, the AI features are overkill.
+**Who it's for:** Teams that use Notion as their operating system — not just for docs, but for project tracking, meeting notes, knowledge bases, and team wikis. If your information is already in Notion, Notion AI can make it much more useful. If you're only using Notion for simple note-taking, the AI features are overkill.
 
 ---
 
@@ -126,7 +125,7 @@ The practical impact is significant. Ask Notion AI to draft a project update and
 **Category:** Developer Security / DevSecOps
 **Best for:** Engineering teams who want AI-powered security scanning integrated into their CI pipeline
 
-OpenAI quietly released the Codex Security CLI on July 29, 2026 — the open-source community found it on GitHub before the official announcement. Built on the Codex coding agent, the CLI uses AI models for contextual vulnerability analysis rather than relying solely on traditional pattern matching.
+OpenAI quietly released the Codex Security CLI on July 29, 2026. Built on the Codex coding agent, the CLI uses AI models for contextual vulnerability analysis rather than relying solely on traditional pattern matching.
 
 What makes this different from existing SAST tools: Codex Security doesn't just match known vulnerability signatures. It uses AI to understand your codebase's specific context — how data flows through your application, where user input reaches sensitive operations, and which "vulnerabilities" are actually false positives because of surrounding validation logic.
 
@@ -156,7 +155,7 @@ What makes this different from existing SAST tools: Codex Security doesn't just 
 **Category:** Developer Tools / Open Source
 **Best for:** Developers who want to build, extend, or self-host a full-featured coding agent
 
-On July 15, 2026, xAI did something unexpected: they open-sourced [Grok Build](/tools/grok-build) — not just the chat interface, but the entire agent stack. The agent loop, code tools, terminal UI, and extension system. Roughly 845,000 lines of Rust under Apache 2.0, with only about 3% vendored code.
+On July 15, 2026, xAI did something unexpected: they open-sourced [Grok Build](/tools/grok-build) — not just the chat interface, but the entire agent stack. The agent loop, code tools, terminal UI, and extension system, written in Rust and released under Apache 2.0.
 
 This matters because most AI coding tools are closed-source SaaS products. You can use Cursor, but you can't see how it manages context windows. You can use Claude Code, but you can't modify the tool-call dispatch. Grok Build exposes everything: how context is assembled, how responses are parsed, how tool calls are dispatched, and how the terminal renders inline diffs.
 
@@ -170,8 +169,8 @@ This matters because most AI coding tools are closed-source SaaS products. You c
 
 **Limitations:**
 - Rust codebase: extending or modifying requires Rust expertise, not JavaScript/Python
-- 845K lines is a lot of code to understand — contributing has a steep learning curve
-- Grok 4.5 API access needed for the default model — other providers work but may need configuration
+- It is a large codebase — contributing has a steep learning curve
+- Model access is separate — check what the default model needs; other providers may need configuration
 - Early open-source release: documentation is sparse, community is forming
 
 **Who it's for:** Developers and teams who want full control over their coding agent — whether for customization, security auditing, self-hosting behind a firewall, or building commercial products on top of the harness. If you're happy with a SaaS coding tool, the open-source complexity isn't worth it. If you need to own the stack, this is the most complete open-source option available.
@@ -199,7 +198,7 @@ This is OpenAI's consulting play, and it signals where enterprise AI is heading.
 
 **Limitations:**
 - Not self-serve — requires engagement with OpenAI's deployment team or approved integrators
-- Enterprise pricing (one source references $10M contracts — exact pricing is custom)
+- Enterprise pricing is custom and not public
 - Early availability: "limited general availability program" signals restricted access
 - Vendor lock-in: built entirely on OpenAI's stack, no model portability
 - Requires deep systems integration to deliver full value

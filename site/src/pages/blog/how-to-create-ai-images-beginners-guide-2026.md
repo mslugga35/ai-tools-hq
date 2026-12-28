@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPost.astro
 title: "How to Create AI-Generated Images: A Complete Beginner's Guide (2026)"
-description: "Learn how to create stunning AI images with Midjourney, DALL-E 3, Stable Diffusion, and other tools. Covers prompting techniques, style control, upscaling, and commercial use rights."
+description: "Learn how to create stunning AI images with Midjourney, Stable Diffusion, Ideogram, and other tools. Covers prompting techniques, style control, upscaling, and commercial use rights."
 pubDate: 2026-05-30
 author: "AI Tools HQ"
 tags: ["ai images", "image generation", "midjourney", "dall-e", "how-to", "beginners", "2026"]
@@ -25,51 +25,32 @@ You don't need to understand the technical details to use these tools effectivel
 
 **Best for:** Portfolio-quality images, marketing materials, professional design work
 
-Midjourney is the gold standard for image quality and consistency. Every image generated looks polished and professional, making it ideal if you need client-ready or portfolio-worthy results.
+Midjourney is the gold standard for image quality and consistency. Its images tend to look polished and professional, making it a good choice if you need client-ready or portfolio-worthy results.
 
 **Strengths:**
 - Exceptional image quality and aesthetic consistency
 - Excellent at understanding complex, detailed prompts
 - Strong community and inspiration gallery
-- Quarterly style updates that improve results
+- Model updates that can improve results
 
 **Weaknesses:**
-- Subscription-based only ($10-120/month depending on usage)
-- Slower generation speed compared to some competitors
-- Limited free trial (25 free generations)
-- Requires Discord integration
+- Subscription-based only
 
-**Price:** $10/month (10 images/day) to $120/month (unlimited)
+**Price:** Paid plans; check Midjourney's current price
 
-### DALL-E 3: Integration and Speed
+### DALL-E 3: No Longer Available
 
-**Best for:** Quick iterations, OpenAI ecosystem users, commercial projects
-
-DALL-E 3, created by OpenAI, excels at understanding nuanced prompts and generating images quickly. It's deeply integrated with ChatGPT, making it seamless if you're already using OpenAI's tools.
-
-**Strengths:**
-- Fastest generation speed among premium tools
-- Direct integration with ChatGPT (can refine with conversation)
-- Clear commercial rights included with subscription
-- Good at text within images
-
-**Weaknesses:**
-- Requires ChatGPT Plus ($20/month) or API credits
-- Smaller community compared to Midjourney
-- Sometimes undersaturated colors in first iterations
-- Rate limited even on paid plans
-
-**Price:** $20/month (ChatGPT Plus) includes 50 DALL-E 3 images; additional credits at $0.080 per image
+OpenAI shut down the DALL-E 3 API model on May 12, 2026, so we no longer recommend it.
 
 ### Stable Diffusion: Maximum Control and Freedom
 
 **Best for:** Developers, budget-conscious creators, local control
 
-Stable Diffusion is open-source, meaning anyone can download and run it locally on their computer. This gives you unprecedented control and privacy—no images are uploaded to cloud servers.
+Stable Diffusion's models can be downloaded and run locally on your own computer. This gives you unprecedented control and privacy—no images are uploaded to cloud servers.
 
 **Strengths:**
 - Can run locally for complete privacy and control
-- Free and open-source (unlimited generations)
+- Free to run locally under Stability's Community License if your annual revenue is under $1M
 - Highly customizable through parameters and community models
 - Huge community building specialized model variations
 - Best for experimentation and fine-tuning
@@ -80,7 +61,7 @@ Stable Diffusion is open-source, meaning anyone can download and run it locally 
 - Running locally requires decent GPU
 - Less polished results compared to Midjourney
 
-**Price:** Free (local) or $0-10/month (cloud options like Replicate)
+**Price:** Free to run locally under the Community License; cloud options like Replicate bill by run time, with no monthly plan
 
 ### Ideogram: Text Rendering and Speed
 
@@ -90,9 +71,8 @@ Ideogram specializes in rendering text accurately within images—a notoriously 
 
 **Strengths:**
 - Text rendering is its main focus
-- Very fast generation
+- Fast generation
 - Clean, modern aesthetic
-- Generous free tier (unlimited free generation with limited upscaling)
 
 **Weaknesses:**
 - Smaller feature set than competitors
@@ -100,7 +80,7 @@ Ideogram specializes in rendering text accurately within images—a notoriously 
 - Fine-tuning control is more limited
 - Upscaling quality lags behind premium tools
 
-**Price:** Free (limited upscaling) or $8/month (unlimited upscaling and commercial rights)
+**Price:** No free plan. Plus is $20/month, or $16/month billed yearly. Pro is $60/month and Max is $125/month, billed monthly.
 
 ### Leonardo.ai: Real-Time and Style Control
 
@@ -112,7 +92,6 @@ Leonardo.ai offers real-time image generation—you see results as the AI genera
 - Real-time preview as image generates
 - Excellent style control and model selection
 - Strong game asset creation capabilities
-- Competitive pricing for professional use
 
 **Weaknesses:**
 - Smaller community than Midjourney
@@ -120,7 +99,7 @@ Leonardo.ai offers real-time image generation—you see results as the AI genera
 - Quality sometimes inconsistent across model choices
 - Less recognition in mainstream markets
 
-**Price:** Free (limited) to $12/month (professional tier with commercial rights)
+**Price:** Check Leonardo's current plans and prices
 
 ## How to Write Effective Image Prompts
 
@@ -276,7 +255,7 @@ Common negative prompt additions:
 - "duplicate, repetitive"
 - For specific styles: "realistic" (if you want abstract) or "cartoon" (if you want realistic)
 
-### Seed Control (Stable Diffusion and DALL-E)
+### Seed Control (Stable Diffusion)
 
 The seed determines the starting point for image generation. Using the same seed with different prompts creates variations on a theme.
 
@@ -313,17 +292,15 @@ Extend an image beyond its original boundaries. Great for creating wider composi
 
 Before you start selling or using generated images commercially, understand each tool's licensing:
 
-**Midjourney:** You own the images you generate (with paid subscription). Full commercial rights included.
+**Midjourney:** You own the images you generate with a paid subscription, but companies with more than $1,000,000 USD in yearly revenue must be on Pro or Mega to own them.
 
-**DALL-E 3:** Commercial rights included with ChatGPT Plus or API usage. You own generated images.
+**Stable Diffusion:** Depends on the model and license. Stability's Community License allows free commercial use under $1M in annual revenue. Community models have their own licenses, so verify first.
 
-**Stable Diffusion:** Depends on the model and license. Most community models allow commercial use, but verify first.
-
-**Ideogram:** Free tier images cannot be used commercially. Commercial rights require paid subscription ($8+/month).
+**Ideogram:** There is no free plan. Check Ideogram's current terms before you use images commercially.
 
 **Leonardo.ai:** Commercial rights depend on your tier. Check your subscription level.
 
-**General rule:** Always verify you have commercial rights before selling or using images in client work. Most premium paid tiers include full rights; free tiers typically do not.
+**General rule:** Always verify you have commercial rights before selling or using images in client work. Rights differ by tool and plan, so read the terms for the one you use.
 
 ## Getting Consistent Results Across Multiple Images
 
@@ -379,13 +356,13 @@ You now have the foundation to create professional images with AI. Your next mov
 
 5. **Determine your workflow.** Figure out if you generate 1 image at a time or batch-create multiple variations, then select your best.
 
-The AI image generation landscape is evolving rapidly. New tools and capabilities emerge every quarter, but the core principle remains: the better you communicate what you want, the better your results.
+The AI image generation landscape is evolving rapidly. New tools and capabilities keep emerging, but the core principle remains: the better you communicate what you want, the better your results.
 
 ---
 
 <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 2rem; border-radius: 8px; margin: 3rem 0; text-align: center; color: white;">
   <h3 style="margin-top: 0; color: white;">Ready to Compare All the Tools?</h3>
-  <p>We've compared the top AI image generators. See detailed comparisons of quality, speed, pricing, and best use cases.</p>
+  <p>See our comparison of the top AI image generators, with pricing and best use cases.</p>
   <a href="/blog/best-ai-image-generators-2026" style="background: #ffffff; color: #1a1a2e; padding: 0.75rem 1.5rem; border-radius: 4px; text-decoration: none; font-weight: bold; display: inline-block;">View the Complete Comparison</a>
 </div>
 
@@ -394,8 +371,7 @@ The AI image generation landscape is evolving rapidly. New tools and capabilitie
 - **[The Best AI Image Generators for 2026](/blog/best-ai-image-generators-2026)** – Full tool comparisons, pricing, and recommendations
 - **[Best AI Design Tools 2026](/blog/best-ai-design-tools-2026)** – Beyond just image generation: design, layout, and composition tools
 - **[Best AI Logo Generators 2026](/blog/best-ai-logo-generators-2026)** – Specialized tools and techniques for brand identity
-- **[Explore Midjourney](/tools/midjourney)** – Try the most popular premium image generator
-- **[Explore DALL-E](/tools/dall-e-3)** – Fast, integrated with ChatGPT
+- **[Explore Midjourney](/tools/midjourney)** – A premium image generator
 
 Start simple. Pick a tool. Write a detailed prompt. See what you create. The best way to learn AI image generation is by doing it.
 

@@ -9,13 +9,13 @@ faqs:
   - question: "What is Fere AI?"
     answer: "Fere AI is an AI-powered autonomous agent for crypto portfolio management. It connects to your wallets and exchanges, tracks holdings across chains, surfaces market signals, and can execute DeFi strategies autonomously based on your parameters."
   - question: "Is Fere AI safe to use with my crypto wallets?"
-    answer: "Fere AI uses read-only API connections to exchanges and wallet monitoring for tracking. Execution features use delegated permissions with limits you set. As with any platform with wallet access, review their security practices and start with small amounts before granting full execution permissions."
+    answer: "Before connecting anything, confirm that tracking uses read-only API access and that execution permissions are limited by settings you control. Review the platform's security practices and start with small amounts before granting full execution permissions."
   - question: "How much does Fere AI cost?"
-    answer: "Fere AI offers tiered pricing starting with a free plan for basic portfolio tracking. Pro features (signals, automation, multi-chain support) require a paid subscription. Check Fere AI's current pricing page for up-to-date tiers."
+    answer: "Fere AI does not show a public price on its site or docs. Ask Fere AI about current plans and whether a free tier exists."
   - question: "Who is Fere AI for?"
     answer: "Fere AI is best for active crypto investors and DeFi participants who hold positions across multiple wallets and chains, want AI-driven market signals, and want some level of autonomous portfolio management without hiring a fund manager."
   - question: "Does Fere AI work with DeFi protocols?"
-    answer: "Yes. Fere AI integrates with major DeFi protocols for portfolio tracking and can execute strategies across lending, liquidity provision, and yield farming positions depending on your plan."
+    answer: "Fere AI is pitched as working with DeFi for portfolio tracking and strategies across lending, liquidity provision, and yield farming. Confirm that your protocols are supported before relying on it."
 ---
 
 Crypto moves 24/7. Your attention doesn't. That's the problem Fere AI is solving.
@@ -24,7 +24,7 @@ Fere AI is an autonomous crypto agent — not just a portfolio tracker, but an A
 
 We researched Fere AI using its public materials. Here's what the public information shows.
 
-> **Bottom line:** Fere AI is an autonomous crypto agent with broad cross-chain coverage and optional autonomous execution features (for those comfortable with them). It's not a replacement for your own judgment, but based on public information it looks like a strong AI copilot for active crypto management.
+> **Bottom line:** Fere AI is pitched as an autonomous crypto agent with broad cross-chain coverage and optional autonomous execution features (for those comfortable with them). It's not a replacement for your own judgment, but based on public information it looks like a promising AI copilot for active crypto management.
 
 ---
 
@@ -44,7 +44,7 @@ For users who opt in: Fere AI can act on its own signals within parameters you d
 - "If my stablecoin yield drops below 8% APY, move to the highest-yielding protocol on my approved list"
 - "Alert me immediately if any wallet I monitor moves more than 5 ETH in a single transaction"
 
-Execution is permissioned — you define limits, approve strategies, and can pause at any time. Fere doesn't have unconstrained access to your funds.
+Execution is described as opt-in and permissioned: you define limits, approve strategies, and can pause. Confirm this yourself before you connect funds.
 
 ---
 
@@ -63,27 +63,27 @@ Start with conservative rules, such as rebalancing stablecoin yield positions wh
 
 ---
 
-## What We Like
+## What Looks Promising
 
-**Cross-chain coverage is genuinely comprehensive.** Most crypto tools do Ethereum well and everything else partially. Fere's multi-chain support actually works — it caught positions other trackers missed.
+**Cross-chain coverage.** Most crypto tools do Ethereum well and everything else partially. Fere AI is pitched at many chains, so check that yours are fully covered.
 
-**Signal explanations are useful, not just alerts.** When Fere flags something, it explains the reasoning. That context is what makes the alerts actionable rather than noise.
+**Explained signals.** Fere AI is described as explaining the reasoning behind a signal, not just sending an alert. That context is what would make alerts actionable rather than noise.
 
-**Autonomous execution is conservative by default.** The defaults are cautious, which is the right choice. You have to deliberately expand permissions to enable more active execution.
+**Limits on execution.** Check what the default permissions are and keep them tight. You should have to deliberately expand them to enable more active execution.
 
-**The agent asks clarifying questions.** Rather than executing ambiguously, if a signal is in a gray zone relative to your rules, Fere pauses and checks in. That's the right behavior for something operating on real money.
+**Check-ins.** Ask how the agent behaves when a signal is in a gray zone relative to your rules. Something operating on real money should pause and check in.
 
 ---
 
 ## What We'd Improve
 
-**Onboarding is complex for non-technical users.** Connecting wallets and exchanges, setting up execution permissions, and configuring signal thresholds takes time. It is unlikely to be plug-and-play. If you're new to DeFi or non-custodial wallets, expect a learning curve.
+**Onboarding may be complex for non-technical users.** Connecting wallets and exchanges, setting up execution permissions, and configuring signal thresholds takes time. It is unlikely to be plug-and-play. If you're new to DeFi or non-custodial wallets, expect a learning curve.
 
 **No stock/equity integration.** Fere is crypto-only. If you want one tool for your entire investment portfolio (stocks + crypto), you'll need a separate solution for the TradFi side.
 
-**Signal backtesting is limited.** You can see historical signal accuracy in aggregate, but can't easily backtest a specific strategy configuration against historical data before going live.
+**Check backtesting.** Ask whether you can test a specific strategy configuration against historical data before going live.
 
-**Pricing tiers can feel restrictive at lower tiers.** Some of the most valuable features (autonomous execution, advanced multi-chain tracking) require the higher-tier plans.
+**No public pricing.** You can't compare costs without asking, so find out which features each plan includes.
 
 ---
 
@@ -109,18 +109,17 @@ Start with conservative rules, such as rebalancing stablecoin yield positions wh
 | **Best for** | AI agents + signals | Portfolio tracking | Multi-chain tracking | Bot trading |
 | **AI signals** | ✅ Advanced | ❌ | ❌ | ❌ Basic |
 | **Autonomous execution** | ✅ | ❌ | ❌ | ✅ |
-| **Multi-chain** | ✅ 10+ chains | ✅ | ✅ | ⚠️ CEX-focused |
+| **Multi-chain** | ✅ | ✅ | ✅ | ⚠️ CEX-focused |
 | **DeFi positions** | ✅ | ✅ | ✅ | ❌ |
 | **AI reasoning** | ✅ Explained signals | ❌ | ❌ | ❌ |
-| **Free tier** | ✅ Limited | ✅ | ✅ | ✅ Limited |
 
-Fere AI's differentiation is the combination of AI signal intelligence + autonomous execution. Zerion and DeBank are excellent trackers but passive — they show you what's happening, not what to do about it. 3Commas does bot trading but without Fere's signal depth or cross-chain portfolio context.
+Fere AI's differentiation is the combination of AI signal intelligence + autonomous execution. Zerion and DeBank are trackers but passive — they show you what's happening, not what to do about it. 3Commas does bot trading but without Fere's signal depth or cross-chain portfolio context. Note that 3Commas's pricing page currently redirects to quantpilot.com, so check what it is called and offers now.
 
 ---
 
 ## Pricing
 
-Fere AI offers a free tier for basic portfolio tracking and tiered paid plans for signals, automation, and advanced features. Pricing is competitive with other premium crypto tools in its class — signal products typically run $30–100/month for active traders.
+Fere AI does not show a public price. Ask Fere AI about current plans, including whether basic portfolio tracking is free.
 
 [Check current Fere AI pricing →](https://fere.ai)
 
@@ -130,9 +129,9 @@ Fere AI offers a free tier for basic portfolio tracking and tiered paid plans fo
 
 Fere AI looks like a strong AI crypto agent. It's not just a tracker — it's an agent that actively helps you make better decisions and, if you choose, acts on them. The cross-chain coverage looks comprehensive, and the autonomous execution is designed around limits you set.
 
-The complexity of onboarding and the lack of TradFi integration are its main drawbacks. But for the target user — active crypto investors who want AI-driven intelligence across a multi-chain portfolio — it's worth a close look in 2026.
+Likely onboarding complexity and the lack of TradFi integration are its main drawbacks. But for the target user — active crypto investors who want AI-driven intelligence across a multi-chain portfolio — it's worth a close look in 2026.
 
-**The bottom line:** If you're actively managing crypto positions and you're not using something like Fere AI, you're at a meaningful disadvantage to people who are. Markets move fast, the AI layer is real, and the edge is meaningful enough to justify the subscription cost several times over.
+**The bottom line:** If you're actively managing crypto positions across several chains, Fere AI is worth a look. Start with small amounts and judge the signals on your own record before you spend more.
 
 ---
 
