@@ -4,7 +4,7 @@ import ToolCard from '../../components/ToolCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import ExitIntentPopup from '../../components/ExitIntentPopup.astro';
 import { getAllTools } from '../../lib/supabase';
-import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd, isRetired } from '../../lib/seo-utils';
+import { getStaggeredDate, escapeHtml, splitBullets, safeJsonLd, isRetired, comparisonPath } from '../../lib/seo-utils';
 
 export async function getStaticPaths() {
   const tools = await getAllTools();
@@ -22,6 +22,9 @@ export async function getStaticPaths() {
 }
 
 const { tool, relatedTools } = Astro.props;
+
+// First related tool that really has a comparison page with this one
+const headToHead = relatedTools.find(t => comparisonPath(tool, t));
 
 // Upgrade affiliate link: homepage → pricing/trial page + sub1=tool-{slug} attribution
 const buildToolLink = (affiliateLink: string, slug: string): string => {
@@ -440,10 +443,10 @@ const faqSchema = {
               <span class="link-title">{related.name} Review</span>
             </a>
           ))}
-          {relatedTools.length > 0 && (
-            <a href={`/compare/${tool.slug}/${relatedTools[0].slug}`} class="link-card">
+          {headToHead && (
+            <a href={comparisonPath(tool, headToHead)} class="link-card">
               <span class="link-label">Head-to-head</span>
-              <span class="link-title">{tool.name} vs {relatedTools[0].name}</span>
+              <span class="link-title">{tool.name} vs {headToHead.name}</span>
             </a>
           )}
           <a href={`/best/ai-${tool.category.toLowerCase()}-tools`} class="link-card">
